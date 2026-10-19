@@ -63,7 +63,7 @@ criteria for every change.
 | Phase | Scope | State |
 | --- | --- | --- |
 | 0 | Scaffold: repo layout, models, JSON Schema, tests, README | **done** |
-| 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | not started |
+| 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done — awaiting review** |
 | 2 | `fetch` — snapshot fees/booking pages | not started |
 | 3 | `extract` — Anthropic extraction, validated | not started |
 | 4 | `review` — human approval workflow | not started |
@@ -81,14 +81,17 @@ README.md                 this file
 src/londonrooms/
   models.py               pydantic models + validation rules
   provenance.py           verbatim snippet checking
+  fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
+  registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (phase 0: `schema export`, `version`)
+  cli.py                  typer CLI (schema, registry, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
-  authorities.yaml        (phase 1) authority registry
+  authorities.yaml        authority registry (33 authorities)
+  registry_check.json     output of the last `registry check` (evidence)
   raw/<authority>/<date>.html + .meta.json    (phase 2) page snapshots
   extracted/              (phase 3) unverified extraction output
   verified/               (phase 4) human-approved records
@@ -110,8 +113,71 @@ cp .env.example .env                                   # then add your Anthropic
 londonrooms version                 # version + configured extraction model
 londonrooms schema export           # write schemas/*.schema.json
 londonrooms schema export --check   # fail if the committed schemas are stale
+
+londonrooms registry validate       # offline model + 33-authority coverage check
+londonrooms registry show           # per-authority URL counts
+londonrooms registry show --missing-fees
+londonrooms registry check --report data/registry_check.json
+                                    # fetch every registry URL politely
+
 pytest
 ```
+
+---
+
+## Authority registry (Phase 1)
+
+`data/authorities.yaml` lists all 33 London authorities (32 boroughs + the City of
+London) with, for each: the registration service page, ceremony **fees** pages,
+and booking pages.
+
+Rules applied when building it:
+
+* **A URL is only listed if it was fetched and returned real content.** Nothing is
+  guessed or extrapolated from a plausible-looking URL pattern.
+* **An empty `fees_page_urls` is a finding.** `notes` then says
+  `FEES PAGE NOT FOUND` and explains what exists instead.
+* `notes` is prose about *where data lives*. It never contains a fee amount,
+  capacity or policy, and never overrides a page.
+
+### Verification results (2026-10-19)
+
+`londonrooms registry check --report data/registry_check.json` fetched all 125
+registered URLs (2s per-host delay, robots.txt honoured):
+
+| Outcome | Count |
+| --- | --- |
+| Readable | 113 |
+| Hard failures | 0 |
+| Need manual handling | 12 |
+| Dubious (readable but no ceremony keywords) | 1 |
+
+Gaps this surfaced, which Phase 2 must handle rather than hide:
+
+* **No fees page found: Bexley and the City of London.**
+  Bexley's registration service is delivered by Kent County Council and the
+  official fee site (`akentishceremony.com`) does not currently resolve
+  (DNS failure). The City of London's own page states that the Islington
+  Register Office registers marriages for the City, so it publishes no fees of
+  its own — Islington's pages cover both.
+* **Bot-protected (automated fetches blocked): Barnet, Camden, Enfield.**
+  Barnet answers HTTP 200 with an anti-bot interstitial; Camden and Enfield
+  answer 403. These need manual handling.
+* **JavaScript booking systems: Brent, Hounslow, Islington.** The booking
+  portal serves a "system is loading" shell.
+* **Non-`.gov.uk` domains for council-run services:** `tietheknot.camden.gov.uk`
+  and `loveat.lambeth.gov.uk` (council subdomains), `thevenueatwoodlands.com`
+  (Barking and Dagenham's register office venue — **ownership unconfirmed**, see
+  its note), `langtons-house.co.uk` (Havering), `mordenparkhouse.com` (Merton),
+  `perfectdaysouthwark.co.uk` (Southwark, linked from southwark.gov.uk),
+  `adaytoremember.london` (Westminster), `sayidoislington.com` (Islington),
+  `kent.zipporah.co.uk` (Bexley's booking, run by Kent CC).
+* **Fees split across many pages**, not one per council: Croydon, Islington,
+  Kensington and Chelsea, Lambeth, Richmond, Wandsworth and Westminster publish
+  per-room prices on room pages.
+
+`data/registry_check.json` is the machine-readable evidence for the run above.
+
 
 ---
 
@@ -252,3 +318,21 @@ sidecar (`<YYYY-MM-DD>.meta.json`) recording the URL, fetch time, HTTP status,
 content type, and a SHA-256 of the body. Re-fetching on the same day is skipped
 unless forced. PDFs and JavaScript-rendered pages are reported as
 **needs manual handling** rather than silently failing (Phase 2).
+
+`londonrooms.fetching.PoliteClient` is the shared polite layer:
+
+* **User agent** — `Mozilla/5.0 (compatible; LondonCeremonyRoomCompare/0.1;
+  +https://example.org/ceremony-room-data)`. Browser-*compatible* but explicitly
+  self-identifying and carrying a contact URL. This is deliberate: several
+  council WAFs (Hammersmith & Fulham among them) answer **404 to unknown user
+  agents** while serving the page normally to a browser-shaped agent. Replace the
+  placeholder contact URL before any real crawl.
+* **Rate limiting** — at least `request_delay_seconds` (default 2, enforced
+  `ge=2.0` by the settings model) between requests to the *same host*.
+  `robots.txt` counts as a request to that host and is fetched once per host.
+* **robots.txt** — parsed per host and honoured; the check can be bypassed
+  explicitly but never silently.
+* **No silent failures** — a bot-challenge interstitial, a PDF, an unsupported
+  content type or a JavaScript shell is reported with a reason
+  (`FetchResult.manual_reason`) instead of being extracted from. A record is
+  never built from a challenge page.

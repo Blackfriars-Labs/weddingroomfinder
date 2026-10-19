@@ -6,6 +6,9 @@ Phase 0 exposes only the schema tooling. Later phases add ``fetch``,
 
 from __future__ import annotations
 
+import json
+from dataclasses import asdict
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Annotated
 
@@ -14,6 +17,13 @@ from rich.console import Console
 
 from londonrooms import __version__
 from londonrooms.config import get_settings
+from londonrooms.registry import (
+    DEFAULT_REGISTRY_PATH,
+    RegistryError,
+    UrlKind,
+    check_registry,
+    load_registry,
+)
 from londonrooms.schema_export import export_schemas, schemas_are_current
 
 app = typer.Typer(
@@ -23,7 +33,13 @@ app = typer.Typer(
     add_completion=False,
 )
 schema_app = typer.Typer(name="schema", help="JSON Schema tooling.", no_args_is_help=True)
+registry_app = typer.Typer(
+    name="registry",
+    help="Authority registry: validate, inspect, check links.",
+    no_args_is_help=True,
+)
 app.add_typer(schema_app, name="schema")
+app.add_typer(registry_app, name="registry")
 
 console = Console()
 
@@ -61,6 +77,141 @@ def schema_export(
 
     for path in export_schemas(out):
         console.print(f"wrote [cyan]{path}[/cyan]")
+
+
+# --------------------------------------------------------------------------- #
+# registry
+# --------------------------------------------------------------------------- #
+
+
+@registry_app.command("validate")
+def registry_validate(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to validate.")
+    ] = DEFAULT_REGISTRY_PATH,
+) -> None:
+    """Validate the registry offline against the Authority model."""
+    try:
+        registry = load_registry(path)
+    except RegistryError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    problems = registry.coverage_problems()
+    console.print(f"loaded {len(registry.authorities)} authorities from {path}")
+    if problems:
+        console.print("[red]coverage problems:[/red]")
+        for problem in problems:
+            console.print(f"  - {problem}")
+        raise typer.Exit(code=1)
+    console.print(
+        "[green]coverage complete: all 33 London authorities present, "
+        "ids unique, all URLs https[/green]"
+    )
+
+
+@registry_app.command("show")
+def registry_show(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    missing_fees: Annotated[
+        bool, typer.Option("--missing-fees", help="Only list authorities with no fees page found.")
+    ] = False,
+) -> None:
+    """List the registry, optionally only authorities with no fees page."""
+    registry = load_registry(path)
+    authorities = registry.missing_fees_pages() if missing_fees else registry.authorities
+    for authority in authorities:
+        if missing_fees:
+            console.print(f"[yellow]{authority.id}[/yellow] — {authority.name}")
+            continue
+        console.print(
+            f"{authority.id:26} fees={len(authority.fees_page_urls)} "
+            f"bookings={len(authority.booking_page_urls)} "
+            f"registration={'yes' if authority.registration_service_url else 'no'}"
+        )
+
+
+@registry_app.command("check")
+def registry_check(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to check.")
+    ] = DEFAULT_REGISTRY_PATH,
+    kind: Annotated[
+        str,
+        typer.Option(
+            "--kind", help="Comma-separated: registration_service, fees_page, booking_page."
+        ),
+    ] = "",
+    show_all: Annotated[
+        bool, typer.Option("--all", help="Show passing links too, not just problems.")
+    ] = False,
+    report: Annotated[
+        Path | None, typer.Option("--report", help="Write every check to this JSON file.")
+    ] = None,
+) -> None:
+    """Fetch every registry URL politely and report what does not work."""
+    registry = load_registry(path)
+    kinds = [UrlKind(part.strip()) for part in kind.split(",") if part.strip()] or None
+
+    console.print(
+        f"checking {len(registry.urls(kinds))} URLs with a "
+        f"{get_settings().request_delay_seconds:g}s per-host delay..."
+    )
+    checks = check_registry(registry, kinds=kinds)
+
+    failures = [
+        check for check in checks if not check.passed and not check.blocked_by_bot_protection
+    ]
+    manual = [check for check in checks if check.needs_manual_handling]
+    # A JavaScript or PDF page has no readable text, so it is not also reported
+    # as "dubious" for lacking ceremony keywords.
+    dubious = [
+        check
+        for check in checks
+        if check.passed and check.relevant is False and not check.needs_manual_handling
+    ]
+
+    for check in checks:
+        interesting = check.needs_manual_handling or check.relevant is False or not check.passed
+        if check.passed and not show_all and not interesting:
+            continue
+        if check.needs_manual_handling:
+            style, note = "yellow", f"needs manual handling: {check.manual_reason}"
+        elif not check.passed:
+            style, note = "red", check.problem or "failed"
+        elif check.relevant is False:
+            style, note = "yellow", "no ceremony keywords found"
+        else:
+            style, note = "green", check.content_type or "ok"
+        console.print(f"[{style}]{check.authority_id:24} {check.kind:20} {note}[/{style}]")
+        console.print(f"    {check.url}")
+
+    console.print()
+    console.print(
+        f"checked {len(checks)}: {len(checks) - len(failures) - len(manual)} ok, "
+        f"{len(failures)} failed, {len(manual)} need manual handling, {len(dubious)} dubious"
+    )
+
+    if report is not None:
+        payload = {
+            "checked_at": datetime.now(UTC).isoformat(),
+            "registry": str(path),
+            "totals": {
+                "checked": len(checks),
+                "failed": len(failures),
+                "manual": len(manual),
+                "dubious": len(dubious),
+            },
+            "checks": [asdict(check) for check in checks],
+        }
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        console.print(f"wrote {report}")
+
+    if failures:
+        raise typer.Exit(code=1)
 
 
 def main() -> None:

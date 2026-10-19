@@ -37,8 +37,13 @@ class Settings(BaseSettings):
     extraction_max_tokens: int = Field(default=8000, ge=1, le=64_000)
 
     # --- Polite scraping (project rule 5) ----------------------------------
+    # Browser-compatible but still explicitly self-identifying, because several
+    # council WAFs reject unknown user agents outright (some even answer 404).
     user_agent: str = Field(
-        default="LondonCeremonyRoomCompare/0.1 (+contact@example.org; polite data project)",
+        default=(
+            "Mozilla/5.0 (compatible; LondonCeremonyRoomCompare/0.1; "
+            "+https://example.org/ceremony-room-data)"
+        ),
         min_length=10,
     )
     request_delay_seconds: float = Field(default=2.0, ge=2.0)
