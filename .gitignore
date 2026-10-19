@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw page snapshots and other bulky scrape output are cached locally.
+# They are intentionally kept out of git: they are large, contain third-party
+# content, and can be re-fetched. See README ("Caching").
+data/raw/
+data/cache/

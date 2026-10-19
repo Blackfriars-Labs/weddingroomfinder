@@ -1,0 +1,85 @@
+{
+  "$defs": {
+    "ExtractionConfidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "ExtractionConfidence",
+      "type": "string"
+    },
+    "RecordStatus": {
+      "description": "Publication gate. Only ``verified`` rows are published (project rule 4).",
+      "enum": [
+        "unverified",
+        "verified",
+        "needs_recheck"
+      ],
+      "title": "RecordStatus",
+      "type": "string"
+    }
+  },
+  "$id": "https://londonrooms.local/schemas/record_meta.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Review/audit metadata attached to every record.",
+  "properties": {
+    "extraction_confidence": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ExtractionConfidence"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "extraction_model": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Extraction Model"
+    },
+    "status": {
+      "$ref": "#/$defs/RecordStatus",
+      "default": "unverified"
+    },
+    "verified_at": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verified At"
+    },
+    "verified_by": {
+      "anyOf": [
+        {
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Verified By"
+    }
+  },
+  "title": "RecordMeta",
+  "type": "object"
+}

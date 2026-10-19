@@ -1,0 +1,254 @@
+# London register office ceremony room comparison
+
+Side-by-side, dated data on ceremony rooms at London's register offices — all
+33 local authorities (the 32 boroughs plus the City of London): room capacity,
+fees by day, what's included, and booking terms.
+
+This repository contains the **data pipeline** (fetch → extract → review →
+publish → refresh) and the models that describe the data. The website is
+generated as static HTML from *verified* records only.
+
+> **Reality check on data volume.** There is no single published dataset for
+> this. Everything is scraped from 33 council websites, each with its own
+> structure, PDFs, and fee-year conventions. Expect the registry and the
+> extraction layer to need manual attention in places; the pipeline is built to
+> make that visible rather than to paper over it.
+
+---
+
+## Non-negotiable rules
+
+These are enforced in code wherever it is possible to do so, and are the review
+criteria for every change.
+
+1. **Never invent or estimate data.** If a field isn't stated on the source page,
+   store `null`. Do not infer fees, capacities, or policies.
+   _Enforced by: nullable models, `extra="forbid"`, no defaults that masquerade
+   as data (`null` never means `false` or `0`)._
+2. **Every data point must be traceable.** Store the source URL, the date
+   fetched, and a short verbatim snippet from the page that supports each
+   extracted fee and capacity.
+   _Enforced by: `source_url` / `source_snippet` / `fetched_at` required on every
+   extracted record; `capacity_source_snippet` for capacity; the snippet must
+   actually occur in the page text (`londonrooms.provenance`) or the record is
+   marked low-confidence._
+3. **Validity periods matter.** Store `valid_from` and `valid_to` for fees, and
+   never show fees without that period.
+   _Enforced by: a `FeeEntry` with an `amount_gbp` fails validation without
+   `valid_from`; `FeeEntry.validity_period` is the only supported way to render a
+   fee period._
+4. **Only verified rows are published.** Extraction output is `unverified` until
+   a human approves it in the review step.
+   _Enforced by: `meta.status` gate; the site generator reads verified records
+   only; `status: verified` fails validation unless `verified_by` and
+   `verified_at` are set._
+5. **Be a polite scraper.** Respect `robots.txt`, rate-limit to at least 2 seconds
+   between requests to the same host, send a descriptive user agent, and cache
+   raw pages locally so they aren't re-fetched unnecessarily.
+   _Enforced by: `Settings.request_delay_seconds` (`ge=2.0`), a descriptive
+   `user_agent` containing a contact URL/email, and the `data/raw/` snapshot
+   cache._
+6. **No legal advice.** Where rules about giving notice or choosing a venue
+   matter, show the council's own wording and link to the official GOV.UK page.
+   _Enforced by: `NoticeGuidance` stores verbatim council wording; templates link
+   `GOV_UK_MARRIAGE_VENUES_URL` / `GOV_UK_GIVE_NOTICE_URL`._
+7. **Secrets come from environment variables, never committed.**
+   _Enforced by: `ANTHROPIC_API_KEY` read from the environment only; `.env` is
+   git-ignored; `.env.example` documents the variables._
+
+---
+
+## Status
+
+| Phase | Scope | State |
+| --- | --- | --- |
+| 0 | Scaffold: repo layout, models, JSON Schema, tests, README | **done** |
+| 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | not started |
+| 2 | `fetch` — snapshot fees/booking pages | not started |
+| 3 | `extract` — Anthropic extraction, validated | not started |
+| 4 | `review` — human approval workflow | not started |
+| 5 | `site` — static site from verified data | not started |
+| 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | not started |
+
+---
+
+## Repository layout
+
+```
+pyproject.toml            packaging, deps, ruff/mypy/pytest config
+README.md                 this file
+.env.example              documented environment variables (no secrets)
+src/londonrooms/
+  models.py               pydantic models + validation rules
+  provenance.py           verbatim snippet checking
+  schema_export.py        JSON Schema export (+ --check for CI)
+  config.py               environment-driven settings
+  constants.py            GOV.UK links, disclaimers
+  cli.py                  typer CLI (phase 0: `schema export`, `version`)
+schemas/                  generated JSON Schema (committed)
+tests/                    pytest suite
+data/
+  authorities.yaml        (phase 1) authority registry
+  raw/<authority>/<date>.html + .meta.json    (phase 2) page snapshots
+  extracted/              (phase 3) unverified extraction output
+  verified/               (phase 4) human-approved records
+```
+
+## Setup
+
+Python 3.12 is required.
+
+```bash
+python -m venv .venv && source .venv/bin/activate      # or: conda create -n londonrooms python=3.12
+pip install -e ".[dev]"
+cp .env.example .env                                   # then add your Anthropic key
+```
+
+## CLI
+
+```bash
+londonrooms version                 # version + configured extraction model
+londonrooms schema export           # write schemas/*.schema.json
+londonrooms schema export --check   # fail if the committed schemas are stale
+pytest
+```
+
+---
+
+## Data model
+
+Money is a `Decimal` and serialises to a JSON **string** (e.g. `"45.00"`), so
+exact values never round-trip through binary floats. Dates are `date`
+(`YYYY-MM-DD`); timestamps are timezone-aware (`AwareDatetime`).
+
+Every record carries:
+
+* `meta.status` — `unverified` | `verified` | `needs_recheck`
+* `meta.verified_by`, `meta.verified_at` — required once verified
+* `meta.extraction_model`, `meta.extraction_confidence` — `low` | `medium` | `high`
+
+### Authority
+
+`id`, `name`, `registration_service_url`, `fees_page_urls[]`,
+`booking_page_urls[]`, `notes`.
+
+### Room
+
+`id`, `authority_id`, `room_name`, `building_name`, `address`, `postcode`,
+`nearest_station`, `capacity_total`, `capacity_source_snippet`,
+`capacity_includes`, `is_simple_ceremony_room`, `step_free_access`,
+`music_allowed`, `readings_allowed`, `personal_vows_allowed`,
+`photography_rules`, `ceremony_length_minutes`, `bookable_days[]`,
+`booking_method`, `notes` — plus provenance (`source_url`, `source_snippet`,
+`fetched_at`) and `meta`.
+
+### FeeEntry
+
+`id`, `room_id`, `day_type`, `day_type_normalised`, `amount_gbp`, `time_band`,
+`includes`, `certificate_fee_gbp`, `valid_from`, `valid_to` — plus provenance and
+`meta`.
+
+* `day_type` is the council's own wording, verbatim (e.g. `"Monday to Thursday"`,
+  `"Saturday"`, `"Bank Holidays"`).
+* `day_type_normalised` is a list of canonical days (`monday` … `sunday`,
+  `bank_holiday`) filled in **only when the mapping is unambiguous**, else `null`.
+  It exists purely so the site can build a by-day comparison table.
+* Day types vary between councils, so `day_type` is never rewritten to make
+  comparisons tidier.
+
+### BookingTerms
+
+`id`, `authority_id`, `deposit_gbp_or_pct`, `balance_due_rule`,
+`amendment_fee_gbp`, `cancellation_rules`, `discount_schemes`, and optional
+`valid_from` / `valid_to` — plus provenance and `meta`.
+
+### NoticeGuidance
+
+`id`, `room_id`, `exact_venue_wording_required` — plus provenance and `meta`.
+Stores the council's wording verbatim. No legal advice is derived from it.
+
+### JSON Schema
+
+`schemas/*.schema.json` are generated from the models (draft 2020-12, validation
+mode) and committed. `schemas/bundle.schema.json` contains all models under
+`definitions`. Regenerate with `londonrooms schema export`; CI should run
+`--check`.
+
+---
+
+## Assumptions made in Phase 0
+
+Where the brief left room for interpretation, these choices were made. Tell me if
+you want any of them changed.
+
+1. **Money as `Decimal` serialised to a JSON string.** Prevents float rounding on
+   fees. Consume it as a string and convert.
+2. **`null` is not `false`.** All tri-state policy fields (`music_allowed`,
+   `step_free_access`, …) are `bool | None`, where `None` = "the page doesn't
+   say". The site will render "Not stated" for `None`, never "No".
+3. **A fee amount requires `valid_from`.** Rule 3 is read strictly: an amount with
+   no stated period is a validation error, not a nullable period. If a council
+   genuinely publishes a fee with no period, the fee is stored with the period
+   from the page (councils almost always state a fee year) or omitted.
+4. **`deposit_gbp_or_pct` is stored as stated text** (e.g. `"£100"`, `"25%"`),
+   consistent with the other free-text booking terms, because converting between
+   "£100" and "25%" would require inventing the price of the room.
+5. **Capacity traceability:** `Room.source_snippet` is required for every room;
+   `capacity_source_snippet` is an optional *additional* snippet that specifically
+   supports `capacity_total`.
+6. **Extracted records require provenance by type.** `Room`, `FeeEntry`,
+   `BookingTerms` and `NoticeGuidance` cannot be constructed without
+   `source_url`, `source_snippet` and `fetched_at`. `Authority` is hand-authored
+   registry data and therefore has no page provenance.
+7. **Record ids** are lower-case slugs, enforced by a regex, so diffs between
+   refreshes are stable.
+8. **Unknown fields are rejected** (`extra="forbid"`) so schema drift fails loudly
+   instead of silently dropping data.
+9. **`data/raw/` is git-ignored.** Snapshots are large, third-party content, and
+   re-fetchable; they are cached locally rather than committed.
+10. **Package/CLI name** is `londonrooms` (the working directory is named
+    `polymarket_scan`; the project files live at that directory's root).
+
+---
+
+## Static site generator: proposal (Phase 5)
+
+Two sensible options:
+
+* **Astro** — great DX, component model, islands for interactive filtering, and a
+  content-collection layer with schema validation.
+* **Python + Jinja2** — templates rendered by the same pipeline that owns the data.
+
+**Recommendation: Python + Jinja2, with plain static HTML/CSS and no client-side
+framework.** Reasons:
+
+1. **One language, one schema.** The site is generated from the same pydantic
+   models that validate the data. Astro would mean re-declaring the schema in
+   TypeScript (or shipping a JSON Schema → TS step), i.e. a second definition of
+   truth for the rules that matter most.
+2. **The product is tables and text.** One page per room, one per authority, and
+   three comparison tables. There is no app-like interactivity that justifies a
+   JS framework; sortable tables can be done with a few lines of vanilla JS or
+   even pre-generated sorted variants.
+3. **Verification gates are trivial to enforce.** The generator can run
+   `site/validate.py`-style assertions (only verified records, every fee has a
+   period, every row has a source link) and fail the build if violated.
+4. **Fewer moving parts** for a data project: no Node toolchain, no second
+   dependency tree, no second lockfile. `jinja2` is already a dependency.
+
+Astro would be the better call if you later want a rich, filtered, map-driven UI
+or a component ecosystem. Swapping later is cheap: the generator only reads
+verified JSON.
+
+**Deferred until Phase 5:** accessibility details, page structure, and the exact
+set of comparison tables.
+
+---
+
+## Caching and politeness
+
+Raw pages are cached at `data/raw/<authority-id>/<YYYY-MM-DD>.html` with a JSON
+sidecar (`<YYYY-MM-DD>.meta.json`) recording the URL, fetch time, HTTP status,
+content type, and a SHA-256 of the body. Re-fetching on the same day is skipped
+unless forced. PDFs and JavaScript-rendered pages are reported as
+**needs manual handling** rather than silently failing (Phase 2).

@@ -1,0 +1,845 @@
+{
+  "$defs": {
+    "Authority": {
+      "additionalProperties": false,
+      "description": "One of the 33 London local authorities (32 boroughs + City of London).\n\nThis is registry data authored by hand during Phase 1, so it does not carry\npage provenance; ``meta.status`` still applies.",
+      "properties": {
+        "booking_page_urls": {
+          "items": {
+            "format": "uri",
+            "maxLength": 2083,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Booking Page Urls",
+          "type": "array"
+        },
+        "fees_page_urls": {
+          "items": {
+            "format": "uri",
+            "maxLength": 2083,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Fees Page Urls",
+          "type": "array"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "registration_service_url": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Registration Service Url"
+        }
+      },
+      "required": [
+        "id",
+        "name"
+      ],
+      "title": "Authority",
+      "type": "object"
+    },
+    "BookingTerms": {
+      "additionalProperties": false,
+      "description": "Booking, deposit, amendment and cancellation terms for an authority.",
+      "properties": {
+        "amendment_fee_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amendment Fee Gbp"
+        },
+        "authority_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "balance_due_rule": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Balance Due Rule"
+        },
+        "cancellation_rules": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cancellation Rules"
+        },
+        "deposit_gbp_or_pct": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Deposit Gbp Or Pct"
+        },
+        "discount_schemes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Discount Schemes"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "authority_id"
+      ],
+      "title": "BookingTerms",
+      "type": "object"
+    },
+    "ExtractionConfidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "ExtractionConfidence",
+      "type": "string"
+    },
+    "FeeEntry": {
+      "additionalProperties": false,
+      "description": "One fee as the council states it, for one room and one day grouping.",
+      "properties": {
+        "amount_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Gbp"
+        },
+        "certificate_fee_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Certificate Fee Gbp"
+        },
+        "day_type": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type"
+        },
+        "day_type_normalised": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/NormalisedDay"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type Normalised"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "includes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Includes"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "room_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Room Id",
+          "type": "string"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "time_band": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Time Band"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "room_id"
+      ],
+      "title": "FeeEntry",
+      "type": "object"
+    },
+    "NormalisedDay": {
+      "description": "Canonical week days used for cross-council comparison tables.",
+      "enum": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "title": "NormalisedDay",
+      "type": "string"
+    },
+    "NoticeGuidance": {
+      "additionalProperties": false,
+      "description": "The council's own wording about giving notice / choosing a venue.\n\nProject rule 6: this records the council's wording verbatim; it is not legal\nadvice. The site links to the official GOV.UK page alongside it.",
+      "properties": {
+        "exact_venue_wording_required": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Exact Venue Wording Required"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "room_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Room Id",
+          "type": "string"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "room_id"
+      ],
+      "title": "NoticeGuidance",
+      "type": "object"
+    },
+    "RecordMeta": {
+      "additionalProperties": false,
+      "description": "Review/audit metadata attached to every record.",
+      "properties": {
+        "extraction_confidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExtractionConfidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "extraction_model": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Extraction Model"
+        },
+        "status": {
+          "$ref": "#/$defs/RecordStatus",
+          "default": "unverified"
+        },
+        "verified_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified At"
+        },
+        "verified_by": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified By"
+        }
+      },
+      "title": "RecordMeta",
+      "type": "object"
+    },
+    "RecordStatus": {
+      "description": "Publication gate. Only ``verified`` rows are published (project rule 4).",
+      "enum": [
+        "unverified",
+        "verified",
+        "needs_recheck"
+      ],
+      "title": "RecordStatus",
+      "type": "string"
+    },
+    "Room": {
+      "additionalProperties": false,
+      "description": "A ceremony room (or a named ceremony package/venue) in a register office.",
+      "properties": {
+        "address": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Address"
+        },
+        "authority_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "bookable_days": {
+          "anyOf": [
+            {
+              "items": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bookable Days"
+        },
+        "booking_method": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Booking Method"
+        },
+        "building_name": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Building Name"
+        },
+        "capacity_includes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capacity Includes"
+        },
+        "capacity_source_snippet": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capacity Source Snippet"
+        },
+        "capacity_total": {
+          "anyOf": [
+            {
+              "maximum": 10000,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capacity Total"
+        },
+        "ceremony_length_minutes": {
+          "anyOf": [
+            {
+              "maximum": 1440,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ceremony Length Minutes"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "is_simple_ceremony_room": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Is Simple Ceremony Room"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "music_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Music Allowed"
+        },
+        "nearest_station": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Nearest Station"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "personal_vows_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Personal Vows Allowed"
+        },
+        "photography_rules": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Photography Rules"
+        },
+        "postcode": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Postcode"
+        },
+        "readings_allowed": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Readings Allowed"
+        },
+        "room_name": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Room Name",
+          "type": "string"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "step_free_access": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Step Free Access"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "authority_id",
+        "room_name"
+      ],
+      "title": "Room",
+      "type": "object"
+    }
+  },
+  "$id": "https://londonrooms.local/schemas/bundle.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "London register office ceremony data"
+}

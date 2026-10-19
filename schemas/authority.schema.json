@@ -1,0 +1,161 @@
+{
+  "$defs": {
+    "ExtractionConfidence": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "ExtractionConfidence",
+      "type": "string"
+    },
+    "RecordMeta": {
+      "additionalProperties": false,
+      "description": "Review/audit metadata attached to every record.",
+      "properties": {
+        "extraction_confidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExtractionConfidence"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "extraction_model": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Extraction Model"
+        },
+        "status": {
+          "$ref": "#/$defs/RecordStatus",
+          "default": "unverified"
+        },
+        "verified_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified At"
+        },
+        "verified_by": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verified By"
+        }
+      },
+      "title": "RecordMeta",
+      "type": "object"
+    },
+    "RecordStatus": {
+      "description": "Publication gate. Only ``verified`` rows are published (project rule 4).",
+      "enum": [
+        "unverified",
+        "verified",
+        "needs_recheck"
+      ],
+      "title": "RecordStatus",
+      "type": "string"
+    }
+  },
+  "$id": "https://londonrooms.local/schemas/authority.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One of the 33 London local authorities (32 boroughs + City of London).\n\nThis is registry data authored by hand during Phase 1, so it does not carry\npage provenance; ``meta.status`` still applies.",
+  "properties": {
+    "booking_page_urls": {
+      "items": {
+        "format": "uri",
+        "maxLength": 2083,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Booking Page Urls",
+      "type": "array"
+    },
+    "fees_page_urls": {
+      "items": {
+        "format": "uri",
+        "maxLength": 2083,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Fees Page Urls",
+      "type": "array"
+    },
+    "id": {
+      "maxLength": 120,
+      "minLength": 2,
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+      "title": "Id",
+      "type": "string"
+    },
+    "meta": {
+      "$ref": "#/$defs/RecordMeta"
+    },
+    "name": {
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "notes": {
+      "anyOf": [
+        {
+          "maxLength": 20000,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Notes"
+    },
+    "registration_service_url": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Registration Service Url"
+    }
+  },
+  "required": [
+    "id",
+    "name"
+  ],
+  "title": "Authority",
+  "type": "object"
+}

@@ -1,0 +1,65 @@
+"""Runtime configuration, read from environment variables (and an optional ``.env``).
+
+Secrets never live in the repo (project rule 7): the Anthropic key is read from
+the environment only.
+"""
+
+from __future__ import annotations
+
+from functools import lru_cache
+from pathlib import Path
+
+from pydantic import AliasChoices, Field, field_validator
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Settings(BaseSettings):
+    """Settings loaded from ``LONDONROOMS_*`` environment variables."""
+
+    model_config = SettingsConfigDict(
+        env_prefix="LONDONROOMS_",
+        env_file=".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+    # --- Secrets -----------------------------------------------------------
+    anthropic_api_key: str | None = Field(
+        default=None,
+        validation_alias=AliasChoices("LONDONROOMS_ANTHROPIC_API_KEY", "ANTHROPIC_API_KEY"),
+    )
+
+    # --- Extraction --------------------------------------------------------
+    extraction_model: str = Field(
+        default="claude-sonnet-5-5",
+        validation_alias=AliasChoices("LONDONROOMS_EXTRACTION_MODEL", "EXTRACTION_MODEL"),
+    )
+    extraction_max_tokens: int = Field(default=8000, ge=1, le=64_000)
+
+    # --- Polite scraping (project rule 5) ----------------------------------
+    user_agent: str = Field(
+        default="LondonCeremonyRoomCompare/0.1 (+contact@example.org; polite data project)",
+        min_length=10,
+    )
+    request_delay_seconds: float = Field(default=2.0, ge=2.0)
+    request_timeout_seconds: float = Field(default=30.0, gt=0)
+    max_retries: int = Field(default=3, ge=0, le=10)
+
+    # --- Storage -----------------------------------------------------------
+    data_dir: Path = Path("data")
+    raw_dir: Path = Path("data/raw")
+    extracted_dir: Path = Path("data/extracted")
+    schemas_dir: Path = Path("schemas")
+
+    @field_validator("user_agent")
+    @classmethod
+    def _user_agent_must_be_descriptive(cls, value: str) -> str:
+        if "@" not in value and "http" not in value:
+            raise ValueError("user_agent must contain a contact email or URL")
+        return value
+
+
+@lru_cache(maxsize=1)
+def get_settings() -> Settings:
+    """Return the process-wide settings singleton (cached)."""
+    return Settings()
