@@ -65,7 +65,7 @@ criteria for every change.
 | 0 | Scaffold: repo layout, models, JSON Schema, tests, README | **done** |
 | 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done** |
 | 2 | `fetch` — snapshot fees/booking pages | **done** |
-| 3 | `extract` — Anthropic extraction, validated | not started |
+| 3 | `extract` — Anthropic extraction, validated | **done (code); live run pending key** |
 | 4 | `review` — human approval workflow | not started |
 | 5 | `site` — static site from verified data | not started |
 | 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | not started |
@@ -83,11 +83,12 @@ src/londonrooms/
   provenance.py           verbatim snippet checking
   fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
   snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
+  extraction.py           Phase 3: HTML/PDF text, Anthropic call, validation
   registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (schema, registry, fetch, version)
+  cli.py                  typer CLI (schema, registry, fetch, extract, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
@@ -96,7 +97,8 @@ data/
   fetch_report.json       output of the last `fetch` (evidence, committable)
   raw/<authority>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext> + .meta.json
                           (phase 2) page snapshots, git-ignored
-  extracted/              (phase 3) unverified extraction output
+  extracted/<authority>.json
+                          (phase 3) unverified extraction output + warnings
   verified/               (phase 4) human-approved records
 ```
 
@@ -127,6 +129,11 @@ londonrooms fetch                   # snapshot every registry URL for today
 londonrooms fetch --authority barnet --force
 londonrooms fetch --kind fees_page --report data/fetch_report.json
                                     # snapshot only fees pages, with evidence
+
+londonrooms extract --dry-run       # list what would be sent, no API key needed
+londonrooms extract --authority sutton --limit 2
+londonrooms extract --kind fees_page
+                                    # model extraction from stored snapshots
 
 pytest
 ```
@@ -226,6 +233,70 @@ is the machine-readable record of that run.
 
 ---
 
+## Extraction (Phase 3)
+
+`londonrooms extract` turns stored snapshots into **unverified** domain records.
+It never publishes anything: review (Phase 4) is still required.
+
+### What happens per page
+
+1. The newest snapshot for each selected registry URL is read from `data/raw/`.
+   HTML is converted to readable text (scripts, navigation and forms removed);
+   PDFs are read with `pypdf`. The 12 bot-protected / JavaScript-shell pages are
+   skipped with a warning and remain manual work.
+2. The text is sent to Anthropic with an `emit_records` tool whose JSON Schema is
+   generated from `PageExtraction`. The model is forced to call that tool and may
+   return rooms, fees, booking terms and notice wording for **that page only**.
+3. The system prompt forbids inference: absent fields must be `null`, every
+   record needs a verbatim `source_snippet`, day types are kept in the council's
+   own wording, and notice wording is recorded without legal interpretation.
+4. Drafts are converted to the real models. Record ids are generated locally
+   (stable slugs, not model output), provenance comes from the snapshot, and
+   every snippet is checked against the page text by
+   `londonrooms.provenance.apply_snippet_check`.
+5. Invalid records are dropped individually with a warning; one invalid record
+   does not discard the rest of the page. Records start at `meta.status=unverified`
+   and `extraction_confidence=medium`; a snippet that is not found on the page
+   downgrades the record to `low`.
+
+### Fees need explicit dates
+
+A fee amount (or certificate fee) is only written when the page states exact
+dates. If a page says only "2026-27", the model returns that wording in
+`validity_text`, the fee is **omitted**, and the output records a warning naming
+the wording. Phase 3 does not invent 1 April from a fee year. Booking-term
+amendment fees follow the same rule.
+
+### Output and resumability
+
+```
+data/extracted/<authority-id>.json
+```
+
+Each file contains `rooms`, `fees`, `booking_terms`, `notice_guidance`, the
+snapshots used, token `usage`, `pages_extracted`, `failed_pages` and a
+`warnings` list. The command is idempotent: an authority with an existing output
+file is skipped unless `--force` is supplied. `--authority`, `--kind` and
+`--limit N` keep a pilot run small (and cheap); `--dry-run` lists the snapshots
+without needing an API key.
+
+### Live run status (2026-11-07)
+
+The code and tests are complete, but no live extraction has been run yet:
+`ANTHROPIC_API_KEY` is not configured in this workspace. A dry run over the
+Phase 2 snapshots reports **125 registered pages, 113 extractable, 12 manual**;
+the 12 match Phase 2 exactly (Barnet, Camden, Enfield bot protection; Brent,
+Hounslow, Islington booking shells). Add the key to `.env` and start with:
+
+```bash
+londonrooms extract --authority sutton --limit 2
+```
+
+Token counts are printed per run and stored in each output file, so a full run's
+cost is auditable afterwards.
+
+---
+
 ## Data model
 
 Money is a `Decimal` and serialises to a JSON **string** (e.g. `"45.00"`), so
@@ -299,8 +370,9 @@ you want any of them changed.
    say". The site will render "Not stated" for `None`, never "No".
 3. **A fee amount requires `valid_from`.** Rule 3 is read strictly: an amount with
    no stated period is a validation error, not a nullable period. If a council
-   genuinely publishes a fee with no period, the fee is stored with the period
-   from the page (councils almost always state a fee year) or omitted.
+   publishes a fee with no period, the fee is omitted. Phase 3 also omits a fee
+   whose page gives only a fee year (e.g. "2026-27") without exact dates; it
+   records the wording in a warning instead of inferring 1 April.
 4. **`deposit_gbp_or_pct` is stored as stated text** (e.g. `"£100"`, `"25%"`),
    consistent with the other free-text booking terms, because converting between
    "£100" and "25%" would require inventing the price of the room.

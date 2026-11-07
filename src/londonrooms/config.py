@@ -35,6 +35,9 @@ class Settings(BaseSettings):
         validation_alias=AliasChoices("LONDONROOMS_EXTRACTION_MODEL", "EXTRACTION_MODEL"),
     )
     extraction_max_tokens: int = Field(default=8000, ge=1, le=64_000)
+    #: Maximum page characters sent to the model. Keeps one huge page from
+    #: dominating cost; the truncation is reported in the extraction output.
+    extraction_max_page_chars: int = Field(default=60_000, ge=1_000)
 
     # --- Polite scraping (project rule 5) ----------------------------------
     # Browser-compatible but still explicitly self-identifying, because several

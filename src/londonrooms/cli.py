@@ -17,6 +17,7 @@ from rich.console import Console
 
 from londonrooms import __version__
 from londonrooms.config import get_settings
+from londonrooms.extraction import extract_registry, is_pdf_snapshot
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
     RegistryError,
@@ -326,6 +327,121 @@ def fetch(
 
     if failures:
         raise typer.Exit(code=1)
+
+
+# --------------------------------------------------------------------------- #
+# extract
+# --------------------------------------------------------------------------- #
+
+
+@app.command("extract")
+def extract(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    authority: Annotated[
+        list[str] | None,
+        typer.Option("--authority", "-a", help="Only these authority ids (repeatable)."),
+    ] = None,
+    kind: Annotated[
+        str,
+        typer.Option(
+            "--kind", help="Comma-separated: registration_service, fees_page, booking_page."
+        ),
+    ] = "",
+    force: Annotated[
+        bool, typer.Option("--force", help="Re-extract even when an output file exists.")
+    ] = False,
+    out: Annotated[
+        Path | None,
+        typer.Option("--out", help="Extraction directory (default: settings.extracted_dir)."),
+    ] = None,
+    limit: Annotated[
+        int | None,
+        typer.Option("--limit", min=1, help="Maximum pages to send to the model in this run."),
+    ] = None,
+    dry_run: Annotated[
+        bool,
+        typer.Option("--dry-run", help="List what would be extracted; do not call the model."),
+    ] = False,
+) -> None:
+    """Extract rooms, fees, terms and notice wording from stored snapshots."""
+    registry = load_registry(path)
+    kinds = [UrlKind(part.strip()) for part in kind.split(",") if part.strip()] or None
+
+    authority_ids = {part.strip() for part in (authority or []) if part.strip()} or None
+    unknown = sorted(authority_ids - registry.ids) if authority_ids else []
+    if unknown:
+        console.print(f"[red]unknown authority ids: {', '.join(unknown)}[/red]")
+        raise typer.Exit(code=1)
+
+    settings = get_settings()
+    out_dir = out or settings.extracted_dir
+
+    if dry_run:
+        store = SnapshotStore(settings.raw_dir)
+        selected = select_urls(registry, kinds, authority_ids)
+        console.print(
+            f"would inspect {len(selected)} registry entries in {settings.raw_dir} "
+            "(a URL listed under two kinds is extracted once):"
+        )
+        for authority_id, snapshot_kind, url in selected:
+            meta = store.latest(authority_id, url, snapshot_kind)
+            output_exists = (out_dir / f"{authority_id}.json").exists()
+            if output_exists and not force:
+                note = "already extracted (use --force)"
+            elif meta is None:
+                note = "no snapshot"
+            elif meta.needs_manual_handling and not is_pdf_snapshot(meta):
+                note = f"manual: {meta.manual_reason}"
+            elif meta.relative_path is None:
+                note = f"no body: {meta.problem or 'unknown'}"
+            else:
+                note = "extract"
+            console.print(f"{authority_id:24} {snapshot_kind.value:20} {note}")
+            console.print(f"    {url}")
+        return
+
+    if not settings.anthropic_api_key:
+        console.print("[red]ANTHROPIC_API_KEY is not set[/red]; add it to .env or the environment.")
+        raise typer.Exit(code=1)
+
+    results = extract_registry(
+        registry,
+        settings=settings,
+        kinds=kinds,
+        authority_ids=authority_ids,
+        out_dir=out_dir,
+        force=force,
+        limit=limit,
+    )
+
+    total_in = 0
+    total_out = 0
+    extracted = 0
+    for result in results:
+        if result.skipped:
+            console.print(f"[dim]{result.authority_id:24} already extracted[/dim]")
+            continue
+        extracted += 1
+        total_in += result.usage.input_tokens
+        total_out += result.usage.output_tokens
+        console.print(
+            f"[green]{result.authority_id:24}[/green] "
+            f"{len(result.rooms)} rooms, {len(result.fees)} fees, "
+            f"{len(result.booking_terms)} terms, {len(result.notice_guidance)} notices "
+            f"({result.pages_extracted} pages)"
+        )
+        for warning in result.warnings[:8]:
+            console.print(f"    [yellow]{warning}[/yellow]")
+        if len(result.warnings) > 8:
+            console.print(f"    [yellow]... {len(result.warnings) - 8} more warning(s)[/yellow]")
+
+    console.print()
+    console.print(
+        f"extracted {extracted} authorities into {out_dir}; "
+        f"tokens: {total_in:,} in, {total_out:,} out"
+    )
 
 
 def main() -> None:
