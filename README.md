@@ -325,8 +325,9 @@ unless forced. PDFs and JavaScript-rendered pages are reported as
   +https://example.org/ceremony-room-data)`. Browser-*compatible* but explicitly
   self-identifying and carrying a contact URL. This is deliberate: several
   council WAFs (Hammersmith & Fulham among them) answer **404 to unknown user
-  agents** while serving the page normally to a browser-shaped agent. Replace the
-  placeholder contact URL before any real crawl.
+  agents** while serving the page normally to a browser-shaped agent. Set the
+  contact email or URL in `LONDONROOMS_USER_AGENT` (local `.env`) before any real
+  crawl.
 * **Rate limiting** — at least `request_delay_seconds` (default 2, enforced
   `ge=2.0` by the settings model) between requests to the *same host*.
   `robots.txt` counts as a request to that host and is fetched once per host.

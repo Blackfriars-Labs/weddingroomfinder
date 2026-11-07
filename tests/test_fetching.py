@@ -289,8 +289,12 @@ def test_javascript_page_reports_a_reason(settings: Settings, sleeps: list[float
 
 def test_default_user_agent_is_browser_compatible_and_identifiable() -> None:
     """Several council WAFs 404 unknown agents, so the default must look like a
-    browser while still naming the project and giving a contact URL."""
-    agent = Settings().user_agent
+    browser while still naming the project and giving a contact email or URL.
+
+    ``_env_file=None`` keeps the assertion on the committed default rather than
+    on whatever contact address a developer has in their local ``.env``.
+    """
+    agent = Settings(_env_file=None).user_agent
     assert agent.startswith("Mozilla/5.0 (compatible;")
     assert "LondonCeremonyRoomCompare" in agent
-    assert "+http" in agent
+    assert "+http" in agent or "@" in agent
