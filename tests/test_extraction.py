@@ -38,7 +38,7 @@ from londonrooms.extraction import (
     merge_page,
     slugify,
 )
-from londonrooms.models import Authority, ExtractionConfidence, RecordStatus
+from londonrooms.models import Authority, ExtractionConfidence, RecordStatus, ValidityBasis
 from londonrooms.registry import Registry, UrlKind
 from londonrooms.snapshots import SnapshotMeta, SnapshotStore, snapshot_filename
 
@@ -374,7 +374,7 @@ def test_merge_page_builds_linked_records_with_provenance() -> None:
     assert payload["failed_pages"] == []
 
 
-def test_fee_without_explicit_dates_is_omitted_with_a_warning() -> None:
+def test_fee_with_an_unambiguous_fee_year_is_kept_and_derived() -> None:
     page = PageExtraction(
         rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],
         fees=[
@@ -392,9 +392,36 @@ def test_fee_without_explicit_dates_is_omitted_with_a_warning() -> None:
 
     merge_page(result, document, page)
 
+    assert len(result.fees) == 1
+    fee = result.fees[0]
+    assert fee.valid_from.isoformat() == "2026-04-01"
+    assert fee.valid_to.isoformat() == "2027-03-31"
+    assert fee.validity_basis == ValidityBasis.FEE_YEAR
+    assert fee.validity_text == "2026-27"
+    assert any("derived from fee year wording" in warning for warning in result.warnings)
+
+
+def test_fee_with_ambiguous_wording_is_still_omitted_with_a_warning() -> None:
+    page = PageExtraction(
+        rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],
+        fees=[
+            ExtractedFee(
+                room_name="The Rose Room",
+                day_type="Monday",
+                amount_gbp="180.00",
+                validity_text="2026-27 and 2027-28",
+                source_snippet="Monday £180 (2026-27 and 2027-28)",
+            )
+        ],
+    )
+    document = _document("The Rose Room\nMonday £180 (2026-27 and 2027-28)")
+    result = _result()
+
+    merge_page(result, document, page)
+
     assert result.fees == []
     assert any("no explicit valid_from" in warning for warning in result.warnings)
-    assert any("2026-27" in warning for warning in result.warnings)
+    assert any("2026-27 and 2027-28" in warning for warning in result.warnings)
 
 
 def test_certificate_fee_without_dates_is_also_omitted() -> None:
@@ -429,6 +456,32 @@ def test_amendment_fee_without_dates_is_dropped_but_terms_are_kept() -> None:
     assert result.booking_terms[0].amendment_fee_gbp is None
     assert result.booking_terms[0].deposit_gbp_or_pct == "£50"
     assert any("amendment fee omitted" in warning for warning in result.warnings)
+
+
+def test_amendment_fee_with_an_unambiguous_fee_year_is_kept_and_derived() -> None:
+    page = PageExtraction(
+        booking_terms=ExtractedBookingTerms(
+            amendment_fee_gbp="30.00",
+            deposit_gbp_or_pct="£50",
+            validity_text="2026-27",
+            source_snippet="A £50 deposit and a £30 amendment fee apply (2026-27).",
+        )
+    )
+    result = _result()
+    merge_page(
+        result,
+        _document("A £50 deposit and a £30 amendment fee apply (2026-27)."),
+        page,
+    )
+
+    assert len(result.booking_terms) == 1
+    terms = result.booking_terms[0]
+    assert str(terms.amendment_fee_gbp) == "30.00"
+    assert terms.valid_from.isoformat() == "2026-04-01"
+    assert terms.valid_to.isoformat() == "2027-03-31"
+    assert terms.validity_basis == ValidityBasis.FEE_YEAR
+    assert terms.validity_text == "2026-27"
+    assert any("derived from fee year wording" in warning for warning in result.warnings)
 
 
 def test_a_fee_reference_can_create_a_minimal_room() -> None:

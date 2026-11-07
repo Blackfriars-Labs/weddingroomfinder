@@ -18,6 +18,7 @@ from londonrooms.models import (
     RecordMeta,
     RecordStatus,
     Room,
+    ValidityBasis,
 )
 
 # --------------------------------------------------------------------------- #
@@ -144,6 +145,62 @@ def test_open_ended_period_is_reported_as_ongoing(fee: FeeEntry) -> None:
 
 def test_validity_period_is_the_only_rendering_path(fee: FeeEntry) -> None:
     assert fee.validity_period == "2025-04-01 to 2026-03-31"
+
+
+# --------------------------------------------------------------------------- #
+# ValidityBasis: audit trail for a derived vs. stated period
+# --------------------------------------------------------------------------- #
+
+
+def test_stated_date_basis_requires_valid_from(fee: FeeEntry) -> None:
+    payload = fee.model_dump()
+    payload["amount_gbp"] = None
+    payload["certificate_fee_gbp"] = None
+    payload["valid_from"] = None
+    payload["validity_basis"] = ValidityBasis.STATED_DATE
+    with pytest.raises(ValidationError, match="validity_basis=stated_date"):
+        FeeEntry.model_validate(payload)
+
+
+@pytest.mark.parametrize("missing", ["valid_from", "valid_to", "validity_text"])
+def test_fee_year_basis_requires_period_and_text(fee: FeeEntry, missing: str) -> None:
+    payload = fee.model_dump()
+    payload["amount_gbp"] = None
+    payload["certificate_fee_gbp"] = None
+    payload["validity_basis"] = ValidityBasis.FEE_YEAR
+    payload["validity_text"] = "2025-26"
+    payload[missing] = None
+    with pytest.raises(ValidationError, match="validity_basis=fee_year"):
+        FeeEntry.model_validate(payload)
+
+
+def test_fully_populated_fee_year_basis_is_accepted_and_labelled(fee: FeeEntry) -> None:
+    payload = fee.model_dump()
+    payload["validity_basis"] = ValidityBasis.FEE_YEAR
+    payload["validity_text"] = "2025-26"
+    entry = FeeEntry.model_validate(payload)
+    assert entry.validity_basis_label == "derived from the stated fee year 2025-26"
+
+
+def test_booking_terms_fee_year_basis_requires_period_and_text(
+    booking_terms: BookingTerms,
+) -> None:
+    payload = booking_terms.model_dump()
+    payload["validity_basis"] = ValidityBasis.FEE_YEAR
+    with pytest.raises(ValidationError, match="validity_basis=fee_year"):
+        BookingTerms.model_validate(payload)
+
+
+def test_booking_terms_fully_populated_fee_year_basis_is_labelled(
+    booking_terms: BookingTerms,
+) -> None:
+    payload = booking_terms.model_dump()
+    payload["valid_from"] = date(2025, 4, 1)
+    payload["valid_to"] = date(2026, 3, 31)
+    payload["validity_basis"] = ValidityBasis.FEE_YEAR
+    payload["validity_text"] = "2025-26"
+    terms = BookingTerms.model_validate(payload)
+    assert terms.validity_basis_label == "derived from the stated fee year 2025-26"
 
 
 def test_negative_fee_is_rejected(fee: FeeEntry) -> None:

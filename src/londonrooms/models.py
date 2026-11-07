@@ -83,6 +83,18 @@ class ExtractionConfidence(StrEnum):
     HIGH = "high"
 
 
+class ValidityBasis(StrEnum):
+    """How a fee's validity period was obtained.
+
+    ``stated_date`` means the page gave exact dates. ``fee_year`` means the page
+    gave a two-year label (for example ``2026-27``) and the pipeline applied the
+    documented UK financial-year convention: 1 April to 31 March.
+    """
+
+    STATED_DATE = "stated_date"
+    FEE_YEAR = "fee_year"
+
+
 class NormalisedDay(StrEnum):
     """Canonical week days used for cross-council comparison tables."""
 
@@ -251,6 +263,11 @@ class FeeEntry(ExtractedRecord):
     certificate_fee_gbp: Money | None = None
     valid_from: date | None = None
     valid_to: date | None = None
+    #: The page's own period wording, e.g. "2026-27" or "from 1 April 2026".
+    #: Kept even when dates are derived, so the derivation stays auditable.
+    validity_text: FreeText | None = None
+    #: Whether the dates were stated on the page or derived from a fee year.
+    validity_basis: ValidityBasis | None = None
 
     @field_validator("day_type_normalised")
     @classmethod
@@ -278,6 +295,14 @@ class FeeEntry(ExtractedRecord):
             raise ValueError("valid_to must not be earlier than valid_from")
         if self.day_type is None and self.day_type_normalised is not None:
             raise ValueError("day_type_normalised requires day_type (the council's own wording)")
+        if self.validity_basis is ValidityBasis.STATED_DATE and self.valid_from is None:
+            raise ValueError("validity_basis=stated_date requires valid_from")
+        if self.validity_basis is ValidityBasis.FEE_YEAR and (
+            self.valid_from is None or self.valid_to is None or self.validity_text is None
+        ):
+            raise ValueError(
+                "validity_basis=fee_year requires valid_from, valid_to and validity_text"
+            )
         return self
 
     @property
@@ -288,6 +313,15 @@ class FeeEntry(ExtractedRecord):
         start = self.valid_from.isoformat()
         end = self.valid_to.isoformat() if self.valid_to else "ongoing"
         return f"{start} to {end}"
+
+    @property
+    def validity_basis_label(self) -> str:
+        """Human-readable explanation of where the period came from."""
+        if self.validity_basis is ValidityBasis.FEE_YEAR:
+            return f"derived from the stated fee year {self.validity_text}"
+        if self.validity_basis is ValidityBasis.STATED_DATE:
+            return "stated on the page"
+        return "not stated"
 
 
 # --------------------------------------------------------------------------- #
@@ -307,6 +341,8 @@ class BookingTerms(ExtractedRecord):
     discount_schemes: FreeText | None = None
     valid_from: date | None = None
     valid_to: date | None = None
+    validity_text: FreeText | None = None
+    validity_basis: ValidityBasis | None = None
 
     @model_validator(mode="after")
     def _periods_must_be_ordered(self) -> BookingTerms:
@@ -316,7 +352,34 @@ class BookingTerms(ExtractedRecord):
             and self.valid_to < self.valid_from
         ):
             raise ValueError("valid_to must not be earlier than valid_from")
+        if self.amendment_fee_gbp is not None and self.valid_from is None:
+            raise ValueError("amendment_fee_gbp requires valid_from")
+        if self.validity_basis is ValidityBasis.STATED_DATE and self.valid_from is None:
+            raise ValueError("validity_basis=stated_date requires valid_from")
+        if self.validity_basis is ValidityBasis.FEE_YEAR and (
+            self.valid_from is None or self.valid_to is None or self.validity_text is None
+        ):
+            raise ValueError(
+                "validity_basis=fee_year requires valid_from, valid_to and validity_text"
+            )
         return self
+
+    @property
+    def validity_period(self) -> str:
+        """Human-readable period, e.g. ``2025-04-01 to 2026-03-31``."""
+        if self.valid_from is None:
+            return "not stated"
+        start = self.valid_from.isoformat()
+        end = self.valid_to.isoformat() if self.valid_to else "ongoing"
+        return f"{start} to {end}"
+
+    @property
+    def validity_basis_label(self) -> str:
+        if self.validity_basis is ValidityBasis.FEE_YEAR:
+            return f"derived from the stated fee year {self.validity_text}"
+        if self.validity_basis is ValidityBasis.STATED_DATE:
+            return "stated on the page"
+        return "not stated"
 
 
 # --------------------------------------------------------------------------- #

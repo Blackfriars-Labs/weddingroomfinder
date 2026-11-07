@@ -5,9 +5,10 @@ trusted directly: drafts are converted to the domain models, record ids are
 generated locally, every snippet is checked against the page text, and invalid
 records are dropped with a warning. Output is always ``unverified``.
 
-A fee amount is only kept when the page states an exact ``valid_from`` date.
-Pages that state a fee year but no dates produce a warning instead of an
-invented period (project rule 3).
+A fee amount is only kept when the page states an exact ``valid_from`` date, or
+states an unambiguous two-year fee label (for example "2026-27") from which the
+UK financial year can be derived without inventing anything (project rule 3).
+Pages whose wording is ambiguous produce a warning and the fee is dropped.
 """
 
 from __future__ import annotations
@@ -29,6 +30,7 @@ from bs4 import BeautifulSoup
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, ValidationError
 
 from londonrooms.config import Settings, get_settings
+from londonrooms.fee_years import parse_fee_year
 from londonrooms.models import (
     BookingTerms,
     ExtractionConfidence,
@@ -38,6 +40,7 @@ from londonrooms.models import (
     RecordMeta,
     RecordStatus,
     Room,
+    ValidityBasis,
 )
 from londonrooms.provenance import apply_snippet_check
 from londonrooms.registry import Registry, UrlKind
@@ -100,7 +103,8 @@ class ExtractedFee(_Draft):
     valid_from: date | None = None
     valid_to: date | None = None
     #: Verbatim period wording when the page gives a fee year or similar
-    #: rather than exact dates. Used only for warnings; never stored as a fee.
+    #: rather than exact dates. Stored on the record when it unambiguously
+    #: resolves to a fee year; otherwise used only for the drop warning.
     validity_text: str | None = None
     source_snippet: str
 
@@ -444,25 +448,73 @@ def merge_page(
             )
             continue
         has_money = fee_draft.amount_gbp is not None or fee_draft.certificate_fee_gbp is not None
-        if has_money and fee_draft.valid_from is None:
-            detail = (
-                f" (page wording: {fee_draft.validity_text})" if fee_draft.validity_text else ""
-            )
+        valid_from = fee_draft.valid_from
+        valid_to = fee_draft.valid_to
+        validity_basis: ValidityBasis | None = None
+        if has_money and valid_from is None:
+            fee_year = parse_fee_year(fee_draft.validity_text) if fee_draft.validity_text else None
+            if fee_year is None:
+                detail = (
+                    f" (page wording: {fee_draft.validity_text})" if fee_draft.validity_text else ""
+                )
+                warnings.append(
+                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}' omitted: "
+                    f"no explicit valid_from{detail}"
+                )
+                continue
+            valid_from, valid_to = fee_year.valid_from, fee_year.valid_to
+            validity_basis = ValidityBasis.FEE_YEAR
             warnings.append(
-                f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}' omitted: "
-                f"no explicit valid_from{detail}"
+                f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': validity "
+                f"derived from fee year wording '{fee_draft.validity_text}' "
+                f"({valid_from.isoformat()} to {valid_to.isoformat()})"
             )
-            continue
-        fee = _build_fee(document, room, fee_draft, result.model, warnings)
+        elif valid_from is not None:
+            validity_basis = ValidityBasis.STATED_DATE
+        fee = _build_fee(
+            document,
+            room,
+            fee_draft,
+            result.model,
+            warnings,
+            valid_from=valid_from,
+            valid_to=valid_to,
+            validity_basis=validity_basis,
+        )
         if fee is not None:
             _merge_fee(result, fee, warnings)
 
     if page.booking_terms is not None:
         terms_draft = page.booking_terms
-        if terms_draft.amendment_fee_gbp is not None and terms_draft.valid_from is None:
-            warnings.append("booking terms amendment fee omitted: no explicit valid_from")
-            terms_draft = terms_draft.model_copy(update={"amendment_fee_gbp": None})
-        terms = _build_booking_terms(document, terms_draft, result.model, warnings)
+        terms_valid_from = terms_draft.valid_from
+        terms_valid_to = terms_draft.valid_to
+        terms_validity_basis: ValidityBasis | None = None
+        if terms_draft.amendment_fee_gbp is not None and terms_valid_from is None:
+            fee_year = (
+                parse_fee_year(terms_draft.validity_text) if terms_draft.validity_text else None
+            )
+            if fee_year is None:
+                warnings.append("booking terms amendment fee omitted: no explicit valid_from")
+                terms_draft = terms_draft.model_copy(update={"amendment_fee_gbp": None})
+            else:
+                terms_valid_from, terms_valid_to = fee_year.valid_from, fee_year.valid_to
+                terms_validity_basis = ValidityBasis.FEE_YEAR
+                warnings.append(
+                    "booking terms amendment fee: validity derived from fee year wording "
+                    f"'{terms_draft.validity_text}' "
+                    f"({terms_valid_from.isoformat()} to {terms_valid_to.isoformat()})"
+                )
+        elif terms_valid_from is not None:
+            terms_validity_basis = ValidityBasis.STATED_DATE
+        terms = _build_booking_terms(
+            document,
+            terms_draft,
+            result.model,
+            warnings,
+            valid_from=terms_valid_from,
+            valid_to=terms_valid_to,
+            validity_basis=terms_validity_basis,
+        )
         if terms is not None:
             _merge_booking_terms(result, terms, warnings)
 
@@ -743,8 +795,14 @@ def _build_fee(
     draft: ExtractedFee,
     model: str,
     warnings: list[str],
+    *,
+    valid_from: date | None,
+    valid_to: date | None,
+    validity_basis: ValidityBasis | None,
 ) -> FeeEntry | None:
-    fields = draft.model_dump(exclude={"room_name", "validity_text", "source_snippet"})
+    fields = draft.model_dump(
+        exclude={"room_name", "validity_text", "source_snippet", "valid_from", "valid_to"}
+    )
     fee = _validated(
         FeeEntry,
         warnings,
@@ -752,6 +810,10 @@ def _build_fee(
         id=_fee_id(room.id, draft),
         room_id=room.id,
         **fields,
+        valid_from=valid_from,
+        valid_to=valid_to,
+        validity_text=draft.validity_text if validity_basis is not None else None,
+        validity_basis=validity_basis,
         source_url=document.url,
         source_snippet=draft.source_snippet,
         fetched_at=document.fetched_at,
@@ -767,8 +829,12 @@ def _build_booking_terms(
     draft: ExtractedBookingTerms,
     model: str,
     warnings: list[str],
+    *,
+    valid_from: date | None,
+    valid_to: date | None,
+    validity_basis: ValidityBasis | None,
 ) -> BookingTerms | None:
-    fields = draft.model_dump(exclude={"validity_text", "source_snippet"})
+    fields = draft.model_dump(exclude={"validity_text", "source_snippet", "valid_from", "valid_to"})
     terms = _validated(
         BookingTerms,
         warnings,
@@ -776,6 +842,10 @@ def _build_booking_terms(
         id=slugify(f"{document.authority_id}-booking-terms", max_length=120),
         authority_id=document.authority_id,
         **fields,
+        valid_from=valid_from,
+        valid_to=valid_to,
+        validity_text=draft.validity_text if validity_basis is not None else None,
+        validity_basis=validity_basis,
         source_url=document.url,
         source_snippet=draft.source_snippet,
         fetched_at=document.fetched_at,
