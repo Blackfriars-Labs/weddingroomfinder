@@ -25,6 +25,7 @@ from londonrooms.registry import (
     load_registry,
 )
 from londonrooms.schema_export import export_schemas, schemas_are_current
+from londonrooms.snapshots import SnapshotStore, select_urls, snapshot_registry
 
 app = typer.Typer(
     name="londonrooms",
@@ -205,6 +206,119 @@ def registry_check(
                 "dubious": len(dubious),
             },
             "checks": [asdict(check) for check in checks],
+        }
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        console.print(f"wrote {report}")
+
+    if failures:
+        raise typer.Exit(code=1)
+
+
+# --------------------------------------------------------------------------- #
+# fetch
+# --------------------------------------------------------------------------- #
+
+
+@app.command("fetch")
+def fetch(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    authority: Annotated[
+        list[str] | None,
+        typer.Option("--authority", "-a", help="Only these authority ids (repeatable)."),
+    ] = None,
+    kind: Annotated[
+        str,
+        typer.Option(
+            "--kind", help="Comma-separated: registration_service, fees_page, booking_page."
+        ),
+    ] = "",
+    force: Annotated[
+        bool, typer.Option("--force", help="Re-fetch even when today's snapshot exists.")
+    ] = False,
+    show_all: Annotated[
+        bool, typer.Option("--all", help="Show cached snapshots too, not just problems.")
+    ] = False,
+    out: Annotated[
+        Path | None,
+        typer.Option("--out", help="Raw snapshot directory (default: settings.raw_dir)."),
+    ] = None,
+    report: Annotated[
+        Path | None, typer.Option("--report", help="Write every outcome to this JSON file.")
+    ] = None,
+) -> None:
+    """Snapshot every registry URL into data/raw/<authority>/<date>/."""
+    registry = load_registry(path)
+    kinds = [UrlKind(part.strip()) for part in kind.split(",") if part.strip()] or None
+
+    authority_ids = {part.strip() for part in (authority or []) if part.strip()} or None
+    unknown = sorted(authority_ids - registry.ids) if authority_ids else []
+    if unknown:
+        console.print(f"[red]unknown authority ids: {', '.join(unknown)}[/red]")
+        raise typer.Exit(code=1)
+
+    settings = get_settings()
+    raw_dir = out or settings.raw_dir
+    selected = select_urls(registry, kinds, authority_ids)
+    console.print(
+        f"fetching {len(selected)} URLs into {raw_dir} with a "
+        f"{settings.request_delay_seconds:g}s per-host delay..."
+    )
+    outcomes = snapshot_registry(
+        registry,
+        settings=settings,
+        kinds=kinds,
+        authority_ids=authority_ids,
+        store=SnapshotStore(raw_dir),
+        force=force,
+    )
+
+    for outcome in outcomes:
+        meta = outcome.meta
+        if outcome.cached and not show_all:
+            continue
+        if outcome.cached:
+            style, note = "dim", "cached"
+        elif meta.needs_manual_handling:
+            style, note = "yellow", f"needs manual handling: {meta.manual_reason}"
+        elif not meta.ok:
+            style, note = "red", meta.problem or "failed"
+        else:
+            style, note = "green", meta.content_type or "ok"
+        console.print(f"[{style}]{meta.authority_id:24} {meta.kind.value:20} {note}[/{style}]")
+        console.print(f"    {meta.url}")
+        console.print(f"    -> {meta.relative_path or '(no body saved)'}")
+
+    fetched = sum(1 for outcome in outcomes if not outcome.cached)
+    cached = sum(1 for outcome in outcomes if outcome.cached)
+    manual = sum(1 for outcome in outcomes if outcome.meta.needs_manual_handling)
+    failures = [
+        outcome.meta
+        for outcome in outcomes
+        if not outcome.meta.ok and not outcome.meta.needs_manual_handling
+    ]
+
+    console.print()
+    console.print(
+        f"checked {len(outcomes)}: {fetched} fetched, {cached} cached, "
+        f"{len(failures)} failed, {manual} need manual handling"
+    )
+
+    if report is not None:
+        payload = {
+            "fetched_at": datetime.now(UTC).isoformat(),
+            "registry": str(path),
+            "raw_dir": str(raw_dir),
+            "totals": {
+                "checked": len(outcomes),
+                "fetched": fetched,
+                "cached": cached,
+                "failed": len(failures),
+                "manual": manual,
+            },
+            "snapshots": [outcome.as_dict() for outcome in outcomes],
         }
         report.parent.mkdir(parents=True, exist_ok=True)
         report.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")

@@ -141,6 +141,8 @@ def test_pdf_needs_manual_handling(settings: Settings, sleeps: list[float]) -> N
     assert result.is_pdf
     assert result.needs_manual_handling
     assert result.text is None
+    # The raw body is kept for snapshots even though it has no decoded text.
+    assert result.content == b"%PDF-1.4 fake"
 
 
 def test_javascript_app_needs_manual_handling(settings: Settings, sleeps: list[float]) -> None:

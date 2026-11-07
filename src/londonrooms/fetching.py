@@ -9,8 +9,8 @@ snapshot fetcher:
 * ``robots.txt`` honoured per host (fetched once per host and cached),
 * redirects followed, errors returned as data rather than raised.
 
-This module deliberately does not write anything to disk; Phase 2 adds
-snapshotting on top of :class:`PoliteClient`.
+This module deliberately does not write anything to disk; snapshotting lives in
+:mod:`londonrooms.snapshots` and is built on :class:`PoliteClient`.
 """
 
 from __future__ import annotations
@@ -65,6 +65,9 @@ class FetchResult:
     status_code: int | None = None
     content_type: str | None = None
     text: str | None = None
+    #: Raw response body. Kept for every content type so snapshots can store
+    #: PDFs and other binaries that have no decoded ``text``.
+    content: bytes | None = None
     error: str | None = None
     blocked_by_robots: bool = False
     blocked_by_bot_protection: bool = False
@@ -213,6 +216,7 @@ class PoliteClient:
             status_code=response.status_code,
             content_type=content_type,
             text=text,
+            content=response.content,
             blocked_by_bot_protection=looks_like_bot_challenge(response.status_code, text),
         )
 

@@ -63,8 +63,8 @@ criteria for every change.
 | Phase | Scope | State |
 | --- | --- | --- |
 | 0 | Scaffold: repo layout, models, JSON Schema, tests, README | **done** |
-| 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done — awaiting review** |
-| 2 | `fetch` — snapshot fees/booking pages | not started |
+| 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done** |
+| 2 | `fetch` — snapshot fees/booking pages | **done** |
 | 3 | `extract` — Anthropic extraction, validated | not started |
 | 4 | `review` — human approval workflow | not started |
 | 5 | `site` — static site from verified data | not started |
@@ -82,17 +82,20 @@ src/londonrooms/
   models.py               pydantic models + validation rules
   provenance.py           verbatim snippet checking
   fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
+  snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
   registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (schema, registry, version)
+  cli.py                  typer CLI (schema, registry, fetch, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
   authorities.yaml        authority registry (33 authorities)
   registry_check.json     output of the last `registry check` (evidence)
-  raw/<authority>/<date>.html + .meta.json    (phase 2) page snapshots
+  fetch_report.json       output of the last `fetch` (evidence, committable)
+  raw/<authority>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext> + .meta.json
+                          (phase 2) page snapshots, git-ignored
   extracted/              (phase 3) unverified extraction output
   verified/               (phase 4) human-approved records
 ```
@@ -119,6 +122,11 @@ londonrooms registry show           # per-authority URL counts
 londonrooms registry show --missing-fees
 londonrooms registry check --report data/registry_check.json
                                     # fetch every registry URL politely
+
+londonrooms fetch                   # snapshot every registry URL for today
+londonrooms fetch --authority barnet --force
+londonrooms fetch --kind fees_page --report data/fetch_report.json
+                                    # snapshot only fees pages, with evidence
 
 pytest
 ```
@@ -152,7 +160,7 @@ registered URLs (2s per-host delay, robots.txt honoured):
 | Need manual handling | 12 |
 | Dubious (readable but no ceremony keywords) | 1 |
 
-Gaps this surfaced, which Phase 2 must handle rather than hide:
+Gaps this surfaced, which the pipeline must handle rather than hide:
 
 * **No fees page found: Bexley and the City of London.**
   Bexley's registration service is delivered by Kent County Council and the
@@ -178,6 +186,43 @@ Gaps this surfaced, which Phase 2 must handle rather than hide:
 
 `data/registry_check.json` is the machine-readable evidence for the run above.
 
+
+---
+
+## Fetching snapshots (Phase 2)
+
+`londonrooms fetch` walks the registry and stores every page it can read:
+
+```
+data/raw/<authority-id>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext>
+data/raw/<authority-id>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext>.meta.json
+```
+
+* **One body and one sidecar per URL.** The sidecar records the requested URL,
+  final URL, fetch timestamp, HTTP status, content type, byte size and SHA-256,
+  plus the bot/JS/PDF classification. The hash is what Phase 6 will diff.
+* **Same-day reuse.** A readable snapshot from today is returned from disk and
+  not re-fetched; `--force` overrides this. Failed attempts are recorded as
+  evidence but retried, so a transient error does not poison the cache.
+* **Manual handling is visible, not fatal.** Bot interstitials, JavaScript
+  shells, PDFs, unsupported content types and `robots.txt` denials are stored
+  (or recorded, when there is no body) and counted separately. Only a genuine
+  hard failure makes the command exit non-zero.
+* **Bounded runs.** `--authority <id>` (repeatable) and
+  `--kind registration_service,fees_page,booking_page` limit a run; `--all`
+  shows cache hits too.
+* **Evidence report.** `--report data/fetch_report.json` writes every outcome
+  and the totals. Unlike `data/raw/`, that report is suitable for committing.
+
+### Live run (2026-11-07)
+
+`londonrooms fetch --report data/fetch_report.json` covered all 125 registry
+URLs: **122 fetched** (3 reused from the earlier Sutton smoke test), **0 hard
+failures**, and **12 flagged for manual handling** — the same pages Phase 1
+identified: Barnet (3), Camden (3) and Enfield (3) bot protection, plus the
+JavaScript booking shells for Brent, Hounslow and Islington. They are now
+stored as evidence rather than treated as failures. `data/fetch_report.json`
+is the machine-readable record of that run.
 
 ---
 
@@ -313,11 +358,14 @@ set of comparison tables.
 
 ## Caching and politeness
 
-Raw pages are cached at `data/raw/<authority-id>/<YYYY-MM-DD>.html` with a JSON
-sidecar (`<YYYY-MM-DD>.meta.json`) recording the URL, fetch time, HTTP status,
-content type, and a SHA-256 of the body. Re-fetching on the same day is skipped
-unless forced. PDFs and JavaScript-rendered pages are reported as
-**needs manual handling** rather than silently failing (Phase 2).
+Raw pages are cached at
+`data/raw/<authority-id>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext>` with a JSON
+sidecar (`...<ext>.meta.json`) recording the URL, fetch time, HTTP status,
+content type, and a SHA-256 of the body. The filename is derived from the URL,
+so it is stable across runs. Re-fetching on the same day is skipped unless
+forced. PDFs, JavaScript-rendered pages and bot challenges are stored as raw
+evidence and reported as **needs manual handling** rather than silently
+failing.
 
 `londonrooms.fetching.PoliteClient` is the shared polite layer:
 
