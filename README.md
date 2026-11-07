@@ -390,7 +390,7 @@ you want any of them changed.
 9. **`data/raw/` is git-ignored.** Snapshots are large, third-party content, and
    re-fetchable; they are cached locally rather than committed.
 10. **Package/CLI name** is `londonrooms` (the working directory is named
-    `wedding_rooms_commparator`; the project files live at that directory's root).
+    `wedding_rooms_comparator`; the project files live at that directory's root).
 
 ---
 
