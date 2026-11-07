@@ -1,0 +1,114 @@
+{% extends "base.html.jinja" %}
+{% block title %}London ceremony room comparison{% endblock %}
+{% block content %}
+<h1>Compare ceremony rooms across London</h1>
+<p>{{ site.authorities | length }} authorit{{ "y" if site.authorities | length == 1 else "ies" }},
+  {{ site.authorities | map(attribute="rooms") | map("length") | sum }} rooms.</p>
+
+<section>
+  <h2>Authorities</h2>
+  <table>
+    <thead>
+      <tr><th>Authority</th><th>Rooms</th><th>Registration service</th></tr>
+    </thead>
+    <tbody>
+      {% for page in site.authorities %}
+      <tr>
+        <td><a href="authorities/{{ page.authority_id }}/index.html">{{ page.authority.name }}</a></td>
+        <td>{{ page.rooms | length }}</td>
+        <td>
+          {% if page.authority.registration_service_url %}
+          <a href="{{ page.authority.registration_service_url }}">council page</a>
+          {% else %}
+          not stated
+          {% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Rooms and capacity</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Authority</th><th>Room</th><th>Capacity</th><th>Step-free access</th>
+        <th>Music allowed</th><th>Last verified</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for page in site.authorities %}
+      {% for room_page in page.rooms %}
+      <tr>
+        <td>{{ page.authority.name }}</td>
+        <td><a href="rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a></td>
+        <td>{{ room_page.room.capacity_total if room_page.room.capacity_total is not none else "not stated" }}</td>
+        <td>{{ room_page.room.step_free_access | yesno }}</td>
+        <td>{{ room_page.room.music_allowed | yesno }}</td>
+        <td>{{ room_page.room.meta.verified_at.strftime("%Y-%m-%d") }}</td>
+      </tr>
+      {% endfor %}
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Fees</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Authority</th><th>Room</th><th>Day type</th><th>Amount</th>
+        <th>Valid</th><th>Last verified</th><th>Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for page in site.authorities %}
+      {% for room_page in page.rooms %}
+      {% for fee in room_page.fees %}
+      <tr>
+        <td>{{ page.authority.name }}</td>
+        <td><a href="rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a></td>
+        <td>{{ fee.day_type or "not stated" }}</td>
+        <td>
+          {% if fee.amount_gbp is not none %}£{{ fee.amount_gbp }}{% else %}not stated{% endif %}
+        </td>
+        <td>{{ fee.validity_period }}</td>
+        <td>{{ fee.meta.verified_at.strftime("%Y-%m-%d") }}</td>
+        <td><a href="{{ fee.source_url }}">council page</a></td>
+      </tr>
+      {% endfor %}
+      {% endfor %}
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Booking terms</h2>
+  <table>
+    <thead>
+      <tr><th>Authority</th><th>Deposit</th><th>Balance due</th><th>Amendment fee</th><th>Last verified</th></tr>
+    </thead>
+    <tbody>
+      {% for page in site.authorities %}
+      {% if page.booking_terms %}
+      <tr>
+        <td><a href="authorities/{{ page.authority_id }}/index.html">{{ page.authority.name }}</a></td>
+        <td>{{ page.booking_terms.deposit_gbp_or_pct or "not stated" }}</td>
+        <td>{{ page.booking_terms.balance_due_rule or "not stated" }}</td>
+        <td>
+          {% if page.booking_terms.amendment_fee_gbp is not none %}
+          £{{ page.booking_terms.amendment_fee_gbp }} ({{ page.booking_terms.validity_period }})
+          {% else %}not stated{% endif %}
+        </td>
+        <td>{{ page.booking_terms.meta.verified_at.strftime("%Y-%m-%d") }}</td>
+      </tr>
+      {% endif %}
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

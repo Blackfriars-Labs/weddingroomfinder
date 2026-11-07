@@ -27,3 +27,6 @@ htmlcov/
 # content, and can be re-fetched. See README ("Caching").
 data/raw/
 data/cache/
+
+# Generated static site output (Phase 5): rebuilt from data/verified/.
+/site/

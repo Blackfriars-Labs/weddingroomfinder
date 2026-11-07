@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}London ceremony room comparison{% endblock %}</title>
+  <link rel="stylesheet" href="{{ static_prefix }}/static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="{{ static_prefix }}/index.html">London register office ceremony rooms</a>
+    <p class="disclaimer">{{ site_disclaimer }}</p>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <p>{{ how_to_use_note }}</p>
+    <p>
+      Giving notice: <a href="{{ gov_uk_give_notice_url }}">GOV.UK guidance</a>.
+      Marriages and civil partnerships: <a href="{{ gov_uk_marriage_venues_url }}">GOV.UK guidance</a>.
+    </p>
+    <p>Generated {{ site.generated_at.strftime("%Y-%m-%d %H:%M UTC") }}.</p>
+  </footer>
+</body>
+</html>

@@ -58,6 +58,7 @@ class Settings(BaseSettings):
     raw_dir: Path = Path("data/raw")
     extracted_dir: Path = Path("data/extracted")
     verified_dir: Path = Path("data/verified")
+    site_out_dir: Path = Path("site")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")

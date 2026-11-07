@@ -67,7 +67,7 @@ criteria for every change.
 | 2 | `fetch` — snapshot fees/booking pages | **done** |
 | 3 | `extract` — Anthropic extraction, validated | **done (code); live run pending key** |
 | 4 | `review` — human approval workflow | **done** |
-| 5 | `site` — static site from verified data | not started |
+| 5 | `site` — static site from verified data | **done** |
 | 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | not started |
 
 ---
@@ -85,11 +85,13 @@ src/londonrooms/
   snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
   extraction.py           Phase 3: HTML/PDF text, Anthropic call, validation
   review.py               Phase 4: approve/reject unverified records
+  site.py                 Phase 5: static site generator (verified data only)
+  templates/              Jinja2 templates + static/style.css for the site
   registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (schema, registry, fetch, extract, review, version)
+  cli.py                  typer CLI (schema, registry, fetch, extract, review, site, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
@@ -102,6 +104,7 @@ data/
                           (phase 3) unverified extraction output + warnings
   verified/<authority>.json
                           (phase 4) human-approved records only
+site/                     (phase 5) generated static site, git-ignored
 ```
 
 ## Setup
@@ -145,6 +148,9 @@ londonrooms review approve --authority sutton --all --by "Jane Doe"
 londonrooms review reject --authority sutton --id <record-id> \
     --reason "amount looks wrong" --by "Jane Doe"
                                     # human approval: writes data/verified/<authority>.json
+
+londonrooms site build             # render site/ from data/verified/ only
+londonrooms site build --out dist
 
 pytest
 ```
@@ -440,37 +446,46 @@ you want any of them changed.
 
 ---
 
-## Static site generator: proposal (Phase 5)
+## Static site generator (Phase 5)
 
-Two sensible options:
+Python + Jinja2, plain static HTML/CSS, no client-side framework — one language
+and one schema (the same pydantic models that validate the data), trivial to
+gate on verification, and no second dependency tree for a data project. (Astro
+was the alternative considered; it remains a cheap swap later since the
+generator only ever reads verified JSON, not whatever renders it.)
 
-* **Astro** — great DX, component model, islands for interactive filtering, and a
-  content-collection layer with schema validation.
-* **Python + Jinja2** — templates rendered by the same pipeline that owns the data.
+`londonrooms site build` reads **only** `data/verified/<authority>.json` —
+never `data/extracted/` — and re-asserts that every record it finds there is
+`meta.status=verified`, failing the build loudly if not (project rule 4 is
+enforced twice: once by `review`, once again here).
 
-**Recommendation: Python + Jinja2, with plain static HTML/CSS and no client-side
-framework.** Reasons:
+Pages generated:
 
-1. **One language, one schema.** The site is generated from the same pydantic
-   models that validate the data. Astro would mean re-declaring the schema in
-   TypeScript (or shipping a JSON Schema → TS step), i.e. a second definition of
-   truth for the rules that matter most.
-2. **The product is tables and text.** One page per room, one per authority, and
-   three comparison tables. There is no app-like interactivity that justifies a
-   JS framework; sortable tables can be done with a few lines of vanilla JS or
-   even pre-generated sorted variants.
-3. **Verification gates are trivial to enforce.** The generator can run
-   `site/validate.py`-style assertions (only verified records, every fee has a
-   period, every row has a source link) and fail the build if violated.
-4. **Fewer moving parts** for a data project: no Node toolchain, no second
-   dependency tree, no second lockfile. `jinja2` is already a dependency.
+* `index.html` — every authority, plus three comparison tables: rooms &
+  capacity, fees, and booking terms, each row linking back to its room/
+  authority page and the council source page.
+* `authorities/<authority-id>/index.html` — one authority's rooms and booking
+  terms.
+* `rooms/<room-id>/index.html` — one room's full detail, its fees, and any
+  notice/venue wording (linked to the official GOV.UK guidance, never
+  reworded — project rule 6).
 
-Astro would be the better call if you later want a rich, filtered, map-driven UI
-or a component ecosystem. Swapping later is cheap: the generator only reads
-verified JSON.
+Every page shows the record's `meta.verified_at` date next to its data (never
+just "last updated") and links straight to `source_url`, per project rules 2
+and 4. Authority names, registration URLs and notes come from the Phase 1
+registry, joined in by authority id — the verified files themselves don't
+repeat that.
 
-**Deferred until Phase 5:** accessibility details, page structure, and the exact
-set of comparison tables.
+```bash
+londonrooms site build             # -> site/
+londonrooms site build --out dist
+```
+
+`site/` is git-ignored; it is build output, regenerated from `data/verified/`
+on demand. No live `review` approvals exist yet (Phase 3's live extraction run
+is still pending an `ANTHROPIC_API_KEY`), so there is nothing to build from in
+this workspace today — `site build` against an empty `data/verified/` fails
+with "no verified authority files found", by design.
 
 ---
 

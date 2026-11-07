@@ -1,0 +1,81 @@
+{% extends "base.html.jinja" %}
+{% block title %}{{ room.room.room_name }} — {{ authority.authority.name }}{% endblock %}
+{% block content %}
+<p>
+  <a href="{{ static_prefix }}/index.html">&larr; all authorities</a> /
+  <a href="{{ static_prefix }}/authorities/{{ authority.authority_id }}/index.html">{{ authority.authority.name }}</a>
+</p>
+<h1>{{ room.room.room_name }}</h1>
+{% if room.room.building_name %}<p>{{ room.room.building_name }}</p>{% endif %}
+
+<table>
+  <tbody>
+    <tr><th>Address</th><td>{{ room.room.address or "not stated" }}{% if room.room.postcode %}, {{ room.room.postcode }}{% endif %}</td></tr>
+    <tr><th>Nearest station</th><td>{{ room.room.nearest_station or "not stated" }}</td></tr>
+    <tr><th>Capacity</th><td>
+      {% if room.room.capacity_total is not none %}{{ room.room.capacity_total }}{% else %}not stated{% endif %}
+      {% if room.room.capacity_includes %} ({{ room.room.capacity_includes }}){% endif %}
+    </td></tr>
+    <tr><th>Simple ceremony room</th><td>{{ room.room.is_simple_ceremony_room | yesno }}</td></tr>
+    <tr><th>Step-free access</th><td>{{ room.room.step_free_access | yesno }}</td></tr>
+    <tr><th>Music allowed</th><td>{{ room.room.music_allowed | yesno }}</td></tr>
+    <tr><th>Readings allowed</th><td>{{ room.room.readings_allowed | yesno }}</td></tr>
+    <tr><th>Personal vows allowed</th><td>{{ room.room.personal_vows_allowed | yesno }}</td></tr>
+    <tr><th>Photography</th><td>{{ room.room.photography_rules or "not stated" }}</td></tr>
+    <tr><th>Ceremony length</th><td>
+      {% if room.room.ceremony_length_minutes is not none %}{{ room.room.ceremony_length_minutes }} minutes{% else %}not stated{% endif %}
+    </td></tr>
+    <tr><th>Bookable days</th><td>{{ room.room.bookable_days | join(", ") if room.room.bookable_days else "not stated" }}</td></tr>
+    <tr><th>Booking method</th><td>{{ room.room.booking_method or "not stated" }}</td></tr>
+  </tbody>
+</table>
+<p class="provenance">
+  Source: <a href="{{ room.room.source_url }}">council page</a> —
+  last verified {{ room.room.meta.verified_at.strftime("%Y-%m-%d") }}.
+</p>
+
+<section>
+  <h2>Fees</h2>
+  {% if room.fees %}
+  <table>
+    <thead>
+      <tr><th>Day type</th><th>Amount</th><th>Certificate fee</th><th>Includes</th><th>Valid</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      {% for fee in room.fees %}
+      <tr>
+        <td>{{ fee.day_type or "not stated" }}</td>
+        <td>{% if fee.amount_gbp is not none %}£{{ fee.amount_gbp }}{% else %}not stated{% endif %}</td>
+        <td>{% if fee.certificate_fee_gbp is not none %}£{{ fee.certificate_fee_gbp }}{% else %}not stated{% endif %}</td>
+        <td>{{ fee.includes or "not stated" }}</td>
+        <td>{{ fee.validity_period }} ({{ fee.validity_basis_label }})</td>
+        <td><a href="{{ fee.source_url }}">council page</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No verified fees yet.</p>
+  {% endif %}
+</section>
+
+<section>
+  <h2>Notice and venue wording</h2>
+  {% if room.notices %}
+  <ul>
+    {% for notice in room.notices %}
+    <li>
+      <blockquote>{{ notice.exact_venue_wording_required }}</blockquote>
+      <p class="provenance">Source: <a href="{{ notice.source_url }}">council page</a></p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No specific venue wording published for this room.</p>
+  {% endif %}
+  <p>
+    This is the council's own wording, not legal advice. See
+    <a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a>.
+  </p>
+</section>
+{% endblock %}

@@ -1,0 +1,56 @@
+{% extends "base.html.jinja" %}
+{% block title %}{{ authority.authority.name }} — London ceremony room comparison{% endblock %}
+{% block content %}
+<p><a href="{{ static_prefix }}/index.html">&larr; all authorities</a></p>
+<h1>{{ authority.authority.name }}</h1>
+
+{% if authority.authority.registration_service_url %}
+<p>Registration service: <a href="{{ authority.authority.registration_service_url }}">council page</a></p>
+{% endif %}
+{% if authority.authority.notes %}
+<p class="notes">{{ authority.authority.notes }}</p>
+{% endif %}
+
+<section>
+  <h2>Rooms</h2>
+  {% if authority.rooms %}
+  <ul>
+    {% for room_page in authority.rooms %}
+    <li><a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a>
+      {% if room_page.room.capacity_total is not none %}— seats {{ room_page.room.capacity_total }}{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>No verified rooms yet.</p>
+  {% endif %}
+</section>
+
+<section>
+  <h2>Booking terms</h2>
+  {% if authority.booking_terms %}
+  <table>
+    <tbody>
+      <tr><th>Deposit</th><td>{{ authority.booking_terms.deposit_gbp_or_pct or "not stated" }}</td></tr>
+      <tr><th>Balance due</th><td>{{ authority.booking_terms.balance_due_rule or "not stated" }}</td></tr>
+      <tr>
+        <th>Amendment fee</th>
+        <td>
+          {% if authority.booking_terms.amendment_fee_gbp is not none %}
+          £{{ authority.booking_terms.amendment_fee_gbp }} ({{ authority.booking_terms.validity_period }})
+          {% else %}not stated{% endif %}
+        </td>
+      </tr>
+      <tr><th>Cancellation</th><td>{{ authority.booking_terms.cancellation_rules or "not stated" }}</td></tr>
+      <tr><th>Discounts</th><td>{{ authority.booking_terms.discount_schemes or "not stated" }}</td></tr>
+    </tbody>
+  </table>
+  <p class="provenance">
+    Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> —
+    last verified {{ authority.booking_terms.meta.verified_at.strftime("%Y-%m-%d") }}.
+  </p>
+  {% else %}
+  <p>No verified booking terms yet.</p>
+  {% endif %}
+</section>
+{% endblock %}

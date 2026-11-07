@@ -37,6 +37,7 @@ from londonrooms.review import (
     summarize,
 )
 from londonrooms.schema_export import export_schemas, schemas_are_current
+from londonrooms.site import SiteError, build_site
 from londonrooms.snapshots import SnapshotStore, select_urls, snapshot_registry
 
 app = typer.Typer(
@@ -56,9 +57,15 @@ review_app = typer.Typer(
     help="Phase 4: approve or reject unverified extraction output.",
     no_args_is_help=True,
 )
+site_app = typer.Typer(
+    name="site",
+    help="Phase 5: build the static site from verified records.",
+    no_args_is_help=True,
+)
 app.add_typer(schema_app, name="schema")
 app.add_typer(registry_app, name="registry")
 app.add_typer(review_app, name="review")
+app.add_typer(site_app, name="site")
 
 console = Console()
 
@@ -644,6 +651,46 @@ def review_reject(
         raise typer.Exit(code=1) from exc
 
     console.print(f"[yellow]needs_recheck[/yellow] {id_} ({kind}) for {authority}: {reason}")
+
+
+# --------------------------------------------------------------------------- #
+# site
+# --------------------------------------------------------------------------- #
+
+
+@site_app.command("build")
+def site_build(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read authority names/urls from.")
+    ] = DEFAULT_REGISTRY_PATH,
+    verified_path: Annotated[
+        Path | None, typer.Option("--verified-path", help="Verified output directory.")
+    ] = None,
+    out: Annotated[
+        Path | None, typer.Option("--out", help="Directory to write the site into.")
+    ] = None,
+) -> None:
+    """Render the static site from data/verified/ only."""
+    settings = get_settings()
+    verified_dir = verified_path or settings.verified_dir
+    out_dir = out or settings.site_out_dir
+
+    try:
+        registry = load_registry(path)
+    except RegistryError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    try:
+        result = build_site(verified_dir, registry, out_dir)
+    except SiteError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    console.print(
+        f"[green]built site[/green]: {result.authorities} authorities, "
+        f"{result.rooms} rooms, {result.fees} fees -> {result.out_dir}"
+    )
 
 
 def main() -> None:
