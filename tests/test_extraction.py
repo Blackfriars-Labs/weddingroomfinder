@@ -889,15 +889,25 @@ def test_cli_extract_dry_run_does_not_need_a_key(
     assert "ANTHROPIC_API_KEY" not in result.output
 
 
-def test_cli_extract_requires_a_key(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_cli_extract_falls_back_to_the_inbox_without_a_key(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """With no API key, extract reads Claude-Code-answered files instead (see test_inbox.py)."""
     registry_path = _write_one_authority_registry(tmp_path)
-    settings = Settings(_env_file=None, anthropic_api_key=None)
+    settings = Settings(
+        _env_file=None,
+        anthropic_api_key=None,
+        raw_dir=tmp_path / "raw",
+        extracted_dir=tmp_path / "extracted",
+        extract_inbox_dir=tmp_path / "inbox",
+    )
     monkeypatch.setattr("londonrooms.cli.get_settings", lambda: settings)
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
 
     result = CliRunner().invoke(app, ["extract", "--path", str(registry_path)])
-    assert result.exit_code == 1
-    assert "ANTHROPIC_API_KEY is not set" in result.output
+    assert result.exit_code == 0
+    assert "reading answers from" in result.output
+    assert "inbox" in result.output
 
 
 def test_cli_extract_summarises_results(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

@@ -57,6 +57,9 @@ class Settings(BaseSettings):
     data_dir: Path = Path("data")
     raw_dir: Path = Path("data/raw")
     extracted_dir: Path = Path("data/extracted")
+    #: Phase 3 without an API key: request/response files for Claude Code to
+    #: answer instead of calling the Anthropic API. See londonrooms.inbox.
+    extract_inbox_dir: Path = Path("data/extract_inbox")
     verified_dir: Path = Path("data/verified")
     site_out_dir: Path = Path("site")
     schemas_dir: Path = Path("schemas")

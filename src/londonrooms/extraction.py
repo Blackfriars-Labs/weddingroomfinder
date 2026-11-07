@@ -236,7 +236,7 @@ class AnthropicPageExtractor:
                 model=self._settings.extraction_model,
                 max_tokens=self._settings.extraction_max_tokens,
                 system=SYSTEM_PROMPT,
-                messages=[{"role": "user", "content": _user_prompt(document, text)}],
+                messages=[{"role": "user", "content": user_prompt(document, text)}],
                 tools=[TOOL_DEFINITION],
                 tool_choice=TOOL_CHOICE,
             )
@@ -696,7 +696,7 @@ def write_extraction(path: Path, result: AuthorityExtraction) -> Path:
 # --------------------------------------------------------------------------- #
 
 
-def _user_prompt(document: PageDocument, text: str) -> str:
+def user_prompt(document: PageDocument, text: str) -> str:
     return (
         f"Authority: {document.authority_name} ({document.authority_id})\n"
         f"Page kind: {document.kind.value}\n"

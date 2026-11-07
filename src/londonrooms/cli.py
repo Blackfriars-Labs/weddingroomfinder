@@ -17,7 +17,13 @@ from rich.console import Console
 
 from londonrooms import __version__
 from londonrooms.config import get_settings
-from londonrooms.extraction import extract_registry, is_pdf_snapshot
+from londonrooms.extraction import (
+    AnthropicPageExtractor,
+    PageExtractor,
+    extract_registry,
+    is_pdf_snapshot,
+)
+from londonrooms.inbox import InboxPageExtractor, pending_requests, prepare_registry
 from londonrooms.refresh import refresh_registry
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
@@ -389,6 +395,12 @@ def extract(
         bool,
         typer.Option("--dry-run", help="List what would be extracted; do not call the model."),
     ] = False,
+    inbox_path: Annotated[
+        Path | None,
+        typer.Option(
+            "--inbox-path", help="Extract inbox directory (default: settings.extract_inbox_dir)."
+        ),
+    ] = None,
 ) -> None:
     """Extract rooms, fees, terms and notice wording from stored snapshots."""
     registry = load_registry(path)
@@ -427,13 +439,20 @@ def extract(
             console.print(f"    {url}")
         return
 
-    if not settings.anthropic_api_key:
-        console.print("[red]ANTHROPIC_API_KEY is not set[/red]; add it to .env or the environment.")
-        raise typer.Exit(code=1)
+    if settings.anthropic_api_key:
+        page_extractor: PageExtractor = AnthropicPageExtractor(settings)
+    else:
+        inbox_dir = inbox_path or settings.extract_inbox_dir
+        console.print(
+            "[dim]no ANTHROPIC_API_KEY configured; reading answers from "
+            f"{inbox_dir} instead (see `londonrooms extract-prepare`)[/dim]"
+        )
+        page_extractor = InboxPageExtractor(inbox_dir)
 
     results = extract_registry(
         registry,
         settings=settings,
+        extractor=page_extractor,
         kinds=kinds,
         authority_ids=authority_ids,
         out_dir=out_dir,
@@ -467,6 +486,113 @@ def extract(
         f"extracted {extracted} authorities into {out_dir}; "
         f"tokens: {total_in:,} in, {total_out:,} out"
     )
+
+
+@app.command("extract-prepare")
+def extract_prepare(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    authority: Annotated[
+        list[str] | None,
+        typer.Option("--authority", "-a", help="Only these authority ids (repeatable)."),
+    ] = None,
+    kind: Annotated[
+        str,
+        typer.Option(
+            "--kind", help="Comma-separated: registration_service, fees_page, booking_page."
+        ),
+    ] = "",
+    limit: Annotated[
+        int | None, typer.Option("--limit", min=1, help="Maximum new requests to write.")
+    ] = None,
+    inbox_path: Annotated[
+        Path | None,
+        typer.Option(
+            "--inbox-path", help="Extract inbox directory (default: settings.extract_inbox_dir)."
+        ),
+    ] = None,
+) -> None:
+    """Write extract-inbox request files for Claude Code to answer (no API key needed)."""
+    registry = load_registry(path)
+    kinds = [UrlKind(part.strip()) for part in kind.split(",") if part.strip()] or None
+
+    authority_ids = {part.strip() for part in (authority or []) if part.strip()} or None
+    unknown = sorted(authority_ids - registry.ids) if authority_ids else []
+    if unknown:
+        console.print(f"[red]unknown authority ids: {', '.join(unknown)}[/red]")
+        raise typer.Exit(code=1)
+
+    settings = get_settings()
+    inbox_dir = inbox_path or settings.extract_inbox_dir
+
+    outcomes = prepare_registry(
+        registry,
+        settings=settings,
+        kinds=kinds,
+        authority_ids=authority_ids,
+        inbox_dir=inbox_dir,
+        limit=limit,
+    )
+
+    styles = {
+        "queued": "green",
+        "already_answered": "dim",
+        "no_snapshot": "yellow",
+        "manual_handling": "yellow",
+        "unreadable": "red",
+    }
+    for outcome in outcomes:
+        if outcome.status == "already_answered":
+            continue
+        style = styles[outcome.status]
+        note = outcome.status if outcome.detail is None else f"{outcome.status}: {outcome.detail}"
+        console.print(
+            f"[{style}]{outcome.authority_id:24} {outcome.kind.value:20} {note}[/{style}]"
+        )
+        console.print(f"    {outcome.url}")
+        if outcome.request_path is not None:
+            console.print(f"    -> {outcome.request_path}")
+
+    queued = sum(1 for outcome in outcomes if outcome.status == "queued")
+    already = sum(1 for outcome in outcomes if outcome.status == "already_answered")
+    console.print()
+    console.print(
+        f"queued {queued} new request(s) in {inbox_dir} "
+        f"({already} already answered, {len(outcomes)} pages selected total)"
+    )
+    console.print(
+        "answer each *.request.json with Claude Code, writing the matching "
+        "*.response.json, then run `londonrooms extract`"
+    )
+
+
+@app.command("extract-inbox")
+def extract_inbox(
+    inbox_path: Annotated[
+        Path | None,
+        typer.Option(
+            "--inbox-path", help="Extract inbox directory (default: settings.extract_inbox_dir)."
+        ),
+    ] = None,
+) -> None:
+    """List extract-inbox requests still awaiting a response."""
+    settings = get_settings()
+    inbox_dir = inbox_path or settings.extract_inbox_dir
+
+    if not inbox_dir.is_dir():
+        console.print(f"[yellow]no extract inbox found at {inbox_dir}[/yellow]")
+        return
+
+    pending = pending_requests(inbox_dir)
+    if not pending:
+        console.print(f"[green]nothing pending in {inbox_dir}[/green]")
+        return
+
+    for path in pending:
+        console.print(str(path))
+    console.print()
+    console.print(f"{len(pending)} request(s) awaiting a response in {inbox_dir}")
 
 
 # --------------------------------------------------------------------------- #

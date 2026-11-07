@@ -28,5 +28,9 @@ htmlcov/
 data/raw/
 data/cache/
 
+# Extraction request/response files when working without an API key
+# (contain full page text copies; regenerate with `extract-prepare`).
+data/extract_inbox/
+
 # Generated static site output (Phase 5): rebuilt from data/verified/.
 /site/

@@ -84,6 +84,7 @@ src/londonrooms/
   fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
   snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
   extraction.py           Phase 3: HTML/PDF text, Anthropic call, validation
+  inbox.py                Phase 3 without an API key: Claude Code answers instead
   review.py               Phase 4: approve/reject unverified records
   site.py                 Phase 5: static site generator (verified data only)
   templates/              Jinja2 templates + static/style.css for the site
@@ -103,6 +104,8 @@ data/
                           (phase 2) page snapshots, git-ignored
   extracted/<authority>.json
                           (phase 3) unverified extraction output + warnings
+  extract_inbox/          (phase 3, no API key) request/response files for
+                          Claude Code to answer, git-ignored
   verified/<authority>.json
                           (phase 4) human-approved records only
 site/                     (phase 5) generated static site, git-ignored
@@ -140,6 +143,10 @@ londonrooms extract --dry-run       # list what would be sent, no API key needed
 londonrooms extract --authority sutton --limit 2
 londonrooms extract --kind fees_page
                                     # model extraction from stored snapshots
+
+londonrooms extract-prepare --authority sutton  # no API key: queue pages for
+londonrooms extract-inbox                       # Claude Code to answer instead
+                                    # (see "Extracting without an Anthropic API key")
 
 londonrooms review status                      # pending/verified/needs_recheck counts
 londonrooms review status --authority sutton
@@ -281,13 +288,15 @@ It never publishes anything: review (Phase 4) is still required.
    and `extraction_confidence=medium`; a snippet that is not found on the page
    downgrades the record to `low`.
 
-### Fees need explicit dates
+### Fees need explicit dates (or an unambiguous fee year)
 
 A fee amount (or certificate fee) is only written when the page states exact
-dates. If a page says only "2026-27", the model returns that wording in
-`validity_text`, the fee is **omitted**, and the output records a warning naming
-the wording. Phase 3 does not invent 1 April from a fee year. Booking-term
-amendment fees follow the same rule.
+dates, or an unambiguous two-year fee label (e.g. "2026-27") that the UK
+financial-year convention can derive from without inventing anything
+(`londonrooms.fee_years`). Anything more ambiguous — a single year, a month
+range, or wording naming more than one fee year — is **omitted**, and the
+output records a warning naming the wording. Booking-term amendment fees
+follow the same rule.
 
 ### Output and resumability
 
@@ -316,6 +325,30 @@ londonrooms extract --authority sutton --limit 2
 
 Token counts are printed per run and stored in each output file, so a full run's
 cost is auditable afterwards.
+
+### Extracting without an Anthropic API key
+
+The Anthropic API is billed per token, separately from a Claude subscription,
+so it's not required: `londonrooms extract` falls back to
+`londonrooms.inbox.InboxPageExtractor` whenever `ANTHROPIC_API_KEY` isn't set,
+reading the same `emit_records`-shaped answer from a request/response file
+pair instead of calling the API. The rest of the pipeline — record building, id
+generation, snippet verification, merging — is identical either way; only who
+produces the raw draft changes.
+
+```bash
+londonrooms extract-prepare --authority sutton   # writes data/extract_inbox/*.request.json
+# Answer each *.request.json with Claude Code (read system_prompt/user_prompt,
+# follow them exactly, write the matching *.response.json alongside it).
+londonrooms extract-inbox                        # lists requests still awaiting a response
+londonrooms extract --authority sutton           # reads the responses back in, as normal
+```
+
+A request file is fully self-contained (system prompt, user prompt with the
+page text, and the JSON Schema to answer against), so answering it doesn't
+depend on this README or any other context — just the request file itself. A
+page with no response yet fails that one page with a clear warning, exactly
+like a manual-handling snapshot; it never blocks the rest of the run.
 
 ---
 
