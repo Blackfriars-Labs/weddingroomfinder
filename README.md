@@ -66,7 +66,7 @@ criteria for every change.
 | 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done** |
 | 2 | `fetch` — snapshot fees/booking pages | **done** |
 | 3 | `extract` — Anthropic extraction, validated | **done (code); live run pending key** |
-| 4 | `review` — human approval workflow | not started |
+| 4 | `review` — human approval workflow | **done** |
 | 5 | `site` — static site from verified data | not started |
 | 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | not started |
 
@@ -84,11 +84,12 @@ src/londonrooms/
   fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
   snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
   extraction.py           Phase 3: HTML/PDF text, Anthropic call, validation
+  review.py               Phase 4: approve/reject unverified records
   registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (schema, registry, fetch, extract, version)
+  cli.py                  typer CLI (schema, registry, fetch, extract, review, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
@@ -99,7 +100,8 @@ data/
                           (phase 2) page snapshots, git-ignored
   extracted/<authority>.json
                           (phase 3) unverified extraction output + warnings
-  verified/               (phase 4) human-approved records
+  verified/<authority>.json
+                          (phase 4) human-approved records only
 ```
 
 ## Setup
@@ -134,6 +136,15 @@ londonrooms extract --dry-run       # list what would be sent, no API key needed
 londonrooms extract --authority sutton --limit 2
 londonrooms extract --kind fees_page
                                     # model extraction from stored snapshots
+
+londonrooms review status                      # pending/verified/needs_recheck counts
+londonrooms review status --authority sutton
+londonrooms review list --authority sutton      # every record awaiting a decision
+londonrooms review approve --authority sutton --id <record-id> --by "Jane Doe"
+londonrooms review approve --authority sutton --all --by "Jane Doe"
+londonrooms review reject --authority sutton --id <record-id> \
+    --reason "amount looks wrong" --by "Jane Doe"
+                                    # human approval: writes data/verified/<authority>.json
 
 pytest
 ```
@@ -294,6 +305,41 @@ londonrooms extract --authority sutton --limit 2
 
 Token counts are printed per run and stored in each output file, so a full run's
 cost is auditable afterwards.
+
+---
+
+## Review (Phase 4)
+
+`londonrooms review` is the only way a record moves from `data/extracted/`
+(unverified, model output) to `data/verified/` (project rule 4: only verified
+rows are ever published).
+
+* **Approving** a record copies it into `data/verified/<authority-id>.json`
+  with `meta.status=verified`, `meta.verified_by` and `meta.verified_at` set.
+  The extracted file is never modified by an approval, so re-running `extract`
+  cannot silently overwrite a review decision.
+* **Rejecting** a record marks it `needs_recheck` in place in the extracted
+  file and appends a warning naming the reviewer and the reason, reusing the
+  `warnings` list `extract` already writes rather than adding a new field.
+* **Pending** means a record's id is in the extracted file but not yet in the
+  verified file. `review approve --all` only ever approves pending records; a
+  `needs_recheck` record must be approved explicitly by id (typically after
+  the extraction is re-run and looks right) so a rejection is never silently
+  overridden by a bulk approval.
+* Approving (or re-approving) the same id replaces the existing verified
+  record rather than duplicating it, so a review pass is idempotent.
+
+```bash
+londonrooms review status                          # counts across every authority
+londonrooms review list --authority sutton          # what needs a decision, with snippets
+londonrooms review approve --authority sutton --id sutton-room-oak-mon-thu --by "Jane Doe"
+londonrooms review approve --authority sutton --all --by "Jane Doe"
+londonrooms review reject --authority sutton --id sutton-room-oak-mon-thu \
+    --reason "fee amount doesn't match the page" --by "Jane Doe"
+```
+
+No live extraction has been run yet (Phase 3's live run is still pending an
+`ANTHROPIC_API_KEY`), so `data/verified/` is currently empty.
 
 ---
 

@@ -10,7 +10,7 @@ import json
 from dataclasses import asdict
 from datetime import UTC, datetime
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, cast
 
 import typer
 from rich.console import Console
@@ -24,6 +24,17 @@ from londonrooms.registry import (
     UrlKind,
     check_registry,
     load_registry,
+)
+from londonrooms.review import (
+    RECORD_KINDS,
+    RecordKind,
+    ReviewError,
+    approve_all_pending,
+    approve_records,
+    describe,
+    list_pending,
+    reject_record,
+    summarize,
 )
 from londonrooms.schema_export import export_schemas, schemas_are_current
 from londonrooms.snapshots import SnapshotStore, select_urls, snapshot_registry
@@ -40,8 +51,14 @@ registry_app = typer.Typer(
     help="Authority registry: validate, inspect, check links.",
     no_args_is_help=True,
 )
+review_app = typer.Typer(
+    name="review",
+    help="Phase 4: approve or reject unverified extraction output.",
+    no_args_is_help=True,
+)
 app.add_typer(schema_app, name="schema")
 app.add_typer(registry_app, name="registry")
+app.add_typer(review_app, name="review")
 
 console = Console()
 
@@ -442,6 +459,191 @@ def extract(
         f"extracted {extracted} authorities into {out_dir}; "
         f"tokens: {total_in:,} in, {total_out:,} out"
     )
+
+
+# --------------------------------------------------------------------------- #
+# review
+# --------------------------------------------------------------------------- #
+
+
+@review_app.command("status")
+def review_status(
+    authority: Annotated[
+        list[str] | None,
+        typer.Option("--authority", "-a", help="Only these authority ids (repeatable)."),
+    ] = None,
+    extracted_path: Annotated[
+        Path | None, typer.Option("--extracted-path", help="Extraction directory.")
+    ] = None,
+    verified_path: Annotated[
+        Path | None, typer.Option("--verified-path", help="Verified output directory.")
+    ] = None,
+) -> None:
+    """Show verified/pending/needs_recheck counts per authority."""
+    settings = get_settings()
+    extracted_dir = extracted_path or settings.extracted_dir
+    verified_dir = verified_path or settings.verified_dir
+
+    authority_ids = (
+        sorted(authority)
+        if authority
+        else sorted(path.stem for path in extracted_dir.glob("*.json"))
+    )
+    if not authority_ids:
+        console.print(f"[yellow]no extraction output found in {extracted_dir}[/yellow]")
+        return
+
+    totals = {"total": 0, "verified": 0, "pending": 0, "needs_recheck": 0}
+    for authority_id in authority_ids:
+        try:
+            summary = summarize(extracted_dir, verified_dir, authority_id)
+        except ReviewError as exc:
+            console.print(f"[red]{authority_id:24} {exc}[/red]")
+            continue
+        totals["total"] += summary.total
+        totals["verified"] += summary.verified
+        totals["pending"] += summary.pending
+        totals["needs_recheck"] += summary.needs_recheck
+        style = "green" if not summary.pending and not summary.needs_recheck else "yellow"
+        console.print(
+            f"[{style}]{authority_id:24}[/{style}] total={summary.total} "
+            f"verified={summary.verified} pending={summary.pending} "
+            f"needs_recheck={summary.needs_recheck}"
+        )
+
+    console.print()
+    console.print(
+        f"across {len(authority_ids)} authorit{'y' if len(authority_ids) == 1 else 'ies'}: "
+        f"total={totals['total']} verified={totals['verified']} "
+        f"pending={totals['pending']} needs_recheck={totals['needs_recheck']}"
+    )
+
+
+@review_app.command("list")
+def review_list(
+    authority: Annotated[str, typer.Option("--authority", "-a", help="Authority id.")],
+    kind: Annotated[
+        str,
+        typer.Option("--kind", help="Comma-separated: room, fee, booking_terms, notice_guidance."),
+    ] = "",
+    extracted_path: Annotated[
+        Path | None, typer.Option("--extracted-path", help="Extraction directory.")
+    ] = None,
+    verified_path: Annotated[
+        Path | None, typer.Option("--verified-path", help="Verified output directory.")
+    ] = None,
+) -> None:
+    """List every record awaiting a review decision for one authority."""
+    settings = get_settings()
+    extracted_dir = extracted_path or settings.extracted_dir
+    verified_dir = verified_path or settings.verified_dir
+    raw_kinds = [part.strip() for part in kind.split(",") if part.strip()]
+    unknown_kinds = sorted(set(raw_kinds) - set(RECORD_KINDS))
+    if unknown_kinds:
+        console.print(f"[red]unknown kind(s): {', '.join(unknown_kinds)}[/red]")
+        raise typer.Exit(code=1)
+    kinds = cast(list[RecordKind], raw_kinds) or None
+
+    try:
+        pending = list_pending(extracted_dir, verified_dir, authority, kinds=kinds)
+    except ReviewError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    if not pending:
+        console.print(f"[green]nothing pending for {authority}[/green]")
+        return
+
+    for item in pending:
+        style = "yellow" if item.status == "needs_recheck" else "cyan"
+        console.print(
+            f"[{style}]{item.record.id}[/{style}] ({item.kind}, {item.status}) "
+            f"{describe(item.kind, item.record)}"
+        )
+        console.print(f"    source: {item.record.source_url}")
+        snippet = item.record.source_snippet
+        console.print(f"    snippet: {snippet[:140]}{'…' if len(snippet) > 140 else ''}")
+
+    console.print()
+    console.print(f"{len(pending)} record(s) pending for {authority}")
+
+
+@review_app.command("approve")
+def review_approve(
+    authority: Annotated[str, typer.Option("--authority", "-a", help="Authority id.")],
+    by: Annotated[str, typer.Option("--by", help="Reviewer name or identifier.")],
+    id_: Annotated[
+        list[str] | None, typer.Option("--id", help="Record id to approve (repeatable).")
+    ] = None,
+    all_pending: Annotated[
+        bool, typer.Option("--all", help="Approve every currently pending record.")
+    ] = False,
+    extracted_path: Annotated[
+        Path | None, typer.Option("--extracted-path", help="Extraction directory.")
+    ] = None,
+    verified_path: Annotated[
+        Path | None, typer.Option("--verified-path", help="Verified output directory.")
+    ] = None,
+) -> None:
+    """Approve one, several, or every pending record for an authority."""
+    if bool(id_) == all_pending:
+        console.print("[red]specify either --id (repeatable) or --all, not both[/red]")
+        raise typer.Exit(code=1)
+
+    settings = get_settings()
+    extracted_dir = extracted_path or settings.extracted_dir
+    verified_dir = verified_path or settings.verified_dir
+    now = datetime.now(UTC)
+
+    try:
+        if all_pending:
+            approved = approve_all_pending(
+                extracted_dir, verified_dir, authority, reviewer=by, now=now
+            )
+        else:
+            assert id_ is not None
+            approved = approve_records(
+                extracted_dir, verified_dir, authority, id_, reviewer=by, now=now
+            )
+    except ReviewError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    if not approved:
+        console.print(f"[yellow]nothing pending to approve for {authority}[/yellow]")
+        return
+
+    for kind, record in approved:
+        console.print(f"[green]approved[/green] {record.id} ({kind}) — {describe(kind, record)}")
+
+    console.print()
+    console.print(
+        f"approved {len(approved)} record(s) for {authority}; "
+        f"wrote {verified_dir / f'{authority}.json'}"
+    )
+
+
+@review_app.command("reject")
+def review_reject(
+    authority: Annotated[str, typer.Option("--authority", "-a", help="Authority id.")],
+    id_: Annotated[str, typer.Option("--id", help="Record id to reject.")],
+    reason: Annotated[str, typer.Option("--reason", help="Why this needs another look.")],
+    by: Annotated[str, typer.Option("--by", help="Reviewer name or identifier.")],
+    extracted_path: Annotated[
+        Path | None, typer.Option("--extracted-path", help="Extraction directory.")
+    ] = None,
+) -> None:
+    """Mark a record needs_recheck, with a reason, instead of approving it."""
+    settings = get_settings()
+    extracted_dir = extracted_path or settings.extracted_dir
+
+    try:
+        kind = reject_record(extracted_dir, authority, id_, reason=reason, reviewer=by)
+    except ReviewError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    console.print(f"[yellow]needs_recheck[/yellow] {id_} ({kind}) for {authority}: {reason}")
 
 
 def main() -> None:
