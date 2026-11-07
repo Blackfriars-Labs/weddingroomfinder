@@ -237,8 +237,8 @@ Stores the council's wording verbatim. No legal advice is derived from it.
 
 `schemas/*.schema.json` are generated from the models (draft 2020-12, validation
 mode) and committed. `schemas/bundle.schema.json` contains all models under
-`definitions`. Regenerate with `londonrooms schema export`; CI should run
-`--check`.
+`definitions`. Regenerate with `londonrooms schema export`; CI runs
+`londonrooms schema export --check` and fails if they are stale.
 
 ---
 
@@ -273,7 +273,7 @@ you want any of them changed.
 9. **`data/raw/` is git-ignored.** Snapshots are large, third-party content, and
    re-fetchable; they are cached locally rather than committed.
 10. **Package/CLI name** is `londonrooms` (the working directory is named
-    `polymarket_scan`; the project files live at that directory's root).
+    `wedding_rooms_commparator`; the project files live at that directory's root).
 
 ---
 
