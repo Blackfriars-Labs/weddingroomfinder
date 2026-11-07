@@ -18,6 +18,7 @@ from rich.console import Console
 from londonrooms import __version__
 from londonrooms.config import get_settings
 from londonrooms.extraction import extract_registry, is_pdf_snapshot
+from londonrooms.refresh import refresh_registry
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
     RegistryError,
@@ -691,6 +692,106 @@ def site_build(
         f"[green]built site[/green]: {result.authorities} authorities, "
         f"{result.rooms} rooms, {result.fees} fees -> {result.out_dir}"
     )
+
+
+# --------------------------------------------------------------------------- #
+# refresh
+# --------------------------------------------------------------------------- #
+
+
+@app.command("refresh")
+def refresh(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    authority: Annotated[
+        list[str] | None,
+        typer.Option("--authority", "-a", help="Only these authority ids (repeatable)."),
+    ] = None,
+    kind: Annotated[
+        str,
+        typer.Option(
+            "--kind", help="Comma-separated: registration_service, fees_page, booking_page."
+        ),
+    ] = "",
+    raw_out: Annotated[
+        Path | None,
+        typer.Option("--out", help="Raw snapshot directory (default: settings.raw_dir)."),
+    ] = None,
+    verified_path: Annotated[
+        Path | None, typer.Option("--verified-path", help="Verified output directory.")
+    ] = None,
+    extracted_path: Annotated[
+        Path | None, typer.Option("--extracted-path", help="Extraction directory.")
+    ] = None,
+    report: Annotated[
+        Path | None, typer.Option("--report", help="Write every change to this JSON file.")
+    ] = None,
+) -> None:
+    """Re-fetch every registry URL and flag verified records it invalidates."""
+    registry = load_registry(path)
+    kinds = [UrlKind(part.strip()) for part in kind.split(",") if part.strip()] or None
+
+    authority_ids = {part.strip() for part in (authority or []) if part.strip()} or None
+    unknown = sorted(authority_ids - registry.ids) if authority_ids else []
+    if unknown:
+        console.print(f"[red]unknown authority ids: {', '.join(unknown)}[/red]")
+        raise typer.Exit(code=1)
+
+    settings = get_settings()
+    raw_dir = raw_out or settings.raw_dir
+    verified_dir = verified_path or settings.verified_dir
+    extracted_dir = extracted_path or settings.extracted_dir
+
+    console.print(
+        f"re-fetching {len(select_urls(registry, kinds, authority_ids))} URLs with a "
+        f"{settings.request_delay_seconds:g}s per-host delay..."
+    )
+    result = refresh_registry(
+        registry,
+        settings=settings,
+        store=SnapshotStore(raw_dir),
+        verified_dir=verified_dir,
+        extracted_dir=extracted_dir,
+        kinds=kinds,
+        authority_ids=authority_ids,
+    )
+
+    for change in result.changed:
+        style = "green" if change.readable else "yellow"
+        note = "changed" if change.readable else f"changed, unreadable: {change.problem}"
+        console.print(f"[{style}]{change.authority_id:24} {change.kind.value:20} {note}[/{style}]")
+        console.print(f"    {change.url}")
+    for flag in result.flagged:
+        console.print(
+            f"[yellow]needs_recheck[/yellow] {flag.record_id} ({flag.kind}) "
+            f"for {flag.authority_id}: {flag.reason}"
+        )
+    for warning in result.warnings:
+        console.print(f"[yellow]{warning}[/yellow]")
+
+    console.print()
+    console.print(
+        f"checked {result.checked} URLs: {len(result.changed)} changed, "
+        f"{len(result.flagged)} record(s) flagged needs_recheck"
+    )
+
+    if report is not None:
+        payload = {
+            "refreshed_at": datetime.now(UTC).isoformat(),
+            "registry": str(path),
+            "totals": {
+                "checked": result.checked,
+                "changed": len(result.changed),
+                "flagged": len(result.flagged),
+            },
+            "changed": [asdict(change) for change in result.changed],
+            "flagged": [asdict(flag) for flag in result.flagged],
+            "warnings": result.warnings,
+        }
+        report.parent.mkdir(parents=True, exist_ok=True)
+        report.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        console.print(f"wrote {report}")
 
 
 def main() -> None:

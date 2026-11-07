@@ -68,7 +68,7 @@ criteria for every change.
 | 3 | `extract` — Anthropic extraction, validated | **done (code); live run pending key** |
 | 4 | `review` — human approval workflow | **done** |
 | 5 | `site` — static site from verified data | **done** |
-| 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | not started |
+| 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | **done** |
 
 ---
 
@@ -87,11 +87,12 @@ src/londonrooms/
   review.py               Phase 4: approve/reject unverified records
   site.py                 Phase 5: static site generator (verified data only)
   templates/              Jinja2 templates + static/style.css for the site
+  refresh.py              Phase 6: re-fetch, diff, flag needs_recheck
   registry.py             authority registry: load, coverage, link checks
   schema_export.py        JSON Schema export (+ --check for CI)
   config.py               environment-driven settings
   constants.py            GOV.UK links, disclaimers
-  cli.py                  typer CLI (schema, registry, fetch, extract, review, site, version)
+  cli.py                  typer CLI (schema, registry, fetch, extract, review, site, refresh, version)
 schemas/                  generated JSON Schema (committed)
 tests/                    pytest suite
 data/
@@ -151,6 +152,9 @@ londonrooms review reject --authority sutton --id <record-id> \
 
 londonrooms site build             # render site/ from data/verified/ only
 londonrooms site build --out dist
+
+londonrooms refresh                             # re-fetch everything, diff, flag changes
+londonrooms refresh --authority sutton --report data/refresh_report.json
 
 pytest
 ```
@@ -224,7 +228,8 @@ data/raw/<authority-id>/<YYYY-MM-DD>/<kind>-<slug>-<hash>.<ext>.meta.json
 
 * **One body and one sidecar per URL.** The sidecar records the requested URL,
   final URL, fetch timestamp, HTTP status, content type, byte size and SHA-256,
-  plus the bot/JS/PDF classification. The hash is what Phase 6 will diff.
+  plus the bot/JS/PDF classification. The hash is what `refresh` (Phase 6)
+  diffs against on the next run.
 * **Same-day reuse.** A readable snapshot from today is returned from disk and
   not re-fetched; `--force` overrides this. Failed attempts are recorded as
   evidence but retried, so a transient error does not poison the cache.
@@ -486,6 +491,44 @@ on demand. No live `review` approvals exist yet (Phase 3's live extraction run
 is still pending an `ANTHROPIC_API_KEY`), so there is nothing to build from in
 this workspace today — `site build` against an empty `data/verified/` fails
 with "no verified authority files found", by design.
+
+---
+
+## Refresh (Phase 6)
+
+Councils change their pages without telling anyone, so `londonrooms refresh`
+is how a verified record earns the right to stay published. It is a two-stage
+diff, built entirely from evidence the earlier phases already produce — no new
+fields, no second copy of the data:
+
+1. **Re-fetch and hash-diff.** Every selected registry URL is re-fetched
+   (always, bypassing the same-day cache fetch relies on) and its new SHA-256
+   is compared against the snapshot sidecar Phase 2 already wrote. A page
+   whose hash — and whose fetchability — hasn't changed is skipped entirely;
+   nothing downstream is touched.
+2. **Snippet-diff only what changed.** For a URL whose hash did change, every
+   *verified* record sourced from that URL has its own `source_snippet` (and
+   `capacity_source_snippet`) re-checked against the new page text, using the
+   exact verbatim check Phase 3 uses (`londonrooms.provenance`). A record
+   whose snippet still appears is left alone — project rule 2 is about the
+   snippet that supports the record, not the whole page staying byte-identical.
+   A record whose snippet no longer verifies (or whose page becomes unreadable,
+   e.g. a new bot wall or a content-type change) is **demoted**: removed from
+   `data/verified/<authority>.json` and marked `needs_recheck` in
+   `data/extracted/<authority>.json`, with a reason — exactly what `review
+   reject` would do by hand. It reappears in `review list` instead of silently
+   staying published or silently disappearing.
+
+```bash
+londonrooms refresh                                   # every registry URL
+londonrooms refresh --authority sutton --kind fees_page
+londonrooms refresh --report data/refresh_report.json  # evidence, committable
+```
+
+Running `refresh` again on an unchanged page is a no-op (nothing is flagged
+twice); re-running it after a genuinely new extraction+review cycle for a
+flagged record clears the `needs_recheck` state the normal way, by approving
+it again.
 
 ---
 
