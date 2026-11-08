@@ -1,0 +1,213 @@
+{
+  "authority_id": "merton",
+  "extracted_at": "2026-11-08T10:23:56.671604+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.merton.gov.uk/births-marriages-and-deaths",
+      "final_url": "https://www.merton.gov.uk/births-marriages-and-deaths",
+      "fetched_at": "2026-11-07T12:32:28.938465+00:00",
+      "relative_path": "merton/2026-11-07/registration_service-births-marriages-and-deaths-dc215a26.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8a23830d63a0920b526942eb8cd11122171b1dfaa33a18a9ae80ed11b9ec5b9c"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "final_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "fetched_at": "2026-11-07T12:32:31.049221+00:00",
+      "relative_path": "merton/2026-11-07/fees_page-births-marriages-and-deaths-book-a-ceremony-a0296d06.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b978d5dbfda0201e9349d553dc08c6d6142d90fe76becfa463ac7aff105acb16"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.mordenparkhouse.com/rooms-and-fees",
+      "final_url": "https://www.mordenparkhouse.com/rooms-and-fees",
+      "fetched_at": "2026-11-07T12:32:33.060811+00:00",
+      "relative_path": "merton/2026-11-07/fees_page-rooms-and-fees-b5fbe50a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8d997b45a7530f3a2e0a56caea11b29bee2b4b055f41bb32327249da7556d643"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.merton.gov.uk/births-marriages-and-deaths/approved-venues",
+      "final_url": "https://www.merton.gov.uk/births-marriages-and-deaths/approved-venues",
+      "fetched_at": "2026-11-07T12:32:35.254576+00:00",
+      "relative_path": "merton/2026-11-07/booking_page-births-marriages-and-deaths-approved-venues-b37b109b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9e331f846f5baed35236bc9781cf98c3a387c9eebe6feb77c7968df6ac55d8bf"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "source_snippet": "We provide a service to solemnize a marriage or form a civil partnership in a working office.",
+      "fetched_at": "2026-11-07T12:32:31.049221Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-statutory-ceremony-merton-register-office",
+      "authority_id": "merton",
+      "room_name": "Statutory ceremony (Merton Register Office)",
+      "building_name": "Morden Park House",
+      "address": "Morden Park, London Road, Morden",
+      "postcode": "SM4 5QU",
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "only 2 witnesses may attend (over the age of 18).",
+      "capacity_includes": "2 witnesses",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "This appointment is offered on a first-come-first-served basis and can only be booked by telephone.",
+      "notes": null
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/rooms-and-fees",
+      "source_snippet": "Sheridan",
+      "fetched_at": "2026-11-07T12:32:33.060811Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-sheridan",
+      "authority_id": "merton",
+      "room_name": "Sheridan",
+      "building_name": "Morden Park House",
+      "address": "London Road, Morden, Surrey",
+      "postcode": "SM4 5QU",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/rooms-and-fees",
+      "source_snippet": "Lord Nelson",
+      "fetched_at": "2026-11-07T12:32:33.060811Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-lord-nelson",
+      "authority_id": "merton",
+      "room_name": "Lord Nelson",
+      "building_name": "Morden Park House",
+      "address": "London Road, Morden, Surrey",
+      "postcode": "SM4 5QU",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/rooms-and-fees",
+      "source_snippet": "Ewart",
+      "fetched_at": "2026-11-07T12:32:33.060811Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-ewart",
+      "authority_id": "merton",
+      "room_name": "Ewart",
+      "building_name": "Morden Park House",
+      "address": "London Road, Morden, Surrey",
+      "postcode": "SM4 5QU",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "source_snippet": "All bookings are subject to a non-refundable booking fee, and potentially a deposit, as detailed below:",
+      "fetched_at": "2026-11-07T12:32:31.049221Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-booking-terms",
+      "authority_id": "merton",
+      "deposit_gbp_or_pct": "£75 booking fee; plus a £100 non-refundable deposit if booking between 12 and 24 months ahead",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'unknown' for 'Statutory ceremony (Merton Register Office)' omitted: no explicit valid_from"
+  ]
+}

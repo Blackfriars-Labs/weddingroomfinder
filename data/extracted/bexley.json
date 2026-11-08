@@ -1,0 +1,38 @@
+{
+  "authority_id": "bexley",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage",
+      "final_url": "https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage",
+      "fetched_at": "2026-11-07T12:29:15.090700+00:00",
+      "relative_path": "bexley/2026-11-07/registration_service-services-births-deaths-marriages-and-civil-partnerships-marr-99eb552f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "d20ea28591e3fa4cd1b28f96a94e58e591743f3a3fcf585dcf0f75c6755bd98a"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess",
+      "final_url": "https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess",
+      "fetched_at": "2026-11-07T12:29:17.273699+00:00",
+      "relative_path": "bexley/2026-11-07/booking_page-ceremonyplanner-kent-live-searchbookingprocess-774451ea.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "24823bb6200dccef820c28c9ab727cea7067579a88f256956bbd2161ffed57b8"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "warnings": []
+}

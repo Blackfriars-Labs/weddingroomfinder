@@ -1,0 +1,117 @@
+{
+  "authority_id": "kensington-and-chelsea",
+  "extracted_at": "2026-11-08T10:17:51.570193+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship",
+      "final_url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship",
+      "fetched_at": "2026-11-07T12:31:31.862622+00:00",
+      "relative_path": "kensington-and-chelsea/2026-11-07/registration_service-births-deaths-marriages-and-citizenship-c9455410.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "cf0a0a83d13b0ba610b743366de63e9e0994bc683b9058d970e72c7b6bc84d7f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/about-registrars-service/fees-and-charges-registrations-and-related-services",
+      "final_url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/about-registrars-service/fees-and-charges-registrations-and-related-services",
+      "fetched_at": "2026-11-07T12:31:34.253600+00:00",
+      "relative_path": "kensington-and-chelsea/2026-11-07/fees_page-births-deaths-marriages-and-citizenship-about-registrars-ser-d426112a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2bd595521c4e0f7a531485805cff6aabba025b5cd61ac3021f42a30ae89808ce"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "final_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "fetched_at": "2026-11-07T12:31:36.713222+00:00",
+      "relative_path": "kensington-and-chelsea/2026-11-07/fees_page-marry-me-in-kensington-and-chelsea-choosing-venue-brydon-roo-1e0fc711.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c5f2e2622b23e4c169e1153a04fb84717cbee629b072e54ff41149dfe73a73cd"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://rbkc.registrars.bookinglab.co.uk/registrar-bookings/ceremonies/start",
+      "final_url": "https://rbkc.registrars.bookinglab.co.uk/registrar-bookings/ceremonies/start",
+      "fetched_at": "2026-11-07T12:31:38.347435+00:00",
+      "relative_path": "kensington-and-chelsea/2026-11-07/booking_page-registrar-bookings-ceremonies-start-0194b432.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4d2cf8579a68e5faa4052f2dd299773ca48438c794c7b18cbd799e8b98ec9814"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "The Brydon Room is a beautiful and stylish location offering a unique setting for your special occasion.",
+      "fetched_at": "2026-11-07T12:31:36.713222Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room",
+      "authority_id": "kensington-and-chelsea",
+      "room_name": "The Brydon Room",
+      "building_name": "Chelsea Old Town Hall",
+      "address": "King's Rd, Chelsea, London",
+      "postcode": "SW3 5EE",
+      "nearest_station": null,
+      "capacity_total": 38,
+      "capacity_source_snippet": "it is able to seat parties of up to 38 guests.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Sunday"
+      ],
+      "booking_method": null,
+      "notes": "The Brydon Room is available every day of the week."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/about-registrars-service/fees-and-charges-registrations-and-related-services",
+      "source_snippet": "The fee is refundable if you cancel two working days before your appointment. Ceremony attendance fees are refundable.",
+      "fetched_at": "2026-11-07T12:31:34.253600Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-booking-terms",
+      "authority_id": "kensington-and-chelsea",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "The fee is refundable if you cancel two working days before your appointment. Ceremony attendance fees are refundable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": []
+}

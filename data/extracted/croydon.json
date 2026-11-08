@@ -1,0 +1,212 @@
+{
+  "authority_id": "croydon",
+  "extracted_at": "2026-11-08T10:07:17.038620+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 5,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.croydon.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnerships",
+      "final_url": "https://www.croydon.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnerships",
+      "fetched_at": "2026-11-07T12:29:46.111719+00:00",
+      "relative_path": "croydon/2026-11-07/registration_service-births-deaths-marriages-and-citizenship-marriage-and-civil-p-2518b28d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c7b2ce0d143f102ae9f23c85152340799115bc6c695d199f95322860fcce7f52"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "final_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "fetched_at": "2026-11-07T12:29:48.282561+00:00",
+      "relative_path": "croydon/2026-11-07/fees_page-wedding-and-civil-partnership-venues-clocktower-room-0520b7db.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9c98664952e0469e6dfd3bec3139c515b2c332ba4c119fefdbe0fff31ff944d4"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "final_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "fetched_at": "2026-11-07T12:29:50.255215+00:00",
+      "relative_path": "croydon/2026-11-07/fees_page-wedding-and-civil-partnership-venues-arnhem-room-f98148b7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "02d77997e51f18f5385cbc430165013dbaef553912e8479c8c9ae1eb925dbb5a"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/register-office",
+      "final_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/register-office",
+      "fetched_at": "2026-11-07T12:29:52.637881+00:00",
+      "relative_path": "croydon/2026-11-07/fees_page-wedding-and-civil-partnership-venues-register-office-20826410.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "95ae6fdfacbb43591496a00181e67566b4e2254fd0b25761e018d93778d75cc6"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "final_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "fetched_at": "2026-11-07T12:29:54.571339+00:00",
+      "relative_path": "croydon/2026-11-07/booking_page-wedding-and-civil-partnership-venues-823018d2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ee80004ab8fe2bd67e81b59618746040feca0111c2327f0e3c7d80a4470bb613"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "source_snippet": "This ceremony suite has a traditional feel. It can seat up to 65 guests including your witnesses.",
+      "fetched_at": "2026-11-07T12:29:54.571339Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-clocktower-room",
+      "authority_id": "croydon",
+      "room_name": "Clocktower room",
+      "building_name": "Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 65,
+      "capacity_source_snippet": "It can seat up to 65 guests including your witnesses.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Please contact MarriageEnquiries@croydon.gov.uk if you are interested in booking a wedding in this room.",
+      "notes": "We are taking bookings for this room for weddings from August 2026 onwards."
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "source_snippet": "This suite is perfect for a small, simple ceremony. It seats up to 35 guests including your witnesses.",
+      "fetched_at": "2026-11-07T12:29:54.571339Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room",
+      "authority_id": "croydon",
+      "room_name": "Arnhem room",
+      "building_name": "Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 35,
+      "capacity_source_snippet": "It seats up to 35 guests including your witnesses.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Please contact MarriageEnquiries@croydon.gov.uk if you are interested in booking a wedding in this room.",
+      "notes": "We are taking bookings for this room for weddings from August  2026 onwards."
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "source_snippet": "The register office is available for couples who wish to have a basic ceremony; no music is provided, and the room is only available on Wednesdays.",
+      "fetched_at": "2026-11-07T12:29:54.571339Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-register-office",
+      "authority_id": "croydon",
+      "room_name": "Register Office",
+      "building_name": "Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": "Email marriageenquiries@croydon.gov.uk for more information.",
+      "notes": "We prioritise Croydon residents and the room is usually fully booked at least six months in advance. If you live outside the borough there may be no availability for a year or more."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Information about the ceremony will be provided once you have made a booking and paid your £100 deposit.",
+      "fetched_at": "2026-11-07T12:29:50.255215Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-booking-terms",
+      "authority_id": "croydon",
+      "deposit_gbp_or_pct": "£100",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'Monday to Thursday' for 'Clocktower room' omitted: no explicit valid_from",
+    "fee 'Fridays' for 'Clocktower room' omitted: no explicit valid_from",
+    "fee 'Saturdays' for 'Clocktower room' omitted: no explicit valid_from",
+    "fee 'Sundays and Bank holidays' for 'Clocktower room' omitted: no explicit valid_from",
+    "fee 'Easter Sunday' for 'Clocktower room' omitted: no explicit valid_from",
+    "fee 'New Year's Day' for 'Clocktower room' omitted: no explicit valid_from",
+    "booking terms amendment fee omitted: no explicit valid_from",
+    "fee 'Monday to Thursday' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'Friday' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'Saturday' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'Sunday' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'Bank holidays' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'Easter Sunday' for 'Arnhem room' omitted: no explicit valid_from",
+    "fee 'New Year's day' for 'Arnhem room' omitted: no explicit valid_from",
+    "booking terms amendment fee omitted: no explicit valid_from",
+    "replaced booking terms with a more complete record from https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+    "fee 'unknown' for 'Register Office' omitted: no explicit valid_from",
+    "room 'Clocktower room' replaced with a more complete record from https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+    "room 'Arnhem room' replaced with a more complete record from https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+    "room 'Register Office' replaced with a more complete record from https://www.croydon.gov.uk/wedding-and-civil-partnership-venues"
+  ]
+}

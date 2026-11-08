@@ -1,0 +1,141 @@
+{
+  "authority_id": "southwark",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.southwark.gov.uk/life-events/marriage-and-civil-partnership",
+      "final_url": "https://www.southwark.gov.uk/life-events/marriage-and-civil-partnership",
+      "fetched_at": "2026-11-07T12:33:09.763470+00:00",
+      "relative_path": "southwark/2026-11-07/registration_service-life-events-marriage-and-civil-partnership-2e7fce35.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "d2af0db9c7f187369b610e1ec4a8bfc4dcbed357b3fa76a99aa859ce90b3c8ce"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "final_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "fetched_at": "2026-11-07T12:33:12.009047+00:00",
+      "relative_path": "southwark/2026-11-07/fees_page-book-ceremony-466b72af.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "47d9155d1050812fd023b196061a0f2eea7d4ad50f6c99aad91f1a8c2629a6ef"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.perfectdaysouthwark.co.uk/welcome",
+      "final_url": "https://www.perfectdaysouthwark.co.uk/welcome",
+      "fetched_at": "2026-11-07T12:33:14.176881+00:00",
+      "relative_path": "southwark/2026-11-07/booking_page-welcome-0eae3393.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "5d332f1ca821d4a0d156795f8355a9fd8e45506d5376afb4651be1a784a6cced"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "Camberwell House ceremony fees:",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-camberwell-house",
+      "authority_id": "southwark",
+      "room_name": "Camberwell House",
+      "building_name": null,
+      "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "Southwark Register Office:",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-southwark-register-office",
+      "authority_id": "southwark",
+      "room_name": "Southwark Register Office",
+      "building_name": null,
+      "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "All our fees are non-refundable and non-transferable.",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-booking-terms",
+      "authority_id": "southwark",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "All our fees are non-refundable and non-transferable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'Wednesday' for 'Camberwell House' omitted: no explicit valid_from",
+    "fee 'Thursday to Saturday' for 'Camberwell House' omitted: no explicit valid_from",
+    "fee 'Monday' for 'Southwark Register Office' omitted: no explicit valid_from"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "authority_id": "barking-and-dagenham",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.lbbd.gov.uk/births-deaths-marriages-and-nationality/marriages-and-civil-ceremonies",
+      "final_url": "https://www.lbbd.gov.uk/births-deaths-marriages-and-nationality/marriages-and-civil-ceremonies",
+      "fetched_at": "2026-11-07T12:29:03.373415+00:00",
+      "relative_path": "barking-and-dagenham/2026-11-07/registration_service-births-deaths-marriages-and-nationality-marriages-and-civil--b4369a05.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b11cc13b11e65b2ad53623955ced5ba8b1761621f736dc42f4bc242aac6d419d"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "final_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "fetched_at": "2026-11-07T12:29:06.062583+00:00",
+      "relative_path": "barking-and-dagenham/2026-11-07/fees_page-ceremony-fees-befc7563.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "55c7c9a3360adaf0c366010b34cc04c0e82fbebbbdfb6322334d37d6bc868adb"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.lbbd.gov.uk/form/registrars-enquiry",
+      "final_url": "https://www.lbbd.gov.uk/form/registrars-enquiry",
+      "fetched_at": "2026-11-07T12:29:08.766582+00:00",
+      "relative_path": "barking-and-dagenham/2026-11-07/booking_page-form-registrars-enquiry-ff811d4e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "765939b6fe19d8fa1315b81f5020b5cb903355bad838757ec6e77b7603d09a15"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Register office ceremonies (couple to be married/civil partnership and 2 witnesses only) at Woodlands House are conducted on weekdays subject to availability and cost £74.50 (£62 plus £12.50 for certificate).",
+      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-register-office",
+      "authority_id": "barking-and-dagenham",
+      "room_name": "Register Office",
+      "building_name": "Woodlands House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": "couple to be married/civil partnership and 2 witnesses only",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Ceremony fees for Woodlands House ceremony suite",
+      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "authority_id": "barking-and-dagenham",
+      "room_name": "Woodlands House Ceremony Suite",
+      "building_name": "Woodlands House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Approved premises fees",
+      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-approved-premises",
+      "authority_id": "barking-and-dagenham",
+      "room_name": "Approved Premises",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "A ceremony booking fee (non-refundable and non-transferable) is charged to secure the date and time of your ceremony and costs £154",
+      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-booking-terms",
+      "authority_id": "barking-and-dagenham",
+      "deposit_gbp_or_pct": "£154 non-refundable and non-transferable ceremony booking fee, charged to secure the date and time",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": "A £12.50 reduction is given at the time of booking if you decline the marriage/civil partnership certificate",
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'Weekdays' for 'Register Office' omitted: no explicit valid_from",
+    "fee 'Monday to Thursday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
+    "fee 'Friday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
+    "fee 'Friday evening' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
+    "fee 'Saturday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
+    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
+    "fee 'Monday to Saturday' for 'Approved Premises' omitted: no explicit valid_from",
+    "fee 'Sunday' for 'Approved Premises' omitted: no explicit valid_from",
+    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Approved Premises' omitted: no explicit valid_from"
+  ]
+}

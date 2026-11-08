@@ -1,0 +1,161 @@
+{
+  "authority_id": "harrow",
+  "extracted_at": "2026-11-08T10:12:41.679272+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.harrow.gov.uk/births-deaths-marriages",
+      "final_url": "https://www.harrow.gov.uk/births-deaths-marriages",
+      "fetched_at": "2026-11-07T12:30:43.091453+00:00",
+      "relative_path": "harrow/2026-11-07/registration_service-births-deaths-marriages-b49dce6c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "58f12a94d2cfe35d9c0dc243eb386300c3d0800d652b03ec5932631689d74fa2"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "final_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "fetched_at": "2026-11-07T12:30:45.261334+00:00",
+      "relative_path": "harrow/2026-11-07/fees_page-births-deaths-marriages-register-office-fees-547b23d5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7890aaf37e12751f85bf08d9c48a029a73a4cd48a0b741b235bb46688c753511"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "final_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "fetched_at": "2026-11-07T12:30:47.233797+00:00",
+      "relative_path": "harrow/2026-11-07/booking_page-births-deaths-marriages-venues-marriages-civil-partnerships-0230ad81.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "82c9653be2c4429e8c95a8e4ad506ba455297af344fcbe8fbd889bf5ac630306"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.harrow.gov.uk/births-deaths-marriages/arranging-wedding-civil-partnership-ceremony",
+      "final_url": "https://www.harrow.gov.uk/births-deaths-marriages/arranging-wedding-civil-partnership-ceremony",
+      "fetched_at": "2026-11-07T12:30:49.228345+00:00",
+      "relative_path": "harrow/2026-11-07/booking_page-births-deaths-marriages-arranging-wedding-civil-partnership--830aea95.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "244926477358e7c36ed7e6b3f08a4865f3f8e4077830059c740ce7546bc29ce2"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
+      "fetched_at": "2026-11-07T12:30:47.233797Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-the-pavilion",
+      "authority_id": "harrow",
+      "room_name": "The Pavilion",
+      "building_name": null,
+      "address": "Perceval Square, College Road, Harrow",
+      "postcode": "HA1 1GX",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday",
+        "Saturday"
+      ],
+      "booking_method": "To make a booking or viewing please contact the Register office.",
+      "notes": "Available Monday to Friday 9.30am-12pm and 2pm-4pm, Saturdays 9.30am-11.30am."
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "source_snippet": "This is a brief, simple ceremony held in an administrative office at Harrow Register Office.",
+      "fetched_at": "2026-11-07T12:30:47.233797Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-harrow-register-office-statutory-ceremony",
+      "authority_id": "harrow",
+      "room_name": "Harrow Register Office (statutory ceremony)",
+      "building_name": null,
+      "address": "Perceval Square, College Road, Harrow",
+      "postcode": "HA1 1GX",
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "You're allowed only 2 guests, and they will also act as your witnesses.",
+      "capacity_includes": "2 guests, who also act as witnesses",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": false,
+      "photography_rules": "no photographs can be taken in the room",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Please call us to arrange a statutory ceremony.",
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "If you need to cancel, re-arrange, or postpone your ceremony at the Pavillion, do so within 14 days of the ceremony. We charge a £25 administration fee.",
+      "fetched_at": "2026-11-07T12:30:45.261334Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-booking-terms",
+      "authority_id": "harrow",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "If you need to cancel, re-arrange, or postpone your ceremony at the Pavillion, do so within 14 days of the ceremony. We charge a £25 administration fee. If you provide less than 14 days notice we'll charge you the full fee. For an approved external venue you must provide at least 3 months’ notice before the ceremony; if you provide less than 3 months notice you’ll be charged the full fee.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "room 'The Pavilion' was only referenced by a fee/notice; created a minimal room record",
+    "fee 'Monday -Thursday' for 'The Pavilion' omitted: no explicit valid_from",
+    "fee 'Friday-Saturday' for 'The Pavilion' omitted: no explicit valid_from",
+    "fee 'Sunday & bank holidays' for 'The Pavilion' omitted: no explicit valid_from",
+    "booking terms amendment fee omitted: no explicit valid_from",
+    "room 'The Pavilion' replaced with a more complete record from https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+    "fee 'unknown' for 'Harrow Register Office (statutory ceremony)' omitted: no explicit valid_from",
+    "fee 'Monday - Thursday' for 'The Pavilion' omitted: no explicit valid_from",
+    "fee 'Friday - Saturday' for 'The Pavilion' omitted: no explicit valid_from",
+    "fee 'Sunday/bank holiday' for 'The Pavilion' omitted: no explicit valid_from"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "authority_id": "camden",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 0,
+  "snapshots": [],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "warnings": [
+    "skipped https://tietheknot.camden.gov.uk/: bot protection",
+    "skipped https://tietheknot.camden.gov.uk/fees: bot protection",
+    "skipped https://tietheknot.camden.gov.uk/book-your-ceremony: bot protection"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "authority_id": "ealing",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "final_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "fetched_at": "2026-11-07T12:29:56.403360+00:00",
+      "relative_path": "ealing/2026-11-07/registration_service-info-201037-marriages-and-civil-partnerships-746-ceremonies-419e6cf1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b660351609ba6111007c593c83fdc030c12b7fa3b540c3b71f2156f2b7226ee2"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "final_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "fetched_at": "2026-11-07T12:29:59.048205+00:00",
+      "relative_path": "ealing/2026-11-07/fees_page-info-201034-births-deaths-marriages-735-fees-and-charges-for-32cd24f5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a2e4f390a0520ce37903fd5c65b10a11e649504d18dbca2aa21bc134b51e954b"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.ealing.gov.uk/downloads/download/3478/fees_and_charges",
+      "final_url": "https://www.ealing.gov.uk/downloads/download/3478/fees_and_charges",
+      "fetched_at": "2026-11-07T12:30:00.937422+00:00",
+      "relative_path": "ealing/2026-11-07/fees_page-downloads-download-3478-fees-and-charges-59d979fd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "77c5b86e0d9feefcee119da2e0127da649536dd75cf323490c24fc34a39a0e49"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2180/ealing_register_office",
+      "final_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2180/ealing_register_office",
+      "fetched_at": "2026-11-07T12:30:02.575083+00:00",
+      "relative_path": "ealing/2026-11-07/booking_page-info-201037-marriages-and-civil-partnerships-2180-ealing-reg-041aa9b5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "19e6592fd2bd43b0c356eca5b79bbe8c43896f895a0653d33e24e66a70830089"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "source_snippet": "Our main venue is The Small Hall, The Brentham Club, 38A Meadvale Road, London W5",
+      "fetched_at": "2026-11-07T12:29:56.403360Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-room-the-small-hall",
+      "authority_id": "ealing",
+      "room_name": "The Small Hall",
+      "building_name": "The Brentham Club",
+      "address": "38A Meadvale Road, London W5",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "The room can hold up to 30 guests",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "source_snippet": "A non-refundable deposit of £250 is payable to make the booking.",
+      "fetched_at": "2026-11-07T12:29:56.403360Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-booking-terms",
+      "authority_id": "ealing",
+      "deposit_gbp_or_pct": "£250 (non-refundable)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": []
+}

@@ -1,0 +1,131 @@
+{
+  "authority_id": "newham",
+  "extracted_at": "2026-11-08T10:23:56.671604+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.newham.gov.uk/births-deaths-marriages",
+      "final_url": "https://www.newham.gov.uk/births-deaths-marriages",
+      "fetched_at": "2026-11-07T12:32:37.346216+00:00",
+      "relative_path": "newham/2026-11-07/registration_service-births-deaths-marriages-2a62a317.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "75d6fd346ae34e456729723ddfa2d1ea6c28954f314e9f102a70e8ef63ef125f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "final_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "fetched_at": "2026-11-07T12:32:39.851506+00:00",
+      "relative_path": "newham/2026-11-07/fees_page-births-deaths-marriages-civil-weddings-civil-partnerships-1-ee6bca9e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "970005cef0e633a07b27af7aed7c52d52962e934d81d62ecb918b63ffd8b34e7"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "final_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "fetched_at": "2026-11-07T12:32:48.967893+00:00",
+      "relative_path": "newham/2026-11-07/booking_page-births-deaths-marriages-civil-weddings-civil-partnerships-3-51c19ecd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "35707dc52d76fd2e5d8ae5db4bdba589e9d43456e131599f5feb02a58537c0d8"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.newham.gov.uk/births-deaths-marriages/newham-register-office/1",
+      "final_url": "https://www.newham.gov.uk/births-deaths-marriages/newham-register-office/1",
+      "fetched_at": "2026-11-07T12:32:50.812127+00:00",
+      "relative_path": "newham/2026-11-07/booking_page-births-deaths-marriages-newham-register-office-1-de61923a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2c0d09bc7bf21505a58f50a471861b56fc28e5223268810cc61ac345785ffe0c"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "source_snippet": "You can hold your ceremony in our register office room with just your two witnesses present.",
+      "fetched_at": "2026-11-07T12:32:48.967893Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-newham-register-office",
+      "authority_id": "newham",
+      "room_name": "Newham Register Office",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "You can hold your ceremony in our register office room with just your two witnesses present.",
+      "capacity_includes": "the couple and two witnesses",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to give your notice to marry at Newham Register Office to have this room.",
+      "notes": "Due to the limited availability of this option it is usually booked for a minimum of ten months or so ahead."
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "source_snippet": "The Old Court Room at East Ham Town Hall which can accommodate up to 50 people for a weekday ceremony",
+      "fetched_at": "2026-11-07T12:32:48.967893Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room",
+      "authority_id": "newham",
+      "room_name": "The Old Court Room",
+      "building_name": "East Ham Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Old Court Room at East Ham Town Hall which can accommodate up to 50 people for a weekday ceremony",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to give your notices to marry at East Ham Town Hall to use this room for your ceremony.",
+      "notes": "Can accommodate up to 80 people at weekend ceremonies by prior arrangement."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'unknown' for 'Newham Register Office' omitted: no explicit valid_from",
+    "fee 'Monday to Friday' for 'The Old Court Room' omitted: no explicit valid_from",
+    "fee 'Saturday' for 'The Old Court Room' omitted: no explicit valid_from",
+    "fee 'Saturday' for 'The Old Court Room' omitted: no explicit valid_from",
+    "fee 'Sunday and Bank Holidays' for 'The Old Court Room' omitted: no explicit valid_from",
+    "room 'Newham Register Office' replaced with a more complete record from https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+    "room 'The Old Court Room' replaced with a more complete record from https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3"
+  ]
+}

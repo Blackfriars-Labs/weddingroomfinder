@@ -1,0 +1,180 @@
+{
+  "authority_id": "redbridge",
+  "extracted_at": "2026-11-08T10:28:56.749500+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/",
+      "final_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/",
+      "fetched_at": "2026-11-07T12:32:51.733303+00:00",
+      "relative_path": "redbridge/2026-11-07/registration_service-births-deaths-marriages-civil-partnerships-and-citizenship-fd7462ba.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "cfb829574a186efc68a1a14e04a6896d880cab971a2593ba97274172399117b0"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "final_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "fetched_at": "2026-11-07T12:32:58.491533+00:00",
+      "relative_path": "redbridge/2026-11-07/fees_page-births-deaths-marriages-civil-partnerships-and-citizenship-r-9f8e2cba.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "95de0e4f54a2ec231f4d62dabc9a810ab1a9e6da545b55e2c3657f51697ddaff"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/",
+      "final_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/",
+      "fetched_at": "2026-11-07T12:33:00.141679+00:00",
+      "relative_path": "redbridge/2026-11-07/booking_page-births-deaths-marriages-civil-partnerships-and-citizenship-c-d90bc3a7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "50671f017657c806f12069e03a39a6c65aea71dc374933c6a03ea25c4b9b05ac"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "The Elizabeth Suite ceremony (Tuesday to Friday): £500",
+      "fetched_at": "2026-11-07T12:32:58.491533Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-the-elizabeth-suite",
+      "authority_id": "redbridge",
+      "room_name": "The Elizabeth Suite",
+      "building_name": "Redbridge Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday to Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "Roding Room ceremony (Monday): £290",
+      "fetched_at": "2026-11-07T12:32:58.491533Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-roding-room",
+      "authority_id": "redbridge",
+      "room_name": "Roding Room",
+      "building_name": "Redbridge Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "The Register Office ceremony: £62",
+      "fetched_at": "2026-11-07T12:32:58.491533Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-the-register-office",
+      "authority_id": "redbridge",
+      "room_name": "The Register Office",
+      "building_name": "Redbridge Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/",
+      "source_snippet": "You must give us at least 30 days' notice. You’ll need to pay a £60 fee to change the date.",
+      "fetched_at": "2026-11-07T12:33:00.141679Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-booking-terms",
+      "authority_id": "redbridge",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "You must let us know at least 60 days before the ceremony date to get a full refund.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": [
+    "fee 'Tuesday to Friday' for 'The Elizabeth Suite' omitted: no explicit valid_from",
+    "fee 'Monday' for 'Roding Room' omitted: no explicit valid_from",
+    "fee 'unknown' for 'The Register Office' omitted: no explicit valid_from",
+    "booking terms amendment fee omitted: no explicit valid_from",
+    "booking terms amendment fee omitted: no explicit valid_from",
+    "replaced booking terms with a more complete record from https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/"
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "authority_id": "hackney",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://hackney.gov.uk/births-deaths-marriages-and-citizenship",
+      "final_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship",
+      "fetched_at": "2026-11-07T12:30:19.204670+00:00",
+      "relative_path": "hackney/2026-11-07/registration_service-births-deaths-marriages-and-citizenship-5daa4d05.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "bdc194b8b1ae73eb785d245a3b6104619794457a6b1044e42680517b5b201d56"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "final_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "fetched_at": "2026-11-07T12:30:21.418536+00:00",
+      "relative_path": "hackney/2026-11-07/fees_page-births-deaths-marriages-and-citizenship-registrars-fees-53f40548.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6b3ae5acca97a77adaa56324c1f64ae629400741c836a9185187227bf22bfd20"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies",
+      "final_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies",
+      "fetched_at": "2026-11-07T12:30:23.466707+00:00",
+      "relative_path": "hackney/2026-11-07/booking_page-births-deaths-marriages-and-citizenship-marriage-civil-partn-29171352.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a17b84175a88b396b60030a4d9b6ab17ba781d8240bbe6566a82d7ff30dfbe9e"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - Lodge Suite and Lanchester Suite fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lodge-suite",
+      "authority_id": "hackney",
+      "room_name": "Lodge Suite",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - Lodge Suite and Lanchester Suite fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lanchester-suite",
+      "authority_id": "hackney",
+      "room_name": "Lanchester Suite",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - Committee Rooms fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-committee-rooms",
+      "authority_id": "hackney",
+      "room_name": "Committee Rooms",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - Assembly Rooms fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-assembly-rooms",
+      "authority_id": "hackney",
+      "room_name": "Assembly Rooms",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - Council Chamber fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-council-chamber",
+      "authority_id": "hackney",
+      "room_name": "Council Chamber",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Hackney Town Hall - North Atria fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-north-atria",
+      "authority_id": "hackney",
+      "room_name": "North Atria",
+      "building_name": "Hackney Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Clissold House fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-clissold-house",
+      "authority_id": "hackney",
+      "room_name": "Clissold House",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Abney Park Chapel fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-abney-park-chapel",
+      "authority_id": "hackney",
+      "room_name": "Abney Park Chapel",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "The Glass House fees",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-the-glass-house",
+      "authority_id": "hackney",
+      "room_name": "The Glass House",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.\tTuesday, Thursday and Friday\t£325",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lodge-suite-tuesday-thursday-and-friday-90a6cf07",
+      "room_id": "hackney-room-lodge-suite",
+      "day_type": "Tuesday, Thursday and Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturday\t£405",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lodge-suite-saturday-ad6129f6",
+      "room_id": "hackney-room-lodge-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "405",
+      "time_band": null,
+      "includes": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.\tTuesday, Thursday and Friday\t£325",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lanchester-suite-tuesday-thursday-and-friday-96536e55",
+      "room_id": "hackney-room-lanchester-suite",
+      "day_type": "Tuesday, Thursday and Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturday\t£405",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-lanchester-suite-saturday-d405f962",
+      "room_id": "hackney-room-lanchester-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "405",
+      "time_band": null,
+      "includes": "This fee includes the hire of the ceremony room and for 2 registrars to attend the ceremony.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-committee-rooms-monday-to-friday-d30e528f",
+      "room_id": "hackney-room-committee-rooms",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-committee-rooms-saturdays-489042a9",
+      "room_id": "hackney-room-committee-rooms",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-committee-rooms-sunday-and-bank-holidays-667c381d",
+      "room_id": "hackney-room-committee-rooms",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-assembly-rooms-monday-to-friday-9dc1f4e3",
+      "room_id": "hackney-room-assembly-rooms",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-assembly-rooms-saturdays-30761e0b",
+      "room_id": "hackney-room-assembly-rooms",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-assembly-rooms-sunday-and-bank-holidays-494e2628",
+      "room_id": "hackney-room-assembly-rooms",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-council-chamber-monday-to-friday-e6aae9a9",
+      "room_id": "hackney-room-council-chamber",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-council-chamber-saturdays-e98e0052",
+      "room_id": "hackney-room-council-chamber",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-council-chamber-sunday-and-bank-holidays-a86f75e4",
+      "room_id": "hackney-room-council-chamber",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-north-atria-monday-to-friday-b3fb3d4f",
+      "room_id": "hackney-room-north-atria",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-north-atria-saturdays-dae617ac",
+      "room_id": "hackney-room-north-atria",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-north-atria-sunday-and-bank-holidays-cef15f52",
+      "room_id": "hackney-room-north-atria",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-clissold-house-monday-to-friday-a6cac883",
+      "room_id": "hackney-room-clissold-house",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-clissold-house-saturdays-e95d573a",
+      "room_id": "hackney-room-clissold-house",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-clissold-house-sunday-and-bank-holidays-f5caf59e",
+      "room_id": "hackney-room-clissold-house",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-abney-park-chapel-monday-to-friday-7ea6f695",
+      "room_id": "hackney-room-abney-park-chapel",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-abney-park-chapel-saturdays-b4a99f6e",
+      "room_id": "hackney-room-abney-park-chapel",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-abney-park-chapel-sunday-and-bank-holidays-c6c7d390",
+      "room_id": "hackney-room-abney-park-chapel",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Fee for 2 registrars to attend the venue.\tMonday to Friday\t£535",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-the-glass-house-monday-to-friday-4f63abf0",
+      "room_id": "hackney-room-the-glass-house",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Saturdays\t£595",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-the-glass-house-saturdays-f96014d5",
+      "room_id": "hackney-room-the-glass-house",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Sunday and bank holidays\t£685",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-room-the-glass-house-sunday-and-bank-holidays-622c638b",
+      "room_id": "hackney-room-the-glass-house",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "Fee for 2 registrars to attend the venue. The hire fee for the venue is not included.",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "All registrar bookings require a non-refundable booking fee payable in advance to secure booking",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hackney-booking-terms",
+      "authority_id": "hackney",
+      "deposit_gbp_or_pct": "£100 (non-refundable booking fee, payable in advance)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": []
+}

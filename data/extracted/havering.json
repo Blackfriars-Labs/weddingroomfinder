@@ -1,0 +1,58 @@
+{
+  "authority_id": "havering",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.havering.gov.uk/births-deaths-marriages",
+      "final_url": "https://www.havering.gov.uk/births-deaths-marriages",
+      "fetched_at": "2026-11-07T12:30:51.241282+00:00",
+      "relative_path": "havering/2026-11-07/registration_service-births-deaths-marriages-563ebdc3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b7ddb8988b0eae644b913f85bff228c1fecc8d58a8f895841a9d9fca46a151b7"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.havering.gov.uk/downloads/download/600/general-register-office-statutory-fees",
+      "final_url": "https://www.havering.gov.uk/downloads/download/600/general-register-office-statutory-fees",
+      "fetched_at": "2026-11-07T12:30:53.387508+00:00",
+      "relative_path": "havering/2026-11-07/fees_page-downloads-download-600-general-register-office-statutory-fee-f4d84a13.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e35a39197ebbec66f808c6b3e53b4524b32e9c542fa904eb0c0f599e88686fa3"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.langtons-house.co.uk/weddings-celebrations/fees-charges/",
+      "final_url": "https://www.langtons-house.co.uk/weddings-celebrations/fees-charges/",
+      "fetched_at": "2026-11-07T12:30:55.370218+00:00",
+      "relative_path": "havering/2026-11-07/fees_page-weddings-celebrations-fees-charges-8c525a26.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "080b68c4b240bc52467ea60e18282e0af84e3a7b535f9f60d779241a90a85d44"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.langtons-house.co.uk/contact/",
+      "final_url": "https://www.langtons-house.co.uk/contact/",
+      "fetched_at": "2026-11-07T12:30:59.615357+00:00",
+      "relative_path": "havering/2026-11-07/booking_page-contact-85979a7e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "78c550576c84822bc36765bf6b65235fd04691a2fd13aedde8d86c346925365a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "warnings": []
+}

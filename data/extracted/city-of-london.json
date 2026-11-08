@@ -1,0 +1,28 @@
+{
+  "authority_id": "city-of-london",
+  "extracted_at": "2026-11-08T10:07:17.038620+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.cityoflondon.gov.uk/services/births-deaths-citizenship-and-marriages",
+      "final_url": "https://www.cityoflondon.gov.uk/services/births-deaths-citizenship-and-marriages",
+      "fetched_at": "2026-11-07T12:29:43.028373+00:00",
+      "relative_path": "city-of-london/2026-11-07/registration_service-services-births-deaths-citizenship-and-marriages-0323921d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8b437e747ab8cf7f0fc1d213b1eb147ae2fa2a004db87caf8e95f74d3c4647f8"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "warnings": []
+}

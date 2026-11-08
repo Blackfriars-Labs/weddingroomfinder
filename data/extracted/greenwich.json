@@ -1,0 +1,282 @@
+{
+  "authority_id": "greenwich",
+  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship",
+      "final_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship",
+      "fetched_at": "2026-11-07T12:30:11.047960+00:00",
+      "relative_path": "greenwich/2026-11-07/registration_service-births-deaths-marriages-and-british-citizenship-94e732f3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a78444d82a36a088c159e4002624b0e137aee8cc09288f93f260468f40dd2205"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "final_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "fetched_at": "2026-11-07T12:30:13.121348+00:00",
+      "relative_path": "greenwich/2026-11-07/fees_page-births-deaths-marriages-and-british-citizenship-register-off-68ce4b3e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2944a94d72a5cfdfa459bcf96d6a69eaa2a19da65793f52875604d13a4306ebe"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships",
+      "final_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships",
+      "fetched_at": "2026-11-07T12:30:15.600605+00:00",
+      "relative_path": "greenwich/2026-11-07/booking_page-births-deaths-marriages-and-british-citizenship-marriages-an-260c5efa.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "5a937ae1aea940206df2a1a0dd39dbb597dceb6595d2dffbfbc129ef328a450e"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/get-married-or",
+      "final_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/get-married-or",
+      "fetched_at": "2026-11-07T12:30:17.518771+00:00",
+      "relative_path": "greenwich/2026-11-07/booking_page-births-deaths-marriages-and-british-citizenship-marriages-an-462284b9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1ed24edfa3b507f53b9f06e176cc72bf8cf1fcf5e0fde54037184ce2122ee88f"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Edwardian Room",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-edwardian-room",
+      "authority_id": "greenwich",
+      "room_name": "Edwardian Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Victoria Hall",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-victoria-hall",
+      "authority_id": "greenwich",
+      "room_name": "Victoria Hall",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Monday and Tuesday / Only available in exceptional circumstances\t£340",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-edwardian-room-monday-and-tuesday-only-available-in-exceptional-circumstances-2eb35bee",
+      "room_id": "greenwich-room-edwardian-room",
+      "day_type": "Monday and Tuesday (only available in exceptional circumstances)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Wednesday and Thursday\t£340",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-edwardian-room-wednesday-and-thursday-4b481f1d",
+      "room_id": "greenwich-room-edwardian-room",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Friday and Saturday\t£453.50",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-edwardian-room-friday-and-saturday-6808f61c",
+      "room_id": "greenwich-room-edwardian-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "453.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Saturday\t£2,838.50",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-victoria-hall-saturday-1c673382",
+      "room_id": "greenwich-room-victoria-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "2838.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Sunday and bank holidays\t£3,747",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-room-victoria-hall-sunday-and-bank-holidays-9463a08c",
+      "room_id": "greenwich-room-victoria-hall",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3747",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "First change to a ceremony booking time or date\t£51.50",
+      "fetched_at": "2026-11-07T12:30:13.121348Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "greenwich-booking-terms",
+      "authority_id": "greenwich",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "51.50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "warnings": []
+}
