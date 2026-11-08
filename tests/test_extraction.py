@@ -401,6 +401,39 @@ def test_fee_with_an_unambiguous_fee_year_is_kept_and_derived() -> None:
     assert any("derived from fee year wording" in warning for warning in result.warnings)
 
 
+def test_two_fee_years_with_the_same_amount_are_not_treated_as_duplicates() -> None:
+    """Regression: the fee id must depend on the derived valid_from, not the
+    (always-null) draft.valid_from, or two fee-year rows with an identical
+    amount collide and the second is silently dropped as a duplicate."""
+    page = PageExtraction(
+        rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],
+        fees=[
+            ExtractedFee(
+                room_name="The Rose Room",
+                day_type="Saturday",
+                amount_gbp="180.00",
+                validity_text="2026-27",
+                source_snippet="Saturday £180 (2026-27)",
+            ),
+            ExtractedFee(
+                room_name="The Rose Room",
+                day_type="Saturday",
+                amount_gbp="180.00",
+                validity_text="2027-28",
+                source_snippet="Saturday £180 (2027-28)",
+            ),
+        ],
+    )
+    document = _document("The Rose Room\nSaturday £180 (2026-27)\nSaturday £180 (2027-28)")
+    result = _result()
+
+    merge_page(result, document, page)
+
+    assert len(result.fees) == 2
+    assert {fee.valid_from.isoformat() for fee in result.fees} == {"2026-04-01", "2027-04-01"}
+    assert not any("duplicate" in warning for warning in result.warnings)
+
+
 def test_fee_with_ambiguous_wording_is_still_omitted_with_a_warning() -> None:
     page = PageExtraction(
         rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],

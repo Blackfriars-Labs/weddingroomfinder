@@ -807,7 +807,7 @@ def _build_fee(
         FeeEntry,
         warnings,
         f"fee '{draft.day_type or 'unknown'}' for '{room.room_name}'",
-        id=_fee_id(room.id, draft),
+        id=_fee_id(room.id, draft, valid_from),
         room_id=room.id,
         **fields,
         valid_from=valid_from,
@@ -914,14 +914,14 @@ def _resolve_room(
     return None
 
 
-def _fee_id(room_id: str, draft: ExtractedFee) -> str:
+def _fee_id(room_id: str, draft: ExtractedFee, valid_from: date | None) -> str:
     key = "|".join(
         [
             room_id,
             draft.day_type or "",
             draft.time_band or "",
             str(draft.amount_gbp or ""),
-            draft.valid_from.isoformat() if draft.valid_from else "",
+            valid_from.isoformat() if valid_from else "",
             draft.includes or "",
         ]
     )
