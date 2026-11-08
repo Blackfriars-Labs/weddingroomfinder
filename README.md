@@ -65,7 +65,7 @@ criteria for every change.
 | 0 | Scaffold: repo layout, models, JSON Schema, tests, README | **done** |
 | 1 | Authority registry (`data/authorities.yaml`, 33 authorities) | **done** |
 | 2 | `fetch` — snapshot fees/booking pages | **done** |
-| 3 | `extract` — Anthropic extraction, validated | **done (code); live run pending key** |
+| 3 | `extract` — Anthropic extraction, validated | **done** |
 | 4 | `review` — human approval workflow | **done** |
 | 5 | `site` — static site from verified data | **done** |
 | 6 | `refresh` — re-fetch, diff, flag `needs_recheck` | **done** |
@@ -311,13 +311,23 @@ file is skipped unless `--force` is supplied. `--authority`, `--kind` and
 `--limit N` keep a pilot run small (and cheap); `--dry-run` lists the snapshots
 without needing an API key.
 
-### Live run status (2026-11-07)
+### Live run status (2026-11-08)
 
-The code and tests are complete, but no live extraction has been run yet:
-`ANTHROPIC_API_KEY` is not configured in this workspace. A dry run over the
-Phase 2 snapshots reports **125 registered pages, 113 extractable, 12 manual**;
-the 12 match Phase 2 exactly (Barnet, Camden, Enfield bot protection; Brent,
-Hounslow, Islington booking shells). Add the key to `.env` and start with:
+`ANTHROPIC_API_KEY` is still not configured in this workspace, so the first
+live run used the extract-inbox path below instead: all 113 extractable pages
+were answered by Claude Code, authority by authority, and merged with
+`londonrooms extract`. The 12 pages Phase 1/2 already flagged (Barnet, Camden,
+Enfield bot protection; Brent, Hounslow, Islington booking shells) are still
+unread, exactly as expected. `data/extracted/` now holds **290 unverified
+records across all 33 authorities** — 105 rooms, 158 fees, 18 booking terms, 9
+notices — none of it published yet (project rule 4: `review` is still
+required). A number of fees were deliberately left unextracted even where
+stated, because `FeeEntry` requires a named room and an exact or fee-year
+date: cross-venue registrar-attendance fees, give-notice/certificate/
+correction/licensing admin fees, and citizenship/naming/vow-renewal ceremonies
+(outside this dataset's marriage/civil-partnership-room scope).
+
+If `ANTHROPIC_API_KEY` is configured instead, the same command calls the API directly:
 
 ```bash
 londonrooms extract --authority sutton --limit 2
@@ -382,8 +392,9 @@ londonrooms review reject --authority sutton --id sutton-room-oak-mon-thu \
     --reason "fee amount doesn't match the page" --by "Jane Doe"
 ```
 
-No live extraction has been run yet (Phase 3's live run is still pending an
-`ANTHROPIC_API_KEY`), so `data/verified/` is currently empty.
+`data/extracted/` now holds a real first extraction run (290 unverified
+records across all 33 authorities — see Phase 3 above), but nothing has gone
+through `review approve` yet, so `data/verified/` is currently empty.
 
 ---
 
@@ -520,10 +531,10 @@ londonrooms site build --out dist
 ```
 
 `site/` is git-ignored; it is build output, regenerated from `data/verified/`
-on demand. No live `review` approvals exist yet (Phase 3's live extraction run
-is still pending an `ANTHROPIC_API_KEY`), so there is nothing to build from in
-this workspace today — `site build` against an empty `data/verified/` fails
-with "no verified authority files found", by design.
+on demand. `data/extracted/` now holds a real first extraction run (see Phase 3
+above), but no record has gone through `review approve` yet, so
+`data/verified/` is still empty — `site build` against it fails with "no
+verified authority files found", by design.
 
 ---
 
