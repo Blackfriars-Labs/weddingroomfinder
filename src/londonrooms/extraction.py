@@ -458,18 +458,13 @@ def merge_page(
         key = _room_key(room.room_name)
         existing = rooms_by_key.get(key)
         if existing is not None:
-            if _room_score(room) > _room_score(existing):
-                result.rooms[result.rooms.index(existing)] = room
-                rooms_by_key[key] = room
-                page_rooms.append(room)
+            merged = _merge_room(existing, room, warnings)
+            if merged is not existing:
+                result.rooms[result.rooms.index(existing)] = merged
+                rooms_by_key[key] = merged
+                page_rooms.append(merged)
                 warnings.append(
-                    f"room '{room.room_name}' replaced with a more complete record "
-                    f"from {room.source_url}"
-                )
-            else:
-                warnings.append(
-                    f"room '{room.room_name}' already extracted from another page; "
-                    "duplicate skipped"
+                    f"room '{room.room_name}' enriched with fields from {room.source_url}"
                 )
             continue
         result.rooms.append(room)
@@ -1011,27 +1006,58 @@ def _merge_fee(result: AuthorityExtraction, fee: FeeEntry, warnings: list[str]) 
     result.fees.append(fee)
 
 
-def _room_score(room: Room) -> int:
-    fields = (
-        room.building_name,
-        room.address,
-        room.postcode,
-        room.nearest_station,
-        room.capacity_total,
-        room.capacity_source_snippet,
-        room.capacity_includes,
-        room.is_simple_ceremony_room,
-        room.step_free_access,
-        room.music_allowed,
-        room.readings_allowed,
-        room.personal_vows_allowed,
-        room.photography_rules,
-        room.ceremony_length_minutes,
-        room.bookable_days,
-        room.booking_method,
-        room.notes,
-    )
-    return sum(1 for value in fields if value is not None)
+#: Room fields a later page's record may fill in on an already-known room.
+#: Identity/provenance fields (room_name, source_url, source_snippet,
+#: fetched_at, meta, id, authority_id) always stay the first page's.
+_ROOM_ENRICHABLE_FIELDS: tuple[str, ...] = (
+    "building_name",
+    "address",
+    "postcode",
+    "nearest_station",
+    "capacity_total",
+    "capacity_source_snippet",
+    "capacity_includes",
+    "image_url",
+    "is_simple_ceremony_room",
+    "step_free_access",
+    "music_allowed",
+    "readings_allowed",
+    "personal_vows_allowed",
+    "photography_rules",
+    "ceremony_length_minutes",
+    "bookable_days",
+    "booking_method",
+    "notes",
+)
+
+
+def _merge_room(existing: Room, new: Room, warnings: list[str]) -> Room:
+    """Fill the fields a page left null for a room already seen on another page.
+
+    Two pages about the same room (e.g. a fees page and a separate address
+    page) each verbatim-check their own facts against their own text, so
+    there is no single page a combined record could cite — the only honest
+    way to combine them is to keep each page's own already-verified record
+    and fill gaps, never overwrite a value one page already stated with a
+    different one from another.
+    """
+    updates: dict[str, object] = {}
+    for field_name in _ROOM_ENRICHABLE_FIELDS:
+        existing_value = getattr(existing, field_name)
+        new_value = getattr(new, field_name)
+        if new_value is None or existing_value == new_value:
+            continue
+        if existing_value is None:
+            updates[field_name] = new_value
+        else:
+            warnings.append(
+                f"room '{existing.room_name}': '{field_name}' differs between "
+                f"{existing.source_url} ({existing_value!r}) and {new.source_url} "
+                f"({new_value!r}); kept the first value"
+            )
+    if not updates:
+        return existing
+    return existing.model_copy(update=updates)
 
 
 def _terms_score(terms: BookingTerms) -> int:

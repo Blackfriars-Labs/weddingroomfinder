@@ -714,7 +714,79 @@ def test_a_more_complete_room_record_replaces_a_stub() -> None:
     assert len(result.rooms) == 1
     assert result.rooms[0].capacity_total == 80
     assert result.rooms[0].step_free_access is True
-    assert any("more complete record" in warning for warning in result.warnings)
+    assert any("enriched with fields" in warning for warning in result.warnings)
+
+
+def test_a_second_page_fills_fields_the_first_page_left_null_without_losing_either() -> None:
+    result = _result()
+    fees_page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Cedar Room",
+                capacity_total=80,
+                source_snippet="The Cedar Room seats 80 guests.",
+            )
+        ]
+    )
+    merge_page(result, _document("The Cedar Room seats 80 guests."), fees_page)
+
+    address_page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Cedar Room",
+                address="1 Example Street",
+                postcode="EX1 2AB",
+                source_snippet="Find us at 1 Example Street, EX1 2AB.",
+            )
+        ]
+    )
+    merge_page(
+        result,
+        _document("Find us at 1 Example Street, EX1 2AB.", url="https://example.org/contact"),
+        address_page,
+    )
+
+    assert len(result.rooms) == 1
+    room = result.rooms[0]
+    assert room.capacity_total == 80
+    assert room.address == "1 Example Street"
+    assert room.postcode == "EX1 2AB"
+    assert any("enriched with fields" in warning for warning in result.warnings)
+
+
+def test_a_conflicting_field_from_a_second_page_is_kept_as_the_first_value_with_a_warning() -> None:
+    result = _result()
+    first_page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Cedar Room",
+                capacity_total=80,
+                source_snippet="The Cedar Room seats 80 guests.",
+            )
+        ]
+    )
+    merge_page(result, _document("The Cedar Room seats 80 guests."), first_page)
+
+    conflicting_page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Cedar Room",
+                capacity_total=90,
+                source_snippet="The Cedar Room seats 90 guests.",
+            )
+        ]
+    )
+    merge_page(
+        result,
+        _document("The Cedar Room seats 90 guests.", url="https://example.org/other"),
+        conflicting_page,
+    )
+
+    assert len(result.rooms) == 1
+    assert result.rooms[0].capacity_total == 80
+    assert any(
+        "capacity_total" in warning and "differs between" in warning for warning in result.warnings
+    )
 
 
 def test_snippet_mismatch_downgrades_confidence() -> None:
