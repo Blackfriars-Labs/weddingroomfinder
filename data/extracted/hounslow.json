@@ -1,6 +1,6 @@
 {
   "authority_id": "hounslow",
-  "extracted_at": "2026-11-08T10:36:47.819775+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -62,6 +62,7 @@
       "capacity_total": 30,
       "capacity_source_snippet": "The room can accommodate up to 30 guests and is available for ceremonies on Thursdays, Fridays and Saturdays.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -98,6 +99,7 @@
       "capacity_total": 10,
       "capacity_source_snippet": "The Jasmine Room at Feltham Lodge can accommodate ten guests.",
       "capacity_includes": null,
+      "image_url": "https://www.hounslow.gov.uk/images/Jasmine_4.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -132,6 +134,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": "the couple, two witnesses and two adult guests only",
+      "image_url": null,
       "is_simple_ceremony_room": true,
       "step_free_access": false,
       "music_allowed": null,

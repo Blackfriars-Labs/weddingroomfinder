@@ -1,6 +1,6 @@
 {
   "authority_id": "harrow",
-  "extracted_at": "2026-11-08T10:12:41.679272+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -72,6 +72,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -107,6 +108,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "You're allowed only 2 guests, and they will also act as your witnesses.",
       "capacity_includes": "2 guests, who also act as witnesses",
+      "image_url": null,
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,

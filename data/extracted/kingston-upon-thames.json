@@ -1,6 +1,6 @@
 {
   "authority_id": "kingston-upon-thames",
-  "extracted_at": "2026-11-08T10:17:51.570193+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -62,6 +62,7 @@
       "capacity_total": 8,
       "capacity_source_snippet": "The Acorn Room at The Old Court House offers a full ceremony, with the option for personal touches and seating for up to 8 guests.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -94,6 +95,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "Only two guests may attend and they must act as your witnesses.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,

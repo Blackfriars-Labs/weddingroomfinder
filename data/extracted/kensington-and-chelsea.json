@@ -1,6 +1,6 @@
 {
   "authority_id": "kensington-and-chelsea",
-  "extracted_at": "2026-11-08T10:17:51.570193+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -72,6 +72,7 @@
       "capacity_total": 38,
       "capacity_source_snippet": "it is able to seat parties of up to 38 guests.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,

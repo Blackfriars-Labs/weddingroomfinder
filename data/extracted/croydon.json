@@ -1,6 +1,6 @@
 {
   "authority_id": "croydon",
-  "extracted_at": "2026-11-08T10:07:17.038620+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -82,6 +82,7 @@
       "capacity_total": 65,
       "capacity_source_snippet": "It can seat up to 65 guests including your witnesses.",
       "capacity_includes": null,
+      "image_url": "https://www.croydon.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2020-03/Clocktower%20suite%2001.JPG?itok=UGnVHeBn",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -114,6 +115,7 @@
       "capacity_total": 35,
       "capacity_source_snippet": "It seats up to 35 guests including your witnesses.",
       "capacity_includes": null,
+      "image_url": "https://www.croydon.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2020-03/Arnhem%20suite%2001.JPG?itok=xM_gVJsG",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -146,6 +148,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,

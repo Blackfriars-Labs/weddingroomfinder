@@ -1,6 +1,6 @@
 {
   "authority_id": "bromley",
-  "extracted_at": "2026-11-08T10:07:17.038620+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -72,6 +72,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "Our new ceremony room is licensed for up to 50 guests.",
       "capacity_includes": null,
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,

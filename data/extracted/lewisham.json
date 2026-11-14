@@ -1,6 +1,6 @@
 {
   "authority_id": "lewisham",
-  "extracted_at": "2026-11-08T10:23:56.671604+00:00",
+  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -62,6 +62,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "The Evelyn Suite has a maximum capacity of 40 (36 guests plus the couple plus two witnesses).",
       "capacity_includes": "36 guests plus the couple plus two witnesses",
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": true,
       "music_allowed": null,
@@ -94,6 +95,7 @@
       "capacity_total": 4,
       "capacity_source_snippet": "A maximum of four people can attend - this is the couple and two witnesses.",
       "capacity_includes": "the couple and two witnesses",
+      "image_url": "https://lewisham.gov.uk/-/media/services/births-deaths-marriages-civil-partnerships-and-citizenship/registerofficestatutoryroom.jpg?h=450&w=600",
       "is_simple_ceremony_room": true,
       "step_free_access": true,
       "music_allowed": null,
