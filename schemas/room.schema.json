@@ -220,6 +220,21 @@
       "title": "Id",
       "type": "string"
     },
+    "image_url": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Image Url"
+    },
     "is_simple_ceremony_room": {
       "anyOf": [
         {

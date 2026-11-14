@@ -23,6 +23,7 @@ from datetime import UTC, date, datetime
 from decimal import Decimal
 from pathlib import Path
 from typing import Annotated, Any, Protocol
+from urllib.parse import urljoin
 
 import anthropic
 from anthropic.types import ToolChoiceToolParam, ToolParam
@@ -79,6 +80,7 @@ class ExtractedRoom(_Draft):
     capacity_total: int | None = Field(default=None, ge=0, le=10_000)
     capacity_source_snippet: str | None = None
     capacity_includes: str | None = None
+    image_url: str | None = None
     is_simple_ceremony_room: bool | None = None
     step_free_access: bool | None = None
     music_allowed: bool | None = None
@@ -171,12 +173,26 @@ returned for this page, so the records can be linked.
 the law requires.
 8. Ignore navigation, cookie banners, search results, adverts, and services that \
 are not marriage, civil partnership, or ceremony related.
-9. Return the emit_records tool call and nothing else."""
+9. A room's image_url may only be one of the URLs listed under "Images on this \
+page" in the user message, copied exactly. Only set it when you are confident \
+that image depicts that specific room (for example its alt text names the room, \
+or it is the one photo clearly associated with that room's section of the page). \
+Never set it from a logo, icon, unrelated photo, or a guess. Leave it null if \
+no image is given or you are not sure.
+10. Return the emit_records tool call and nothing else."""
 
 
 # --------------------------------------------------------------------------- #
 # Documents and extractor protocol
 # --------------------------------------------------------------------------- #
+
+
+@dataclass(frozen=True)
+class ImageCandidate:
+    """One <img> found on a page: an absolute URL and its alt text, if any."""
+
+    url: str
+    alt: str | None = None
 
 
 @dataclass(frozen=True)
@@ -190,6 +206,7 @@ class PageDocument:
     fetched_at: datetime
     text: str
     snapshot_path: str | None = None
+    images: list[ImageCandidate] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
@@ -300,6 +317,34 @@ def html_to_text(html: str) -> str:
     return "\n".join(lines)
 
 
+def extract_image_candidates(html: str, base_url: str, *, limit: int = 40) -> list[ImageCandidate]:
+    """Every distinct <img> on the page, resolved to an absolute URL, with its alt text.
+
+    No filtering by size, class or position: a logo and a room photo look the
+    same to this function. The model (or the person answering an extract-inbox
+    request) decides which, if any, belongs to a given room — the same
+    judgment call already made for text. ``_verify_image_url`` then checks
+    that whatever is chosen actually came from this list.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    candidates: list[ImageCandidate] = []
+    seen: set[str] = set()
+    for img in soup.find_all("img"):
+        src = img.get("src") or img.get("data-src")
+        if not src or not isinstance(src, str) or src.strip().lower().startswith("data:"):
+            continue
+        url = urljoin(base_url, src.strip())
+        if url in seen:
+            continue
+        seen.add(url)
+        alt_attr = img.get("alt")
+        alt = alt_attr.strip() if isinstance(alt_attr, str) and alt_attr.strip() else None
+        candidates.append(ImageCandidate(url=url, alt=alt))
+        if len(candidates) >= limit:
+            break
+    return candidates
+
+
 def _table_cell_text(cell: Any) -> str:
     lines = [
         re.sub(r"\s+", " ", line).strip() for line in cell.get_text("\n", strip=True).splitlines()
@@ -337,11 +382,15 @@ def document_from_snapshot(
 
     body = body_path.read_bytes()
     media_type = (meta.content_type or "").split(";")[0].strip().lower()
+    page_url = meta.final_url or meta.url
+    images: list[ImageCandidate] = []
     try:
         if media_type == "application/pdf":
             text = pdf_to_text(body)
         elif media_type in {"text/html", "application/xhtml+xml"}:
-            text = html_to_text(decode_body(body))
+            decoded = decode_body(body)
+            text = html_to_text(decoded)
+            images = extract_image_candidates(decoded, page_url)
         elif media_type == "text/plain":
             text = decode_body(body)
         else:
@@ -360,10 +409,11 @@ def document_from_snapshot(
         authority_id=meta.authority_id,
         authority_name=authority_name,
         kind=meta.kind,
-        url=meta.final_url or meta.url,
+        url=page_url,
         fetched_at=datetime.fromisoformat(meta.fetched_at),
         text=text,
         snapshot_path=meta.relative_path,
+        images=images,
     )
 
 
@@ -697,11 +747,19 @@ def write_extraction(path: Path, result: AuthorityExtraction) -> Path:
 
 
 def user_prompt(document: PageDocument, text: str) -> str:
+    images_block = ""
+    if document.images:
+        lines = "\n".join(
+            f"- {candidate.url}" + (f' (alt text: "{candidate.alt}")' if candidate.alt else "")
+            for candidate in document.images
+        )
+        images_block = f"\nImages on this page:\n{lines}\n"
     return (
         f"Authority: {document.authority_name} ({document.authority_id})\n"
         f"Page kind: {document.kind.value}\n"
         f"Page URL: {document.url}\n"
-        f"Fetched at: {document.fetched_at.isoformat()}\n\n"
+        f"Fetched at: {document.fetched_at.isoformat()}\n"
+        f"{images_block}\n"
         "Page text:\n<page>\n"
         f"{text}\n"
         "</page>\n"
@@ -741,6 +799,21 @@ def _verify(
         )
 
 
+def _normalise_image_url(value: str) -> str:
+    return value.rstrip("/")
+
+
+def _verify_image_url(room: Room, document: PageDocument, warnings: list[str]) -> Room:
+    """Drop image_url if it isn't literally one of the page's own <img> URLs."""
+    if room.image_url is None:
+        return room
+    known = {_normalise_image_url(candidate.url) for candidate in document.images}
+    if _normalise_image_url(str(room.image_url)) not in known:
+        warnings.append(f"{room.id}: image_url was not found among this page's <img> URLs; dropped")
+        return room.model_copy(update={"image_url": None})
+    return room
+
+
 def _build_room(
     document: PageDocument,
     draft: ExtractedRoom,
@@ -762,6 +835,7 @@ def _build_room(
     )
     if room is not None:
         _verify(room, document.text, warnings)
+        room = _verify_image_url(room, document, warnings)
     return room
 
 

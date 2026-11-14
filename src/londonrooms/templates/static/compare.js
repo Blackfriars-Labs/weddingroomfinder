@@ -369,6 +369,7 @@
   }
 
   headers.forEach(function (th, index) {
+    if (th.getAttribute("data-col") === "picture") return;
     th.classList.add("sortable");
     th.addEventListener("click", function (event) {
       var alreadyOpen = openMenu && th.contains(openMenu);

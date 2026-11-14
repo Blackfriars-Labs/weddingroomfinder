@@ -27,16 +27,19 @@ from londonrooms.extraction import (
     ExtractionError,
     ExtractionResult,
     ExtractionUsage,
+    ImageCandidate,
     PageDocument,
     PageExtraction,
     decode_body,
     document_from_snapshot,
+    extract_image_candidates,
     extract_registry,
     extraction_payload,
     html_to_text,
     is_pdf_snapshot,
     merge_page,
     slugify,
+    user_prompt,
 )
 from londonrooms.models import Authority, ExtractionConfidence, RecordStatus, ValidityBasis
 from londonrooms.registry import Registry, UrlKind
@@ -53,7 +56,11 @@ PAGE_TEXT = (
 )
 
 
-def _document(text: str = PAGE_TEXT, url: str = "https://example.org/fees") -> PageDocument:
+def _document(
+    text: str = PAGE_TEXT,
+    url: str = "https://example.org/fees",
+    images: list[ImageCandidate] | None = None,
+) -> PageDocument:
     return PageDocument(
         authority_id="test-council",
         authority_name="Test Council",
@@ -61,6 +68,7 @@ def _document(text: str = PAGE_TEXT, url: str = "https://example.org/fees") -> P
         url=url,
         fetched_at=FIXED,
         text=text,
+        images=images or [],
     )
 
 
@@ -145,6 +153,39 @@ def test_decode_body_falls_back_to_windows_1252() -> None:
     assert decode_body("£180".encode()) == "£180"
 
 
+def test_extract_image_candidates_resolves_relative_urls_and_dedupes() -> None:
+    html = """
+    <html><body>
+      <img src="/images/rose-room.jpg" alt="The Rose Room">
+      <img src="https://cdn.example.org/orchid.jpg">
+      <img src="/images/rose-room.jpg" alt="duplicate">
+    </body></html>
+    """
+    candidates = extract_image_candidates(html, "https://example.org/rooms/page")
+    assert candidates == [
+        ImageCandidate(url="https://example.org/images/rose-room.jpg", alt="The Rose Room"),
+        ImageCandidate(url="https://cdn.example.org/orchid.jpg", alt=None),
+    ]
+
+
+def test_extract_image_candidates_skips_data_uris_and_missing_src() -> None:
+    html = """
+    <html><body>
+      <img src="data:image/png;base64,aGVsbG8=">
+      <img>
+      <img src="/real.jpg">
+    </body></html>
+    """
+    candidates = extract_image_candidates(html, "https://example.org")
+    assert [c.url for c in candidates] == ["https://example.org/real.jpg"]
+
+
+def test_extract_image_candidates_respects_limit() -> None:
+    html = "<html><body>" + "".join(f'<img src="/img{i}.jpg">' for i in range(5)) + "</body></html>"
+    candidates = extract_image_candidates(html, "https://example.org", limit=3)
+    assert len(candidates) == 3
+
+
 def _meta(
     *,
     url: str = "https://example.org/fees",
@@ -187,6 +228,23 @@ def test_document_from_snapshot_reads_html(tmp_path: Path) -> None:
     assert document.url == "https://example.org/fees"
     assert "The Rose Room" in document.text
     assert document.snapshot_path == "test-council/2026-11-07/fees.html"
+    assert document.images == []
+
+
+def test_document_from_snapshot_collects_images_for_html(tmp_path: Path) -> None:
+    raw = tmp_path / "raw"
+    body = raw / "test-council" / "2026-11-07" / "fees.html"
+    body.parent.mkdir(parents=True)
+    body.write_text(
+        "<html><body><p>The Rose Room seats 60 guests.</p>"
+        '<img src="/rose-room.jpg" alt="The Rose Room"></body></html>',
+        encoding="utf-8",
+    )
+
+    document = document_from_snapshot(SnapshotStore(raw), _meta(), authority_name="Test Council")
+    assert document.images == [
+        ImageCandidate(url="https://example.org/rose-room.jpg", alt="The Rose Room")
+    ]
 
 
 def test_document_from_snapshot_rejects_missing_and_unsupported_bodies(
@@ -372,6 +430,79 @@ def test_merge_page_builds_linked_records_with_provenance() -> None:
     payload = extraction_payload(result)
     assert json.loads(json.dumps(payload))["fees"][0]["amount_gbp"] == "180.00"
     assert payload["failed_pages"] == []
+
+
+def test_room_image_url_is_kept_when_it_matches_a_page_image() -> None:
+    page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Rose Room",
+                image_url="https://example.org/images/rose-room.jpg",
+                source_snippet="The Rose Room seats 60 guests.",
+            )
+        ],
+    )
+    document = _document(
+        images=[ImageCandidate(url="https://example.org/images/rose-room.jpg", alt="Rose Room")]
+    )
+    result = _result()
+
+    merge_page(result, document, page)
+
+    assert len(result.rooms) == 1
+    assert str(result.rooms[0].image_url) == "https://example.org/images/rose-room.jpg"
+    assert not any("image_url" in warning for warning in result.warnings)
+
+
+def test_room_image_url_is_dropped_when_not_among_page_images() -> None:
+    page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Rose Room",
+                image_url="https://example.org/images/wrong-room.jpg",
+                source_snippet="The Rose Room seats 60 guests.",
+            )
+        ],
+    )
+    document = _document(
+        images=[ImageCandidate(url="https://example.org/images/rose-room.jpg", alt=None)]
+    )
+    result = _result()
+
+    merge_page(result, document, page)
+
+    assert len(result.rooms) == 1
+    assert result.rooms[0].image_url is None
+    assert any("image_url" in warning and "dropped" in warning for warning in result.warnings)
+
+
+def test_room_without_image_url_is_unaffected_by_page_images() -> None:
+    page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Rose Room", source_snippet="The Rose Room seats 60 guests."
+            )
+        ],
+    )
+    document = _document(images=[ImageCandidate(url="https://example.org/logo.png", alt=None)])
+    result = _result()
+
+    merge_page(result, document, page)
+
+    assert result.rooms[0].image_url is None
+    assert result.warnings == []
+
+
+def test_user_prompt_includes_images_block_only_when_present() -> None:
+    with_images = _document(images=[ImageCandidate(url="https://example.org/a.jpg", alt="A room")])
+    prompt = user_prompt(with_images, with_images.text)
+    assert "Images on this page:" in prompt
+    assert "https://example.org/a.jpg" in prompt
+    assert 'alt text: "A room"' in prompt
+
+    without_images = _document()
+    prompt_without = user_prompt(without_images, without_images.text)
+    assert "Images on this page:" not in prompt_without
 
 
 def test_fee_with_an_unambiguous_fee_year_is_kept_and_derived() -> None:

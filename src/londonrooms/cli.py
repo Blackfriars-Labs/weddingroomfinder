@@ -512,6 +512,14 @@ def extract_prepare(
             "--inbox-path", help="Extract inbox directory (default: settings.extract_inbox_dir)."
         ),
     ] = None,
+    force: Annotated[
+        bool,
+        typer.Option(
+            "--force",
+            help="Rewrite the request file even if a response already exists "
+            "(the existing response is never touched).",
+        ),
+    ] = False,
 ) -> None:
     """Write extract-inbox request files for Claude Code to answer (no API key needed)."""
     registry = load_registry(path)
@@ -533,6 +541,7 @@ def extract_prepare(
         authority_ids=authority_ids,
         inbox_dir=inbox_dir,
         limit=limit,
+        force=force,
     )
 
     styles = {

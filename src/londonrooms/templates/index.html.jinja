@@ -15,6 +15,7 @@
       <tr>
         <th>Authority</th>
         <th>Room</th>
+        <th data-col="picture">Picture</th>
         <th data-type="number">Capacity</th>
         <th data-type="number">Monday–Thursday fee</th>
         <th data-type="number">Friday fee</th>
@@ -31,6 +32,15 @@
       <tr data-days="{{ row.available_days | join(',') }}">
         <td><a href="authorities/{{ row.authority_id }}/index.html">{{ row.authority_name }}</a></td>
         <td><a href="rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a></td>
+        <td class="picture-cell">
+          {% if row.image_url %}
+          <a href="rooms/{{ row.room_id }}/index.html">
+            <img src="{{ row.image_url }}" alt="" loading="lazy">
+          </a>
+          {% else %}
+          <span class="no-picture" aria-hidden="true">–</span>
+          {% endif %}
+        </td>
         <td data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
           {{ row.capacity_total if row.capacity_total is not none else "not stated" }}
         </td>

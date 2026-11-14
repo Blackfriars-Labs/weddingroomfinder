@@ -7,6 +7,9 @@
 </p>
 <h1>{{ room.room.room_name }}</h1>
 {% if room.room.building_name %}<p>{{ room.room.building_name }}</p>{% endif %}
+{% if room.room.image_url %}
+<p><img src="{{ room.room.image_url }}" alt="" class="room-photo"></p>
+{% endif %}
 
 <table>
   <tbody>

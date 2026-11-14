@@ -157,6 +157,29 @@ def test_prepare_skips_pages_that_already_have_a_response(
     assert outcomes[0].status == "already_answered"
 
 
+def test_prepare_force_rewrites_the_request_without_touching_the_response(
+    registry: Registry, settings: Settings
+) -> None:
+    _write_snapshot(settings.raw_dir)
+    settings.extract_inbox_dir.mkdir(parents=True)
+    existing_response = response_path(settings.extract_inbox_dir, "test-council", PAGE_URL)
+    existing_response.write_text('{"sentinel": true}')
+
+    outcomes = prepare_registry(
+        registry,
+        settings=settings,
+        store=SnapshotStore(settings.raw_dir),
+        force=True,
+    )
+
+    assert len(outcomes) == 1
+    outcome = outcomes[0]
+    assert outcome.status == "queued"
+    assert outcome.request_path is not None
+    assert outcome.request_path.exists()
+    assert existing_response.read_text(encoding="utf-8") == '{"sentinel": true}'
+
+
 def test_prepare_reports_no_snapshot(registry: Registry, settings: Settings) -> None:
     outcomes = prepare_registry(registry, settings=settings, store=SnapshotStore(settings.raw_dir))
     assert outcomes[0].status == "no_snapshot"
@@ -276,6 +299,29 @@ def test_cli_extract_prepare_writes_requests(
     assert result.exit_code == 0
     assert "queued 1 new request" in result.output
     assert request_path(settings.extract_inbox_dir, "test-council", PAGE_URL).exists()
+
+
+def test_cli_extract_prepare_force_rewrites_an_already_answered_request(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    registry_path = _write_registry_yaml(tmp_path)
+    settings = Settings(
+        _env_file=None,
+        raw_dir=tmp_path / "raw",
+        extracted_dir=tmp_path / "extracted",
+        extract_inbox_dir=tmp_path / "inbox",
+    )
+    _write_snapshot(settings.raw_dir)
+    settings.extract_inbox_dir.mkdir(parents=True)
+    existing_response = response_path(settings.extract_inbox_dir, "test-council", PAGE_URL)
+    existing_response.write_text('{"sentinel": true}')
+    monkeypatch.setattr("londonrooms.cli.get_settings", lambda: settings)
+
+    result = CliRunner().invoke(app, ["extract-prepare", "--path", str(registry_path), "--force"])
+    assert result.exit_code == 0
+    assert "queued 1 new request" in result.output
+    assert request_path(settings.extract_inbox_dir, "test-council", PAGE_URL).exists()
+    assert existing_response.read_text(encoding="utf-8") == '{"sentinel": true}'
 
 
 def test_cli_extract_inbox_lists_pending(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

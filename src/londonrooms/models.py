@@ -216,6 +216,9 @@ class Room(ExtractedRecord):
     capacity_source_snippet: FreeText | None = None
     #: Free text, exactly as stated, e.g. "60 guests plus the couple".
     capacity_includes: FreeText | None = None
+    #: An <img> URL taken verbatim from the room's own page. Never a URL that
+    #: doesn't literally appear on the page (checked the same way a snippet is).
+    image_url: HttpUrl | None = None
 
     is_simple_ceremony_room: bool | None = None
     step_free_access: bool | None = None

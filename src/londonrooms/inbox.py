@@ -111,8 +111,15 @@ def prepare_registry(
     kinds: Iterable[UrlKind] | None = None,
     authority_ids: Iterable[str] | None = None,
     limit: int | None = None,
+    force: bool = False,
 ) -> list[PrepareOutcome]:
-    """Write one request file per page still awaiting a response."""
+    """Write one request file per page still awaiting a response.
+
+    With ``force=True``, a request is rewritten even when a response already
+    exists (for example after a prompt or page-data change, such as adding
+    image candidates) — the existing response file is never touched, so a
+    forced rewrite cannot by itself un-answer anything already answered.
+    """
     resolved = settings or get_settings()
     snapshot_store = store or SnapshotStore(resolved.raw_dir)
     inbox = inbox_dir or resolved.extract_inbox_dir
@@ -132,7 +139,8 @@ def prepare_registry(
 
         for url, candidates in kinds_by_url.items():
             representative_kind = candidates[0]
-            if response_path(inbox, authority.id, url).exists():
+            already_answered = response_path(inbox, authority.id, url).exists()
+            if already_answered and not force:
                 outcomes.append(
                     PrepareOutcome(authority.id, url, representative_kind, "already_answered")
                 )

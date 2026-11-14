@@ -86,6 +86,7 @@ class IndexRow:
     authority_id: str
     room_id: str
     room_name: str
+    image_url: str | None
     capacity_total: int | None
     monday_to_thursday_fee: Decimal | None
     friday_fee: Decimal | None
@@ -195,6 +196,7 @@ def _build_index_rows(authorities: list[AuthorityPage]) -> list[IndexRow]:
                     authority_id=page.authority_id,
                     room_id=room.id,
                     room_name=room.room_name,
+                    image_url=str(room.image_url) if room.image_url is not None else None,
                     capacity_total=room.capacity_total,
                     monday_to_thursday_fee=_fee_bucket_amount(fees, _MONDAY_TO_THURSDAY_DAYS),
                     friday_fee=_fee_bucket_amount(fees, _FRIDAY_DAYS),

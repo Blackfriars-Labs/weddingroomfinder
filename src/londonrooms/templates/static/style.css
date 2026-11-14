@@ -138,17 +138,43 @@ table.compare td {
 
 /* Authority, Room, Capacity, Mon-Thu, Fri, Sat, Sun/BH, Registrar, Address,
    First availability, Available — in column order, summing to 100%. */
-table.compare th:nth-child(1), table.compare td:nth-child(1) { width: 10%; }
-table.compare th:nth-child(2), table.compare td:nth-child(2) { width: 13%; }
-table.compare th:nth-child(3), table.compare td:nth-child(3) { width: 5%; }
-table.compare th:nth-child(4), table.compare td:nth-child(4) { width: 6%; }
+table.compare th:nth-child(1), table.compare td:nth-child(1) { width: 9%; }
+table.compare th:nth-child(2), table.compare td:nth-child(2) { width: 10%; }
+table.compare th:nth-child(3), table.compare td:nth-child(3) { width: 6%; }
+table.compare th:nth-child(4), table.compare td:nth-child(4) { width: 4%; }
 table.compare th:nth-child(5), table.compare td:nth-child(5) { width: 6%; }
 table.compare th:nth-child(6), table.compare td:nth-child(6) { width: 6%; }
-table.compare th:nth-child(7), table.compare td:nth-child(7) { width: 7%; }
-table.compare th:nth-child(8), table.compare td:nth-child(8) { width: 7%; }
-table.compare th:nth-child(9), table.compare td:nth-child(9) { width: 26%; }
-table.compare th:nth-child(10), table.compare td:nth-child(10) { width: 8%; }
-table.compare th:nth-child(11), table.compare td:nth-child(11) { width: 6%; }
+table.compare th:nth-child(7), table.compare td:nth-child(7) { width: 6%; }
+table.compare th:nth-child(8), table.compare td:nth-child(8) { width: 6%; }
+table.compare th:nth-child(9), table.compare td:nth-child(9) { width: 6%; }
+table.compare th:nth-child(10), table.compare td:nth-child(10) { width: 29%; }
+table.compare th:nth-child(11), table.compare td:nth-child(11) { width: 7%; }
+table.compare th:nth-child(12), table.compare td:nth-child(12) { width: 5%; }
+
+.picture-cell {
+  text-align: center;
+  padding: 0.15rem !important;
+}
+
+.picture-cell img {
+  display: block;
+  width: 100%;
+  max-width: 3.2rem;
+  height: 2.2rem;
+  margin: 0 auto;
+  object-fit: cover;
+  border-radius: 0.2rem;
+}
+
+.picture-cell .no-picture {
+  color: var(--muted);
+}
+
+.room-photo {
+  max-width: 100%;
+  max-height: 20rem;
+  border-radius: 0.4rem;
+}
 
 table.compare thead th {
   position: sticky;
