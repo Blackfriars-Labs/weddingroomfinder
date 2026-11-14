@@ -123,8 +123,9 @@ table.compare {
 }
 
 table.compare th, table.compare td {
-  padding: 0.2rem 0.35rem;
+  padding: 0.2rem 0.3rem;
   overflow-wrap: anywhere;
+  min-width: 0;
 }
 
 table.compare td {
@@ -182,12 +183,15 @@ table.compare tr.filters th {
 }
 
 table.compare tr.filters input {
+  display: block;
+  box-sizing: border-box;
   width: 100%;
+  min-width: 0;
   font: inherit;
   font-size: 0.65rem;
   color: inherit;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 0.2rem;
-  padding: 0.1rem 0.25rem;
+  padding: 0.1rem 0.2rem;
 }
