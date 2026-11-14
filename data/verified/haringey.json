@@ -1,0 +1,881 @@
+{
+  "authority_id": "haringey",
+  "rooms": [
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/request-a-ceremony-venue-pay-registrar",
+      "source_snippet": "Weddings and civil partnership ceremonies in the Earlham Room and Woodside and Westbury Rooms, in George Meehan House",
+      "fetched_at": "2026-11-07T12:30:41.103978Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room",
+      "authority_id": "haringey",
+      "room_name": "Earlham Room",
+      "building_name": "George Meehan House",
+      "address": "294 High Road, Wood Green",
+      "postcode": "N22 8YX",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": "Complete the request a registrar for your ceremony form.",
+      "notes": "The Earlham Suite from Monday to Saturday, not including bank holidays. Ceremonies typically take place between 10am to 4pm."
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/request-a-ceremony-venue-pay-registrar",
+      "source_snippet": "Weddings and civil partnership ceremonies in the Earlham Room and Woodside and Westbury Rooms, in George Meehan House",
+      "fetched_at": "2026-11-07T12:30:41.103978Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room",
+      "authority_id": "haringey",
+      "room_name": "Westbury Room",
+      "building_name": "George Meehan House",
+      "address": "294 High Road, Wood Green",
+      "postcode": "N22 8YX",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": "Complete the request a registrar for your ceremony form.",
+      "notes": "The Earlham Suite from Monday to Saturday, not including bank holidays. Ceremonies typically take place between 10am to 4pm."
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/request-a-ceremony-venue-pay-registrar",
+      "source_snippet": "Weddings and civil partnership ceremonies in the Earlham Room and Woodside and Westbury Rooms, in George Meehan House",
+      "fetched_at": "2026-11-07T12:30:41.103978Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room",
+      "authority_id": "haringey",
+      "room_name": "Woodside Room",
+      "building_name": "George Meehan House",
+      "address": "294 High Road, Wood Green",
+      "postcode": "N22 8YX",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": "Complete the request a registrar for your ceremony form.",
+      "notes": "The Earlham Suite from Monday to Saturday, not including bank holidays. Ceremonies typically take place between 10am to 4pm."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Thursday in the Earlham Room\t£312\t£322.91",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-monday-to-thursday-ba5fd598",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "312",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Thursday in the Earlham Room\t£312\t£322.91",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-monday-to-thursday-4db3a9a0",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "322.91",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Basic ceremony with strictly 5 others (limited availability and times)\t£168.50\t£173.95",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-basic-ceremony-with-strictly-5-others-limited-availability-and-times-b4900c47",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Basic ceremony with strictly 5 others (limited availability and times)",
+      "day_type_normalised": null,
+      "amount_gbp": "168.50",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Basic ceremony with strictly 5 others (limited availability and times)\t£168.50\t£173.95",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-basic-ceremony-with-strictly-5-others-limited-availability-and-times-d3b611d3",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Basic ceremony with strictly 5 others (limited availability and times)",
+      "day_type_normalised": null,
+      "amount_gbp": "173.95",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Fridays in the Earlham Room\t£352\t£364.43",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-fridays-5b7443ac",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "352",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Fridays in the Earlham Room\t£352\t£364.43",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-fridays-fdfc05dc",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "364.43",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Earlham Room\t£450\t£466.15",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-saturdays-1f0cf539",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Earlham Room\t£450\t£466.15",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-saturdays-41ec8133",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "466.15",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Earlham Room\t£637.50\t£660.78",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-sundays-b3e45f67",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "637.50",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Earlham Room\t£637.50\t£660.78",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-sundays-c1325864",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "660.78",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Earlham Room\t£723\t749.52",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-bank-holidays-6d085e63",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "723",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Earlham Room\t£723\t749.52",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-earlham-room-bank-holidays-be6ec604",
+      "room_id": "haringey-room-earlham-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "749.52",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Friday in the Westbury Room\t£435\t£450.58",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-monday-to-friday-5ffffa52",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "435",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Friday in the Westbury Room\t£435\t£450.58",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-monday-to-friday-bee22e60",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "450.58",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Westbury Room\t£532\t£551.27",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-saturdays-e9edac45",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "532",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Westbury Room\t£532\t£551.27",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-saturdays-4d13b02a",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "551.27",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Westbury Room\t£679\t£703.85",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-sundays-078e118e",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "679",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Westbury Room\t£679\t£703.85",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-sundays-0b4a7ca3",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "703.85",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Westbury Room\t£877\t£909.38",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-bank-holidays-adcd9ea1",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "877",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Westbury Room\t£877\t£909.38",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-westbury-room-bank-holidays-4fd61f53",
+      "room_id": "haringey-room-westbury-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "909.38",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Friday in the Woodside Room\t£560\t£580.33",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-monday-to-friday-7b138188",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "560",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Monday to Friday in the Woodside Room\t£560\t£580.33",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-monday-to-friday-ac42085b",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "580.33",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Woodside Room\t£617\t£639.50",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-saturdays-c3ffe3fd",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "617",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Saturdays in the Woodside Room\t£617\t£639.50",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-saturdays-8782d5c6",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "639.50",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Woodside Room\t£726\t£752.64",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-sundays-96986c7f",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "726",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Sundays in the Woodside Room\t£726\t£752.64",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-sundays-7d8ad357",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "752.64",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Woodside Room\t£914\t£947.78",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-bank-holidays-bdff0440",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "914",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Bank Holidays in the Woodside Room\t£914\t£947.78",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-room-woodside-room-bank-holidays-d2fb3fee",
+      "room_id": "haringey-room-woodside-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "947.78",
+      "time_band": null,
+      "includes": "2 certificates at £12.50 each",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/request-a-ceremony-venue-pay-registrar",
+      "source_snippet": "A minimum payment of £312, or the full ceremony fee if lower, is required to secure a booking.",
+      "fetched_at": "2026-11-07T12:30:41.103978Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:47.309517Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "haringey-booking-terms",
+      "authority_id": "haringey",
+      "deposit_gbp_or_pct": "£312 minimum, or the full ceremony fee if lower",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

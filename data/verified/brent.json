@@ -1,0 +1,537 @@
+{
+  "authority_id": "brent",
+  "rooms": [
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies",
+      "source_snippet": "Ceremony Suite\nCapacity: 100 guests\nBrent Civic Centre",
+      "fetched_at": "2026-11-07T12:29:19.364298Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite",
+      "authority_id": "brent",
+      "room_name": "Ceremony Suite",
+      "building_name": "Brent Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Capacity: 100 guests",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies",
+      "source_snippet": "Ceremony Gardens\nCapacity: 100 guests\nBrent Civic Centre",
+      "fetched_at": "2026-11-07T12:29:19.364298Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens",
+      "authority_id": "brent",
+      "room_name": "Ceremony Gardens",
+      "building_name": "Brent Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Capacity: 100 guests",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies",
+      "source_snippet": "Amore Suite\nCapacity: 100 guests (standing)\nBrent Civic Centre",
+      "fetched_at": "2026-11-07T12:29:19.364298Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-amore-suite",
+      "authority_id": "brent",
+      "room_name": "Amore Suite",
+      "building_name": "Brent Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Capacity: 100 guests (standing)",
+      "capacity_includes": "standing capacity",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies",
+      "source_snippet": "Blossom Suite\nCapacity: 10 guests\nBrent Civic Centre",
+      "fetched_at": "2026-11-07T12:29:19.364298Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-blossom-suite",
+      "authority_id": "brent",
+      "room_name": "Blossom Suite",
+      "building_name": "Brent Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Capacity: 10 guests",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Monday to Friday\t£408\t£705",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-monday-to-friday-eb2805ce",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "408.00",
+      "time_band": "Before 4pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Monday to Friday\t£408\t£705",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-monday-to-friday-b47be1d8",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "705.00",
+      "time_band": "After 4pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Saturday\t£557\t£785",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-saturday-3c83c05e",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "557.00",
+      "time_band": "Before 4pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Saturday\t£557\t£785",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-saturday-b5d2db9f",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "785.00",
+      "time_band": "After 4pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Sunday\t£678\t£849",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-sunday-b1777c59",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "678.00",
+      "time_band": "Before 1pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Sunday\t£678\t£849",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-sunday-1981ffb1",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "849.00",
+      "time_band": "After 1pm",
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Bank holidays (not including Christmas day, Boxing day, Good Friday or Easter Sunday)\t£1,093",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-suite-bank-holidays-not-including-christmas-day-boxing-day-good-friday-f7188bb0-f41e13ca",
+      "room_id": "brent-room-ceremony-suite",
+      "day_type": "Bank holidays (not including Christmas day, Boxing day, Good Friday or Easter Sunday)",
+      "day_type_normalised": null,
+      "amount_gbp": "1093.00",
+      "time_band": null,
+      "includes": "two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Monday to Friday\t£523\t£869",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-monday-to-friday-344b6980",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "523.00",
+      "time_band": "Before 4pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Monday to Friday\t£523\t£869",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-monday-to-friday-c4311317",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "869.00",
+      "time_band": "After 4pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Saturday\t£689\t£963",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-saturday-f19df3fb",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "689.00",
+      "time_band": "Before 4pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Saturday\t£689\t£963",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-saturday-b37dd4df",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "963.00",
+      "time_band": "After 4pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Sunday\t£825\t£1,053",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-sunday-04b1bf94",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "825.00",
+      "time_band": "Before 1pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Sunday\t£825\t£1,053",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-sunday-a423936f",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1053.00",
+      "time_band": "After 1pm",
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Bank holidays (not including Christmas day, Boxing day, Good Friday or Easter Sunday)\t£1,093",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-ceremony-gardens-bank-holidays-not-including-christmas-day-boxing-day-good-frida-cb9fa57e-b11199ce",
+      "room_id": "brent-room-ceremony-gardens",
+      "day_type": "Bank holidays (not including Christmas day, Boxing day, Good Friday or Easter Sunday)",
+      "day_type_normalised": null,
+      "amount_gbp": "1093.00",
+      "time_band": null,
+      "includes": "VAT and two marriage or civil partnership certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "A non-refundable secure deposit of £180 is required to book the date and time of your ceremony. ... non-refundable secure deposit of £216 inclusive of VAT is required to book the date and time of your ceremony.",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:27.058748Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-booking-terms",
+      "authority_id": "brent",
+      "deposit_gbp_or_pct": "£180 non-refundable deposit for the Ceremony Suite; £216 (inclusive of VAT) non-refundable deposit for the Ceremony Garden, both required to book the date and time of the ceremony",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

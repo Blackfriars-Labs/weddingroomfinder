@@ -1,0 +1,158 @@
+{
+  "authority_id": "hounslow",
+  "rooms": [
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "The Garden Room at Feltham Lodge is our principal ceremony room, opening onto an original Victorian tiled and wrought-iron veranda with exclusive access to the lawned garden.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-garden-room",
+      "authority_id": "hounslow",
+      "room_name": "Garden Room",
+      "building_name": "Feltham Lodge",
+      "address": "38-40 Harlington Road, West Feltham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "The room can accommodate up to 30 guests and is available for ceremonies on Thursdays, Fridays and Saturdays.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursdays",
+        "Fridays",
+        "Saturdays"
+      ],
+      "booking_method": null,
+      "notes": "From May to September, a Saturday ceremony can also be held outdoors in the garden, weather permitting."
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "The Jasmine Room at Feltham Lodge can accommodate ten guests. This room is only available on Mondays.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-jasmine-room",
+      "authority_id": "hounslow",
+      "room_name": "Jasmine Room",
+      "building_name": "Feltham Lodge",
+      "address": "38-40 Harlington Road, West Feltham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "The Jasmine Room at Feltham Lodge can accommodate ten guests.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Mondays"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "The statutory ceremony room accommodates the couple, two witnesses and two adult guests only. A ceremony in this room is very basic with no enhancements. The room is on the first floor and there is no lift.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-statutory-ceremony-room",
+      "authority_id": "hounslow",
+      "room_name": "Statutory ceremony room",
+      "building_name": "Feltham Lodge",
+      "address": "38-40 Harlington Road, West Feltham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": "the couple, two witnesses and two adult guests only",
+      "is_simple_ceremony_room": true,
+      "step_free_access": false,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesdays"
+      ],
+      "booking_method": "Book by sending an email with your names and contact number to registeroffice@hounslow.gov.uk. Notice of marriage or civil partnership must be given first.",
+      "notes": "These ceremonies are very popular and there is a long wait for ceremony dates. The room is on the first floor and there is no lift."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "inform the registrar to record on your paperwork: Feltham Lodge, 38-40 Harlington Road, West Feltham.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-garden-room-notice-92011fbd",
+      "room_id": "hounslow-room-garden-room",
+      "exact_venue_wording_required": "Feltham Lodge, 38-40 Harlington Road, West Feltham"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "inform the registrar to record on your paperwork: Feltham Lodge, 38-40 Harlington Road, West Feltham.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-jasmine-room-notice-2e35c8a0",
+      "room_id": "hounslow-room-jasmine-room",
+      "exact_venue_wording_required": "Feltham Lodge, 38-40 Harlington Road, West Feltham"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "inform the registrar to record on your paperwork: Hounslow Register Office.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:54.918026Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-statutory-ceremony-room-notice-e874fca6",
+      "room_id": "hounslow-room-statutory-ceremony-room",
+      "exact_venue_wording_required": "Hounslow Register Office"
+    }
+  ]
+}

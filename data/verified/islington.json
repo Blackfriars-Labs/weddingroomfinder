@@ -1,0 +1,708 @@
+{
+  "authority_id": "islington",
+  "rooms": [
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Islington and the City of London have over 40 venues licenced for ceremonies to choose from, with everything from ancient Livery Halls to modern restaurants.",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues",
+      "authority_id": "islington",
+      "room_name": "Licenced venues",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Over 40 external venues across Islington and the City of London are licenced for ceremonies; Say I Do Islington provides registrars to attend but does not book or manage these venues — the venue itself must be booked directly before the registrar's attendance is booked."
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Our most popular ceremony room at Islington Town Hall, Room 99 is a high-ceilinged, airy room in keeping with the elegance of the building.",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99",
+      "authority_id": "islington",
+      "room_name": "Room 99",
+      "building_name": "Islington Town Hall",
+      "address": "Upper Street, London",
+      "postcode": "N1 2UD",
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "Capacity 20 guests",
+      "capacity_includes": "witnesses/guests of any age, including children and babies; the couple, registrars and one professional photographer do not count toward this number",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": "One professional photographer is permitted and does not count toward the guest capacity.",
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday or bank holiday"
+      ],
+      "booking_method": null,
+      "notes": "Pet-friendly: you can bring one pet to your ceremony. Livestreaming is available via E-There. A simple ceremony with no readings lasts around 20 minutes; a fully personalised ceremony may last up to 40 minutes. Separate interviews before the ceremony are only possible for Friday, Saturday or Sunday ceremonies."
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/statutory-room/",
+      "source_snippet": "For those who want the most simple and basic of marriages or civil partnerships, we offer the statutory room.",
+      "fetched_at": "2026-11-07T12:31:27.564920Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-statutory-room",
+      "authority_id": "islington",
+      "room_name": "Statutory Room",
+      "building_name": "Town Hall",
+      "address": "Upper Street, London, N1 2UD",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": "2 adult witnesses (plus the couple and the registrars); no guests, children or babies, and no pets",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": 20,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Only available to Islington and City of London (the square mile) residents; proof of residency required before booking is confirmed. Pets are not permitted in this room (registered assistance animals are welcomed in all rooms)."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Monday to Thursday Ceremony start times between 9am and 4.45pm (inclusive) £727",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-monday-to-thursday-d0eed5c2",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "727.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Friday Ceremony start times between 9am and 4.45pm (inclusive) £774",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-friday-8dc6e4c3",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "774.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Saturday Ceremony start times between 9am and 4.45pm (inclusive) £826",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-saturday-57fd3dd8",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "826.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Monday to Saturday Ceremony start times between 5pm and 9.45pm (inclusive) £941",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-monday-to-saturday-9480b9bd",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "941.00",
+      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 9am and 4.45pm (inclusive) £941",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-sunday-or-bank-holiday-78f8eaf3",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "941.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 5pm and 9.45pm (inclusive) £989",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-licenced-venues-sunday-or-bank-holiday-112cc8b4",
+      "room_id": "islington-room-licenced-venues",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "989.00",
+      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Monday to Thursday\tCeremony start times between 10.00am and 4pm (inclusive)\t£331",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-monday-to-thursday-23cc66df",
+      "room_id": "islington-room-room-99",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "331",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2026-10-18",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Monday to Thursday\tCeremony start times between 10.00am and 4pm (inclusive)\t£331",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-monday-to-thursday-1974952b",
+      "room_id": "islington-room-room-99",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "331",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2027-10-17",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Friday\tCeremony start times between 10.00am and 5pm (inclusive)\t£397",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-friday-5d17ef70",
+      "room_id": "islington-room-room-99",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "397",
+      "time_band": "10.00am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2026-10-18",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Friday\tCeremony start times between 10.00am and 5pm (inclusive)\t£397",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-friday-6b2a7e7e",
+      "room_id": "islington-room-room-99",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "397",
+      "time_band": "10.00am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2027-10-17",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Saturday\tCeremony start times between 10.00am and 7pm (inclusive)\t£478",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-saturday-e9ec113e",
+      "room_id": "islington-room-room-99",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "478",
+      "time_band": "10.00am and 7pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2026-10-18",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Saturday\tCeremony start times between 10.00am and 7pm (inclusive)\t£478",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-saturday-9efd1567",
+      "room_id": "islington-room-room-99",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "478",
+      "time_band": "10.00am and 7pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2027-10-17",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only\tCeremony start times between 11am and 5pm (inclusive)\t£3522",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-sunday-or-bank-holiday-exclusive-use-of-the-town-hall-by-special-arr-bf263e3a-8436f4ee",
+      "room_id": "islington-room-room-99",
+      "day_type": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3522",
+      "time_band": "11am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2026-10-18",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only\tCeremony start times between 11am and 5pm (inclusive)\t£3522",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-sunday-or-bank-holiday-exclusive-use-of-the-town-hall-by-special-arr-bf263e3a-f2833128",
+      "room_id": "islington-room-room-99",
+      "day_type": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3522",
+      "time_band": "11am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2027-10-17",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Monday to Thursday\tCeremony start times between 10.00am and 4pm (inclusive)\t£269",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-monday-to-thursday-8d6c898f",
+      "room_id": "islington-room-room-99",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "269",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-19",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Monday to Thursday\tCeremony start times between 10.00am and 4pm (inclusive)\t£269",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-monday-to-thursday-9790e8f7",
+      "room_id": "islington-room-room-99",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "269",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-10-18",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Friday\tCeremony start times between 10.00am and 4pm (inclusive)\t£357",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-friday-e7a88267",
+      "room_id": "islington-room-room-99",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "357",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-19",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Friday\tCeremony start times between 10.00am and 4pm (inclusive)\t£357",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-friday-a4badb34",
+      "room_id": "islington-room-room-99",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "357",
+      "time_band": "10.00am and 4pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-10-18",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Saturday\tCeremony start times between 10.00am and 6pm (inclusive)\t£438",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-saturday-087116c7",
+      "room_id": "islington-room-room-99",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "438",
+      "time_band": "10.00am and 6pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-19",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Saturday\tCeremony start times between 10.00am and 6pm (inclusive)\t£438",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-saturday-0da31771",
+      "room_id": "islington-room-room-99",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "438",
+      "time_band": "10.00am and 6pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-10-18",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only\tCeremony start times between 11am and 5pm (inclusive)\t£3522",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-sunday-or-bank-holiday-exclusive-use-of-the-town-hall-by-special-arr-bf263e3a-b7aaa205",
+      "room_id": "islington-room-room-99",
+      "day_type": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3522",
+      "time_band": "11am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-19",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
+      "source_snippet": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only\tCeremony start times between 11am and 5pm (inclusive)\t£3522",
+      "fetched_at": "2026-11-07T12:31:25.729043Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:57.182357Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-room-99-sunday-or-bank-holiday-exclusive-use-of-the-town-hall-by-special-arr-bf263e3a-57d6a268",
+      "room_id": "islington-room-room-99",
+      "day_type": "Sunday or bank holiday exclusive use of the Town Hall, by special arrangement only",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3522",
+      "time_band": "11am and 5pm (inclusive)",
+      "includes": "use of the room for the ceremony, the registrars’ attendance and one copy of the certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-10-18",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": []
+}

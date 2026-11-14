@@ -1,0 +1,177 @@
+{
+  "authority_id": "lewisham",
+  "rooms": [
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "The Evelyn Suite has a maximum capacity of 40 (36 guests plus the couple plus two witnesses).",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-evelyn-suite",
+      "authority_id": "lewisham",
+      "room_name": "Evelyn Suite",
+      "building_name": null,
+      "address": "368 Lewisham High Street",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "The Evelyn Suite has a maximum capacity of 40 (36 guests plus the couple plus two witnesses).",
+      "capacity_includes": "36 guests plus the couple plus two witnesses",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to pay the room fee in full at the time of booking. Contact us by email or phone to book.",
+      "notes": null
+    },
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "Suitable for a simple wedding ceremony or signing a Civil Partnership schedule. A maximum of four people can attend - this is the couple and two witnesses.",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-register-office-statutory-room",
+      "authority_id": "lewisham",
+      "room_name": "Register Office (statutory room)",
+      "building_name": null,
+      "address": "368 Lewisham High Street",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "A maximum of four people can attend - this is the couple and two witnesses.",
+      "capacity_includes": "the couple and two witnesses",
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to pay the room fee in full at the time of booking. Contact us by email or phone to book.",
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "Thursday - £304",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-evelyn-suite-thursday-10725da6",
+      "room_id": "lewisham-room-evelyn-suite",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "304",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "Friday - £372",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-evelyn-suite-friday-4c6c3de4",
+      "room_id": "lewisham-room-evelyn-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "372",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "Saturday - £440",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-evelyn-suite-saturday-67048292",
+      "room_id": "lewisham-room-evelyn-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us",
+      "source_snippet": "Wednesday only - £62",
+      "fetched_at": "2026-11-07T12:32:26.070020Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:07.456133Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lewisham-room-register-office-statutory-room-wednesday-only-aa2cf362",
+      "room_id": "lewisham-room-register-office-statutory-room",
+      "day_type": "Wednesday only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": []
+}

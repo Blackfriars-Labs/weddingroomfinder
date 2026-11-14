@@ -1,0 +1,96 @@
+{
+  "authority_id": "southwark",
+  "rooms": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "Camberwell House ceremony fees:",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:19.434917Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-camberwell-house",
+      "authority_id": "southwark",
+      "room_name": "Camberwell House",
+      "building_name": null,
+      "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "Southwark Register Office:",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:19.434917Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-southwark-register-office",
+      "authority_id": "southwark",
+      "room_name": "Southwark Register Office",
+      "building_name": null,
+      "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
+      "source_snippet": "All our fees are non-refundable and non-transferable.",
+      "fetched_at": "2026-11-07T12:33:12.009047Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:19.434917Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-booking-terms",
+      "authority_id": "southwark",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "All our fees are non-refundable and non-transferable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

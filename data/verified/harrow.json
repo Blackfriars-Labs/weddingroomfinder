@@ -1,0 +1,99 @@
+{
+  "authority_id": "harrow",
+  "rooms": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
+      "fetched_at": "2026-11-07T12:30:47.233797Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:49.223341Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-the-pavilion",
+      "authority_id": "harrow",
+      "room_name": "The Pavilion",
+      "building_name": null,
+      "address": "Perceval Square, College Road, Harrow",
+      "postcode": "HA1 1GX",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday",
+        "Saturday"
+      ],
+      "booking_method": "To make a booking or viewing please contact the Register office.",
+      "notes": "Available Monday to Friday 9.30am-12pm and 2pm-4pm, Saturdays 9.30am-11.30am."
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "source_snippet": "This is a brief, simple ceremony held in an administrative office at Harrow Register Office.",
+      "fetched_at": "2026-11-07T12:30:47.233797Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:49.223341Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-harrow-register-office-statutory-ceremony",
+      "authority_id": "harrow",
+      "room_name": "Harrow Register Office (statutory ceremony)",
+      "building_name": null,
+      "address": "Perceval Square, College Road, Harrow",
+      "postcode": "HA1 1GX",
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "You're allowed only 2 guests, and they will also act as your witnesses.",
+      "capacity_includes": "2 guests, who also act as witnesses",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": false,
+      "photography_rules": "no photographs can be taken in the room",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Please call us to arrange a statutory ceremony.",
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "If you need to cancel, re-arrange, or postpone your ceremony at the Pavillion, do so within 14 days of the ceremony. We charge a £25 administration fee.",
+      "fetched_at": "2026-11-07T12:30:45.261334Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:49.223341Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-booking-terms",
+      "authority_id": "harrow",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "If you need to cancel, re-arrange, or postpone your ceremony at the Pavillion, do so within 14 days of the ceremony. We charge a £25 administration fee. If you provide less than 14 days notice we'll charge you the full fee. For an approved external venue you must provide at least 3 months’ notice before the ceremony; if you provide less than 3 months notice you’ll be charged the full fee.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

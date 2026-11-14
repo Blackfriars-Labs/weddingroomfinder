@@ -1,0 +1,750 @@
+{
+  "authority_id": "wandsworth",
+  "rooms": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "The Elizabeth Room\t10",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room",
+      "authority_id": "wandsworth",
+      "room_name": "The Elizabeth Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "The Elizabeth Room\t10",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/ceremonies-in-the-victoria-room/",
+      "source_snippet": "The Victoria Room accommodates up to 25 people.",
+      "fetched_at": "2026-11-07T12:33:38.017489Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room",
+      "authority_id": "wandsworth",
+      "room_name": "The Victoria Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "The Victoria Room accommodates up to 25 people.",
+      "capacity_includes": "all attendees including the couple, witnesses, guests, children, and photographer",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "This room does not have an aisle."
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "The Alexandra Room\t45",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-alexandra-room",
+      "authority_id": "wandsworth",
+      "room_name": "The Alexandra Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "The Alexandra Room\t45",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "The Grand Chamber\t100",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber",
+      "authority_id": "wandsworth",
+      "room_name": "The Grand Chamber",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "The Grand Chamber\t100",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "The Mayor's Parlour\t8",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-mayor-s-parlour",
+      "authority_id": "wandsworth",
+      "room_name": "The Mayor's Parlour",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "The Mayor's Parlour\t8",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "Monday (Simple ceremony - Couple plus two witnesses only) £61",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room-monday-simple-ceremony-couple-plus-two-witnesses-only-82991514",
+      "room_id": "wandsworth-room-the-elizabeth-room",
+      "day_type": "Monday (Simple ceremony - Couple plus two witnesses only)",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "61.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "Tuesday to Friday £137",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room-tuesday-to-friday-89efbd23",
+      "room_id": "wandsworth-room-the-elizabeth-room",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "137.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£193",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room-saturday-4d1a1f18",
+      "room_id": "wandsworth-room-the-elizabeth-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "193.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£12.50 per certificate (statutory fee)",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room-fee-fac7e1b4",
+      "room_id": "wandsworth-room-the-elizabeth-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£221",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-weekday-c79c79e6",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "day_type": "Weekday",
+      "day_type_normalised": null,
+      "amount_gbp": "221.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£243",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-saturday-74aa730d",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "243.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£12.50 per certificate (statutory fee)",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-fee-7c16e25a",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£255",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-alexandra-room-weekday-52eda0ae",
+      "room_id": "wandsworth-room-the-alexandra-room",
+      "day_type": "Weekday",
+      "day_type_normalised": null,
+      "amount_gbp": "255.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£325",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-alexandra-room-saturday-77c2d02a",
+      "room_id": "wandsworth-room-the-alexandra-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "325.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£12.50 per certificate (statutory fee)",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-alexandra-room-fee-11aa9b73",
+      "room_id": "wandsworth-room-the-alexandra-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£474",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber-weekday-f1c525e0",
+      "room_id": "wandsworth-room-the-grand-chamber",
+      "day_type": "Weekday",
+      "day_type_normalised": null,
+      "amount_gbp": "474.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£625",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber-saturday-d63a714f",
+      "room_id": "wandsworth-room-the-grand-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "625.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£711",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber-sunday-bank-holiday-fc12fdbe",
+      "room_id": "wandsworth-room-the-grand-chamber",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "711.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£12.50 per certificate (statutory fee)",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber-fee-fe3ed706",
+      "room_id": "wandsworth-room-the-grand-chamber",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£518",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-mayor-s-parlour-saturday-85ba85aa",
+      "room_id": "wandsworth-room-the-mayor-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "518.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£655",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-mayor-s-parlour-sunday-bank-holiday-215291bb",
+      "room_id": "wandsworth-room-the-mayor-s-parlour",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "655.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "£12.50 per certificate (statutory fee)",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-mayor-s-parlour-fee-d3eb079a",
+      "room_id": "wandsworth-room-the-mayor-s-parlour",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/ceremonies-in-the-victoria-room/",
+      "source_snippet": "Weekdays: £221 plus £12.50 per certificate",
+      "fetched_at": "2026-11-07T12:33:38.017489Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-weekdays-569a0db3",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "day_type": "Weekdays",
+      "day_type_normalised": null,
+      "amount_gbp": "221.00",
+      "time_band": null,
+      "includes": "Choice of ceremony, choice of music, personal vows, a reading",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/ceremonies-in-the-victoria-room/",
+      "source_snippet": "Saturdays: £243 plus £12.50 per certificate",
+      "fetched_at": "2026-11-07T12:33:38.017489Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-saturdays-83b4642d",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "243.00",
+      "time_band": null,
+      "includes": "Choice of ceremony, choice of music, personal vows, a reading",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/book-a-ceremony/",
+      "source_snippet": "A non-refundable booking fee of £61 is required at the time of booking.",
+      "fetched_at": "2026-11-07T12:33:35.948679Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-booking-terms",
+      "authority_id": "wandsworth",
+      "deposit_gbp_or_pct": "£61 non-refundable booking fee",
+      "balance_due_rule": "Any outstanding balance is due no later than 2 months before the ceremony. If your booking is within two months the full fee is payable at the time of booking.",
+      "amendment_fee_gbp": "30.00",
+      "cancellation_rules": "The booking fee is non-refundable. The Register Office reserves the right to cancel a ceremony if payment has not been received.",
+      "discount_schemes": "Couples who are eligible for the Access for All scheme (Wandsworth residents only) can reduce the cost of their ceremony.",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/ceremonies-in-the-victoria-room/",
+      "source_snippet": "If giving notice for a ceremony in this room the venue must be recorded as:",
+      "fetched_at": "2026-11-07T12:33:38.017489Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-victoria-room-notice-5a8c726c",
+      "room_id": "wandsworth-room-the-victoria-room",
+      "exact_venue_wording_required": "The Town Hall, Wandsworth High Street, London"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/",
+      "source_snippet": "your marriage or civil partnership notice should list The Town Hall, Wandsworth High Street, London in the description",
+      "fetched_at": "2026-11-07T12:33:43.951098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-mayor-s-parlour-notice-8eace2dd",
+      "room_id": "wandsworth-room-the-mayor-s-parlour",
+      "exact_venue_wording_required": "The Town Hall, Wandsworth High Street, London"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/",
+      "source_snippet": "your marriage or civil partnership notice should list The Town Hall, Wandsworth High Street, London in the description",
+      "fetched_at": "2026-11-07T12:33:43.951098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-elizabeth-room-notice-8491f043",
+      "room_id": "wandsworth-room-the-elizabeth-room",
+      "exact_venue_wording_required": "The Town Hall, Wandsworth High Street, London"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/",
+      "source_snippet": "your marriage or civil partnership notice should list The Town Hall, Wandsworth High Street, London in the description",
+      "fetched_at": "2026-11-07T12:33:43.951098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-alexandra-room-notice-a1e1c1d1",
+      "room_id": "wandsworth-room-the-alexandra-room",
+      "exact_venue_wording_required": "The Town Hall, Wandsworth High Street, London"
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/",
+      "source_snippet": "your marriage or civil partnership notice should list The Town Hall, Wandsworth High Street, London in the description",
+      "fetched_at": "2026-11-07T12:33:43.951098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:29.202282Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wandsworth-room-the-grand-chamber-notice-6e6ba10e",
+      "room_id": "wandsworth-room-the-grand-chamber",
+      "exact_venue_wording_required": "The Town Hall, Wandsworth High Street, London"
+    }
+  ]
+}

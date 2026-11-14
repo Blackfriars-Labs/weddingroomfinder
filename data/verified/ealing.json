@@ -1,0 +1,64 @@
+{
+  "authority_id": "ealing",
+  "rooms": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "source_snippet": "Our main venue is The Small Hall, The Brentham Club, 38A Meadvale Road, London W5",
+      "fetched_at": "2026-11-07T12:29:56.403360Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:37.193783Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-room-the-small-hall",
+      "authority_id": "ealing",
+      "room_name": "The Small Hall",
+      "building_name": "The Brentham Club",
+      "address": "38A Meadvale Road, London W5",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "The room can hold up to 30 guests",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "source_snippet": "A non-refundable deposit of £250 is payable to make the booking.",
+      "fetched_at": "2026-11-07T12:29:56.403360Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:37.193783Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-booking-terms",
+      "authority_id": "ealing",
+      "deposit_gbp_or_pct": "£250 (non-refundable)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

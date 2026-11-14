@@ -1,0 +1,40 @@
+{
+  "authority_id": "bromley",
+  "rooms": [
+    {
+      "source_url": "https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies",
+      "source_snippet": "Our new ceremony room is licensed for up to 50 guests.",
+      "fetched_at": "2026-11-07T12:29:27.840878Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:29.375000Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bromley-room-the-ceremony-room",
+      "authority_id": "bromley",
+      "room_name": "The Ceremony Room",
+      "building_name": "Bromley Civic Centre",
+      "address": "Churchill Court, 2 Westmoreland Road, Bromley",
+      "postcode": "BR1 1AS",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Our new ceremony room is licensed for up to 50 guests.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "Photos can be taken inside the ceremony room to capture your special moment!",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Please complete the enquiry form with your preferred dates, and a member of our team will respond within 15 working days.",
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": []
+}

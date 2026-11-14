@@ -1,0 +1,66 @@
+{
+  "authority_id": "kensington-and-chelsea",
+  "rooms": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "The Brydon Room is a beautiful and stylish location offering a unique setting for your special occasion.",
+      "fetched_at": "2026-11-07T12:31:36.713222Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:59.308533Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room",
+      "authority_id": "kensington-and-chelsea",
+      "room_name": "The Brydon Room",
+      "building_name": "Chelsea Old Town Hall",
+      "address": "King's Rd, Chelsea, London",
+      "postcode": "SW3 5EE",
+      "nearest_station": null,
+      "capacity_total": 38,
+      "capacity_source_snippet": "it is able to seat parties of up to 38 guests.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Sunday"
+      ],
+      "booking_method": null,
+      "notes": "The Brydon Room is available every day of the week."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/about-registrars-service/fees-and-charges-registrations-and-related-services",
+      "source_snippet": "The fee is refundable if you cancel two working days before your appointment. Ceremony attendance fees are refundable.",
+      "fetched_at": "2026-11-07T12:31:34.253600Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:59.308533Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-booking-terms",
+      "authority_id": "kensington-and-chelsea",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "The fee is refundable if you cancel two working days before your appointment. Ceremony attendance fees are refundable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

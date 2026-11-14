@@ -1,0 +1,96 @@
+{
+  "authority_id": "kingston-upon-thames",
+  "rooms": [
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/wedding-and-civil-partnership-venues",
+      "source_snippet": "The Acorn Room at The Old Court House offers a full ceremony, with the option for personal touches and seating for up to 8 guests.",
+      "fetched_at": "2026-11-07T12:31:58.280338Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:01.807814Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kingston-upon-thames-room-the-acorn-room",
+      "authority_id": "kingston-upon-thames",
+      "room_name": "The Acorn Room",
+      "building_name": "The Old Court House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "The Acorn Room at The Old Court House offers a full ceremony, with the option for personal touches and seating for up to 8 guests.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "To enquire about availability for any of our venues or ceremony rooms, please complete a booking request form.",
+      "notes": null
+    },
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/wedding-and-civil-partnership-venues",
+      "source_snippet": "A basic legal marriage or civil partnership held in a working office. Availability is limited and appointments are restricted to specific days and times.",
+      "fetched_at": "2026-11-07T12:31:58.280338Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:01.807814Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kingston-upon-thames-room-statutory-ceremony-kingston-register-office",
+      "authority_id": "kingston-upon-thames",
+      "room_name": "Statutory ceremony (Kingston Register Office)",
+      "building_name": "The Old Court House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "Only two guests may attend and they must act as your witnesses.",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/fees-and-cancellation-terms",
+      "source_snippet": "at the time of booking you shall pay to the Royal Borough of Kingston upon Thames a fee of £50.00 for a ceremony at a licensed venue (booking fee)",
+      "fetched_at": "2026-11-07T12:31:55.821685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:01.807814Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kingston-upon-thames-booking-terms",
+      "authority_id": "kingston-upon-thames",
+      "deposit_gbp_or_pct": "£50.00 booking fee",
+      "balance_due_rule": "All fees, including the booking fee and amendment fee, are payable 6 weeks prior to the ceremony and once paid are non-refundable in all circumstances.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "The registration service will cancel your ceremony if the fees have not been paid at least 4 weeks prior to the ceremony, or the legal preliminaries have not been completed. If a major emergency or Force Majeure event means the ceremony cannot take place, the registration service will refund the booking fee only.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": []
+}

@@ -1,0 +1,72 @@
+{
+  "authority_id": "newham",
+  "rooms": [
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "source_snippet": "You can hold your ceremony in our register office room with just your two witnesses present.",
+      "fetched_at": "2026-11-07T12:32:48.967893Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:12.446284Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-newham-register-office",
+      "authority_id": "newham",
+      "room_name": "Newham Register Office",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "You can hold your ceremony in our register office room with just your two witnesses present.",
+      "capacity_includes": "the couple and two witnesses",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to give your notice to marry at Newham Register Office to have this room.",
+      "notes": "Due to the limited availability of this option it is usually booked for a minimum of ten months or so ahead."
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3",
+      "source_snippet": "The Old Court Room at East Ham Town Hall which can accommodate up to 50 people for a weekday ceremony",
+      "fetched_at": "2026-11-07T12:32:48.967893Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:58:12.446284Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room",
+      "authority_id": "newham",
+      "room_name": "The Old Court Room",
+      "building_name": "East Ham Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Old Court Room at East Ham Town Hall which can accommodate up to 50 people for a weekday ceremony",
+      "capacity_includes": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "You will need to give your notices to marry at East Ham Town Hall to use this room for your ceremony.",
+      "notes": "Can accommodate up to 80 people at weekend ceremonies by prior arrangement."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": []
+}
