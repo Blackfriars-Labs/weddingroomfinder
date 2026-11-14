@@ -6,12 +6,12 @@
 
   var tbody = table.tBodies[0];
   var headerRow = table.tHead.rows[0];
-  var filterRow = table.tHead.rows[1];
+  var headers = Array.prototype.slice.call(headerRow.cells);
   var daySelect = document.getElementById("day-select");
 
   var availableColumnIndex = -1;
-  for (var i = 0; i < headerRow.cells.length; i++) {
-    if (headerRow.cells[i].getAttribute("data-col") === "available") {
+  for (var i = 0; i < headers.length; i++) {
+    if (headers[i].getAttribute("data-col") === "available") {
       availableColumnIndex = i;
       break;
     }
@@ -141,7 +141,8 @@
         continue;
       }
       var days = (row.getAttribute("data-days") || "").split(",");
-      var available = days.indexOf(dayToken) !== -1 || (bankHoliday && days.indexOf("bank_holiday") !== -1);
+      var available =
+        days.indexOf(dayToken) !== -1 || (bankHoliday && days.indexOf("bank_holiday") !== -1);
       cell.textContent = available ? "Yes" : "No";
     }
   }
@@ -151,78 +152,232 @@
     updateAvailability();
   }
 
-  function applyFilters() {
-    if (!filterRow) return;
-    var filters = [];
-    for (var i = 0; i < filterRow.cells.length; i++) {
-      var input = filterRow.cells[i].querySelector("input");
-      filters.push(input ? input.value.trim().toLowerCase() : "");
+  // --- Excel-style per-column sort + filter ---
+
+  function cellDisplayValue(cell) {
+    return cell ? cell.textContent.trim() : "";
+  }
+
+  function cellSortValue(cell) {
+    if (cell && cell.hasAttribute("data-sort")) {
+      return cell.getAttribute("data-sort");
     }
+    return cellDisplayValue(cell);
+  }
+
+  // column index -> Set of currently-allowed display values, or absent for "no filter"
+  var columnFilters = {};
+
+  function applyAllFilters() {
     for (var r = 0; r < tbody.rows.length; r++) {
       var row = tbody.rows[r];
       var visible = true;
-      for (var c = 0; c < filters.length; c++) {
-        if (!filters[c]) continue;
-        var cell = row.cells[c];
-        var text = cell ? cell.textContent.toLowerCase() : "";
-        if (text.indexOf(filters[c]) === -1) {
+      for (var colIndex in columnFilters) {
+        if (!Object.prototype.hasOwnProperty.call(columnFilters, colIndex)) continue;
+        var allowed = columnFilters[colIndex];
+        if (!allowed.has(cellDisplayValue(row.cells[colIndex]))) {
           visible = false;
           break;
         }
       }
       row.style.display = visible ? "" : "none";
     }
+    for (var h = 0; h < headers.length; h++) {
+      headers[h].classList.toggle("filtered", Object.prototype.hasOwnProperty.call(columnFilters, h));
+    }
   }
 
-  if (filterRow) {
-    for (var f = 0; f < filterRow.cells.length; f++) {
-      var filterInput = filterRow.cells[f].querySelector("input");
-      if (filterInput) filterInput.addEventListener("input", applyFilters);
+  function uniqueValuesFor(colIndex) {
+    var values = [];
+    var seen = {};
+    for (var r = 0; r < tbody.rows.length; r++) {
+      var text = cellDisplayValue(tbody.rows[r].cells[colIndex]);
+      if (!Object.prototype.hasOwnProperty.call(seen, text)) {
+        seen[text] = true;
+        values.push(text);
+      }
     }
+    var isNumber = headers[colIndex].getAttribute("data-type") === "number";
+    values.sort(function (a, b) {
+      if (isNumber) {
+        var an = a === "not stated" ? Infinity : parseFloat(a.replace(/,/g, ""));
+        var bn = b === "not stated" ? Infinity : parseFloat(b.replace(/,/g, ""));
+        return an - bn;
+      }
+      return a.localeCompare(b);
+    });
+    return values;
   }
 
   var sortState = { index: -1, ascending: true };
 
-  function cellSortValue(cell) {
-    if (!cell) return "";
-    if (cell.hasAttribute("data-sort")) {
-      var raw = cell.getAttribute("data-sort");
-      if (raw === "") return null;
-      var num = parseFloat(raw);
-      return isNaN(num) ? raw.toLowerCase() : num;
-    }
-    return cell.textContent.trim().toLowerCase();
-  }
-
-  function sortBy(index) {
-    var ascending = sortState.index === index ? !sortState.ascending : true;
+  function sortBy(index, ascending) {
     sortState = { index: index, ascending: ascending };
+    var isNumber = headers[index].getAttribute("data-type") === "number";
     var rows = Array.prototype.slice.call(tbody.rows);
     rows.sort(function (a, b) {
       var av = cellSortValue(a.cells[index]);
       var bv = cellSortValue(b.cells[index]);
-      if (av === null) return bv === null ? 0 : 1;
-      if (bv === null) return -1;
+      if (isNumber) {
+        var an = av === "" ? null : parseFloat(av);
+        var bn = bv === "" ? null : parseFloat(bv);
+        if (an === null) return bn === null ? 0 : 1;
+        if (bn === null) return -1;
+        return ascending ? an - bn : bn - an;
+      }
+      av = String(av).toLowerCase();
+      bv = String(bv).toLowerCase();
       if (av < bv) return ascending ? -1 : 1;
       if (av > bv) return ascending ? 1 : -1;
       return 0;
     });
-    for (var r = 0; r < rows.length; r++) {
-      tbody.appendChild(rows[r]);
+    for (var r = 0; r < rows.length; r++) tbody.appendChild(rows[r]);
+    for (var h = 0; h < headers.length; h++) {
+      headers[h].classList.remove("sort-asc", "sort-desc");
     }
-    for (var h = 0; h < headerRow.cells.length; h++) {
-      headerRow.cells[h].classList.remove("sort-asc", "sort-desc");
-    }
-    headerRow.cells[index].classList.add(ascending ? "sort-asc" : "sort-desc");
+    headers[index].classList.add(ascending ? "sort-asc" : "sort-desc");
   }
 
-  for (var s = 0; s < headerRow.cells.length; s++) {
-    (function (index) {
-      var th = headerRow.cells[index];
-      th.classList.add("sortable");
-      th.addEventListener("click", function () {
-        sortBy(index);
-      });
-    })(s);
+  var openMenu = null;
+
+  function closeMenu() {
+    if (openMenu) {
+      openMenu.remove();
+      openMenu = null;
+    }
   }
+
+  document.addEventListener("click", function () {
+    closeMenu();
+  });
+
+  function buildMenu(th, colIndex) {
+    var isNumber = th.getAttribute("data-type") === "number";
+    var menu = document.createElement("div");
+    menu.className = "col-menu";
+    menu.addEventListener("click", function (event) {
+      event.stopPropagation();
+    });
+
+    var sortAsc = document.createElement("button");
+    sortAsc.type = "button";
+    sortAsc.className = "col-menu-item";
+    sortAsc.textContent = isNumber ? "Sort Smallest to Largest" : "Sort A to Z";
+    sortAsc.addEventListener("click", function () {
+      sortBy(colIndex, true);
+      closeMenu();
+    });
+
+    var sortDesc = document.createElement("button");
+    sortDesc.type = "button";
+    sortDesc.className = "col-menu-item";
+    sortDesc.textContent = isNumber ? "Sort Largest to Smallest" : "Sort Z to A";
+    sortDesc.addEventListener("click", function () {
+      sortBy(colIndex, false);
+      closeMenu();
+    });
+
+    var divider = document.createElement("hr");
+
+    var search = document.createElement("input");
+    search.type = "text";
+    search.className = "col-menu-search";
+    search.placeholder = "Search";
+
+    var valuesBox = document.createElement("div");
+    valuesBox.className = "col-menu-values";
+
+    var allValues = uniqueValuesFor(colIndex);
+    var currentlyAllowed = Object.prototype.hasOwnProperty.call(columnFilters, colIndex)
+      ? columnFilters[colIndex]
+      : null;
+
+    var selectAllLabel = document.createElement("label");
+    selectAllLabel.className = "col-menu-select-all";
+    var selectAllCheckbox = document.createElement("input");
+    selectAllCheckbox.type = "checkbox";
+    selectAllCheckbox.checked = true;
+    selectAllLabel.appendChild(selectAllCheckbox);
+    selectAllLabel.appendChild(document.createTextNode(" (Select All)"));
+
+    var items = [];
+    allValues.forEach(function (value) {
+      var label = document.createElement("label");
+      label.className = "col-menu-value";
+      var checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.checked = currentlyAllowed ? currentlyAllowed.has(value) : true;
+      label.appendChild(checkbox);
+      label.appendChild(document.createTextNode(" " + (value === "" ? "(blank)" : value)));
+      valuesBox.appendChild(label);
+      items.push({ value: value, checkbox: checkbox, label: label });
+      if (!checkbox.checked) selectAllCheckbox.checked = false;
+    });
+
+    selectAllCheckbox.addEventListener("change", function () {
+      items.forEach(function (item) {
+        if (item.label.style.display !== "none") item.checkbox.checked = selectAllCheckbox.checked;
+      });
+    });
+
+    search.addEventListener("input", function () {
+      var term = search.value.toLowerCase();
+      items.forEach(function (item) {
+        item.label.style.display = item.value.toLowerCase().indexOf(term) === -1 ? "none" : "";
+      });
+    });
+
+    var actions = document.createElement("div");
+    actions.className = "col-menu-actions";
+    var okButton = document.createElement("button");
+    okButton.type = "button";
+    okButton.className = "col-menu-ok";
+    okButton.textContent = "OK";
+    okButton.addEventListener("click", function () {
+      var checked = items
+        .filter(function (item) {
+          return item.checkbox.checked;
+        })
+        .map(function (item) {
+          return item.value;
+        });
+      if (checked.length === allValues.length) {
+        delete columnFilters[colIndex];
+      } else {
+        columnFilters[colIndex] = new Set(checked);
+      }
+      applyAllFilters();
+      closeMenu();
+    });
+    var cancelButton = document.createElement("button");
+    cancelButton.type = "button";
+    cancelButton.className = "col-menu-cancel";
+    cancelButton.textContent = "Cancel";
+    cancelButton.addEventListener("click", closeMenu);
+
+    actions.appendChild(okButton);
+    actions.appendChild(cancelButton);
+
+    menu.appendChild(sortAsc);
+    menu.appendChild(sortDesc);
+    menu.appendChild(divider);
+    menu.appendChild(search);
+    menu.appendChild(selectAllLabel);
+    menu.appendChild(valuesBox);
+    menu.appendChild(actions);
+    return menu;
+  }
+
+  headers.forEach(function (th, index) {
+    th.classList.add("sortable");
+    th.addEventListener("click", function (event) {
+      var alreadyOpen = openMenu && th.contains(openMenu);
+      closeMenu();
+      if (alreadyOpen) return;
+      var menu = buildMenu(th, index);
+      th.appendChild(menu);
+      openMenu = menu;
+      event.stopPropagation();
+    });
+  });
 })();

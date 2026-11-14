@@ -37,7 +37,7 @@
         <th>Amendment fee</th>
         <td>
           {% if authority.booking_terms.amendment_fee_gbp is not none %}
-          £{{ authority.booking_terms.amendment_fee_gbp }} ({{ authority.booking_terms.validity_period }})
+          £{{ authority.booking_terms.amendment_fee_gbp | money }} ({{ authority.booking_terms.validity_period }})
           {% else %}not stated{% endif %}
         </td>
       </tr>

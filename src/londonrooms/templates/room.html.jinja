@@ -45,8 +45,8 @@
       {% for fee in room.fees %}
       <tr>
         <td>{{ fee.day_type or "not stated" }}</td>
-        <td>{% if fee.amount_gbp is not none %}£{{ fee.amount_gbp }}{% else %}not stated{% endif %}</td>
-        <td>{% if fee.certificate_fee_gbp is not none %}£{{ fee.certificate_fee_gbp }}{% else %}not stated{% endif %}</td>
+        <td>{% if fee.amount_gbp is not none %}£{{ fee.amount_gbp | money }}{% else %}not stated{% endif %}</td>
+        <td>{% if fee.certificate_fee_gbp is not none %}£{{ fee.certificate_fee_gbp | money }}{% else %}not stated{% endif %}</td>
         <td>{{ fee.includes or "not stated" }}</td>
         <td>{{ fee.validity_period }} ({{ fee.validity_basis_label }})</td>
         <td><a href="{{ fee.source_url }}">council page</a></td>

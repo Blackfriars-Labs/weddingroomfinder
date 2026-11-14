@@ -277,6 +277,7 @@ def _environment() -> Environment:
     env.filters["yesno"] = lambda value: (
         "Not stated" if value is None else ("Yes" if value else "No")
     )
+    env.filters["money"] = lambda value: "not stated" if value is None else format(value, ",.2f")
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
         how_to_use_note=HOW_TO_USE_NOTE,

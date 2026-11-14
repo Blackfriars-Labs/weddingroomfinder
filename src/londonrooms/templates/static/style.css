@@ -35,18 +35,7 @@ main {
 
 a { color: var(--link); }
 
-.site-header {
-  border-bottom: 1px solid var(--border);
-  padding: 1rem;
-}
-
-.site-title {
-  font-size: 1.2rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-
-.disclaimer, .site-footer p {
+.site-footer p {
   color: var(--muted);
   font-size: 0.85rem;
   max-width: 960px;
@@ -112,9 +101,19 @@ blockquote {
   margin: 0;
 }
 
+/* A bounded, independently-scrolling panel: `overflow-x: auto` alone would
+   implicitly force overflow-y to `auto` too (per the CSS overflow spec), and
+   with no height limit that box never actually scrolls — so `position:
+   sticky` on the header has no scrolling ancestor to stick within and does
+   nothing. Giving the panel a real max-height makes it the sticky header's
+   scrollport, so the header freezes as the table's own rows scroll beneath
+   it, independent of the rest of the page. */
 .table-scroll {
-  overflow-x: auto;
+  overflow: auto;
+  max-height: 75vh;
   margin-bottom: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
 }
 
 table.compare {
@@ -150,18 +149,22 @@ table.compare thead th {
   position: sticky;
   top: 0;
   background: var(--bg);
-  z-index: 1;
+  z-index: 2;
 }
 
 table.compare th.sortable {
+  /* `position: sticky` (set on thead th, above) already establishes a
+     containing block for the absolutely-positioned .col-menu dropdown, same
+     as `relative` would — setting `relative` here too would just win the
+     cascade on specificity and silently turn the sticky header off. */
   cursor: pointer;
   user-select: none;
 }
 
 table.compare th.sortable::after {
-  content: " ↕";
+  content: " ▾";
   color: var(--muted);
-  font-size: 0.75em;
+  font-size: 0.8em;
 }
 
 table.compare th.sort-asc::after {
@@ -174,24 +177,119 @@ table.compare th.sort-desc::after {
   color: var(--fg);
 }
 
-table.compare tr.filters th {
-  padding: 0.15rem 0.25rem;
-  position: sticky;
-  top: 1.6rem;
-  background: var(--bg);
-  z-index: 1;
+table.compare th.filtered::after {
+  color: var(--link);
+  font-weight: 700;
 }
 
-table.compare tr.filters input {
+/* --- Excel-style column menu --- */
+
+table.compare th:nth-last-child(-n + 3) .col-menu {
+  left: auto;
+  right: 0;
+}
+
+.col-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 13rem;
+  max-width: 16rem;
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.25);
+  padding: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 400;
+  text-transform: none;
+  white-space: normal;
+  cursor: default;
+}
+
+.col-menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  padding: 0.3rem 0.4rem;
+  border-radius: 0.2rem;
+  cursor: pointer;
+}
+
+.col-menu-item:hover {
+  background: var(--border);
+}
+
+.col-menu hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 0.3rem 0;
+}
+
+.col-menu-search {
   display: block;
   box-sizing: border-box;
   width: 100%;
-  min-width: 0;
   font: inherit;
-  font-size: 0.65rem;
   color: inherit;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 0.2rem;
-  padding: 0.1rem 0.2rem;
+  padding: 0.25rem 0.4rem;
+  margin-bottom: 0.3rem;
+}
+
+.col-menu-select-all {
+  display: block;
+  padding: 0.2rem 0.4rem;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 0.2rem;
+}
+
+.col-menu-values {
+  max-height: 11rem;
+  overflow-y: auto;
+  margin-bottom: 0.3rem;
+}
+
+.col-menu-value {
+  display: block;
+  padding: 0.15rem 0.4rem;
+  overflow-wrap: anywhere;
+}
+
+.col-menu-select-all input, .col-menu-value input {
+  margin-right: 0.35rem;
+}
+
+.col-menu-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.col-menu-ok, .col-menu-cancel {
+  font: inherit;
+  padding: 0.25rem 0.7rem;
+  border-radius: 0.2rem;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.col-menu-ok {
+  background: var(--link);
+  color: #fff;
+  border-color: var(--link);
+}
+
+.col-menu-cancel {
+  background: var(--bg);
+  color: inherit;
 }
