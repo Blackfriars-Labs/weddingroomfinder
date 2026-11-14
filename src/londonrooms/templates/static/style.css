@@ -28,7 +28,7 @@ body {
 }
 
 main {
-  max-width: 960px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 1.5rem 1rem 3rem;
 }
@@ -86,4 +86,94 @@ blockquote {
   margin: 0.25rem 0;
   padding-left: 0.75rem;
   border-left: 3px solid var(--border);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.toolbar select {
+  margin-left: 0.4rem;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  padding: 0.15rem 0.3rem;
+}
+
+.toolbar .hint {
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+table.compare {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+table.compare th, table.compare td {
+  padding: 0.3rem 0.5rem;
+}
+
+table.compare td {
+  white-space: normal;
+  min-width: 7rem;
+}
+
+table.compare thead th {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 1;
+}
+
+table.compare th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+table.compare th.sortable::after {
+  content: " ↕";
+  color: var(--muted);
+  font-size: 0.75em;
+}
+
+table.compare th.sort-asc::after {
+  content: " ▲";
+  color: var(--fg);
+}
+
+table.compare th.sort-desc::after {
+  content: " ▼";
+  color: var(--fg);
+}
+
+table.compare tr.filters th {
+  padding: 0.2rem 0.3rem;
+  position: sticky;
+  top: 1.9rem;
+  background: var(--bg);
+  z-index: 1;
+}
+
+table.compare tr.filters input {
+  width: 100%;
+  font: inherit;
+  font-size: 0.78rem;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 0.2rem;
+  padding: 0.15rem 0.3rem;
 }

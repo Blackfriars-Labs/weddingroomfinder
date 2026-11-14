@@ -2,89 +2,74 @@
 {% block title %}London ceremony room comparison{% endblock %}
 {% block content %}
 <h1>Compare ceremony rooms across London</h1>
-<p>{{ site.authorities | length }} authorit{{ "y" if site.authorities | length == 1 else "ies" }},
-  {{ site.authorities | map(attribute="rooms") | map("length") | sum }} rooms.</p>
+<p>{{ site.index_rows | length }} room{{ "s" if site.index_rows | length != 1 else "" }} across
+  {{ site.authorities | length }} authorit{{ "y" if site.authorities | length == 1 else "ies" }}.</p>
 
-<section>
-  <h2>Authorities</h2>
-  <table>
+<div class="toolbar">
+  <label for="day-select">Ceremony day:
+    <select id="day-select">
+      <option value="">Any day</option>
+      <option value="monday">Monday</option>
+      <option value="tuesday">Tuesday</option>
+      <option value="wednesday">Wednesday</option>
+      <option value="thursday">Thursday</option>
+      <option value="friday">Friday</option>
+      <option value="saturday">Saturday</option>
+      <option value="sunday">Sunday</option>
+      <option value="bank_holiday">Bank holiday</option>
+    </select>
+  </label>
+  <p class="hint">Click a column heading to sort it. Type in the box under a heading to filter that column.</p>
+</div>
+
+<div class="table-scroll">
+  <table class="compare">
     <thead>
-      <tr><th>Authority</th><th>Rooms</th><th>Registration service</th></tr>
+      <tr>
+        <th>Authority</th>
+        <th>Room</th>
+        <th>Capacity</th>
+        <th>Fees — week day</th>
+        <th>Fees — Saturday</th>
+        <th>Fees — Sunday / bank holiday</th>
+        <th>Registrar attendance fee</th>
+        <th>Address</th>
+        <th>First day of availability</th>
+        <th data-col="available">Available on selected day?</th>
+      </tr>
+      <tr class="filters">
+        <th><input type="text" aria-label="Filter Authority"></th>
+        <th><input type="text" aria-label="Filter Room"></th>
+        <th><input type="text" aria-label="Filter Capacity"></th>
+        <th><input type="text" aria-label="Filter week day fees"></th>
+        <th><input type="text" aria-label="Filter Saturday fees"></th>
+        <th><input type="text" aria-label="Filter Sunday or bank holiday fees"></th>
+        <th><input type="text" aria-label="Filter registrar attendance fee"></th>
+        <th><input type="text" aria-label="Filter address"></th>
+        <th><input type="text" aria-label="Filter first day of availability"></th>
+        <th></th>
+      </tr>
     </thead>
     <tbody>
-      {% for page in site.authorities %}
-      <tr>
-        <td><a href="authorities/{{ page.authority_id }}/index.html">{{ page.authority.name }}</a></td>
-        <td>{{ page.rooms | length }}</td>
-        <td>
-          {% if page.authority.registration_service_url %}
-          <a href="{{ page.authority.registration_service_url }}">council page</a>
-          {% else %}
-          not stated
-          {% endif %}
+      {% for row in site.index_rows %}
+      <tr data-days="{{ row.available_days | join(',') }}">
+        <td><a href="authorities/{{ row.authority_id }}/index.html">{{ row.authority_name }}</a></td>
+        <td><a href="rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a></td>
+        <td data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
+          {{ row.capacity_total if row.capacity_total is not none else "not stated" }}
         </td>
+        <td>{{ row.weekday_fee }}</td>
+        <td>{{ row.saturday_fee }}</td>
+        <td>{{ row.sunday_bank_holiday_fee }}</td>
+        <td>{{ row.registrar_fee }}</td>
+        <td>{{ row.address }}</td>
+        <td>{{ row.first_availability }}</td>
+        <td>–</td>
       </tr>
       {% endfor %}
     </tbody>
   </table>
-</section>
-
-<section>
-  <h2>Rooms and capacity</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>Authority</th><th>Room</th><th>Capacity</th><th>Step-free access</th>
-        <th>Music allowed</th><th>Last verified</th>
-      </tr>
-    </thead>
-    <tbody>
-      {% for page in site.authorities %}
-      {% for room_page in page.rooms %}
-      <tr>
-        <td>{{ page.authority.name }}</td>
-        <td><a href="rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a></td>
-        <td>{{ room_page.room.capacity_total if room_page.room.capacity_total is not none else "not stated" }}</td>
-        <td>{{ room_page.room.step_free_access | yesno }}</td>
-        <td>{{ room_page.room.music_allowed | yesno }}</td>
-        <td>{{ room_page.room.meta.verified_at.strftime("%Y-%m-%d") }}</td>
-      </tr>
-      {% endfor %}
-      {% endfor %}
-    </tbody>
-  </table>
-</section>
-
-<section>
-  <h2>Fees</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>Authority</th><th>Room</th><th>Day type</th><th>Amount</th>
-        <th>Valid</th><th>Last verified</th><th>Source</th>
-      </tr>
-    </thead>
-    <tbody>
-      {% for page in site.authorities %}
-      {% for room_page in page.rooms %}
-      {% for fee in room_page.fees %}
-      <tr>
-        <td>{{ page.authority.name }}</td>
-        <td><a href="rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a></td>
-        <td>{{ fee.day_type or "not stated" }}</td>
-        <td>
-          {% if fee.amount_gbp is not none %}£{{ fee.amount_gbp }}{% else %}not stated{% endif %}
-        </td>
-        <td>{{ fee.validity_period }}</td>
-        <td>{{ fee.meta.verified_at.strftime("%Y-%m-%d") }}</td>
-        <td><a href="{{ fee.source_url }}">council page</a></td>
-      </tr>
-      {% endfor %}
-      {% endfor %}
-      {% endfor %}
-    </tbody>
-  </table>
-</section>
+</div>
 
 <section>
   <h2>Booking terms</h2>
@@ -111,4 +96,7 @@
     </tbody>
   </table>
 </section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/compare.js" defer></script>
 {% endblock %}

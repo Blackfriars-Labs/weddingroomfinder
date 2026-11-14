@@ -6,13 +6,15 @@ already carry ``meta.status=verified``, or the build fails loudly instead of
 silently publishing something a human never approved.
 
 The site is plain, server-rendered HTML — one room page, one authority page,
-and an index with three comparison tables (rooms, fees, booking terms) — built
-with Jinja2 from the same pydantic models that validate the data. No
-client-side framework; see the README for why.
+and an index built around a single dense, sortable/filterable room comparison
+table (plus a booking-terms table) — built with Jinja2 from the same pydantic
+models that validate the data, with a little vanilla JS for sort/filter/day
+lookup on the index page. No client-side framework; see the README for why.
 """
 
 from __future__ import annotations
 
+import re
 import shutil
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -31,6 +33,17 @@ from londonrooms.constants import (
 from londonrooms.models import Authority, BookingTerms, FeeEntry, NoticeGuidance, RecordStatus, Room
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
+
+#: Canonical weekly order; "bank_holiday" is handled separately since it is
+#: not a day of the week and never implied by a "Monday to Friday"-style range.
+_DAY_ORDER = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+_WEEKDAY_DAYS = {"monday", "tuesday", "wednesday", "thursday", "friday"}
+_WEEKEND_OR_BANK_HOLIDAY_DAYS = {"sunday", "bank_holiday"}
+_DAY_RANGE_RE = re.compile(
+    r"(monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+    r"\s*(?:to|-|–|—)\s*"
+    r"(monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+)
 
 _TEMPLATES_DIR = Path(__file__).parent / "templates"
 _STATIC_DIR = _TEMPLATES_DIR / "static"
@@ -63,11 +76,129 @@ class AuthorityPage:
 
 
 @dataclass
+class IndexRow:
+    """One row of the index's room comparison table."""
+
+    authority_name: str
+    authority_id: str
+    room_id: str
+    room_name: str
+    capacity_total: int | None
+    weekday_fee: str
+    saturday_fee: str
+    sunday_bank_holiday_fee: str
+    registrar_fee: str
+    address: str
+    first_availability: str
+    available_days: list[str]
+
+
+@dataclass
 class SiteData:
     """Everything the templates render, assembled from every verified authority."""
 
     authorities: list[AuthorityPage]
+    index_rows: list[IndexRow]
     generated_at: datetime
+
+
+def _expand_day_text(text: str) -> set[str]:
+    """Canonical day tokens implied by one free-text ``bookable_days`` entry."""
+    lowered = text.lower()
+    days: set[str] = set()
+    if "bank holiday" in lowered:
+        days.add("bank_holiday")
+    match = _DAY_RANGE_RE.search(lowered)
+    if match:
+        start, end = _DAY_ORDER.index(match.group(1)), _DAY_ORDER.index(match.group(2))
+        if start <= end:
+            days.update(_DAY_ORDER[start : end + 1])
+        else:
+            days.update(_DAY_ORDER[start:] + _DAY_ORDER[: end + 1])
+        return days
+    for day in _DAY_ORDER:
+        if day in lowered:
+            days.add(day)
+    return days
+
+
+def _available_days(room: Room, fees: list[FeeEntry]) -> list[str]:
+    """Days a room is known to be bookable on, from its fees and its own text."""
+    days: set[str] = set()
+    for fee in fees:
+        if fee.day_type_normalised:
+            days.update(fee.day_type_normalised)
+    if room.bookable_days:
+        for text in room.bookable_days:
+            days.update(_expand_day_text(text))
+    order = [*_DAY_ORDER, "bank_holiday"]
+    return sorted(days, key=order.index)
+
+
+def _fee_bucket_display(fees: list[FeeEntry], bucket_days: set[str]) -> str:
+    """The current (earliest valid_from) fee per day_type overlapping ``bucket_days``."""
+    best: dict[str, FeeEntry] = {}
+    for fee in fees:
+        if fee.amount_gbp is None or not fee.day_type_normalised:
+            continue
+        overlap = set(fee.day_type_normalised) & bucket_days
+        if not overlap:
+            continue
+        label = fee.day_type or "/".join(sorted(overlap))
+        current = best.get(label)
+        if current is None or (
+            fee.valid_from is not None
+            and (current.valid_from is None or fee.valid_from < current.valid_from)
+        ):
+            best[label] = fee
+    if not best:
+        return "not stated"
+    return "; ".join(f"{label}: £{fee.amount_gbp}" for label, fee in sorted(best.items()))
+
+
+def _registrar_attendance_fee_display(fees: list[FeeEntry]) -> str:
+    """A fee explicitly for registrar attendance, if the page ever stated one for this room."""
+    for fee in fees:
+        if fee.amount_gbp is not None and fee.day_type and "registrar" in fee.day_type.lower():
+            return f"£{fee.amount_gbp}"
+    return "not stated"
+
+
+def _first_availability_display(fees: list[FeeEntry]) -> str:
+    dates = [fee.valid_from for fee in fees if fee.valid_from is not None]
+    return min(dates).isoformat() if dates else "not stated"
+
+
+def _format_room_address(room: Room) -> str:
+    parts = [part for part in (room.building_name, room.address, room.postcode) if part]
+    return ", ".join(parts) if parts else "not stated"
+
+
+def _build_index_rows(authorities: list[AuthorityPage]) -> list[IndexRow]:
+    rows: list[IndexRow] = []
+    for page in authorities:
+        for room_page in page.rooms:
+            room = room_page.room
+            fees = room_page.fees
+            rows.append(
+                IndexRow(
+                    authority_name=page.authority.name,
+                    authority_id=page.authority_id,
+                    room_id=room.id,
+                    room_name=room.room_name,
+                    capacity_total=room.capacity_total,
+                    weekday_fee=_fee_bucket_display(fees, _WEEKDAY_DAYS),
+                    saturday_fee=_fee_bucket_display(fees, {"saturday"}),
+                    sunday_bank_holiday_fee=_fee_bucket_display(
+                        fees, _WEEKEND_OR_BANK_HOLIDAY_DAYS
+                    ),
+                    registrar_fee=_registrar_attendance_fee_display(fees),
+                    address=_format_room_address(room),
+                    first_availability=_first_availability_display(fees),
+                    available_days=_available_days(room, fees),
+                )
+            )
+    return rows
 
 
 def _assert_verified(authority_id: str, records: list[Any]) -> None:
@@ -121,7 +252,11 @@ def load_site_data(verified_dir: Path, registry: Registry) -> SiteData:
         )
 
     authorities.sort(key=lambda page: page.authority.name.casefold())
-    return SiteData(authorities=authorities, generated_at=datetime.now(UTC))
+    return SiteData(
+        authorities=authorities,
+        index_rows=_build_index_rows(authorities),
+        generated_at=datetime.now(UTC),
+    )
 
 
 def _environment() -> Environment:
