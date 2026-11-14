@@ -28,9 +28,9 @@ body {
 }
 
 main {
-  max-width: 1200px;
+  max-width: 1800px;
   margin: 0 auto;
-  padding: 1.5rem 1rem 3rem;
+  padding: 1rem 0.75rem 3rem;
 }
 
 a { color: var(--link); }
@@ -96,7 +96,7 @@ blockquote {
   margin-bottom: 0.75rem;
 }
 
-.toolbar select {
+.toolbar input[type="date"] {
   margin-left: 0.4rem;
   font: inherit;
   color: inherit;
@@ -118,18 +118,32 @@ blockquote {
 }
 
 table.compare {
-  font-size: 0.8rem;
-  white-space: nowrap;
+  font-size: 0.68rem;
+  table-layout: fixed;
 }
 
 table.compare th, table.compare td {
-  padding: 0.3rem 0.5rem;
+  padding: 0.2rem 0.35rem;
+  overflow-wrap: anywhere;
 }
 
 table.compare td {
   white-space: normal;
-  min-width: 7rem;
 }
+
+/* Authority, Room, Capacity, Mon-Thu, Fri, Sat, Sun/BH, Registrar, Address,
+   First availability, Available — in column order, summing to 100%. */
+table.compare th:nth-child(1), table.compare td:nth-child(1) { width: 10%; }
+table.compare th:nth-child(2), table.compare td:nth-child(2) { width: 13%; }
+table.compare th:nth-child(3), table.compare td:nth-child(3) { width: 5%; }
+table.compare th:nth-child(4), table.compare td:nth-child(4) { width: 6%; }
+table.compare th:nth-child(5), table.compare td:nth-child(5) { width: 6%; }
+table.compare th:nth-child(6), table.compare td:nth-child(6) { width: 6%; }
+table.compare th:nth-child(7), table.compare td:nth-child(7) { width: 7%; }
+table.compare th:nth-child(8), table.compare td:nth-child(8) { width: 7%; }
+table.compare th:nth-child(9), table.compare td:nth-child(9) { width: 26%; }
+table.compare th:nth-child(10), table.compare td:nth-child(10) { width: 8%; }
+table.compare th:nth-child(11), table.compare td:nth-child(11) { width: 6%; }
 
 table.compare thead th {
   position: sticky;
@@ -160,9 +174,9 @@ table.compare th.sort-desc::after {
 }
 
 table.compare tr.filters th {
-  padding: 0.2rem 0.3rem;
+  padding: 0.15rem 0.25rem;
   position: sticky;
-  top: 1.9rem;
+  top: 1.6rem;
   background: var(--bg);
   z-index: 1;
 }
@@ -170,10 +184,10 @@ table.compare tr.filters th {
 table.compare tr.filters input {
   width: 100%;
   font: inherit;
-  font-size: 0.78rem;
+  font-size: 0.65rem;
   color: inherit;
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: 0.2rem;
-  padding: 0.15rem 0.3rem;
+  padding: 0.1rem 0.25rem;
 }

@@ -6,18 +6,8 @@
   {{ site.authorities | length }} authorit{{ "y" if site.authorities | length == 1 else "ies" }}.</p>
 
 <div class="toolbar">
-  <label for="day-select">Ceremony day:
-    <select id="day-select">
-      <option value="">Any day</option>
-      <option value="monday">Monday</option>
-      <option value="tuesday">Tuesday</option>
-      <option value="wednesday">Wednesday</option>
-      <option value="thursday">Thursday</option>
-      <option value="friday">Friday</option>
-      <option value="saturday">Saturday</option>
-      <option value="sunday">Sunday</option>
-      <option value="bank_holiday">Bank holiday</option>
-    </select>
+  <label for="day-select">Ceremony date:
+    <input type="date" id="day-select">
   </label>
   <p class="hint">Click a column heading to sort it. Type in the box under a heading to filter that column.</p>
 </div>
@@ -29,21 +19,23 @@
         <th>Authority</th>
         <th>Room</th>
         <th>Capacity</th>
-        <th>Fees — week day</th>
-        <th>Fees — Saturday</th>
-        <th>Fees — Sunday / bank holiday</th>
+        <th>Monday–Thursday fee</th>
+        <th>Friday fee</th>
+        <th>Saturday fee</th>
+        <th>Sunday / bank holiday fee</th>
         <th>Registrar attendance fee</th>
         <th>Address</th>
         <th>First day of availability</th>
-        <th data-col="available">Available on selected day?</th>
+        <th data-col="available">Available on selected date?</th>
       </tr>
       <tr class="filters">
         <th><input type="text" aria-label="Filter Authority"></th>
         <th><input type="text" aria-label="Filter Room"></th>
         <th><input type="text" aria-label="Filter Capacity"></th>
-        <th><input type="text" aria-label="Filter week day fees"></th>
-        <th><input type="text" aria-label="Filter Saturday fees"></th>
-        <th><input type="text" aria-label="Filter Sunday or bank holiday fees"></th>
+        <th><input type="text" aria-label="Filter Monday to Thursday fee"></th>
+        <th><input type="text" aria-label="Filter Friday fee"></th>
+        <th><input type="text" aria-label="Filter Saturday fee"></th>
+        <th><input type="text" aria-label="Filter Sunday or bank holiday fee"></th>
         <th><input type="text" aria-label="Filter registrar attendance fee"></th>
         <th><input type="text" aria-label="Filter address"></th>
         <th><input type="text" aria-label="Filter first day of availability"></th>
@@ -58,10 +50,21 @@
         <td data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
           {{ row.capacity_total if row.capacity_total is not none else "not stated" }}
         </td>
-        <td>{{ row.weekday_fee }}</td>
-        <td>{{ row.saturday_fee }}</td>
-        <td>{{ row.sunday_bank_holiday_fee }}</td>
-        <td>{{ row.registrar_fee }}</td>
+        <td data-sort="{{ row.monday_to_thursday_fee if row.monday_to_thursday_fee is not none else '' }}">
+          {{ row.monday_to_thursday_fee if row.monday_to_thursday_fee is not none else "not stated" }}
+        </td>
+        <td data-sort="{{ row.friday_fee if row.friday_fee is not none else '' }}">
+          {{ row.friday_fee if row.friday_fee is not none else "not stated" }}
+        </td>
+        <td data-sort="{{ row.saturday_fee if row.saturday_fee is not none else '' }}">
+          {{ row.saturday_fee if row.saturday_fee is not none else "not stated" }}
+        </td>
+        <td data-sort="{{ row.sunday_bank_holiday_fee if row.sunday_bank_holiday_fee is not none else '' }}">
+          {{ row.sunday_bank_holiday_fee if row.sunday_bank_holiday_fee is not none else "not stated" }}
+        </td>
+        <td data-sort="{{ row.registrar_fee if row.registrar_fee is not none else '' }}">
+          {{ row.registrar_fee if row.registrar_fee is not none else "not stated" }}
+        </td>
         <td>{{ row.address }}</td>
         <td>{{ row.first_availability }}</td>
         <td>–</td>

@@ -19,6 +19,7 @@ import shutil
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
+from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
@@ -37,8 +38,10 @@ from londonrooms.review import RECORD_KINDS, load_verified
 #: Canonical weekly order; "bank_holiday" is handled separately since it is
 #: not a day of the week and never implied by a "Monday to Friday"-style range.
 _DAY_ORDER = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
-_WEEKDAY_DAYS = {"monday", "tuesday", "wednesday", "thursday", "friday"}
-_WEEKEND_OR_BANK_HOLIDAY_DAYS = {"sunday", "bank_holiday"}
+_MONDAY_TO_THURSDAY_DAYS = {"monday", "tuesday", "wednesday", "thursday"}
+_FRIDAY_DAYS = {"friday"}
+_SATURDAY_DAYS = {"saturday"}
+_SUNDAY_OR_BANK_HOLIDAY_DAYS = {"sunday", "bank_holiday"}
 _DAY_RANGE_RE = re.compile(
     r"(monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
     r"\s*(?:to|-|–|—)\s*"
@@ -84,10 +87,11 @@ class IndexRow:
     room_id: str
     room_name: str
     capacity_total: int | None
-    weekday_fee: str
-    saturday_fee: str
-    sunday_bank_holiday_fee: str
-    registrar_fee: str
+    monday_to_thursday_fee: Decimal | None
+    friday_fee: Decimal | None
+    saturday_fee: Decimal | None
+    sunday_bank_holiday_fee: Decimal | None
+    registrar_fee: Decimal | None
     address: str
     first_availability: str
     available_days: list[str]
@@ -135,33 +139,38 @@ def _available_days(room: Room, fees: list[FeeEntry]) -> list[str]:
     return sorted(days, key=order.index)
 
 
-def _fee_bucket_display(fees: list[FeeEntry], bucket_days: set[str]) -> str:
-    """The current (earliest valid_from) fee per day_type overlapping ``bucket_days``."""
-    best: dict[str, FeeEntry] = {}
+def _fee_bucket_amount(fees: list[FeeEntry], bucket_days: set[str]) -> Decimal | None:
+    """The lowest current (earliest valid_from) fee per day_type overlapping ``bucket_days``.
+
+    A room can have more than one price for the same bucket (different day_types,
+    or a daytime/evening time_band on the same day_type); showing a single plain
+    number means picking one, so this takes the cheapest of the currently-applicable
+    options rather than inventing or arbitrarily picking the first.
+    """
+    best: dict[tuple[str | None, str | None], FeeEntry] = {}
     for fee in fees:
         if fee.amount_gbp is None or not fee.day_type_normalised:
             continue
-        overlap = set(fee.day_type_normalised) & bucket_days
-        if not overlap:
+        if not (set(fee.day_type_normalised) & bucket_days):
             continue
-        label = fee.day_type or "/".join(sorted(overlap))
-        current = best.get(label)
+        key = (fee.day_type, fee.time_band)
+        current = best.get(key)
         if current is None or (
             fee.valid_from is not None
             and (current.valid_from is None or fee.valid_from < current.valid_from)
         ):
-            best[label] = fee
+            best[key] = fee
     if not best:
-        return "not stated"
-    return "; ".join(f"{label}: £{fee.amount_gbp}" for label, fee in sorted(best.items()))
+        return None
+    return min(fee.amount_gbp for fee in best.values() if fee.amount_gbp is not None)
 
 
-def _registrar_attendance_fee_display(fees: list[FeeEntry]) -> str:
+def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
     """A fee explicitly for registrar attendance, if the page ever stated one for this room."""
     for fee in fees:
         if fee.amount_gbp is not None and fee.day_type and "registrar" in fee.day_type.lower():
-            return f"£{fee.amount_gbp}"
-    return "not stated"
+            return fee.amount_gbp
+    return None
 
 
 def _first_availability_display(fees: list[FeeEntry]) -> str:
@@ -187,12 +196,11 @@ def _build_index_rows(authorities: list[AuthorityPage]) -> list[IndexRow]:
                     room_id=room.id,
                     room_name=room.room_name,
                     capacity_total=room.capacity_total,
-                    weekday_fee=_fee_bucket_display(fees, _WEEKDAY_DAYS),
-                    saturday_fee=_fee_bucket_display(fees, {"saturday"}),
-                    sunday_bank_holiday_fee=_fee_bucket_display(
-                        fees, _WEEKEND_OR_BANK_HOLIDAY_DAYS
-                    ),
-                    registrar_fee=_registrar_attendance_fee_display(fees),
+                    monday_to_thursday_fee=_fee_bucket_amount(fees, _MONDAY_TO_THURSDAY_DAYS),
+                    friday_fee=_fee_bucket_amount(fees, _FRIDAY_DAYS),
+                    saturday_fee=_fee_bucket_amount(fees, _SATURDAY_DAYS),
+                    sunday_bank_holiday_fee=_fee_bucket_amount(fees, _SUNDAY_OR_BANK_HOLIDAY_DAYS),
+                    registrar_fee=_registrar_attendance_fee_amount(fees),
                     address=_format_room_address(room),
                     first_availability=_first_availability_display(fees),
                     available_days=_available_days(room, fees),
