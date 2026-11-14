@@ -95,12 +95,6 @@ blockquote {
   padding: 0.15rem 0.3rem;
 }
 
-.toolbar .hint {
-  color: var(--muted);
-  font-size: 0.82rem;
-  margin: 0;
-}
-
 /* A bounded, independently-scrolling panel: `overflow-x: auto` alone would
    implicitly force overflow-y to `auto` too (per the CSS overflow spec), and
    with no height limit that box never actually scrolls — so `position:
@@ -119,12 +113,23 @@ blockquote {
 table.compare {
   font-size: 0.68rem;
   table-layout: fixed;
+  /* Safari does not support position: sticky on table cells when the table
+     uses border-collapse: collapse (the base `table` rule, above) — the
+     header silently stops freezing. border-spacing: 0 on a separate-border
+     table gives back the same seamless look without that bug. */
+  border-collapse: separate;
+  border-spacing: 0;
 }
 
 table.compare th, table.compare td {
   padding: 0.2rem 0.3rem;
   overflow-wrap: anywhere;
   min-width: 0;
+  border-right: 1px solid var(--border);
+}
+
+table.compare th:last-child, table.compare td:last-child {
+  border-right: none;
 }
 
 table.compare td {
@@ -162,24 +167,29 @@ table.compare th.sortable {
 }
 
 table.compare th.sortable::after {
-  content: " ▾";
+  content: "▾";
+  display: inline-block;
+  margin-left: 0.25rem;
   color: var(--muted);
-  font-size: 0.8em;
+  font-size: 1.3em;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: -0.15em;
 }
 
 table.compare th.sort-asc::after {
-  content: " ▲";
+  content: "▲";
   color: var(--fg);
 }
 
 table.compare th.sort-desc::after {
-  content: " ▼";
+  content: "▼";
   color: var(--fg);
 }
 
 table.compare th.filtered::after {
+  content: "▾";
   color: var(--link);
-  font-weight: 700;
 }
 
 /* --- Excel-style column menu --- */

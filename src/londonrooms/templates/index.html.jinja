@@ -2,14 +2,11 @@
 {% block title %}London ceremony room comparison{% endblock %}
 {% block content %}
 <h1>Compare ceremony rooms across London</h1>
-<p>{{ site.index_rows | length }} room{{ "s" if site.index_rows | length != 1 else "" }} across
-  {{ site.authorities | length }} authorit{{ "y" if site.authorities | length == 1 else "ies" }}.</p>
 
 <div class="toolbar">
   <label for="day-select">Ceremony date:
     <input type="date" id="day-select">
   </label>
-  <p class="hint">Click a column heading to sort or filter it, Excel-style.</p>
 </div>
 
 <div class="table-scroll">
