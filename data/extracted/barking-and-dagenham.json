@@ -1,6 +1,6 @@
 {
   "authority_id": "barking-and-dagenham",
-  "extracted_at": "2026-11-14T20:39:04.154556+00:00",
+  "extracted_at": "2026-11-15T09:23:45.948924+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -76,7 +76,7 @@
       "authority_id": "barking-and-dagenham",
       "room_name": "Register Office",
       "building_name": "Woodlands House",
-      "address": "Woodlands House, Rainham Road North, Dagenham",
+      "address": "Rainham Road North, Dagenham",
       "postcode": "RM10 7ER",
       "nearest_station": "Dagenham East",
       "capacity_total": 4,
@@ -109,7 +109,7 @@
       "authority_id": "barking-and-dagenham",
       "room_name": "Woodlands House Ceremony Suite",
       "building_name": "Woodlands House",
-      "address": "Woodlands House, Rainham Road North, Dagenham",
+      "address": "Rainham Road North, Dagenham",
       "postcode": "RM10 7ER",
       "nearest_station": "Dagenham East",
       "capacity_total": 40,
@@ -161,7 +161,250 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Register office ceremonies (couple to be married/civil partnership and 2 witnesses only) at Woodlands House are conducted on weekdays subject to availability and cost £74.50 (£62 plus £12.50 for certificate).",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-register-office-weekdays-50ff8a65",
+      "room_id": "barking-and-dagenham-room-register-office",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Monday to Thursday £256.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite-monday-to-thursday-c00769ee",
+      "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "256.50",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Friday (morning or afternoon) £309.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite-friday-1673d0b2",
+      "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "309.50",
+      "time_band": "morning or afternoon",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Friday evening (dusk) £490.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite-friday-evening-d64b3238",
+      "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "day_type": "Friday evening",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "490.50",
+      "time_band": "dusk",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Saturday £437.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite-saturday-27fc1dfe",
+      "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "437.50",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "An additional charge of £96 will be applied to all bookings taking place on St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends.",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-woodlands-house-ceremony-suite-st-valentine-s-day-christmas-eve-n-9296d028-fb2a9eca",
+      "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
+      "day_type": "St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends",
+      "day_type_normalised": null,
+      "amount_gbp": "96.00",
+      "time_band": null,
+      "includes": "additional charge on top of the standard ceremony fee for this suite",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Monday to Saturday £506.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-approved-premises-monday-to-saturday-ace03547",
+      "room_id": "barking-and-dagenham-room-approved-premises",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "506.50",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "Sunday (subject to availability) £617.50",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-approved-premises-sunday-031f8bf7",
+      "room_id": "barking-and-dagenham-room-approved-premises",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "617.50",
+      "time_band": "subject to availability",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "An additional charge of £96 will be applied to all bookings taking place on St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends.",
+      "fetched_at": "2026-11-14T20:33:48.136677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-room-approved-premises-st-valentine-s-day-christmas-eve-new-year-s-eve-4bd42296-0acbff38",
+      "room_id": "barking-and-dagenham-room-approved-premises",
+      "day_type": "St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends",
+      "day_type_normalised": null,
+      "amount_gbp": "96.00",
+      "time_band": null,
+      "includes": "additional charge on top of the standard ceremony fee for approved premises",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-14",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
@@ -189,15 +432,15 @@
   ],
   "notice_guidance": [],
   "warnings": [
-    "fee 'Weekdays' for 'Register Office' omitted: no explicit valid_from",
-    "fee 'Monday to Thursday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
-    "fee 'Friday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
-    "fee 'Friday evening' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
-    "fee 'Saturday' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
-    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Woodlands House Ceremony Suite' omitted: no explicit valid_from",
-    "fee 'Monday to Saturday' for 'Approved Premises' omitted: no explicit valid_from",
-    "fee 'Sunday' for 'Approved Premises' omitted: no explicit valid_from",
-    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Approved Premises' omitted: no explicit valid_from",
+    "fee 'Weekdays' for 'Register Office': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Monday to Thursday' for 'Woodlands House Ceremony Suite': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Friday' for 'Woodlands House Ceremony Suite': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Friday evening' for 'Woodlands House Ceremony Suite': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Saturday' for 'Woodlands House Ceremony Suite': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Woodlands House Ceremony Suite': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Monday to Saturday' for 'Approved Premises': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'Sunday' for 'Approved Premises': page states no validity date; recorded as valid from the date checked (2026-11-14)",
+    "fee 'St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends' for 'Approved Premises': page states no validity date; recorded as valid from the date checked (2026-11-14)",
     "room 'Woodlands House Ceremony Suite' enriched with fields from https://thevenueatwoodlands.com/the-venue-at-woodlands/",
     "room 'Register Office' enriched with fields from https://thevenueatwoodlands.com/the-venue-at-woodlands/",
     "room 'Register Office' enriched with fields from https://thevenueatwoodlands.com/contact-us/",
