@@ -498,22 +498,22 @@ def merge_page(
         validity_basis: ValidityBasis | None = None
         if has_money and valid_from is None:
             fee_year = parse_fee_year(fee_draft.validity_text) if fee_draft.validity_text else None
-            if fee_year is None:
-                detail = (
-                    f" (page wording: {fee_draft.validity_text})" if fee_draft.validity_text else ""
-                )
+            if fee_year is not None:
+                valid_from, valid_to = fee_year.valid_from, fee_year.valid_to
+                validity_basis = ValidityBasis.FEE_YEAR
                 warnings.append(
-                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}' omitted: "
-                    f"no explicit valid_from{detail}"
+                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': validity "
+                    f"derived from fee year wording '{fee_draft.validity_text}' "
+                    f"({valid_from.isoformat()} to {valid_to.isoformat()})"
                 )
-                continue
-            valid_from, valid_to = fee_year.valid_from, fee_year.valid_to
-            validity_basis = ValidityBasis.FEE_YEAR
-            warnings.append(
-                f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': validity "
-                f"derived from fee year wording '{fee_draft.validity_text}' "
-                f"({valid_from.isoformat()} to {valid_to.isoformat()})"
-            )
+            else:
+                valid_from = document.fetched_at.date()
+                validity_basis = ValidityBasis.AS_VERIFIED
+                warnings.append(
+                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': page states "
+                    f"no validity date; recorded as valid from the date checked "
+                    f"({valid_from.isoformat()})"
+                )
         elif valid_from is not None:
             validity_basis = ValidityBasis.STATED_DATE
         fee = _build_fee(
@@ -538,16 +538,20 @@ def merge_page(
             fee_year = (
                 parse_fee_year(terms_draft.validity_text) if terms_draft.validity_text else None
             )
-            if fee_year is None:
-                warnings.append("booking terms amendment fee omitted: no explicit valid_from")
-                terms_draft = terms_draft.model_copy(update={"amendment_fee_gbp": None})
-            else:
+            if fee_year is not None:
                 terms_valid_from, terms_valid_to = fee_year.valid_from, fee_year.valid_to
                 terms_validity_basis = ValidityBasis.FEE_YEAR
                 warnings.append(
                     "booking terms amendment fee: validity derived from fee year wording "
                     f"'{terms_draft.validity_text}' "
                     f"({terms_valid_from.isoformat()} to {terms_valid_to.isoformat()})"
+                )
+            else:
+                terms_valid_from = document.fetched_at.date()
+                terms_validity_basis = ValidityBasis.AS_VERIFIED
+                warnings.append(
+                    "booking terms amendment fee: page states no validity date; recorded as "
+                    f"valid from the date checked ({terms_valid_from.isoformat()})"
                 )
         elif terms_valid_from is not None:
             terms_validity_basis = ValidityBasis.STATED_DATE

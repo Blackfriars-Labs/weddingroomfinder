@@ -203,6 +203,35 @@ def test_booking_terms_fully_populated_fee_year_basis_is_labelled(
     assert terms.validity_basis_label == "derived from the stated fee year 2025-26"
 
 
+def test_as_verified_basis_requires_valid_from(fee: FeeEntry) -> None:
+    payload = fee.model_dump()
+    payload["amount_gbp"] = None
+    payload["certificate_fee_gbp"] = None
+    payload["valid_from"] = None
+    payload["validity_basis"] = ValidityBasis.AS_VERIFIED
+    with pytest.raises(ValidationError, match="validity_basis=as_verified"):
+        FeeEntry.model_validate(payload)
+
+
+def test_as_verified_basis_with_only_valid_from_is_accepted_and_labelled(fee: FeeEntry) -> None:
+    payload = fee.model_dump()
+    payload["valid_to"] = None
+    payload["validity_text"] = None
+    payload["validity_basis"] = ValidityBasis.AS_VERIFIED
+    entry = FeeEntry.model_validate(payload)
+    assert entry.validity_basis_label == (
+        f"no date published; recorded as valid from the date checked ({entry.valid_from})"
+    )
+
+
+def test_booking_terms_as_verified_basis_requires_valid_from(booking_terms: BookingTerms) -> None:
+    payload = booking_terms.model_dump()
+    payload["valid_from"] = None
+    payload["validity_basis"] = ValidityBasis.AS_VERIFIED
+    with pytest.raises(ValidationError, match="validity_basis=as_verified"):
+        BookingTerms.model_validate(payload)
+
+
 def test_negative_fee_is_rejected(fee: FeeEntry) -> None:
     payload = fee.model_dump()
     payload["amount_gbp"] = "-1"

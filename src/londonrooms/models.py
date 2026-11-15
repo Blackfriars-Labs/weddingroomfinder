@@ -88,11 +88,16 @@ class ValidityBasis(StrEnum):
 
     ``stated_date`` means the page gave exact dates. ``fee_year`` means the page
     gave a two-year label (for example ``2026-27``) and the pipeline applied the
-    documented UK financial-year convention: 1 April to 31 March.
+    documented UK financial-year convention: 1 April to 31 March. ``as_verified``
+    means the page gives an amount but no date or fee-year at all; ``valid_from``
+    is then the date the page was fetched (a fact we can verify, not a guess
+    about the council's own effective date), and ``valid_to`` stays null
+    (ongoing) until the next re-check either confirms or changes the amount.
     """
 
     STATED_DATE = "stated_date"
     FEE_YEAR = "fee_year"
+    AS_VERIFIED = "as_verified"
 
 
 class NormalisedDay(StrEnum):
@@ -306,6 +311,8 @@ class FeeEntry(ExtractedRecord):
             raise ValueError(
                 "validity_basis=fee_year requires valid_from, valid_to and validity_text"
             )
+        if self.validity_basis is ValidityBasis.AS_VERIFIED and self.valid_from is None:
+            raise ValueError("validity_basis=as_verified requires valid_from")
         return self
 
     @property
@@ -324,6 +331,8 @@ class FeeEntry(ExtractedRecord):
             return f"derived from the stated fee year {self.validity_text}"
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
+        if self.validity_basis is ValidityBasis.AS_VERIFIED:
+            return f"no date published; recorded as valid from the date checked ({self.valid_from})"
         return "not stated"
 
 
@@ -365,6 +374,8 @@ class BookingTerms(ExtractedRecord):
             raise ValueError(
                 "validity_basis=fee_year requires valid_from, valid_to and validity_text"
             )
+        if self.validity_basis is ValidityBasis.AS_VERIFIED and self.valid_from is None:
+            raise ValueError("validity_basis=as_verified requires valid_from")
         return self
 
     @property
@@ -382,6 +393,8 @@ class BookingTerms(ExtractedRecord):
             return f"derived from the stated fee year {self.validity_text}"
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
+        if self.validity_basis is ValidityBasis.AS_VERIFIED:
+            return f"no date published; recorded as valid from the date checked ({self.valid_from})"
         return "not stated"
 
 

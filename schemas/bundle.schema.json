@@ -904,10 +904,11 @@
       "type": "object"
     },
     "ValidityBasis": {
-      "description": "How a fee's validity period was obtained.\n\n``stated_date`` means the page gave exact dates. ``fee_year`` means the page\ngave a two-year label (for example ``2026-27``) and the pipeline applied the\ndocumented UK financial-year convention: 1 April to 31 March.",
+      "description": "How a fee's validity period was obtained.\n\n``stated_date`` means the page gave exact dates. ``fee_year`` means the page\ngave a two-year label (for example ``2026-27``) and the pipeline applied the\ndocumented UK financial-year convention: 1 April to 31 March. ``as_verified``\nmeans the page gives an amount but no date or fee-year at all; ``valid_from``\nis then the date the page was fetched (a fact we can verify, not a guess\nabout the council's own effective date), and ``valid_to`` stays null\n(ongoing) until the next re-check either confirms or changes the amount.",
       "enum": [
         "stated_date",
-        "fee_year"
+        "fee_year",
+        "as_verified"
       ],
       "title": "ValidityBasis",
       "type": "string"

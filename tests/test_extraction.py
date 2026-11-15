@@ -565,7 +565,7 @@ def test_two_fee_years_with_the_same_amount_are_not_treated_as_duplicates() -> N
     assert not any("duplicate" in warning for warning in result.warnings)
 
 
-def test_fee_with_ambiguous_wording_is_still_omitted_with_a_warning() -> None:
+def test_fee_with_ambiguous_wording_is_kept_as_verified_with_a_warning() -> None:
     page = PageExtraction(
         rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],
         fees=[
@@ -583,12 +583,14 @@ def test_fee_with_ambiguous_wording_is_still_omitted_with_a_warning() -> None:
 
     merge_page(result, document, page)
 
-    assert result.fees == []
-    assert any("no explicit valid_from" in warning for warning in result.warnings)
-    assert any("2026-27 and 2027-28" in warning for warning in result.warnings)
+    assert len(result.fees) == 1
+    assert result.fees[0].validity_basis is ValidityBasis.AS_VERIFIED
+    assert result.fees[0].valid_from == FIXED.date()
+    assert result.fees[0].valid_to is None
+    assert any("no validity date" in warning for warning in result.warnings)
 
 
-def test_certificate_fee_without_dates_is_also_omitted() -> None:
+def test_certificate_fee_without_dates_is_kept_as_verified() -> None:
     page = PageExtraction(
         rooms=[ExtractedRoom(room_name="The Rose Room", source_snippet="The Rose Room")],
         fees=[
@@ -601,11 +603,13 @@ def test_certificate_fee_without_dates_is_also_omitted() -> None:
     )
     result = _result()
     merge_page(result, _document("The Rose Room\nCertificate £12.50"), page)
-    assert result.fees == []
-    assert any("no explicit valid_from" in warning for warning in result.warnings)
+    assert len(result.fees) == 1
+    assert result.fees[0].validity_basis is ValidityBasis.AS_VERIFIED
+    assert result.fees[0].valid_from == FIXED.date()
+    assert any("no validity date" in warning for warning in result.warnings)
 
 
-def test_amendment_fee_without_dates_is_dropped_but_terms_are_kept() -> None:
+def test_amendment_fee_without_dates_is_kept_as_verified() -> None:
     page = PageExtraction(
         booking_terms=ExtractedBookingTerms(
             amendment_fee_gbp="30.00",
@@ -617,9 +621,11 @@ def test_amendment_fee_without_dates_is_dropped_but_terms_are_kept() -> None:
     merge_page(result, _document("A £50 deposit and a £30 amendment fee apply."), page)
 
     assert len(result.booking_terms) == 1
-    assert result.booking_terms[0].amendment_fee_gbp is None
+    assert result.booking_terms[0].amendment_fee_gbp == Decimal("30.00")
+    assert result.booking_terms[0].validity_basis is ValidityBasis.AS_VERIFIED
+    assert result.booking_terms[0].valid_from == FIXED.date()
     assert result.booking_terms[0].deposit_gbp_or_pct == "£50"
-    assert any("amendment fee omitted" in warning for warning in result.warnings)
+    assert any("no validity date" in warning for warning in result.warnings)
 
 
 def test_amendment_fee_with_an_unambiguous_fee_year_is_kept_and_derived() -> None:
