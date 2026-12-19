@@ -221,6 +221,14 @@ class SiteData:
         return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
 
 
+def short_council(name: str) -> str:
+    """ "London Borough of Hackney" -> "Hackney": the full name stays on the council page."""
+    for prefix in ("London Borough of ", "Royal Borough of "):
+        if name.startswith(prefix):
+            return name[len(prefix) :]
+    return name
+
+
 def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
     """A fee explicitly for registrar attendance, if the page ever stated one for this room."""
     for fee in fees:
@@ -424,6 +432,7 @@ def _environment() -> Environment:
     env.filters["gbp"] = _gbp
     env.filters["money"] = lambda value: "" if value is None else format(value, ",.2f")
     env.filters["price"] = lambda value: "" if value is None else money(value)
+    env.filters["short_council"] = short_council
     env.filters["nicedate"] = _nice_date
     env.filters["validity"] = _validity_text
     env.filters["fee_order"] = _fee_order
@@ -554,7 +563,13 @@ def _map_sites(
                                 "label": label,
                                 "amount": money(cell.amount),
                                 "note": cell.note,
-                                "detail": cell.detail if cell.note == "from" else "",
+                                "several": cell.several,
+                                "lines": list(cell.lines),
+                                "changes_on": (
+                                    cell.changes_on.strftime("%-d %b %Y")
+                                    if cell.changes_on
+                                    else None
+                                ),
                             }
                             for (label, _), cell in zip(TABLE_COLUMNS, row.cells, strict=True)
                         ],

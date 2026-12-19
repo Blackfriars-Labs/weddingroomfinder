@@ -22,7 +22,6 @@
       var mark = document.createElement("span");
       mark.className = "room-card-placeholder";
       mark.setAttribute("aria-hidden", "true");
-      mark.textContent = "◇";
       img.replaceWith(mark);
     } else {
       img.remove();

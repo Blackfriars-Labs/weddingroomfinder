@@ -64,31 +64,34 @@
   </p>
   <dl class="guide-kinds">
     <div class="card">
-      <dt><span class="type-badge type-statutory">Statutory</span></dt>
+      <dt><span class="guide-kind-title">Statutory</span></dt>
       <dd>
         {{ room_type_descriptions["statutory"] }}
         GOV.UK gives the registrar's fee at a register office as £62.
         <a class="guide-source" href="{{ gov_uk_plan_ceremony_url }}">GOV.UK: plan your ceremony</a>
-        {% if "statutory" in types %}<br><span class="muted">{{ types | select("equalto", "statutory") | list | length }} rooms on this site.</span>{% endif %}
+        {% if "statutory" in types %}<span class="guide-kind-count">{{ types | select("equalto", "statutory") | list | length }} rooms on this site, labelled <span class="type-badge type-statutory">Statutory</span></span>{% endif %}
       </dd>
     </div>
     <div class="card">
-      <dt><span class="type-badge type-ceremony_room">Ceremony room</span></dt>
+      <dt><span class="guide-kind-title">Ceremony room</span></dt>
       <dd>
         {{ room_type_descriptions["ceremony_room"] }} Usually a nicer room at a register office or town hall,
         with guests, music and readings; prices vary by day.
-        {% if "ceremony_room" in types %}<br><span class="muted">{{ types | select("equalto", "ceremony_room") | list | length }} rooms on this site.</span>{% endif %}
+        {% if "ceremony_room" in types %}<span class="guide-kind-count">{{ types | select("equalto", "ceremony_room") | list | length }} rooms on this site, labelled <span class="type-badge type-ceremony_room">Ceremony room</span></span>{% endif %}
       </dd>
     </div>
     <div class="card">
-      <dt><span class="type-badge type-venue_hire">Venue hire</span></dt>
+      <dt><span class="guide-kind-title">Venue hire</span></dt>
       <dd>
         {{ room_type_descriptions["venue_hire"] }} The price covers the venue for a set time, not only the ceremony.
-        {% if "venue_hire" in types %}<br><span class="muted">{{ types | select("equalto", "venue_hire") | list | length }} rooms on this site.</span>{% endif %}
+        {% if "venue_hire" in types %}<span class="guide-kind-count">{{ types | select("equalto", "venue_hire") | list | length }} rooms on this site, labelled <span class="type-badge type-venue_hire">Venue hire</span></span>{% endif %}
       </dd>
     </div>
+  </dl>
+  <h3 class="guide-kinds-heading">Also possible, but not compared on this site</h3>
+  <dl class="guide-kinds guide-kinds-other">
     <div class="card">
-      <dt><span class="guide-kind-label">Approved venue</span></dt>
+      <dt><span class="guide-kind-title">Approved venue</span></dt>
       <dd>
         A civil ceremony can also take place at any venue approved by the local council, such as a hotel or
         stately home. You book the venue yourself and the council's registrars attend. Where a council publishes
@@ -97,7 +100,7 @@
       </dd>
     </div>
     <div class="card">
-      <dt><span class="guide-kind-label">Religious building</span></dt>
+      <dt><span class="guide-kind-title">Religious building</span></dt>
       <dd>
         A religious wedding can take place at any registered religious building; for same-sex couples, the
         building must be registered for same-sex marriage. A civil partnership cannot have a religious
@@ -113,13 +116,16 @@
   <div class="card timeline-card">
     <div class="field">
       <label class="field-label" for="timeline-date">Your ceremony date</label>
-      <input type="date" id="timeline-date">
+      <input type="date" id="timeline-date" aria-describedby="timeline-status">
     </div>
-    <dl class="timeline" id="timeline-result" aria-live="polite" hidden>
-      <div><dt>Earliest you can give notice</dt><dd id="t-earliest"></dd></div>
-      <div><dt>Latest you can give notice</dt><dd id="t-latest"></dd></div>
-      <div><dt>If the Home Office extends it to 70 days</dt><dd id="t-extended"></dd></div>
-    </dl>
+    <div aria-live="polite">
+      <p class="timeline-status" id="timeline-status" hidden></p>
+      <dl class="timeline" id="timeline-result" hidden>
+        <div><dt>Earliest you can give notice</dt><dd id="t-earliest"></dd></div>
+        <div><dt>Latest you can give notice</dt><dd id="t-latest"></dd></div>
+        <div><dt>If the Home Office extends it to 70 days</dt><dd id="t-extended"></dd></div>
+      </dl>
+    </div>
     <p class="muted">Based on the 29-day minimum and 12-month maximum on GOV.UK. Register offices can be booked up
       weeks ahead, so book your notice appointment early.
       <a class="guide-source" href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></p>
@@ -179,35 +185,128 @@
 </p>
 {% endblock %}
 {% block scripts %}
+<script src="{{ static_prefix }}/static/dates.js"></script>
 <script>
   (function () {
     "use strict";
     var input = document.getElementById("timeline-date");
     var result = document.getElementById("timeline-result");
-    if (!input || !result) return;
+    var status = document.getElementById("timeline-status");
+    if (!input || !result || !status) return;
+    var Dates = window.LondonRoomsDates;
     var months = ["January", "February", "March", "April", "May", "June", "July", "August",
       "September", "October", "November", "December"];
     var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
     function nice(d) {
       return days[d.getDay()] + " " + d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
     }
-    function minusDays(d, n) { var r = new Date(d); r.setDate(r.getDate() - n); return r; }
+    function iso(d) {
+      return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" +
+        String(d.getDate()).padStart(2, "0");
+    }
+    function plusDays(d, n) { var r = new Date(d); r.setDate(r.getDate() + n); return r; }
+    function daysBetween(a, b) { return Math.round((b - a) / 86400000); }
+    function closed(d) { return d.getDay() === 0 || d.getDay() === 6 || Dates.isBankHoliday(d); }
+    function whyClosed(d) { return Dates.isBankHoliday(d) ? "a bank holiday" : "a " + days[d.getDay()]; }
+    // The working day on or before (step -1) or after (step 1) a date.
+    function workingDay(d, step) { while (closed(d)) d = plusDays(d, step); return d; }
+
+    var today = new Date();
+    today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    // Notice is valid for 12 months, so a date more than about two years out
+    // is almost always a typing slip (a year such as 12027).
+    var maxDate = new Date(today.getFullYear() + 2, today.getMonth(), today.getDate());
+    input.min = iso(today);
+    input.max = iso(maxDate);
+
+    function show(statusText, tone) {
+      status.textContent = statusText;
+      status.className = "timeline-status" + (tone ? " is-" + tone : "");
+      status.hidden = !statusText;
+    }
+    function set(id, text, warn) {
+      var dd = document.getElementById(id);
+      dd.textContent = "";
+      dd.appendChild(document.createTextNode(text));
+      if (warn) {
+        var note = document.createElement("span");
+        note.className = "timeline-note";
+        note.textContent = warn;
+        dd.appendChild(note);
+      }
+    }
+    // A deadline that falls on a closed day: say so and name the working day before.
+    function deadline(d) {
+      if (!closed(d) || d < today) return [nice(d), ""];
+      return [nice(d), "That is " + whyClosed(d) + ", when register offices often take no notice " +
+        "appointments: aim for " + nice(workingDay(d, -1)) + " or earlier."];
+    }
+
     function update() {
-      var parts = input.value.split("-");
-      if (parts.length !== 3) { result.hidden = true; return; }
-      var ceremony = new Date(+parts[0], +parts[1] - 1, +parts[2]);
+      var ceremony = input.value ? Dates.parseDateInputValue(input.value) : null;
+      if (!ceremony || isNaN(ceremony)) {
+        result.hidden = true;
+        show(input.validity && input.validity.badInput ? "Enter the full date: day, month and year." : "", "warn");
+        return;
+      }
+      if (ceremony < today) {
+        result.hidden = true;
+        show("That date has already passed. Check the year.", "warn");
+        return;
+      }
+      if (ceremony > maxDate) {
+        result.hidden = true;
+        show("That date is more than two years away. Check the year: notice can only be given " +
+          "up to 12 months before the ceremony.", "warn");
+        return;
+      }
       // Ceremony within 12 months of notice; notice at least 29 days before
       // (notice on 1 May means the earliest ceremony is 30 May).
       var earliest = new Date(ceremony);
       earliest.setFullYear(earliest.getFullYear() - 1);
-      earliest.setDate(earliest.getDate() + 1);
-      document.getElementById("t-earliest").textContent = nice(earliest);
-      document.getElementById("t-latest").textContent = nice(minusDays(ceremony, 29));
-      document.getElementById("t-extended").textContent = "give notice by " + nice(minusDays(ceremony, 70));
+      earliest = plusDays(earliest, 1);
+      var latest = plusDays(ceremony, -29);
+      var extended = plusDays(ceremony, -70);
+
+      if (earliest <= today) {
+        set("t-earliest", "Now", "The 12-month window opened on " + nice(earliest) + ".");
+      } else {
+        var wait = daysBetween(today, earliest);
+        set("t-earliest", nice(earliest), "In " + wait + " day" + (wait === 1 ? "" : "s") + "." +
+          (closed(earliest) ? " That is " + whyClosed(earliest) + ": the first working day after is " +
+            nice(workingDay(earliest, 1)) + "." : ""));
+      }
+
+      var l = deadline(latest);
+      set("t-latest", l[0], l[1]);
+      var e = deadline(extended);
+      set("t-extended", "give notice by " + e[0], e[1]);
+
+      if (latest < today) {
+        // The soonest notice is the next working day (today, if it is one).
+        var noticeDay = workingDay(today, 1);
+        show("Too late for this date: notice had to be given by " + nice(latest) + ". If you give notice " +
+          (noticeDay.getTime() === today.getTime() ? "today" : "on " + nice(noticeDay)) +
+          ", the earliest possible ceremony is " + nice(plusDays(noticeDay, 29)) +
+          ", and notice appointments are often booked up weeks ahead.", "danger");
+      } else {
+        var left = daysBetween(today, latest);
+        var parts = [];
+        if (left === 0) parts.push("Today is the last day to give notice for this date.");
+        else if (left <= 21) {
+          parts.push("Only " + left + " day" + (left === 1 ? "" : "s") + " left to give notice: " +
+            "book a notice appointment with your council now.");
+        }
+        if (extended < today) {
+          parts.push("If the Home Office extends the wait to 70 days, it is already too late for this date.");
+        }
+        show(parts.join(" "), parts.length ? "warn" : "");
+      }
       result.hidden = false;
     }
     input.addEventListener("input", update);
     input.addEventListener("change", update);
+    input.addEventListener("blur", update);
     var saved = new URLSearchParams(window.location.search).get("date");
     if (saved) { input.value = saved; update(); }
   })();

@@ -146,10 +146,10 @@
     return DAY_NAMES[date.getDay()];
   }
 
-  // The fee for a date, from a room's options ([days, amount, from, to, excludesHire]).
+  // The fee for a date, from a room's options ([days, amount, from, to, excludesHire, variant]).
   // Same rule as the site build (londonrooms.fee_view): options for that day
   // valid on the date; a later fee year replaces an earlier one; cheapest wins.
-  // Returns {status: "ok", amount, excludesHire} | {status: "unpublished",
+  // Returns {status: "ok", amount, excludesHire, choices: [{amount, variant}]} | {status: "unpublished",
   // latest, latestTo} (fees for that day all end before the date, or start
   // after it) | {status: "none"} (no fee published for that day at all).
   function feeOn(options, date) {
@@ -164,26 +164,64 @@
       var latest = forDay.slice().sort(function (a, b) {
         return String(b[2] || "") < String(a[2] || "") ? -1 : 1;
       })[0];
-      return { status: "unpublished", latest: latest[1], latestTo: latest[3], latestFrom: latest[2] };
+      return {
+        status: "unpublished",
+        latest: latest[1],
+        latestTo: latest[3],
+        latestFrom: latest[2],
+        latestExcludesHire: !!latest[4],
+      };
     }
     var newest = valid.reduce(function (m, o) { return (o[2] || "") > m ? (o[2] || "") : m; }, "");
     var current = valid.filter(function (o) { return (o[2] || "") === newest; });
     var best = current.reduce(function (m, o) { return o[1] < m[1] ? o : m; });
-    return { status: "ok", amount: best[1], excludesHire: best[4] };
+    // Every distinct price that day, cheapest first, with what sets it apart.
+    var seen = {};
+    var choices = current
+      .slice()
+      .sort(function (a, b) { return a[1] - b[1]; })
+      .filter(function (o) {
+        var key = o[1] + "|" + (o[5] || "");
+        if (seen[key]) return false;
+        seen[key] = true;
+        return true;
+      })
+      .map(function (o) { return { amount: o[1], variant: o[5] || null }; });
+    return { status: "ok", amount: best[1], excludesHire: !!best[4], choices: choices };
   }
 
-  // The cheapest fee valid today, for a budget with no date picked.
-  function cheapestToday(options) {
-    var today = new Date();
+  // The cheapest option valid today, for a budget with no date picked, or null.
+  function cheapestOptionToday(options) {
+    var iso = isoOf(new Date());
     var best = null;
-    ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "bank_holiday"].forEach(function (day) {
-      var iso = isoOf(today);
-      var valid = options.filter(function (o) {
-        return o[0].indexOf(day) !== -1 && (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]);
-      });
-      valid.forEach(function (o) { if (best === null || o[1] < best) best = o[1]; });
+    options.forEach(function (o) {
+      if (o[0] && o[0].length && (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]) && (best === null || o[1] < best[1])) {
+        best = o;
+      }
     });
     return best;
+  }
+
+  function cheapestToday(options) {
+    var best = cheapestOptionToday(options);
+    return best ? best[1] : null;
+  }
+
+  // The price that answers "what would this cost?", shared by the table and
+  // the map: that date's fee (the last published one as a guide when the
+  // date's fee year is not out yet), else the cheapest fee valid today.
+  // Returns {amount, excludesHire, unpublished} or null when none is stated.
+  function quoteFor(options, date) {
+    if (date) {
+      var on = feeOn(options, date);
+      if (on.status === "ok") return { amount: on.amount, excludesHire: on.excludesHire, unpublished: false };
+      if (on.status === "unpublished") {
+        return { amount: on.latest, excludesHire: on.latestExcludesHire, unpublished: true };
+      }
+      return null;
+    }
+    var best = cheapestOptionToday(options);
+    return best ? { amount: best[1], excludesHire: !!best[4], unpublished: false } : null;
   }
 
   function formatPounds(value) {
@@ -234,6 +272,7 @@
   window.LondonRoomsDates = {
     feeOn: feeOn,
     cheapestToday: cheapestToday,
+    quoteFor: quoteFor,
     formatPounds: formatPounds,
     niceDate: niceDate,
     readSearch: readSearch,

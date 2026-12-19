@@ -1,15 +1,18 @@
 {% extends "base.html.jinja" %}
 {% block title %}London ceremony room comparison{% endblock %}
-{% macro day_cell(cell, label) %}
-<td class="num cell-fee" data-label="{{ label }}" data-sort="{{ cell.amount if cell.amount is not none else '' }}"{% if cell.detail %} title="{{ cell.detail }}{% if cell.conflict %}. The council lists this fee, but its stated bookable days leave this day out: check with the council.{% endif %}"{% endif %}>
+{% macro day_cell(cell, label, col) %}
+<td class="num cell-fee" data-label="{{ label }}" data-day-col="{{ col }}" data-sort="{{ cell.amount if cell.amount is not none else '' }}"{% if cell.detail %} title="{{ cell.detail }}{% if cell.conflict %}. The council lists this fee, but its stated bookable days leave this day out: check with the council.{% endif %}"{% endif %}>
   {% if cell.amount is not none %}
-  {% if cell.note == "from" %}<span class="fee-note">from</span>{% endif %}
+  {% if cell.several %}<span class="fee-note">from</span>{% endif %}
   <span class="fee-amount">{{ cell.amount | price }}</span>
   {% if cell.note and cell.note != "from" %}<span class="fee-note">{{ cell.note }}</span>{% endif %}
-  {% if cell.note == "from" %}<span class="fee-detail">{{ cell.detail }}</span>{% endif %}
+  {% for text in cell.lines %}<span class="fee-detail">{{ text }}</span>{% endfor %}
   {% if cell.excludes_hire %}<span class="fee-flag">+ venue hire</span>{% endif %}
-  {% if cell.conflict %}<span class="fee-flag">check day</span>{% endif %}
+  {% if cell.conflict %}<span class="fee-flag">check day<span class="visually-hidden">: the council lists this fee, but its stated bookable days leave this day out</span></span>{% endif %}
   {% if cell.stale %}<span class="fee-flag">last published fee: may have changed</span>{% endif %}
+  {% if cell.changes_on %}<span class="fee-change">new fee from {{ cell.changes_on.strftime("%-d %b %Y") }}</span>{% endif %}
+  {% else %}
+  <span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>
   {% endif %}
 </td>
 {% endmacro %}
@@ -25,14 +28,14 @@
     Every figure comes from the council's own published pages and has been checked by hand.
     New to this? Read <a href="guide/index.html">how civil weddings work</a>.
   </p>
-  <dl class="stats">
-    <div class="stat"><dt>Councils</dt><dd>{{ authority_count }}</dd></div>
-    <div class="stat"><dt>Ceremony rooms</dt><dd>{{ site.index_rows | length }}</dd></div>
-    <div class="stat"><dt>Last updated</dt><dd>{{ site.generated_at.strftime("%-d %B %Y") }}</dd></div>
-  </dl>
+  <p class="stats-line">
+    {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms ·
+    updated {{ site.generated_at.strftime("%-d %B %Y") }}
+  </p>
 </section>
 
-<section class="panel">
+<section class="panel compare-panel">
+  <a class="skip-link" href="#results">Skip the search, go to the results</a>
   <div class="toolbar">
     <div class="quick-search" role="search" aria-label="Find a room">
       <div class="field">
@@ -48,21 +51,20 @@
         <label class="field-label" for="budget-input">Budget up to (£)</label>
         <input type="number" id="budget-input" min="0" step="50" inputmode="numeric" placeholder="e.g. 700">
       </div>
-      <div class="field">
+      <div class="field extra-filter">
         <label class="field-label" for="council-select">Council</label>
         <select id="council-select">
           <option value="">Any council</option>
-          {% for name in councils %}<option value="{{ name }}">{{ name | replace("London Borough of ", "") | replace("Royal Borough of ", "") }}</option>{% endfor %}
+          {% for name in councils %}<option value="{{ name }}">{{ name | short_council }}</option>{% endfor %}
         </select>
       </div>
-      <label class="check-field" for="open-only">
+      <label class="check-field extra-filter" for="open-only">
         <input type="checkbox" id="open-only" checked>
         <span>Only rooms open that day</span>
       </label>
-      <button type="button" class="quick-clear" id="quick-clear" hidden>Clear search</button>
     </div>
     {% if has_types %}
-    <fieldset class="type-filter">
+    <fieldset class="type-filter extra-filter">
       <legend class="field-label">Kind of ceremony</legend>
       <div class="type-chips">
         {% for value, label in room_type_labels.items() %}
@@ -74,27 +76,53 @@
       </div>
     </fieldset>
     {% endif %}
+    <div class="mobile-tools">
+      <button type="button" class="more-filters" id="more-filters" aria-expanded="false">More filters</button>
+      <div class="field mobile-sort">
+        <label class="field-label" for="sort-select">Sort by</label>
+        <select id="sort-select">
+          <option value="">Council (A–Z)</option>
+          <option value="available:asc" disabled>Cheapest on your date</option>
+          <option value="day0:asc">Cheapest Mon–Thu</option>
+          <option value="day1:asc">Cheapest Friday</option>
+          <option value="day2:asc">Cheapest Saturday</option>
+          <option value="day3:asc">Cheapest Sun / bank hol.</option>
+          <option value="capacity:desc">Largest capacity</option>
+          <option value="capacity:asc">Smallest capacity</option>
+          <option value="custom" hidden>As sorted by a column</option>
+        </select>
+      </div>
+    </div>
     <div class="quick-summary" aria-live="polite">
       <p class="quick-result" id="quick-result"></p>
+      <button type="button" class="quick-clear" id="quick-clear" hidden>Clear search</button>
       <p class="quick-hidden" id="quick-hidden"></p>
     </div>
-    <p class="toolbar-hint">
-      With a date, "On your date" shows the fee for that day and whether the room holds ceremonies on that
-      <strong>day of the week</strong>. It cannot show whether your date is still free: check that with the council.
-      Rooms whose council does not publish the capacity or fee are left out when you search by guests or budget.
-      Click a column heading (or Tab to it and press Enter) to sort or filter.
-    </p>
+    <div class="active-filters" id="active-filters" hidden></div>
+    <p class="quick-nudge" id="quick-nudge" data-default="Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.">Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.</p>
+    <details class="how-to">
+      <summary>How to read this table</summary>
+      <div class="how-to-body">
+        <p class="toolbar-hint">
+          With a date, "On your date" shows the fee for that day and whether the room holds ceremonies on that
+          <strong>day of the week</strong>. It cannot show whether your date is still free: check that with the council.
+          Rooms whose council does not publish the capacity or fee are left out when you search by guests or budget.
+          <span class="hint-wide">Click a column heading (or Tab to it and press Enter) to sort or filter.</span>
+          <span class="hint-narrow">Use "Sort by" to change the order of the rooms.</span>
+        </p>
+        {% if has_types %}
+        <dl class="type-legend">
+          {% for value, label in room_type_labels.items() %}
+          <div><dt><span class="type-badge type-{{ value }}">{{ label }}</span></dt><dd>{{ room_type_descriptions[value] }}</dd></div>
+          {% endfor %}
+        </dl>
+        {% endif %}
+      </div>
+    </details>
   </div>
-  {% if has_types %}
-  <dl class="type-legend">
-    {% for value, label in room_type_labels.items() %}
-    <div><dt><span class="type-badge type-{{ value }}">{{ label }}</span></dt><dd>{{ room_type_descriptions[value] }}</dd></div>
-    {% endfor %}
-  </dl>
-  {% endif %}
 
-  <div class="table-scroll">
-    <table class="compare">
+  <div class="table-scroll" id="results" tabindex="-1" role="region" aria-label="Ceremony rooms">
+    <table class="compare no-date">
       <caption class="visually-hidden">Ceremony rooms, one per row. Fees are the current published fees.</caption>
       <thead>
         <tr>
@@ -102,13 +130,13 @@
           <th scope="col">Room</th>
           <th scope="col" data-col="type">Type</th>
           <th scope="col" data-col="picture">Picture</th>
-          <th scope="col" data-type="number" class="num">Capacity</th>
-          <th scope="col" data-type="number" data-unit="gbp" class="num">Mon–Thu</th>
-          <th scope="col" data-type="number" data-unit="gbp" class="num">Friday</th>
-          <th scope="col" data-type="number" data-unit="gbp" class="num">Saturday</th>
-          <th scope="col" data-type="number" data-unit="gbp" class="num">Sun / bank hol.</th>
+          <th scope="col" data-type="number" data-col="capacity" class="num">Capacity</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="0" class="num">Mon–Thu</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="1" class="num">Friday</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="2" class="num">Saturday</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="3" class="num">Sun / bank hol.</th>
           <th scope="col">Address</th>
-          <th scope="col" data-col="available" title="The fee for your date's day, and whether the room holds ceremonies on that day of the week. Your date may already be booked.">On your date</th>
+          <th scope="col" data-col="available" data-sort-type="number" data-unit="gbp" title="The fee for your date's day, and whether the room holds ceremonies on that day of the week. Your date may already be booked.">On your date</th>
         </tr>
       </thead>
       <tbody>
@@ -119,7 +147,7 @@
             data-council="{{ row.authority_name }}"
             data-room-type="{{ row.room_type.value if row.room_type else '' }}"
             data-options="{{ row.options_json | tojson | forceescape }}">
-          <td class="cell-authority" data-label="Council"><a href="authorities/{{ row.authority_id }}/index.html">{{ row.authority_name }}</a></td>
+          <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/index.html" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
           <td class="cell-room" data-label="Room"><a href="rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a></td>
           <td class="cell-type" data-label="Type" data-value="{{ row.room_type.label if row.room_type else '' }}">
             {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
@@ -132,12 +160,12 @@
             {% endif %}
           </td>
           <td class="num" data-label="Capacity" data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
-            {% if row.capacity_total is not none %}{{ row.capacity_total }}{% endif %}
+            {% if row.capacity_total is not none %}{{ row.capacity_total }}{% else %}<span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>{% endif %}
           </td>
-          {{ day_cell(row.cells[0], "Mon–Thu") }}
-          {{ day_cell(row.cells[1], "Friday") }}
-          {{ day_cell(row.cells[2], "Saturday") }}
-          {{ day_cell(row.cells[3], "Sun / bank hol.") }}
+          {{ day_cell(row.cells[0], "Mon–Thu", 0) }}
+          {{ day_cell(row.cells[1], "Friday", 1) }}
+          {{ day_cell(row.cells[2], "Saturday", 2) }}
+          {{ day_cell(row.cells[3], "Sun / bank hol.", 3) }}
           <td class="cell-address" data-label="Address">{{ row.address }}</td>
           <td class="cell-available" data-label="On your date"{% if row.booking_url %} data-booking-url="{{ row.booking_url }}"{% endif %}>–</td>
         </tr>

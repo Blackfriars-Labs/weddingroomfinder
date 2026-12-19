@@ -9,11 +9,7 @@
 <section class="hero hero-compact">
   <p class="eyebrow">Map</p>
   <h1>Ceremony rooms on the map</h1>
-  <p class="lede">
-    Each pin is a venue and shows its lowest fee for a ceremony with guests: statutory
-    two-witness ceremonies are left out unless that is all a venue offers (grey pins).
-    Click a pin to see each room there.
-  </p>
+  <p class="lede">Each pin is a venue with its lowest fee. Click a pin to see each room there.</p>
 </section>
 
 <section class="panel">
@@ -37,7 +33,7 @@
         <label class="field-label" for="map-council">Council</label>
         <select id="map-council">
           <option value="">Any council</option>
-          {% for name in councils %}<option value="{{ name }}">{{ name | replace("London Borough of ", "") | replace("Royal Borough of ", "") }}</option>{% endfor %}
+          {% for name in councils %}<option value="{{ name }}">{{ name | short_council }}</option>{% endfor %}
         </select>
       </div>
       <fieldset class="type-filter">
@@ -54,6 +50,14 @@
       <p class="quick-result" id="map-result" aria-live="polite"></p>
       <button type="button" class="quick-clear" id="map-clear" hidden>Clear search</button>
     </div>
+    <details class="how-to">
+      <summary>How the map works</summary>
+      <div class="how-to-body">
+    <p class="toolbar-hint">
+      Pins show the lowest fee for a ceremony with guests: statutory two-witness ceremonies are left
+      out unless that is all a venue offers (grey pins). Numbered circles group nearby venues: click
+      one to zoom in.
+    </p>
     <p class="toolbar-hint">
       With a date, only rooms that hold ceremonies on that day of the week are shown and pins show
       that day's fee; check your exact date with the council. Rooms whose council does not publish
@@ -63,6 +67,8 @@
       {{ pinned }} of {{ site.index_rows | length }} rooms placed at {{ map_sites | length }} venues.
       Pins sit at the centre of the venue's postcode, so they are approximate.
     </p>
+      </div>
+    </details>
   </div>
   <div id="room-map" class="room-map" role="region" aria-label="Map of ceremony rooms"></div>
 </section>

@@ -12,7 +12,7 @@
   <h1>{{ authority.authority.name }}</h1>
   {% if authority.authority.registration_service_url %}
   <p class="page-actions">
-    <a class="button" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page ↗</a>
+    <a class="button" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page<span class="external-icon" aria-hidden="true"></span></a>
   </p>
   {% endif %}
 </header>
@@ -27,7 +27,7 @@
         {% if room_page.room.image_url %}
         <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix) }}" alt="" loading="lazy" data-council-photo>
         {% else %}
-        <span class="room-card-placeholder" aria-hidden="true">◇</span>
+        <span class="room-card-placeholder" aria-hidden="true"></span>
         {% endif %}
         <span class="room-card-body">
           <span class="room-card-title">{{ room_page.room.room_name }}</span>

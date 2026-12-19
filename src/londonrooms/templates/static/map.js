@@ -9,10 +9,12 @@
   // Pages under map/ link back up one level to rooms/ and authorities/.
   var ROOT = "..";
 
-  var map = L.map(container, { scrollWheelZoom: true, zoomControl: true });
+  // Quarter-step zooms let the first view fit Greater London snugly instead
+  // of jumping out to a whole zoom level (Oxford to Canterbury).
+  var map = L.map(container, { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.25, zoomDelta: 0.5 });
   // Standard OpenStreetMap tiles (free, attribution required). Colours are
-  // softened in CSS (.leaflet-tile-pane) to suit the site, and inverted in
-  // dark mode.
+  // muted in CSS (.leaflet-tile-pane) so the price pins stand out, and
+  // inverted in dark mode. (CARTO's lighter basemap now needs an API key.)
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -97,10 +99,13 @@
         var cell = el("div", "id-card-fee");
         cell.appendChild(el("span", "id-card-fee-day", fee.label));
         cell.appendChild(
-          el("span", "id-card-fee-amount", (fee.note === "from" ? "from " : "") + money(fee.amount))
+          el("span", "id-card-fee-amount", (fee.several ? "from " : "") + money(fee.amount))
         );
         if (fee.note && fee.note !== "from") cell.appendChild(el("span", "id-card-fee-note", fee.note));
-        if (fee.detail) cell.appendChild(el("span", "id-card-fee-note", fee.detail));
+        (fee.lines || []).forEach(function (text) {
+          cell.appendChild(el("span", "id-card-fee-note", text));
+        });
+        if (fee.changes_on) cell.appendChild(el("span", "id-card-fee-note", "new fee from " + fee.changes_on));
         fees.appendChild(cell);
       });
       body.appendChild(fees);
@@ -180,17 +185,8 @@
   // is picked, else the cheapest stated day fee. Null when not published.
   // Same rule as the table: that date's fee (the last published one as a
   // guide when the date's fee year is not out yet), else the cheapest today.
-  function relevantFee(room, q) {
-    var options = room.options || [];
-    if (q.date) {
-      var on = Dates.feeOn(options, q.date);
-      return on.status === "ok" ? on.amount : on.status === "unpublished" ? on.latest : null;
-    }
-    return Dates.cheapestToday(options);
-  }
-
-  function feeNotPublished(room, q) {
-    return !!q.date && Dates.feeOn(room.options || [], q.date).status === "unpublished";
+  function relevantQuote(room, q) {
+    return Dates.quoteFor(room.options || [], q.date);
   }
 
   function roomMatches(room, q) {
@@ -205,8 +201,10 @@
       return false;
     }
     if (q.budget !== null) {
-      var fee = relevantFee(room, q);
-      if (fee === null || fee > q.budget) return false;
+      // Same rule as the table: venue hire is not in the price, so the total
+      // cannot be checked against a budget.
+      var quote = relevantQuote(room, q);
+      if (!quote || quote.amount > q.budget || quote.excludesHire) return false;
     }
     return true;
   }
@@ -217,26 +215,29 @@
   // or the cheapest statutory one when that is all there is.
   function pinPrice(rooms, q) {
     var priced = rooms
-      .map(function (room) { return { room: room, fee: relevantFee(room, q) }; })
-      .filter(function (x) { return x.fee !== null; });
+      .map(function (room) { return { room: room, quote: relevantQuote(room, q) }; })
+      .filter(function (x) { return x.quote !== null; });
     var nonStatutory = priced.filter(function (x) { return x.room.room_type !== "statutory"; });
     var pool = nonStatutory.length ? nonStatutory : priced;
-    if (!pool.length) return { value: null, statutory: false };
+    if (!pool.length) return { value: null, statutory: false, excludesHire: false };
+    var best = pool.reduce(function (m, x) { return x.quote.amount < m.quote.amount ? x : m; });
     return {
-      value: Math.min.apply(null, pool.map(function (x) { return x.fee; })),
+      value: best.quote.amount,
       statutory: !nonStatutory.length,
+      excludesHire: best.quote.excludesHire,
     };
   }
 
   // --- Pop-up: a short list of the venue's rooms; a room expands its card ---
 
   function priceNote(room, q) {
-    var fee = relevantFee(room, q);
-    if (fee === null) return "";
-    if (q.date) return formatPounds(fee) + (feeNotPublished(room, q) ? " (last published)" : " on your date");
+    var quote = relevantQuote(room, q);
+    if (!quote) return "";
+    var hire = quote.excludesHire ? " + venue hire" : "";
+    if (q.date) return formatPounds(quote.amount) + hire + (quote.unpublished ? " (last published)" : " on your date");
     var amounts = (room.options || []).map(function (o) { return o[1]; });
     var distinct = amounts.filter(function (a, i) { return amounts.indexOf(a) === i; });
-    return (distinct.length > 1 ? "from " : "") + formatPounds(fee);
+    return (distinct.length > 1 ? "from " : "") + formatPounds(quote.amount) + hire;
   }
 
   function popupContent(entry, expandRoomId) {
@@ -255,7 +256,7 @@
     );
     if (first.building) head.appendChild(el("p", "venue-title", first.building));
     head.appendChild(el("p", "venue-count", rooms.length + " room" + (rooms.length === 1 ? "" : "s") +
-      (isSearching(q) ? " here match your search" : " here") + ": choose one for details"));
+      (isSearching(q) ? " here " + (rooms.length === 1 ? "matches" : "match") + " your search" : " here") + ": choose one for details"));
     wrap.appendChild(head);
 
     var list = el("ul", "venue-rooms");
@@ -319,7 +320,7 @@
 
   var layer = L.layerGroup().addTo(map);
   var activePopup = null;
-  var CLUSTER_RADIUS = 90; // px: about one bubble wide, so bubbles do not overlap
+  var CLUSTER_RADIUS = 120; // px: about one bubble wide, so bubbles do not overlap
   var CLUSTER_UNTIL_ZOOM = 15; // from this zoom every venue has its own pin
 
   function pinIcon(entry) {
@@ -329,19 +330,30 @@
       "fee-pin" + (price.value === null ? " is-unknown" : "") + (price.statutory ? " is-statutory" : "")
     );
     // A venue with no stated fee gets a plain pin, without a price.
-    if (price.value !== null) pin.appendChild(el("span", "fee-pin-amount", formatPounds(price.value)));
+    if (price.value !== null) {
+      pin.appendChild(el("span", "fee-pin-amount", formatPounds(price.value) + (price.excludesHire ? " + hire" : "")));
+    }
     if (entry.rooms.length > 1) pin.appendChild(el("span", "fee-pin-count", String(entry.rooms.length)));
     return L.divIcon({ className: "fee-pin-wrap", html: pin.outerHTML, iconSize: null, iconAnchor: [0, 0] });
   }
 
   function clusterIcon(members) {
-    var prices = members
-      .map(function (m) { return m.price.value; })
-      .filter(function (v) { return v !== null; });
+    var priced = members.filter(function (m) { return m.price.value !== null; });
     var bubble = el("div", "fee-cluster");
-    bubble.appendChild(el("span", "fee-cluster-count", members.length + " venues"));
-    if (prices.length) bubble.appendChild(el("span", "fee-cluster-from", "from " + formatPounds(Math.min.apply(null, prices))));
+    bubble.appendChild(el("span", "fee-cluster-count", String(members.length)));
+    if (priced.length) {
+      var cheapest = priced.reduce(function (a, b) { return b.price.value < a.price.value ? b : a; }).price;
+      bubble.appendChild(el("span", "fee-cluster-from",
+        "from " + formatPounds(cheapest.value) + (cheapest.excludesHire ? " + hire" : "")));
+    } else {
+      bubble.appendChild(el("span", "fee-cluster-from", "venues"));
+    }
     return L.divIcon({ className: "fee-pin-wrap", html: bubble.outerHTML, iconSize: null, iconAnchor: [0, 0] });
+  }
+
+  // Room for the card between the map's top edge and the pin.
+  function popupMaxHeight() {
+    return Math.max(200, container.clientHeight - 90);
   }
 
   function siteMarker(entry, expandRoomId) {
@@ -359,13 +371,24 @@
       return content;
     }, {
       maxWidth: 340,
-      minWidth: 300,
-      maxHeight: 440,
-      autoPanPadding: [24, 24],
+      minWidth: Math.min(300, container.clientWidth - 60),
+      // Never taller than the map, so the card's top (photo, close button)
+      // is never cut off; it scrolls inside instead.
+      maxHeight: popupMaxHeight(),
+      // Sit above the pin, not on it.
+      offset: [0, -30],
+      autoPanPaddingTopLeft: [16, 16],
+      autoPanPaddingBottomRight: [16, 16],
       className: "id-card-popup",
     });
     marker.__expand = expandRoomId;
-    marker.on("popupopen", function (e) { activePopup = e.popup; });
+    marker.on("popupopen", function (e) {
+      activePopup = e.popup;
+      if (e.popup.options.maxHeight !== popupMaxHeight()) {
+        e.popup.options.maxHeight = popupMaxHeight();
+        e.popup.update();
+      }
+    });
     marker.on("popupclose", function () {
       activePopup = null;
       marker.__expand = null;
@@ -444,7 +467,7 @@
     if (resultEl) {
       resultEl.textContent = searching
         ? shownRooms + " room" + (shownRooms === 1 ? "" : "s") + " at " + entries.length +
-          " venue" + (entries.length === 1 ? "" : "s") + " match"
+          " venue" + (entries.length === 1 ? "" : "s") + (shownRooms === 1 ? " matches" : " match")
         : "";
     }
     if (clearBtn) clearBtn.hidden = !searching;
@@ -476,7 +499,7 @@
 
   var bounds = sites.map(function (site) { return [site.lat, site.lng]; });
   if (bounds.length) {
-    map.fitBounds(bounds, { padding: [48, 48], maxZoom: 14 });
+    map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
   } else {
     map.setView([51.5072, -0.1276], 10); // central London
   }
@@ -507,7 +530,7 @@
       if (councilSelect) councilSelect.value = "";
       typeBoxes.forEach(function (box) { box.checked = true; });
       onSearch();
-      map.fitBounds(bounds, { padding: [48, 48], maxZoom: 14 });
+      map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
     });
   }
 

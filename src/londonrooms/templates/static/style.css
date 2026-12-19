@@ -1,4 +1,39 @@
 /* ==========================================================================
+   Fonts: self-hosted, SIL Open Font License (fonts/OFL-*.txt).
+   Newsreader for headings, Inter for text. Latin subset only. Each file
+   covers a range of weights, so no weight is ever synthesised.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/newsreader-latin-500-normal.woff2") format("woff2");
+  font-weight: 100 550;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/newsreader-latin-600-normal.woff2") format("woff2");
+  font-weight: 551 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 100 549;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 550 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================================================
    Design tokens
    ========================================================================== */
 
@@ -17,17 +52,27 @@
   --accent-hover: #163a46;
   --accent-soft: #e6eff1;
   --gold: #a5824a;
+  /* Gold dark enough for small text (4.5:1 on --bg); --gold stays for rules and ornaments. */
+  --gold-text: #7f6130;
   --yes-bg: #e5f2ea;
   --yes-fg: #1f6b3d;
   --no-bg: #f6e8e6;
   --no-fg: #9a3328;
+  --warn-bg: #fbf1dc;
+  --warn-fg: #7a5410;
   --shadow-sm: 0 1px 2px rgba(27, 35, 48, 0.05);
   --shadow: 0 1px 2px rgba(27, 35, 48, 0.04), 0 4px 16px rgba(27, 35, 48, 0.06);
   --radius: 10px;
   --radius-sm: 6px;
 
+  --icon-external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7'/%3E%3Cpath d='M8 7h9v9'/%3E%3C/svg%3E");
+  --icon-chevron-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --icon-chevron-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 15 6-6 6 6'/%3E%3C/svg%3E");
+  --icon-chevron-right: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E");
+  --icon-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='18' height='18' rx='2'/%3E%3Ccircle cx='9' cy='9' r='2'/%3E%3Cpath d='m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21'/%3E%3C/svg%3E");
+  --icon-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M16 13H8'/%3E%3Cpath d='M16 17H8'/%3E%3C/svg%3E");
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -44,10 +89,13 @@
     --accent-hover: #a3d4e1;
     --accent-soft: #1d3138;
     --gold: #cfae76;
+    --gold-text: #d9bf8c;
     --yes-bg: #183626;
     --yes-fg: #8fd8a8;
     --no-bg: #3b1f1c;
     --no-fg: #f0a197;
+    --warn-bg: #3a2e17;
+    --warn-fg: #f0cf8f;
     --shadow-sm: none;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
   }
@@ -93,11 +141,12 @@ h1, h2, h3 {
   margin: 0 0 0.5rem;
 }
 
-h1 { font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.6rem); }
+/* Newsreader reads best a touch lighter and tighter at display sizes. */
+h1 { font-size: clamp(1.9rem, 1.45rem + 1.7vw, 2.8rem); font-weight: 500; letter-spacing: -0.02em; }
 h2 { font-size: 1.4rem; }
 
 .container {
-  max-width: 1800px;
+  max-width: 1280px;
   margin: 0 auto;
   padding-left: clamp(1rem, 2.5vw, 2rem);
   padding-right: clamp(1rem, 2.5vw, 2rem);
@@ -114,7 +163,7 @@ main.container {
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
 }
 
 .muted, .na { color: var(--faint); }
@@ -150,16 +199,9 @@ main.container {
 
 .brand:hover { color: var(--fg); }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 2.2rem;
-  height: 2.2rem;
-  border-radius: 50%;
-  background: var(--accent);
-  color: var(--surface);
-  font-size: 1.1rem;
-}
+.brand-mark { display: block; width: 2.3rem; height: 2.3rem; flex: none; color: var(--accent); }
+.brand-mark .rings { stroke: var(--surface); }
+.brand-mark .gem { fill: var(--gold); }
 
 .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 
@@ -409,13 +451,13 @@ table.compare tbody tr td[data-avail="no"] { background: var(--no-bg); }
 table.compare th:nth-child(1), table.compare td:nth-child(1) { width: 8%; }
 table.compare th:nth-child(2), table.compare td:nth-child(2) { width: 10%; }
 table.compare th:nth-child(3), table.compare td:nth-child(3) { width: 8%; }
-table.compare th:nth-child(4), table.compare td:nth-child(4) { width: 11%; }
+table.compare th:nth-child(4), table.compare td:nth-child(4) { width: 7%; }
 table.compare th:nth-child(5), table.compare td:nth-child(5) { width: 6%; }
-table.compare th:nth-child(6), table.compare td:nth-child(6) { width: 9%; }
-table.compare th:nth-child(7), table.compare td:nth-child(7) { width: 7%; }
-table.compare th:nth-child(8), table.compare td:nth-child(8) { width: 7%; }
-table.compare th:nth-child(9), table.compare td:nth-child(9) { width: 8%; }
-table.compare th:nth-child(10), table.compare td:nth-child(10) { width: 14%; }
+table.compare th:nth-child(6), table.compare td:nth-child(6) { width: 10%; }
+table.compare th:nth-child(7), table.compare td:nth-child(7) { width: 9%; }
+table.compare th:nth-child(8), table.compare td:nth-child(8) { width: 10%; }
+table.compare th:nth-child(9), table.compare td:nth-child(9) { width: 9%; }
+table.compare th:nth-child(10), table.compare td:nth-child(10) { width: 11%; }
 table.compare th:nth-child(11), table.compare td:nth-child(11) { width: 12%; }
 
 table.compare .picture-cell {
@@ -426,8 +468,8 @@ table.compare .picture-cell {
 .picture-cell img {
   display: block;
   width: 100%;
-  max-width: 12.8rem;
-  height: 8.8rem;
+  max-width: 6.5rem;
+  height: 4.5rem;
   margin: 0 auto;
   object-fit: cover;
   border-radius: var(--radius-sm);
@@ -439,8 +481,8 @@ table.compare .picture-cell {
 .picture-cell .no-picture {
   display: grid;
   place-items: center;
-  max-width: 12.8rem;
-  height: 8.8rem;
+  max-width: 6.5rem;
+  height: 4.5rem;
   margin: 0 auto;
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius-sm);
@@ -459,20 +501,21 @@ table.compare th.sortable {
 
 table.compare th.sortable:hover { color: var(--fg); }
 
-table.compare th.sortable::after {
-  content: "▾";
-  display: inline-block;
-  margin-left: 0.25rem;
-  color: var(--faint);
-  font-size: 1.2em;
-  line-height: 1;
-  vertical-align: -0.1em;
+/* The chevron is a mask over a no-break space (plus padding), so it stays on
+   the heading's last line and takes the colour of its background. */
+table.compare th.sortable .th-button::after {
+  content: "\00a0";
+  display: inline;
+  padding-right: 0.95em;
+  background-color: var(--faint);
+  -webkit-mask: var(--icon-chevron-down) no-repeat right center / 0.85em 0.85em;
+  mask: var(--icon-chevron-down) no-repeat right center / 0.85em 0.85em;
 }
 
-table.compare th.sort-asc::after { content: "▲"; font-size: 0.85em; color: var(--accent); }
-table.compare th.sort-desc::after { content: "▼"; font-size: 0.85em; color: var(--accent); }
+table.compare th.sort-asc .th-button::after { background-color: var(--accent); -webkit-mask-image: var(--icon-chevron-up); mask-image: var(--icon-chevron-up); }
+table.compare th.sort-desc .th-button::after { background-color: var(--accent); }
 table.compare th.filtered { color: var(--accent); }
-table.compare th.filtered::after { content: "▾"; color: var(--accent); }
+table.compare th.filtered .th-button::after { background-color: var(--accent); }
 
 /* --- Excel-style column menu --- */
 
@@ -636,9 +679,8 @@ table.compare th:nth-last-child(-n + 3) .col-menu {
   font-size: 0.9rem;
 }
 
-/* Detail pages are text-heavy: keep them at a readable width. */
-.page-header ~ .section,
-.page-header ~ .room-layout { max-width: 1100px; }
+/* Detail pages use the same width as the header; running text keeps a readable measure. */
+.section > p, .guide p, .callout { max-width: 70ch; }
 
 .section { margin-top: 2.5rem; }
 .section > h2 { margin-bottom: 1rem; }
@@ -771,7 +813,10 @@ table.data tbody tr:hover td { background: var(--accent-soft); }
   place-items: center;
   background: var(--surface-2);
   color: var(--faint);
-  font-size: 2rem;
+}
+.room-card-placeholder::before {
+  content: ""; width: 2.2rem; height: 2.2rem; background-color: currentColor;
+  -webkit-mask: var(--icon-image) no-repeat center / contain; mask: var(--icon-image) no-repeat center / contain;
 }
 
 .room-card-body { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.85rem 1rem 1rem; }
@@ -949,7 +994,7 @@ blockquote {
 }
 
 .room-map {
-  height: min(72vh, 760px);
+  height: clamp(420px, calc(100vh - 160px), 820px);
   min-height: 420px;
   background: var(--surface-2);
 }
@@ -997,8 +1042,10 @@ blockquote {
   transform: translate(-50%, calc(-100% - 7px)) scale(1.08);
 }
 
-.fee-pin.is-unknown { background: #6b7280; }
-.fee-pin.is-unknown::after { border-top-color: #6b7280; }
+/* No published fee: a quiet outlined pin that recedes behind priced ones. */
+.fee-pin.is-unknown { background: var(--surface); color: var(--muted); box-shadow: 0 0 0 1.5px var(--faint), 0 1px 3px rgba(0, 0, 0, 0.2); min-width: 0.9rem; min-height: 0.9rem; }
+.fee-pin.is-unknown::after { border-top-color: var(--faint); }
+.fee-pin.is-unknown .fee-pin-count { background: var(--surface-2); }
 
 .fee-pin-count {
   display: inline-grid;
@@ -1090,7 +1137,7 @@ blockquote {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-text);
   text-decoration: none;
 }
 
@@ -1193,11 +1240,12 @@ blockquote {
 
 .unmapped-list li { break-inside: avoid; padding: 0.2rem 0; }
 
-.room-map .leaflet-tile-pane { filter: saturate(0.55) brightness(1.03); }
+/* Quiet basemap: muted OpenStreetMap colours so the teal pins stand out. */
+.room-map .leaflet-tile-pane { filter: grayscale(0.75) brightness(1.06) contrast(0.92); }
 
 @media (prefers-color-scheme: dark) {
   .room-map .leaflet-tile-pane {
-    filter: invert(1) hue-rotate(180deg) saturate(0.4) brightness(0.9) contrast(0.9);
+    filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.85) contrast(0.9);
   }
 }
 
@@ -1207,7 +1255,11 @@ blockquote {
   color: var(--muted);
 }
 
-.room-source-link::after { content: " ↗"; }
+.room-source-link::after, .guide-source::after, .external-icon::after {
+  content: ""; display: inline-block; width: 0.75em; height: 0.75em; margin-left: 0.25em; vertical-align: -0.05em;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-external) no-repeat center / contain; mask: var(--icon-external) no-repeat center / contain;
+}
 
 /* A pin with no price: a small plain marker. */
 .fee-pin.is-unknown { min-width: 1.1rem; min-height: 1.1rem; padding: 0.25rem; justify-content: center; }
@@ -1283,11 +1335,12 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
 .fee-cluster {
   position: absolute; left: 0; top: 0;
   transform: translate(-50%, -50%);
-  display: flex; flex-direction: column; align-items: center;
-  padding: 0.35rem 0.7rem;
+  /* Same pill as a venue pin, outlined instead of filled: "(4) venues from £307.50". */
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.2rem 0.6rem 0.2rem 0.2rem;
   border-radius: 999px;
   background: var(--surface);
-  color: var(--fg);
+  color: var(--accent);
   border: 2px solid var(--accent);
   font: 600 0.78rem/1.2 var(--font-sans);
   font-variant-numeric: tabular-nums;
@@ -1297,7 +1350,11 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
   transition: transform 0.12s ease;
 }
 .fee-cluster:hover { transform: translate(-50%, -50%) scale(1.06); }
-.fee-cluster-from { font-weight: 500; font-size: 0.72rem; color: var(--muted); }
+.fee-cluster-count {
+  display: inline-grid; place-items: center; min-width: 1.35rem; height: 1.35rem; padding: 0 0.3rem;
+  border-radius: 999px; background: var(--accent); color: var(--surface); font-size: 0.72rem;
+}
+.fee-cluster-from { font-weight: 600; }
 
 /* ---- Map pop-up: venue room list ---- */
 .venue-head { padding: 0.75rem 0.9rem 0.4rem; }
@@ -1318,8 +1375,13 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
 }
 .venue-room-toggle:hover, .venue-room.is-open .venue-room-toggle { background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .venue-room-name { grid-area: name; font-weight: 600; color: var(--accent); }
-.venue-room-name::before { content: "▸ "; color: var(--muted); }
-.venue-room.is-open .venue-room-name::before { content: "▾ "; }
+.venue-room-name::before {
+  content: ""; display: inline-block; width: 0.8em; height: 0.8em; margin-right: 0.3em; vertical-align: -0.05em;
+  background-color: var(--muted);
+  -webkit-mask: var(--icon-chevron-right) no-repeat center / contain; mask: var(--icon-chevron-right) no-repeat center / contain;
+  transition: transform 0.12s ease;
+}
+.venue-room.is-open .venue-room-name::before { transform: rotate(90deg); }
 .venue-room-price { grid-area: price; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .venue-room-meta { grid-area: meta; display: flex; gap: 0.5rem; align-items: center; font-size: 0.8rem; color: var(--muted); }
 .venue-room-detail { padding: 0 0.2rem 0.5rem; }
@@ -1337,14 +1399,17 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
 .guide p { margin: 0 0 0.5rem; }
 .guide-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
 .guide-steps .card, .guide-kinds .card, .guide-columns .card { padding: 1.1rem 1.25rem; }
-.guide-kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin: 0; }
-.guide-kinds dt { margin-bottom: 0.5rem; }
+/* Three kinds labelled on this site, then two other options: three columns,
+   so no card sits alone on a row. Short cards keep their own height. */
+.guide-kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin: 0; align-items: start; }
+@media (min-width: 900px) { .guide-kinds { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.guide-kinds dt { display: flex; flex-wrap: wrap; gap: 0.4rem 0.6rem; align-items: center; margin-bottom: 0.5rem; }
+.guide-kind-title { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600; }
+.guide .guide-kinds-heading { margin: 1.75rem 0 0.75rem; font-family: var(--font-serif); font-size: 1.1rem; color: var(--muted); }
 .guide-kinds dd { margin: 0; }
-.guide-kind-label { font-weight: 700; font-size: 0.9rem; }
-.guide-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; }
+.guide-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; align-items: start; }
 .guide-columns ul { margin: 0 0 0.6rem; padding-left: 1.2rem; }
 .guide-source { display: inline-block; margin-top: 0.3rem; font-size: 0.85rem; font-weight: 600; }
-.guide-source::after { content: " ↗"; }
 
 .photo-credit { margin-top: 0.4rem; font-size: 0.75rem; color: var(--muted); }
 .photo-credit a { color: inherit; }
@@ -1360,7 +1425,7 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
 
 /* Visible keyboard focus everywhere (mouse clicks keep their usual look). */
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-table.compare th.sortable:focus-visible { outline-offset: -3px; }
+table.compare th.sortable .th-button:focus-visible { outline-offset: 1px; }
 .leaflet-marker-icon:focus-visible .fee-pin,
 .leaflet-marker-icon:focus-visible .fee-cluster { outline: 3px solid var(--fg); outline-offset: 2px; }
 
@@ -1372,7 +1437,7 @@ table.compare td.cell-fee { overflow-wrap: normal; }
 .fee-flag {
   display: inline-block; margin-top: 0.2rem; padding: 0 0.35rem; border-radius: 999px;
   font-size: 0.68rem; font-weight: 600; white-space: nowrap;
-  background: color-mix(in srgb, var(--gold) 18%, transparent); color: var(--fg);
+  background: var(--warn-bg); color: var(--warn-fg);
 }
 table.compare .cell-type .type-badge { white-space: nowrap; font-size: 0.7rem; padding: 0.05rem 0.4rem; }
 
@@ -1382,7 +1447,7 @@ table.compare td.cell-available { overflow-wrap: normal; text-align: left; }
 .avail-fee { display: block; font-weight: 600; white-space: nowrap; }
 .avail-warn { display: block; font-size: 0.72rem; line-height: 1.3; }
 .avail-guide { display: block; font-size: 0.72rem; color: var(--muted); }
-table.compare td[data-avail="check"] { background: color-mix(in srgb, var(--gold) 18%, transparent); }
+table.compare td[data-avail="check"] { background: var(--warn-bg); color: var(--warn-fg); }
 
 /* Search: labels, errors, summary */
 .quick-search .field-label, .map-filters .field-label { display: block; }
@@ -1403,13 +1468,19 @@ fieldset.type-filter legend { padding: 0; margin-bottom: 0.35rem; }
 
 /* Room page */
 .fact-warn { margin: 0.35rem 0 0; font-size: 0.85rem; padding: 0.35rem 0.6rem; border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--gold) 16%, transparent); }
-.source-mini { font-size: 0.8rem; }
+  background: var(--warn-bg); color: var(--warn-fg); }
+.source-mini {
+  display: inline-block; width: 0.85rem; height: 0.85rem; vertical-align: -0.1em;
+  overflow: hidden; color: var(--faint); text-indent: 100%; white-space: nowrap;
+  background-color: currentColor;
+  -webkit-mask: var(--icon-source) no-repeat center / contain; mask: var(--icon-source) no-repeat center / contain;
+}
+.source-mini:hover { color: var(--accent); }
 .photo-credit { font-size: 0.8rem; }
 .next-steps .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; counter-reset: step; }
 .next-steps .steps li { padding: 1rem 1.2rem; counter-increment: step; }
 .next-steps h3 { margin: 0 0 0.35rem; font-family: var(--font-serif); font-size: 1.05rem; }
-.next-steps h3::before { content: counter(step) ". "; color: var(--gold); }
+.next-steps h3::before { content: counter(step) ". "; color: var(--gold-text); }
 .next-steps p { margin: 0; }
 table.data.fees tr.is-ended td { color: var(--muted); }
 table.data td.cell-valid { min-width: 11rem; }
@@ -1421,6 +1492,10 @@ table.data td.cell-valid { min-width: 11rem; }
 .timeline div { padding: 0.6rem 0.8rem; border: 1px solid var(--border); border-radius: var(--radius-sm); }
 .timeline dt { font-size: 0.8rem; color: var(--muted); }
 .timeline dd { margin: 0.15rem 0 0; font-weight: 600; }
+.timeline-note { display: block; margin-top: 0.2rem; font-size: 0.82rem; font-weight: 400; color: var(--muted); }
+.timeline-status { margin: 0 0 0.75rem; padding: 0.6rem 0.8rem; border-radius: var(--radius-sm); font-weight: 600; }
+.timeline-status.is-warn { background: var(--warn-bg); color: var(--warn-fg); }
+.timeline-status.is-danger { background: var(--no-bg); color: var(--no-fg); }
 .timeline-card input[type="date"] {
   font: inherit; color: inherit; background: var(--surface); max-width: 14rem;
   border: 1px solid var(--border-strong); border-radius: var(--radius-sm); padding: 0.45rem 0.65rem;
@@ -1432,7 +1507,7 @@ table.data td.cell-valid { min-width: 11rem; }
 .venue-room-thumb { grid-area: thumb; width: 3.2rem; height: 2.4rem; object-fit: cover; border-radius: 4px; }
 .id-card-fee-note { display: block; font-size: 0.72rem; color: var(--muted); }
 .id-card-flag { margin: 0 0 0.6rem; font-size: 0.8rem; padding: 0.35rem 0.55rem; border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--gold) 16%, transparent); }
+  background: var(--warn-bg); color: var(--warn-fg); }
 
 /* ---- Phones: the comparison table becomes one card per room ---- */
 @media (max-width: 760px) {
@@ -1484,3 +1559,158 @@ table.data td.cell-valid { min-width: 11rem; }
 .fact-no { color: var(--no-fg); font-weight: 600; }
 td > .source-mini { margin-left: 0.4rem; }
 .fact-condition + .source-mini { margin-left: 0; }
+
+/* Prices: what sets them apart, the next change, unpublished values */
+.fee-change { display: block; font-size: 0.7rem; color: var(--warn-fg); margin-top: 0.15rem; }
+.not-stated { color: var(--faint); }
+.quick-nudge { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.quick-nudge { flex-basis: 100%; }
+
+/* "On your date" only means something once a date is entered. */
+table.compare.no-date th[data-col="available"],
+table.compare.no-date td.cell-available { display: none; }
+
+/* The day column that applies to the chosen date. */
+table.compare thead th.is-chosen-day { background: var(--accent-soft); color: var(--accent); }
+table.compare tbody tr td.is-chosen-day,
+table.compare tbody tr:nth-child(even) td.is-chosen-day { background: color-mix(in srgb, var(--accent-soft) 70%, var(--surface)); }
+@media (min-width: 761px) {
+  /* Table cells ignore min-width: give the label lines a width instead. */
+  table.compare td.cell-fee .fee-detail { overflow-wrap: normal; }
+}
+
+/* ---- Home page density (expert review, chunk 4) ---- */
+.stats-line { margin: 0; font-size: 0.9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* One height for every search control, so labels and boxes line up. */
+.toolbar input[type="date"], .toolbar input[type="number"], .toolbar select,
+.map-filters input[type="date"], .map-filters input[type="number"], .map-filters select {
+  box-sizing: border-box; height: 2.5rem; padding-top: 0; padding-bottom: 0; line-height: normal;
+}
+.quick-search .field { gap: 0.3rem; }
+.check-field { height: 2.5rem; padding-bottom: 0; }
+/* The clear button keeps its place while hidden, so nothing jumps. */
+.quick-clear { height: 1.9rem; margin: 0; padding-top: 0; padding-bottom: 0; }
+.quick-clear[hidden] { display: none; }
+/* The summary always takes one full-width line of its own, tall enough for
+   the clear button, so nothing below moves when a search starts. */
+.quick-summary { flex-basis: 100%; min-height: 1.9rem; align-items: center; }
+.quick-result { padding-bottom: 0; }
+
+/* "How to read this table": hint and legend folded away. */
+.how-to { flex-basis: 100%; font-size: 0.85rem; color: var(--muted); }
+.how-to summary { cursor: pointer; width: fit-content; font-weight: 600; color: var(--accent); }
+.how-to summary:hover { text-decoration: underline; }
+.how-to-body { display: grid; gap: 0.6rem; margin-top: 0.6rem; }
+.how-to .type-legend { padding: 0; border: 0; }
+
+/* Wide screens: no box scrolling inside the page; the header sticks to the
+   top of the window instead. (overflow: clip, unlike hidden, does not make
+   the panel a scroll container, so sticky still works.) Narrower screens
+   keep the bounded box, which they need to scroll sideways. */
+@media (min-width: 1280px) {
+  .panel { overflow: clip; }
+  .table-scroll { overflow: visible; max-height: none; }
+}
+
+/* ---- Sort by, more filters, active filter chips (expert review, chunk 5) ---- */
+.mobile-tools { display: none; }
+.hint-narrow { display: none; }
+.active-filters { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.active-filters[hidden] { display: none; }
+.filter-chip {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.3rem 0.4rem 0.3rem 0.7rem; border-radius: 999px;
+  border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent);
+  font: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+}
+.filter-chip:hover { background: var(--surface); }
+.filter-chip-x {
+  display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem;
+  border-radius: 50%; background: var(--accent); color: var(--surface); font-size: 0.85rem; line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .toolbar { flex-direction: column; align-items: stretch; gap: 0.75rem; padding: 0.9rem; }
+  /* Council, "open that day" and kinds of ceremony fold under "More filters". */
+  .toolbar:not(.more-open) .extra-filter { display: none; }
+  .mobile-tools { display: flex; gap: 0.75rem; align-items: flex-end; }
+  .mobile-tools .mobile-sort { flex: 1; min-width: 0; }
+  .mobile-tools .mobile-sort select { width: 100%; }
+  .more-filters {
+    height: 2.5rem; padding: 0 0.9rem; border-radius: var(--radius-sm);
+    border: 1px solid var(--accent); background: var(--surface); color: var(--accent);
+    font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+  }
+  .more-filters[aria-expanded="true"] { background: var(--accent-soft); }
+  .hint-wide { display: none; }
+  .hint-narrow { display: inline; }
+
+  /* Cards: no desktop row striping or hover tint, one border, compact. */
+  .panel { background: transparent; border: 0; box-shadow: none; overflow: visible; }
+  .toolbar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+  table.compare tbody { padding: 0.9rem 0 0; }
+  table.compare tbody tr td,
+  table.compare tbody tr:nth-child(even) td,
+  table.compare tbody tr:hover td { background: transparent; }
+  table.compare tbody tr td.is-chosen-day { background: var(--accent-soft); border-radius: var(--radius-sm); padding: 0.25rem 0.4rem; }
+  table.compare tbody tr { padding: 0.75rem; gap: 0.1rem 0.8rem; }
+  .picture-cell img { height: 7.5rem; }
+  table.compare tbody tr td.picture-cell { margin-bottom: 0.3rem; }
+  table.compare td::before { font-size: 0.72rem; letter-spacing: 0.02em; }
+  /* Nothing to say: no label either. */
+  table.compare td.cell-address:empty,
+  table.compare td.cell-type:not(:has(.type-badge)),
+  table.compare td.num[data-label="Capacity"][data-sort=""] { display: none; }
+  table.compare td.cell-address { font-size: 0.85rem; }
+  table.compare tbody tr td[data-avail="yes"] { background: var(--yes-bg); }
+  table.compare tbody tr td[data-avail="no"] { background: var(--no-bg); }
+  table.compare tbody tr td[data-avail="check"] { background: var(--warn-bg); }
+  .uncovered { border: 0; padding: 0.9rem 0 0; }
+}
+@media (max-width: 760px) {
+  .quick-search { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.6rem 0.75rem; }
+  .quick-search > .field:first-child, .quick-search > .extra-filter { grid-column: 1 / -1; }
+  .quick-summary { min-height: 0; }
+  .quick-summary:not(:has(.quick-result:not(:empty))) { display: none; }
+}
+
+/* Room page: details shared by every fee, said once above the table. */
+.fees-shared { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin: 0; padding: 0.85rem 1.1rem; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+.fees-shared div { display: flex; flex-direction: column; gap: 0.1rem; max-width: 40ch; }
+.fees-shared dt { font-size: 0.75rem; font-weight: 600; color: var(--muted); }
+.fees-shared dd { margin: 0; }
+/* The fee sits next to its day instead of across a wide empty column. */
+table.data.fees { width: auto; min-width: min(100%, 26rem); }
+table.data.fees td:first-child { padding-right: 2rem; }
+.card-flush:has(> .table-wrap > table.data.fees) { width: fit-content; max-width: 100%; }
+.guide-kind-count { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-top: 0.5rem; font-size: 0.85rem; color: var(--faint); }
+/* At the 1280px page width the chips take a second row: the results summary
+   shares it instead of adding an empty line of its own. */
+@media (min-width: 761px) {
+  .quick-summary { flex: 1 1 22rem; align-self: flex-end; }
+}
+/* The comparison table alone may be wider than the 1280px page, up to 1600px,
+   centred on it: eleven columns need the room. */
+@media (min-width: 1340px) {
+  .compare-panel { margin-inline: calc((min(100vw - 4rem, 1600px) - 100%) / -2); }
+}
+
+/* ---- Accessibility (expert review, chunk 8) ---- */
+/* Sortable headings hold a full-width button: same look as the heading. */
+table.compare .th-button {
+  display: block; width: 100%; margin: 0; padding: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: inherit; letter-spacing: inherit; line-height: inherit;
+  cursor: pointer;
+}
+table.compare th.sortable:hover .th-button { color: var(--fg); }
+table.compare th.filtered .th-button { color: var(--accent); }
+
+/* Skip links: hidden until focused with the keyboard. */
+.skip-link {
+  position: fixed; left: 1rem; top: -4rem; z-index: 1000;
+  padding: 0.6rem 1rem; border-radius: var(--radius-sm);
+  background: var(--accent); color: var(--surface); font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: 0.75rem; color: var(--surface); }
+#results:focus, main:focus { outline: none; }

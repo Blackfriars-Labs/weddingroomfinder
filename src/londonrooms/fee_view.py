@@ -64,6 +64,10 @@ class FeeOption:
     valid_to: date | None
     label: str | None
     excludes_hire: bool
+    #: What sets this price apart from others for the same day, in the
+    #: council's words: a time ("before 4pm", "last ceremony 14:30") or a
+    #: kind of ceremony ("Enhanced Ceremonies"). None when nothing does.
+    variant: str | None = None
 
     def valid_on(self, on: date) -> bool:
         return (self.valid_from is None or self.valid_from <= on) and (
@@ -71,13 +75,14 @@ class FeeOption:
         )
 
     def to_json(self) -> list[Any]:
-        """Compact form for the pages' scripts: [days, amount, from, to, excludes_hire]."""
+        """Compact form for the pages' scripts: [days, amount, from, to, excludes_hire, variant]."""
         return [
             list(self.days),
             float(self.amount),
             self.valid_from.isoformat() if self.valid_from else None,
             self.valid_to.isoformat() if self.valid_to else None,
             self.excludes_hire,
+            self.variant,
         ]
 
 
@@ -85,19 +90,58 @@ def excludes_hire(fee: FeeEntry) -> bool:
     return any(text and _EXCLUDES_HIRE_RE.search(text) for text in (fee.includes, fee.day_type))
 
 
+def _variant(fee: FeeEntry, siblings: list[FeeEntry]) -> str | None:
+    """The council's words that tell ``fee`` apart from other prices for the same day.
+
+    What the fee includes (a kind of ceremony) when that differs between the
+    day's prices, and any stated time (it limits when the ceremony can be).
+    When neither tells the prices apart, the day wording does
+    ("Weekday evenings").
+    """
+    parts: list[str] = []
+    if fee.includes and any(other.includes != fee.includes for other in siblings):
+        parts.append(fee.includes)
+    if fee.time_band:
+        parts.append(fee.time_band)
+    told_apart = any(
+        other.includes != fee.includes or other.time_band != fee.time_band for other in siblings
+    )
+    if (
+        siblings
+        and not told_apart
+        and fee.day_type
+        and any(other.day_type != fee.day_type for other in siblings)
+    ):
+        parts.append(fee.day_type)
+    return ", ".join(parts) or None
+
+
 def fee_options(fees: Iterable[FeeEntry]) -> list[FeeOption]:
     """Every fee with an amount and known days. Others cannot be put on a day."""
+    priced = [fee for fee in fees if fee.amount_gbp is not None and fee.day_type_normalised]
+
+    def siblings(fee: FeeEntry) -> list[FeeEntry]:
+        """Other prices for one of the same days in the same fee period."""
+        return [
+            other
+            for other in priced
+            if other is not fee
+            and other.amount_gbp != fee.amount_gbp
+            and other.valid_from == fee.valid_from
+            and set(other.day_type_normalised) & set(fee.day_type_normalised)
+        ]
+
     return [
         FeeOption(
             days=tuple(day for day in ALL_DAYS if day in fee.day_type_normalised),
-            amount=fee.amount_gbp,
+            amount=fee.amount_gbp,  # type: ignore[arg-type]
             valid_from=fee.valid_from,
             valid_to=fee.valid_to,
             label=fee.day_type,
             excludes_hire=excludes_hire(fee),
+            variant=_variant(fee, siblings(fee)),
         )
-        for fee in fees
-        if fee.amount_gbp is not None and fee.day_type_normalised
+        for fee in priced
     ]
 
 
@@ -114,6 +158,15 @@ def fee_for(options: list[FeeOption], day: str, on: date) -> FeeOption | None:
     """The cheapest fee for ``day`` on date ``on``, if one is published."""
     candidates = options_on(options, day, on)
     return min(candidates, key=lambda o: o.amount) if candidates else None
+
+
+def _latest_for_day(options: list[FeeOption], day: str) -> list[FeeOption]:
+    """The most recent fee period's options for ``day``, whatever its dates."""
+    for_day = [o for o in options if day in o.days]
+    if not for_day:
+        return []
+    latest = max((o.valid_from or date.min) for o in for_day)
+    return [o for o in for_day if (o.valid_from or date.min) == latest]
 
 
 def last_published(options: list[FeeOption], day: str) -> FeeOption | None:
@@ -235,43 +288,107 @@ class TableCell:
     #: No fee is valid today: these are the last published fees, now ended
     #: (or not started yet), shown only as a guide.
     stale: bool = False
+    #: The prices behind the cell, one line each, with what sets them apart
+    #: ("£435 Registration Only / Simple Ceremonies", "Sat £451 before 1.30pm"),
+    #: or a single time limit ("last ceremony 14:30"). Empty when one plain price.
+    lines: tuple[str, ...] = ()
+    #: More than one price applies within the column.
+    several: bool = False
+    #: The next date the column's prices change (a new fee year or season).
+    changes_on: date | None = None
+
+
+def _choices(options: list[FeeOption]) -> tuple[tuple[Decimal, str | None], ...]:
+    """Distinct (amount, variant) pairs, cheapest first."""
+    return tuple(sorted({(o.amount, o.variant) for o in options}, key=lambda c: (c[0], c[1] or "")))
+
+
+def _priced(amount: Decimal, variant: str | None) -> str:
+    return f"{money(amount)} {variant}" if variant else money(amount)
+
+
+def _day_choices(
+    options: list[FeeOption], column_days: list[str], on: date
+) -> tuple[dict[str, list[FeeOption]], bool]:
+    """Options per day valid on ``on``; else the last published ones (stale)."""
+    current = {day: options_on(options, day, on) for day in column_days}
+    current = {day: found for day, found in current.items() if found}
+    if current:
+        return current, False
+    guide = {day: _latest_for_day(options, day) for day in column_days}
+    guide = {day: found for day, found in guide.items() if found}
+    return guide, bool(guide)
 
 
 def table_cell(
     options: list[FeeOption], column_days: list[str], on: date, unclear: list[str]
 ) -> TableCell:
     """The cell for one day column, using the fees valid on ``on`` (the build date)."""
-    per_day = {day: fee_for(options, day, on) for day in column_days}
-    stated = {day: option for day, option in per_day.items() if option is not None}
-    stale = False
-    if not stated:
-        guide = {day: last_published(options, day) for day in column_days}
-        stated = {day: option for day, option in guide.items() if option is not None}
-        stale = bool(stated)
-    if not stated:
+    per_day, stale = _day_choices(options, column_days, on)
+    if not per_day:
         return TableCell()
-    lowest = min(option.amount for option in stated.values())
-    # Group days by price, in day order, for the detail line.
-    by_amount: dict[Decimal, list[str]] = {}
+    choices = {day: _choices(found) for day, found in per_day.items()}
+    lowest = min(c[0][0] for c in choices.values())
+    # Group days that share the same prices, in day order.
+    groups: dict[tuple[tuple[Decimal, str | None], ...], list[str]] = {}
     for day in column_days:
-        if day in stated:
-            by_amount.setdefault(stated[day].amount, []).append(day)
-    detail = " · ".join(f"{day_span(days)} {money(amount)}" for amount, days in by_amount.items())
+        if day in choices:
+            groups.setdefault(choices[day], []).append(day)
+    several = len({amount for c in choices.values() for amount, _ in c}) > 1
+    by_days = tuple(
+        f"{day_span(days)} " + ", ".join(_priced(amount, variant) for amount, variant in group)
+        for group, days in groups.items()
+    )
+    if len(groups) > 1:
+        lines = by_days
+    else:
+        (only,) = groups
+        if len(only) > 1:
+            lines = tuple(_priced(amount, variant) for amount, variant in only)
+        else:
+            lines = (only[0][1],) if only[0][1] else ()
+    detail = " · ".join(by_days)
     weekdays = [d for d in column_days if d != "bank_holiday"]
-    stated_weekdays = [d for d in weekdays if d in stated]
+    stated_weekdays = [d for d in weekdays if d in per_day]
     if stated_weekdays and len(stated_weekdays) < len(weekdays):
         note = f"{day_span(stated_weekdays)} only"
     elif not stated_weekdays:
-        note = f"{day_span(list(stated))} only"
-    elif len(by_amount) > 1:
+        note = f"{day_span(list(per_day))} only"
+    elif several:
         note = "from"
     else:
         note = ""
+    stated = [o for found in per_day.values() for o in found]
     return TableCell(
         amount=lowest,
         note=note,
         detail=detail,
-        excludes_hire=any(option.excludes_hire for option in stated.values()),
-        conflict=any(day in unclear for day in stated),
+        excludes_hire=any(option.excludes_hire for option in stated),
+        conflict=any(day in unclear for day in per_day),
         stale=stale,
+        lines=lines,
+        several=several,
+        changes_on=None if stale else _next_change(options, column_days, on, choices),
     )
+
+
+def _next_change(
+    options: list[FeeOption],
+    column_days: list[str],
+    on: date,
+    now: dict[str, tuple[tuple[Decimal, str | None], ...]],
+) -> date | None:
+    """The first later start date at which the column's published prices differ."""
+    starts = sorted(
+        {
+            o.valid_from
+            for o in options
+            if o.valid_from and o.valid_from > on and set(o.days) & set(column_days)
+        }
+    )
+    for start in starts:
+        then = {day: options_on(options, day, start) for day in column_days}
+        then_choices = {day: _choices(found) for day, found in then.items() if found}
+        if then_choices and then_choices != now:
+            return start
+    return None

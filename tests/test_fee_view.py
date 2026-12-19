@@ -10,11 +10,12 @@ from londonrooms.fee_view import (
     day_span,
     expand_day_text,
     fee_for,
+    fee_options,
     money,
     open_days,
     table_cell,
 )
-from londonrooms.models import Room
+from londonrooms.models import FeeEntry, Room
 
 TODAY = date(2026, 12, 19)
 MON_THU = ["monday", "tuesday", "wednesday", "thursday"]
@@ -94,3 +95,52 @@ def test_when_no_fee_is_current_the_last_published_one_is_shown_as_stale() -> No
     options = [_opt(("saturday",), "595", "2025-04-01", "2026-03-31")]
     cell = table_cell(options, ["saturday"], TODAY, [])
     assert (cell.amount, cell.stale) == (Decimal("595"), True)
+
+
+def _fee(base: FeeEntry, amount: str, **changes: object) -> FeeEntry:
+    return base.model_copy(update={"amount_gbp": Decimal(amount), **changes})
+
+
+def test_prices_for_the_same_day_are_told_apart_in_the_councils_words(fee: FeeEntry) -> None:
+    sat = {
+        "day_type": "Saturday",
+        "day_type_normalised": ["saturday"],
+        "time_band": "last ceremony 14:30",
+    }
+    fees = [
+        _fee(fee, "435", includes="Registration Only / Simple Ceremonies", **sat),
+        _fee(fee, "730", includes="Enhanced Ceremonies", **sat),
+    ]
+    cell = table_cell(fee_options(fees), ["saturday"], TODAY, [])
+    assert (cell.amount, cell.several) == (Decimal("435"), True)
+    assert cell.lines == (
+        "£435 Registration Only / Simple Ceremonies, last ceremony 14:30",
+        "£730 Enhanced Ceremonies, last ceremony 14:30",
+    )
+
+
+def test_a_single_price_shows_its_time_limit_and_same_wording_is_not_repeated(
+    fee: FeeEntry,
+) -> None:
+    fees = [
+        _fee(
+            fee,
+            "500",
+            day_type="Saturday",
+            day_type_normalised=["saturday"],
+            time_band="last ceremony 14:30",
+            includes="two certificates",
+        ),
+    ]
+    cell = table_cell(fee_options(fees), ["saturday"], TODAY, [])
+    assert (cell.several, cell.lines) == (False, ("last ceremony 14:30",))
+
+
+def test_the_next_price_change_is_named() -> None:
+    options = [
+        _opt(("friday",), "335", "2026-04-01", "2027-03-31"),
+        _opt(("friday",), "367", "2027-04-01"),
+    ]
+    cell = table_cell(options, ["friday"], TODAY, [])
+    assert (cell.amount, cell.changes_on) == (Decimal("335"), date(2027, 4, 1))
+    assert table_cell(options[1:], ["friday"], date(2027, 5, 1), []).changes_on is None

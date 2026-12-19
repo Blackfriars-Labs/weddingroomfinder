@@ -43,7 +43,7 @@
           {% if r.address or r.postcode %}{{ [r.address, r.postcode] | select | join(", ") }}{% endif %}
           {% if reviewed_postcode %}
           {% if r.address %}<br>{% endif %}{{ reviewed_postcode }}
-          <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from">source</a>
+          <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a>
           {% endif %}
           {% if row.lat is not none %}
           <br><a class="view-on-map" href="{{ static_prefix }}/map/index.html#room={{ r.id }}">View on map</a>
@@ -62,8 +62,9 @@
         {% if r.is_simple_ceremony_room is not none %}<tr><th scope="row">Simple (statutory) ceremony</th><td>{{ r.is_simple_ceremony_room | yesno }}</td></tr>{% endif %}
         {% for key, label, _ in room_facts %}{% set f = room.facts.get(key) %}{% if f %}
         <tr><th scope="row">{{ label }}</th><td>
-          <span class="fact-value fact-{{ 'yes' if f.value else 'no' }}">{{ f.value | yesno }}</span>{% if f.condition %}<span class="fact-condition">{{ f.condition }}</span>{% endif %}
-          {% if f.source_url != (r.source_url | string) %}<a class="source-mini" href="{{ f.source_url }}"{% if f.snippet %} title="&ldquo;{{ f.snippet }}&rdquo;"{% endif %}>source</a>{% endif %}
+          <span class="fact-value fact-{{ 'yes' if f.value else 'no' }}">{{ f.value | yesno }}</span>
+          {% if f.source_url != (r.source_url | string) %}<a class="source-mini" href="{{ f.source_url }}"{% if f.snippet %} title="&ldquo;{{ f.snippet }}&rdquo;"{% endif %} aria-label="Source: council page">source</a>{% endif %}
+          {% if f.condition %}<span class="fact-condition">{{ f.condition }}</span>{% endif %}
         </td></tr>
         {% endif %}{% endfor %}
         {% if r.readings_allowed is not none %}<tr><th scope="row">Readings allowed</th><td>{{ r.readings_allowed | yesno }}</td></tr>{% endif %}
@@ -86,13 +87,13 @@
     <li class="card">
       <h3>Check your date</h3>
       <p>This site shows the days the room holds ceremonies, not which dates are free.
-        {% if booking_url %}<a class="room-source-link" href="{{ booking_url }}">Check availability and book with {{ a.name | replace("London Borough of ", "") | replace("Royal Borough of ", "") }}</a>{% else %}Ask the council.{% endif %}</p>
+        {% if booking_url %}<a class="room-source-link" href="{{ booking_url }}">Check availability and book with {{ a.name | short_council }}</a>{% else %}Ask the council.{% endif %}</p>
     </li>
     <li class="card">
       <h3>Give notice</h3>
       <p>At the register office where <em>you live</em> (it may be a different council), at least 29 days before the ceremony and no more than 12 months before.
         {% set nf = authority.notice_fees | selectattr("day_type", "none") | list %}
-        {% if nf %}If you live in {{ a.name | replace("London Borough of ", "") | replace("Royal Borough of ", "") }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/index.html#notice">all notice fees</a>.{% endif %}
+        {% if nf %}If you live in {{ a.name | short_council }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/index.html#notice">all notice fees</a>.{% endif %}
         <a href="{{ static_prefix }}/guide/index.html#timeline">Work out your dates</a>.</p>
     </li>
     <li class="card">
@@ -119,25 +120,47 @@
 {% if room.fees %}
 <section class="section">
   <h2>Fees</h2>
-  {% set show_cert = room.fees | selectattr("certificate_fee_gbp", "ne", none) | list | length > 0 %}
-  {% set show_includes = room.fees | selectattr("includes") | list | length > 0 %}
+  {# A detail that is the same on every row is said once above the table, not repeated per row. #}
+  {% set today = site.generated_at.date() %}
+  {% set ns = namespace(valid=[], ended=false) %}
+  {% for fee in room.fees %}
+    {% set ns.valid = ns.valid + [fee | validity(room.fees)] %}
+    {% if fee.valid_to is not none and fee.valid_to < today %}{% set ns.ended = true %}{% endif %}
+  {% endfor %}
+  {% set includes_values = room.fees | map(attribute="includes") | unique | list %}
+  {% set cert_values = room.fees | map(attribute="certificate_fee_gbp") | unique | list %}
+  {% set source_values = room.fees | map(attribute="source_url") | map("string") | unique | list %}
+  {% set shared_includes = includes_values[0] if includes_values | length == 1 else none %}
+  {% set shared_cert = cert_values[0] if cert_values | length == 1 else none %}
+  {% set shared_valid = ns.valid[0] if (ns.valid | unique | list | length == 1 and not ns.ended) else none %}
+  {% set shared_source = source_values[0] if source_values | length == 1 else none %}
+  {% set show_cert = shared_cert is none and room.fees | selectattr("certificate_fee_gbp", "ne", none) | list | length > 0 %}
+  {% set show_includes = shared_includes is none and room.fees | selectattr("includes") | list | length > 0 %}
   <p class="section-lede">As published by the council, in day order. Where a new price starts on a date, both are listed.</p>
   <div class="card card-flush">
+    {% if shared_includes or shared_cert is not none or shared_valid or shared_source %}
+    <dl class="fees-shared">
+      {% if shared_includes %}<div><dt>Every fee includes</dt><dd>{{ shared_includes }}</dd></div>{% endif %}
+      {% if shared_cert is not none %}<div><dt>Certificate</dt><dd>{{ shared_cert | price }}</dd></div>{% endif %}
+      {% if shared_valid %}<div><dt>Valid</dt><dd>{{ shared_valid }}</dd></div>{% endif %}
+      {% if shared_source %}<div><dt>Source</dt><dd><a class="room-source-link" href="{{ shared_source }}">council page</a></dd></div>{% endif %}
+    </dl>
+    {% endif %}
     <div class="table-wrap">
       <table class="data fees">
         <thead>
-          <tr><th scope="col">Day</th><th scope="col" class="num">Fee</th>{% if show_cert %}<th scope="col" class="num">Certificate</th>{% endif %}{% if show_includes %}<th scope="col">What the council says it includes</th>{% endif %}<th scope="col">Valid</th><th scope="col">Source</th></tr>
+          <tr><th scope="col">Day</th><th scope="col" class="num">Fee</th>{% if show_cert %}<th scope="col" class="num">Certificate</th>{% endif %}{% if show_includes %}<th scope="col">What the council says it includes</th>{% endif %}{% if not shared_valid %}<th scope="col">Valid</th>{% endif %}{% if not shared_source %}<th scope="col">Source</th>{% endif %}</tr>
         </thead>
         <tbody>
           {% for fee in room.fees | fee_order %}
-          {% set ended = fee.valid_to is not none and fee.valid_to < site.generated_at.date() %}
+          {% set ended = fee.valid_to is not none and fee.valid_to < today %}
           <tr{% if ended %} class="is-ended"{% endif %}>
             <td>{{ fee.day_type or "" }}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
             <td class="num strong">{% if fee.amount_gbp is not none %}{{ fee.amount_gbp | price }}{% endif %}</td>
             {% if show_cert %}<td class="num">{% if fee.certificate_fee_gbp is not none %}{{ fee.certificate_fee_gbp | price }}{% endif %}</td>{% endif %}
             {% if show_includes %}<td>{{ fee.includes or "" }}</td>{% endif %}
-            <td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity(room.fees) }}{% if ended %} <span class="muted">(ended)</span>{% endif %}</td>
-            <td><a href="{{ fee.source_url }}">council page</a></td>
+            {% if not shared_valid %}<td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity(room.fees) }}{% if ended %} <span class="muted">(ended)</span>{% endif %}</td>{% endif %}
+            {% if not shared_source %}<td><a href="{{ fee.source_url }}">council page</a></td>{% endif %}
           </tr>
           {% endfor %}
         </tbody>

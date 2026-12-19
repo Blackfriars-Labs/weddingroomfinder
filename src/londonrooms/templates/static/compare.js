@@ -17,6 +17,11 @@
     }
   }
 
+  // The built order (by council), to go back to it from "Sort by".
+  for (var o = 0; o < tbody.rows.length; o++) tbody.rows[o].__order = o;
+  // Column names, before menus or arrows are added to the headings.
+  headers.forEach(function (th) { th.__label = th.textContent.trim(); });
+
   var Dates = window.LondonRoomsDates;
   var isBankHoliday = Dates.isBankHoliday;
   var parseDateInputValue = Dates.parseDateInputValue;
@@ -61,9 +66,39 @@
 
   // "On your date": open or not on that weekday, the fee for that date, and a
   // link to check the date itself with the council.
+  var dayColumns = headers.filter(function (th) { return th.hasAttribute("data-day-col"); });
+  var nudge = document.getElementById("quick-nudge");
+
+  // Tint the day column that applies to the date (Mon–Thu, Fri, Sat, Sun /
+  // bank holiday), show "On your date" only once there is a date.
+  function markChosenDay(date) {
+    var chosen = date ? String(Dates.feeColumnFor(date)) : null;
+    table.classList.toggle("no-date", !date);
+    if (sortSelect) {
+      var onDate = sortSelect.querySelector('option[value="available:asc"]');
+      if (onDate) onDate.disabled = !date;
+      if (!date && sortSelect.value === "available:asc") sortSelect.value = "";
+    }
+    // The line stays (so nothing below moves) and says which prices are shown.
+    if (nudge) {
+      nudge.textContent = date
+        ? "Prices for " + Dates.niceDate(daySelect.value) + " are under \u201cOn your date\u201d; " +
+          "the tinted column is that day of the week at today's prices."
+        : nudge.getAttribute("data-default");
+    }
+    dayColumns.forEach(function (th) {
+      th.classList.toggle("is-chosen-day", th.getAttribute("data-day-col") === chosen);
+    });
+    var cells = tbody.querySelectorAll("td[data-day-col]");
+    for (var c = 0; c < cells.length; c++) {
+      cells[c].classList.toggle("is-chosen-day", cells[c].getAttribute("data-day-col") === chosen);
+    }
+  }
+
   function updateAvailability() {
     if (availableColumnIndex === -1) return;
     var date = chosenDate();
+    markChosenDay(date);
     for (var r = 0; r < tbody.rows.length; r++) {
       var row = tbody.rows[r];
       var cell = row.cells[availableColumnIndex];
@@ -84,11 +119,23 @@
       var sortValue = "";
       if (open || unclear) {
         if (fee.status === "ok") {
-          line(cell, "avail-fee", Dates.formatPounds(fee.amount) + (fee.excludesHire ? " + venue hire" : ""));
+          var several = fee.choices.some(function (c) { return c.amount !== fee.amount; });
+          line(cell, "avail-fee", (several ? "from " : "") + Dates.formatPounds(fee.amount) +
+            (fee.excludesHire ? " + venue hire" : ""));
+          // Several prices that day (by time or kind of ceremony): list them
+          // in the council's words; one price with a time limit: show it.
+          fee.choices.forEach(function (choice) {
+            if (several || fee.choices.length > 1) {
+              line(cell, "avail-guide", Dates.formatPounds(choice.amount) + (choice.variant ? " " + choice.variant : ""));
+            } else if (choice.variant) {
+              line(cell, "avail-guide", choice.variant);
+            }
+          });
           sortValue = String(fee.amount);
         } else if (fee.status === "unpublished") {
           line(cell, "avail-warn", "Fee for this date not published yet");
-          line(cell, "avail-guide", "Last published: " + Dates.formatPounds(fee.latest));
+          line(cell, "avail-guide", "Last published: " + Dates.formatPounds(fee.latest) +
+            (fee.latestExcludesHire ? " + venue hire" : ""));
           sortValue = String(fee.latest);
         }
         if (unclear) line(cell, "avail-warn", "The council's page contradicts itself on this day");
@@ -129,6 +176,12 @@
     return headers[colIndex].getAttribute("data-type") || "text";
   }
 
+  // How a column sorts: "On your date" filters by Yes / No / Check but sorts
+  // by its fee (data-sort-type="number").
+  function sortKind(colIndex) {
+    return headers[colIndex].getAttribute("data-sort-type") || columnKind(colIndex);
+  }
+
   // Whole days since 1970-01-01 (UTC) for a YYYY-MM-DD string, so dates can be
   // compared, sorted and slid exactly like numbers.
   function isoToDay(text) {
@@ -147,7 +200,7 @@
   function cellNumber(cell) {
     var raw = cell ? cell.getAttribute("data-sort") : null;
     if (raw === null || raw === "") return null;
-    if (columnKind(cell.cellIndex) === "date") return isoToDay(raw);
+    if (sortKind(cell.cellIndex) === "date") return isoToDay(raw);
     var n = parseFloat(raw);
     return isNaN(n) ? null : n;
   }
@@ -214,16 +267,11 @@
     }
     if (q.date && q.openOnly && !rowOpenOn(row, q.date) && !rowUnclearOn(row, q.date)) return "closed";
     if (q.budget !== null) {
-      var fee;
-      if (q.date) {
-        var on = Dates.feeOn(rowOptions(row), q.date);
-        // A fee not yet published for the date uses the last published one as a guide.
-        fee = on.status === "ok" ? on.amount : on.status === "unpublished" ? on.latest : null;
-      } else {
-        fee = Dates.cheapestToday(rowOptions(row));
-      }
-      if (fee === null || fee === undefined) return "no-fee";
-      if (fee > q.budget) return "over-budget";
+      var quote = Dates.quoteFor(rowOptions(row), q.date);
+      if (!quote) return "no-fee";
+      if (quote.amount > q.budget) return "over-budget";
+      // The venue hire is not in the price, so the total cannot be checked.
+      if (quote.excludesHire) return "venue-hire";
     }
     return null;
   }
@@ -234,6 +282,7 @@
     closed: "not open on that day of the week",
     "over-budget": "over your budget",
     "no-fee": "no fee published for that day",
+    "venue-hire": "need separate venue hire, not in the price",
     council: "in other councils",
     type: "kinds of ceremony you unticked",
   };
@@ -261,7 +310,9 @@
       if (visible) shown++;
     }
     for (var h = 0; h < headers.length; h++) {
-      headers[h].classList.toggle("filtered", Object.prototype.hasOwnProperty.call(columnFilters, h));
+      var filtered = Object.prototype.hasOwnProperty.call(columnFilters, h);
+      headers[h].classList.toggle("filtered", filtered);
+      describeHeader(h);
     }
 
     var searching =
@@ -279,12 +330,89 @@
       quickHidden.textContent = searching && parts.length ? "Not shown: " + parts.join(" · ") + "." : "";
     }
     if (quickClear) quickClear.hidden = !(searching || q.date);
+    renderActiveFilters();
+    updateMoreFilters(q);
     Dates.writeSearch({
       date: daySelect ? daySelect.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
       council: q.council,
       hide: q.hide,
+    });
+  }
+
+  // --- Column filters, shown as removable chips (on phones they are the
+  // only sign that a column filter is on) ---
+
+  var activeFiltersEl = document.getElementById("active-filters");
+
+  function describeFilter(colIndex, filter) {
+    var th = headers[colIndex];
+    var name = th.__label;
+    if (filter.type === "range") {
+      var isDate = columnKind(colIndex) === "date";
+      var isMoney = th.getAttribute("data-unit") === "gbp";
+      var fmt = function (n) {
+        if (isDate) return Dates.niceDate(dayToIso(n));
+        return isMoney ? Dates.formatPounds(n) : String(n);
+      };
+      var range = filter.min <= filter.lo ? "up to " + fmt(filter.max)
+        : filter.max >= filter.hi ? fmt(filter.min) + " or more"
+          : fmt(filter.min) + " to " + fmt(filter.max);
+      return name + ": " + range + (filter.includeBlank ? "" : ", stated only");
+    }
+    var values = Array.from(filter.values).map(function (v) { return v === "" ? "(blank)" : v; });
+    if (!values.length) return name + ": none";
+    return name + ": " + (values.length <= 2 ? values.join(", ") : values.length + " chosen");
+  }
+
+  function renderActiveFilters() {
+    if (!activeFiltersEl) return;
+    activeFiltersEl.textContent = "";
+    var keys = Object.keys(columnFilters);
+    keys.forEach(function (key) {
+      var colIndex = Number(key);
+      var text = describeFilter(colIndex, columnFilters[key]);
+      var chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "filter-chip";
+      chip.setAttribute("aria-label", "Remove filter " + text);
+      chip.appendChild(document.createTextNode(text));
+      var x = document.createElement("span");
+      x.className = "filter-chip-x";
+      x.setAttribute("aria-hidden", "true");
+      x.textContent = "×";
+      chip.appendChild(x);
+      chip.addEventListener("click", function () {
+        delete columnFilters[colIndex];
+        applyAllFilters();
+        var next = activeFiltersEl.querySelector(".filter-chip");
+        if (next) next.focus();
+      });
+      activeFiltersEl.appendChild(chip);
+    });
+    activeFiltersEl.hidden = keys.length === 0;
+  }
+
+  // --- Phones: council, "open that day" and kinds of ceremony fold under
+  // "More filters"; the button counts the ones in use ---
+
+  var toolbarEl = document.querySelector(".toolbar");
+  var moreFilters = document.getElementById("more-filters");
+
+  function updateMoreFilters(q) {
+    if (!moreFilters) return;
+    var used = (q.council ? 1 : 0) + (q.openOnly ? 0 : 1) + (q.hide.length ? 1 : 0);
+    var open = toolbarEl.classList.contains("more-open");
+    moreFilters.textContent = (open ? "Fewer filters" : "More filters") + (used ? " (" + used + " on)" : "");
+  }
+
+  if (moreFilters && toolbarEl) {
+    moreFilters.addEventListener("click", function () {
+      var open = !toolbarEl.classList.contains("more-open");
+      toolbarEl.classList.toggle("more-open", open);
+      moreFilters.setAttribute("aria-expanded", open ? "true" : "false");
+      updateMoreFilters(quickSearch());
     });
   }
 
@@ -314,7 +442,7 @@
 
   function sortBy(index, ascending) {
     sortState = { index: index, ascending: ascending };
-    var isNumeric = columnKind(index) !== "text";
+    var isNumeric = sortKind(index) !== "text";
     var rows = Array.prototype.slice.call(tbody.rows);
     rows.sort(function (a, b) {
       var av = cellSortValue(a.cells[index]);
@@ -338,6 +466,66 @@
       headers[h].classList.remove("sort-asc", "sort-desc");
     }
     headers[index].classList.add(ascending ? "sort-asc" : "sort-desc");
+    headers.forEach(function (_, h) { describeHeader(h); });
+    syncSortSelect();
+  }
+
+  // aria-sort on the sorted heading; "filtered" read out with the button.
+  function describeHeader(h) {
+    var th = headers[h];
+    if (!th.__button) return;
+    if (sortState.index === h) th.setAttribute("aria-sort", sortState.ascending ? "ascending" : "descending");
+    else th.removeAttribute("aria-sort");
+    var state = th.__button.querySelector(".th-state");
+    if (state) state.textContent = th.classList.contains("filtered") ? " (filtered)" : "";
+  }
+
+  // Back to the built order (by council).
+  function sortByCouncil() {
+    sortState = { index: -1, ascending: true };
+    var rows = Array.prototype.slice.call(tbody.rows);
+    rows.sort(function (a, b) { return a.__order - b.__order; });
+    for (var r = 0; r < rows.length; r++) tbody.appendChild(rows[r]);
+    for (var h = 0; h < headers.length; h++) headers[h].classList.remove("sort-asc", "sort-desc");
+    headers.forEach(function (_, i) { describeHeader(i); });
+    syncSortSelect();
+  }
+
+  // --- "Sort by" (phones have no column headings to click) ---
+
+  var sortSelect = document.getElementById("sort-select");
+
+  function columnForKey(key) {
+    for (var h = 0; h < headers.length; h++) {
+      var th = headers[h];
+      if (key === "available" && th.getAttribute("data-col") === "available") return h;
+      if (key === "capacity" && th.getAttribute("data-col") === "capacity") return h;
+      if (key === "day" + th.getAttribute("data-day-col")) return h;
+    }
+    return -1;
+  }
+
+  function syncSortSelect() {
+    if (!sortSelect) return;
+    if (sortState.index === -1) { sortSelect.value = ""; return; }
+    var wanted = null;
+    Array.prototype.forEach.call(sortSelect.options, function (option) {
+      var parts = option.value.split(":");
+      if (parts.length === 2 && columnForKey(parts[0]) === sortState.index &&
+          (parts[1] === "asc") === sortState.ascending) {
+        wanted = option.value;
+      }
+    });
+    sortSelect.value = wanted || "custom";
+  }
+
+  if (sortSelect) {
+    sortSelect.addEventListener("change", function () {
+      var parts = sortSelect.value.split(":");
+      var index = parts.length === 2 ? columnForKey(parts[0]) : -1;
+      if (index === -1) sortByCouncil();
+      else sortBy(index, parts[1] === "asc");
+    });
   }
 
   var openMenu = null;
@@ -346,13 +534,18 @@
     if (event.key !== "Escape" || !openMenu) return;
     var th = openMenu.parentNode;
     closeMenu();
-    if (th && th.focus) th.focus();
+    if (th && th.__button) th.__button.focus();
   });
 
   function closeMenu() {
     if (openMenu) {
+      var th = openMenu.parentNode;
+      // Focus inside the menu would be lost with it: give it back to the heading.
+      var hadFocus = openMenu.contains(document.activeElement);
+      if (th && th.__button) th.__button.setAttribute("aria-expanded", "false");
       openMenu.remove();
       openMenu = null;
+      if (hadFocus && th && th.__button) th.__button.focus();
     }
   }
 
@@ -362,11 +555,13 @@
 
   function buildMenu(th, colIndex) {
     var kind = columnKind(colIndex);
-    var sortLabels = {
-      number: ["Sort Smallest to Largest", "Sort Largest to Smallest"],
-      date: ["Sort Earliest to Latest", "Sort Latest to Earliest"],
-      text: ["Sort A to Z", "Sort Z to A"],
-    }[kind] || ["Sort A to Z", "Sort Z to A"];
+    var sortLabels = th.getAttribute("data-unit") === "gbp"
+      ? ["Cheapest first", "Most expensive first"]
+      : {
+        number: ["Sort Smallest to Largest", "Sort Largest to Smallest"],
+        date: ["Sort Earliest to Latest", "Sort Latest to Earliest"],
+        text: ["Sort A to Z", "Sort Z to A"],
+      }[sortKind(colIndex)] || ["Sort A to Z", "Sort Z to A"];
     var menu = document.createElement("div");
     menu.className = "col-menu";
     menu.addEventListener("click", function (event) {
@@ -623,6 +818,8 @@
             type: "range",
             min: state.min,
             max: state.max,
+            lo: lo,
+            hi: hi,
             includeBlank: includeBlank,
           };
         }
@@ -661,6 +858,7 @@
       label.className = "col-menu-value";
       var checkbox = document.createElement("input");
       checkbox.type = "checkbox";
+      checkbox.value = value === "" ? "(blank)" : value;
       checkbox.checked = currentlyAllowed ? currentlyAllowed.has(value) : true;
       label.appendChild(checkbox);
       label.appendChild(document.createTextNode(" " + (value === "" ? "(blank)" : value)));
@@ -703,37 +901,60 @@
     );
   }
 
+  // Each sortable heading holds a real button (keyboard and screen readers
+  // know what to do with it); the heading itself carries aria-sort.
   headers.forEach(function (th, index) {
     if (th.getAttribute("data-col") === "picture") return;
     th.classList.add("sortable");
-    // Keyboard: Tab to a heading, Enter / Space / Down arrow opens its menu,
-    // Escape closes it and returns focus to the heading.
-    th.tabIndex = 0;
-    th.setAttribute("aria-haspopup", "dialog");
-    th.setAttribute("aria-label", th.textContent.trim() + ": sort or filter");
-    th.addEventListener("keydown", function (event) {
-      if (event.target !== th) return;
-      if (event.key === "Enter" || event.key === " " || event.key === "ArrowDown") {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "th-button";
+    button.setAttribute("aria-haspopup", "dialog");
+    button.setAttribute("aria-expanded", "false");
+    while (th.firstChild) button.appendChild(th.firstChild);
+    var state = document.createElement("span");
+    state.className = "visually-hidden th-state";
+    button.appendChild(state);
+    th.appendChild(button);
+    th.__button = button;
+
+    function open() {
+      var menu = buildMenu(th, index);
+      menu.setAttribute("role", "dialog");
+      menu.setAttribute("aria-label", "Sort or filter " + th.__label);
+      th.appendChild(menu);
+      openMenu = menu;
+      button.setAttribute("aria-expanded", "true");
+    }
+    // Enter / Space open the menu (as a click); Down arrow too. Escape closes
+    // it and returns focus to the button.
+    button.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowDown") {
         event.preventDefault();
-        th.click();
+        if (!(openMenu && th.contains(openMenu))) { closeMenu(); open(); }
         var first = openMenu && openMenu.querySelector("button, input, select");
         if (first) first.focus();
       }
     });
-    th.addEventListener("click", function (event) {
+    button.addEventListener("click", function (event) {
       var alreadyOpen = openMenu && th.contains(openMenu);
       closeMenu();
-      if (alreadyOpen) return;
-      var menu = buildMenu(th, index);
-      th.appendChild(menu);
-      openMenu = menu;
       event.stopPropagation();
+      if (alreadyOpen) return;
+      open();
+      // From the keyboard (detail 0), move into the menu straight away.
+      if (event.detail === 0) {
+        var first = openMenu.querySelector("button, input, select");
+        if (first) first.focus();
+      }
     });
   });
 
   // --- Quick search wiring ---
   function refresh() {
     updateAvailability();
+    // The date changes "On your date" fees: keep the chosen order true.
+    if (sortState.index !== -1) sortBy(sortState.index, sortState.ascending);
     applyAllFilters();
   }
   [guestsInput, budgetInput].forEach(function (input) {
