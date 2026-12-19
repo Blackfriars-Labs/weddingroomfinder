@@ -1,0 +1,24 @@
+# Council and room facts for ealing, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8825 7171
+  label: Register office
+  url: https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies
+  snippet: 'Ealing Register Office Perceval House, 14/16 Uxbridge Road, Ealing W5 2HL Tel: 020 8825 7171'
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person, plus a non-refundable admin fee of £7 per person
+  url: https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages
+  snippet: Notice of marriage and civil partnership £46.50/£63 plus a non-refundable admin fee of £7 per
+    person
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person where the higher fee applies, plus a non-refundable admin fee of £7 per person
+  url: https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages
+  snippet: Notice of marriage and civil partnership £46.50/£63 plus a non-refundable admin fee of £7 per
+    person
+  validity_basis: as_verified

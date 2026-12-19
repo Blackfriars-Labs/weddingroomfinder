@@ -1,0 +1,196 @@
+"""Local copies of room photos, so the site does not depend on council hosts.
+
+Each verified room's ``image_url`` is fetched politely (robots.txt, per-host
+delay) and stored under ``data/photos/`` with a manifest in
+``data/photos.json`` recording where every file came from and when (project
+rule 2: every data point traceable). A photo is only saved when the host
+returns the image itself to an ordinary request: a bot check, an error or a
+non-image response is recorded as skipped and the site keeps linking to the
+original URL. Nothing here tries to get past bot protection.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from dataclasses import dataclass, field
+from datetime import UTC, datetime
+from pathlib import Path
+
+from pydantic import BaseModel, ConfigDict, ValidationError
+
+from londonrooms.fetching import PoliteClient
+from londonrooms.models import Room
+
+#: Content types saved, with the file extension used for each.
+IMAGE_EXTENSIONS: dict[str, str] = {
+    "image/jpeg": "jpg",
+    "image/png": "png",
+    "image/webp": "webp",
+    "image/gif": "gif",
+    "image/avif": "avif",
+}
+
+#: Larger files are skipped: a page photo should never be this big.
+MAX_PHOTO_BYTES = 15 * 1024 * 1024
+
+
+class PhotoError(ValueError):
+    """Raised for an unreadable photo manifest."""
+
+
+class PhotoEntry(BaseModel):
+    """One saved photo: which room, where it came from, which local file."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    room_id: str
+    source_url: str
+    file: str
+    content_type: str
+    sha256: str
+    bytes: int
+    fetched_at: datetime
+
+
+@dataclass
+class PhotoStore:
+    """The manifest plus the folder holding the files."""
+
+    directory: Path
+    entries: dict[str, PhotoEntry] = field(default_factory=dict)
+
+    @classmethod
+    def load(cls, manifest: Path, directory: Path) -> PhotoStore:
+        if not manifest.exists():
+            return cls(directory=directory)
+        try:
+            raw = json.loads(manifest.read_text(encoding="utf-8"))
+            entries = [PhotoEntry.model_validate(item) for item in raw.get("photos", [])]
+        except (json.JSONDecodeError, ValidationError, AttributeError) as exc:
+            raise PhotoError(f"{manifest}: {exc}") from exc
+        return cls(directory=directory, entries={e.room_id: e for e in entries})
+
+    def save(self, manifest: Path) -> None:
+        payload = {
+            "photos": [self.entries[key].model_dump(mode="json") for key in sorted(self.entries)]
+        }
+        manifest.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+
+    def current(self, room_id: str, image_url: str | None) -> PhotoEntry | None:
+        """The saved photo for a room, if it is still the room's published image."""
+        entry = self.entries.get(room_id)
+        if entry is None or image_url is None or entry.source_url != image_url:
+            return None
+        if not (self.directory / entry.file).is_file():
+            return None
+        return entry
+
+    def local_files(self, rooms: list[Room]) -> dict[str, str]:
+        """room id -> file name, for rooms whose current image is saved locally."""
+        result: dict[str, str] = {}
+        for room in rooms:
+            image_url = str(room.image_url) if room.image_url is not None else None
+            entry = self.current(room.id, image_url)
+            if entry is not None:
+                result[room.id] = entry.file
+        return result
+
+
+@dataclass
+class PhotoReport:
+    saved: list[str] = field(default_factory=list)
+    cached: int = 0
+    #: room id -> why the photo was not saved (it stays linked to the original).
+    skipped: dict[str, str] = field(default_factory=dict)
+
+
+def fetch_photos(
+    rooms: list[Room],
+    store: PhotoStore,
+    client: PoliteClient,
+    *,
+    force: bool = False,
+    now: datetime | None = None,
+) -> PhotoReport:
+    """Save a local copy of each room's photo that is not saved yet."""
+    report = PhotoReport()
+    store.directory.mkdir(parents=True, exist_ok=True)
+    for room in rooms:
+        if room.image_url is None:
+            continue
+        url = str(room.image_url)
+        if not force and store.current(room.id, url) is not None:
+            report.cached += 1
+            continue
+        result = client.get(url)
+        if result.blocked_by_robots:
+            report.skipped[room.id] = "robots.txt disallows it"
+            continue
+        if result.blocked_by_bot_protection:
+            report.skipped[room.id] = "bot protection"
+            continue
+        if result.error is not None:
+            report.skipped[room.id] = result.error
+            continue
+        if result.status_code != 200:
+            # 202 and similar are typically a bot check page, not the image.
+            report.skipped[room.id] = f"HTTP {result.status_code}"
+            continue
+        extension = IMAGE_EXTENSIONS.get(result.content_type or "")
+        if extension is None or not result.content:
+            report.skipped[room.id] = f"not an image ({result.content_type or 'unknown type'})"
+            continue
+        if len(result.content) > MAX_PHOTO_BYTES:
+            report.skipped[room.id] = f"too large ({len(result.content):,} bytes)"
+            continue
+        file_name = f"{room.id}.{extension}"
+        for old in store.directory.glob(f"{room.id}.*"):
+            old.unlink()
+        (store.directory / file_name).write_bytes(result.content)
+        store.entries[room.id] = PhotoEntry(
+            room_id=room.id,
+            source_url=url,
+            file=file_name,
+            content_type=result.content_type or "",
+            sha256=hashlib.sha256(result.content).hexdigest(),
+            bytes=len(result.content),
+            fetched_at=now or datetime.now(UTC),
+        )
+        report.saved.append(room.id)
+    return report
+
+
+#: Web copies: longest side and WebP quality.
+WEB_MAX_SIDE = 1600
+WEB_QUALITY = 80
+
+
+def write_web_photos(store: PhotoStore, files: dict[str, str], out_dir: Path) -> dict[str, str]:
+    """Write a web-sized WebP of each saved photo into ``out_dir``.
+
+    Returns room id -> web file name. Existing up-to-date copies are reused and
+    copies for rooms no longer published are removed. A file Pillow cannot read
+    is left out, so the room falls back to the original URL.
+    """
+    from PIL import Image, UnidentifiedImageError
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    result: dict[str, str] = {}
+    for room_id, file_name in files.items():
+        source = store.directory / file_name
+        target = out_dir / f"{room_id}.webp"
+        if not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
+            try:
+                with Image.open(source) as image:
+                    image.seek(0)  # first frame of an animated GIF/WebP
+                    frame = image.convert("RGBA" if image.mode in ("RGBA", "LA", "P") else "RGB")
+                    frame.thumbnail((WEB_MAX_SIDE, WEB_MAX_SIDE))
+                    frame.save(target, "WEBP", quality=WEB_QUALITY, method=4)
+            except (OSError, UnidentifiedImageError):
+                continue
+        result[room_id] = target.name
+    for stale in out_dir.glob("*.webp"):
+        if stale.stem not in result:
+            stale.unlink()
+    return result

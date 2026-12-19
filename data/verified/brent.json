@@ -22,7 +22,7 @@
       "capacity_total": 100,
       "capacity_source_snippet": "Capacity: 100 guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.brent.gov.uk/-/media/images/residents/birth-marriages-death/marriages/ceremonies-suite.jpg?rev=81718922e0e14208a5408305fcfe44ed",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -55,7 +55,7 @@
       "capacity_total": 100,
       "capacity_source_snippet": "Capacity: 100 guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.brent.gov.uk/-/media/images/residents/birth-marriages-death/marriages/gardens.jpg?rev=544f4ec46ee44cf2b91f23abe1c0e570",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -88,7 +88,7 @@
       "capacity_total": 100,
       "capacity_source_snippet": "Capacity: 100 guests (standing)",
       "capacity_includes": "standing capacity",
-      "image_url": null,
+      "image_url": "https://www.brent.gov.uk/-/media/images/residents/birth-marriages-death/marriages/amore-suite.jpg?rev=972e2a31b3a2426aa4b09371297264ad",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -510,6 +510,34 @@
       "valid_to": null,
       "validity_text": null,
       "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/ceremony-venues/blossom-suite",
+      "source_snippet": "Availability November to January, Monday to Wednesday - fee £325. Subject to availability.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brent-room-blossom-suite-availability-november-to-january-monday-to-wednesday-5c36c0db",
+      "room_id": "brent-room-blossom-suite",
+      "day_type": "Availability November to January, Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "325.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
     }
   ],
   "booking_terms": [
@@ -537,5 +565,152 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/give-notice-of-marriage-or-civil-partnership",
+      "source_snippet": "Address Brent Register Office Civic Centre Engineers Way Wembley HA9 0FJ Call: 020 8937 1010",
+      "fetched_at": "2026-12-18T23:22:53.763249Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-phone-46935a8f5a",
+      "authority_id": "brent",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8937 1010",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "New discretionary fee from 6 April 2026 Notice of intention for marriage or civil partnership. Monday to Friday £42 per person £46.50 per person",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-notice-fee-48071c2d4e",
+      "authority_id": "brent",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": "Monday to Friday",
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Notice of intention for marriage or civil partnership if you are referred for immigration purposes. Monday to Friday £57 per person £63 per person",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-notice-fee-6e4b93f680",
+      "authority_id": "brent",
+      "fact": "notice_fee",
+      "label": "per person, if you are referred for immigration purposes",
+      "value": null,
+      "day_type": "Monday to Friday",
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "New discretionary fee from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/shared-content/ceremony-fees-and-charges",
+      "source_snippet": "Weekend appointment fee for legal notices in addition to the above notice fees. Saturday and Sunday £24 per person",
+      "fetched_at": "2026-11-07T12:29:21.615289Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-notice-fee-e9fe2795f9",
+      "authority_id": "brent",
+      "fact": "notice_fee",
+      "label": "per person, extra for a weekend appointment",
+      "value": null,
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": null,
+      "amount_gbp": "24",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.brent.gov.uk/wedding",
+      "source_snippet": "You can choose to play non-religious music during the ceremony.",
+      "fetched_at": "2026-12-18T23:22:57.823652Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-music-f984ce4533",
+      "authority_id": "brent",
+      "room_ids": [
+        "brent-room-ceremony-suite",
+        "brent-room-ceremony-gardens",
+        "brent-room-amore-suite",
+        "brent-room-blossom-suite"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Non-religious music only"
+    },
+    {
+      "source_url": "https://www.brent.gov.uk/wedding",
+      "source_snippet": "You can choose to write your own personal vows and we have different ceremony scripts for you to choose.",
+      "fetched_at": "2026-12-18T23:22:57.823652Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:04.347418Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "brent-personal-vows-45016dcb7a",
+      "authority_id": "brent",
+      "room_ids": [
+        "brent-room-ceremony-suite",
+        "brent-room-ceremony-gardens",
+        "brent-room-amore-suite",
+        "brent-room-blossom-suite"
+      ],
+      "fact": "personal_vows",
+      "value": true,
+      "condition": null
+    }
+  ]
 }

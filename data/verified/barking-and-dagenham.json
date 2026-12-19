@@ -22,7 +22,7 @@
       "capacity_total": 4,
       "capacity_source_snippet": "for less formal, smaller occasions we offer a service for four people in the superintendent registers office",
       "capacity_includes": "couple to be married/civil partnership and 2 witnesses only",
-      "image_url": null,
+      "image_url": "https://thevenueatwoodlands.com/wp-content/uploads/2022/02/Registrars-Woodlands-exterior-Autumn-2.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
@@ -55,40 +55,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "a beautifully decorated ceremony room and gardens for parties of up to 40 people",
       "capacity_includes": null,
-      "image_url": null,
-      "is_simple_ceremony_room": null,
-      "step_free_access": null,
-      "music_allowed": null,
-      "readings_allowed": null,
-      "personal_vows_allowed": null,
-      "photography_rules": null,
-      "ceremony_length_minutes": null,
-      "bookable_days": null,
-      "booking_method": null,
-      "notes": null
-    },
-    {
-      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
-      "source_snippet": "Approved premises fees",
-      "fetched_at": "2026-11-07T12:29:06.062583Z",
-      "meta": {
-        "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
-        "verified_at": "2026-11-08T12:57:20.603621Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "barking-and-dagenham-room-approved-premises",
-      "authority_id": "barking-and-dagenham",
-      "room_name": "Approved Premises",
-      "building_name": null,
-      "address": null,
-      "postcode": null,
-      "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
-      "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://thevenueatwoodlands.com/wp-content/uploads/2022/02/Registrars-Woodlands-exterior-Autumn-2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -262,7 +229,35 @@
       "valid_to": null,
       "validity_text": null,
       "validity_basis": "as_verified"
-    },
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
+      "source_snippet": "A ceremony booking fee (non-refundable and non-transferable) is charged to secure the date and time of your ceremony and costs £154",
+      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs (preview)",
+        "verified_at": "2026-11-08T12:57:20.603621Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barking-and-dagenham-booking-terms",
+      "authority_id": "barking-and-dagenham",
+      "deposit_gbp_or_pct": "£154 non-refundable and non-transferable ceremony booking fee, charged to secure the date and time",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": "A £12.50 reduction is given at the time of booking if you decline the marriage/civil partnership certificate",
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
     {
       "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
       "source_snippet": "Monday to Saturday £506.50",
@@ -274,8 +269,8 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "barking-and-dagenham-room-approved-premises-monday-to-saturday-ace03547",
-      "room_id": "barking-and-dagenham-room-approved-premises",
+      "id": "barking-and-dagenham-approved-venue-monday-to-saturday-7f6ded6e",
+      "authority_id": "barking-and-dagenham",
       "day_type": "Monday to Saturday",
       "day_type_normalised": [
         "monday",
@@ -305,8 +300,8 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "barking-and-dagenham-room-approved-premises-sunday-031f8bf7",
-      "room_id": "barking-and-dagenham-room-approved-premises",
+      "id": "barking-and-dagenham-approved-venue-sunday-78e167a2",
+      "authority_id": "barking-and-dagenham",
       "day_type": "Sunday",
       "day_type_normalised": [
         "sunday"
@@ -331,8 +326,8 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "barking-and-dagenham-room-approved-premises-st-valentine-s-day-christmas-eve-new-year-s-eve-4bd42296-0acbff38",
-      "room_id": "barking-and-dagenham-room-approved-premises",
+      "id": "barking-and-dagenham-approved-venue-st-valentine-s-day-christmas-eve-new-year-s-eve-public-8f050058-3d8703af",
+      "authority_id": "barking-and-dagenham",
       "day_type": "St Valentine’s Day, Christmas Eve, New Year’s Eve, public holidays and bank holiday weekends",
       "day_type_normalised": null,
       "amount_gbp": "96.00",
@@ -345,30 +340,79 @@
       "validity_basis": "as_verified"
     }
   ],
-  "booking_terms": [
+  "council_facts": [
     {
-      "source_url": "https://thevenueatwoodlands.com/ceremony-fees/",
-      "source_snippet": "A ceremony booking fee (non-refundable and non-transferable) is charged to secure the date and time of your ceremony and costs £154",
-      "fetched_at": "2026-11-07T12:29:06.062583Z",
+      "source_url": "https://thevenueatwoodlands.com/contact-us/",
+      "source_snippet": "Address: Register Office, Woodlands House, Rainham Road North, Dagenham RM10 7ER Email : register.office@lbbd.gov.uk",
+      "fetched_at": "2026-11-14T20:33:52.417569Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
-        "verified_at": "2026-11-08T12:57:20.603621Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:02.296754Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
       },
-      "id": "barking-and-dagenham-booking-terms",
+      "id": "barking-and-dagenham-email-e08456fa6a",
       "authority_id": "barking-and-dagenham",
-      "deposit_gbp_or_pct": "£154 non-refundable and non-transferable ceremony booking fee, charged to secure the date and time",
-      "balance_due_rule": null,
-      "amendment_fee_gbp": null,
-      "cancellation_rules": null,
-      "discount_schemes": "A £12.50 reduction is given at the time of booking if you decline the marriage/civil partnership certificate",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@lbbd.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
       "valid_from": null,
       "valid_to": null,
       "validity_text": null,
       "validity_basis": null
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/marriage-notice-fees/",
+      "source_snippet": "The fee for completing a notice of marriage or civil partnership is £46.50 per person (or £63.00 per person if you are subject to immigration control).",
+      "fetched_at": "2026-12-18T23:21:14.325266Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:02.296754Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "barking-and-dagenham-notice-fee-2464f3f528",
+      "authority_id": "barking-and-dagenham",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://thevenueatwoodlands.com/marriage-notice-fees/",
+      "source_snippet": "The fee for completing a notice of marriage or civil partnership is £46.50 per person (or £63.00 per person if you are subject to immigration control).",
+      "fetched_at": "2026-12-18T23:21:14.325266Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:02.296754Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "barking-and-dagenham-notice-fee-50f0c425c6",
+      "authority_id": "barking-and-dagenham",
+      "fact": "notice_fee",
+      "label": "per person, if you are subject to immigration control",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63.00",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
     }
   ],
-  "notice_guidance": []
+  "room_facts": []
 }

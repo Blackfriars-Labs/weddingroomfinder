@@ -1,0 +1,10 @@
+# Council and room facts for islington, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registrars@islington.gov.uk
+  label: Registrars
+  url: https://www.sayidoislington.com/licenced-venues/
+  snippet: 'Contacting us Email: registrars@islington.gov.uk Town Hall Upper Street London N1 2UD'

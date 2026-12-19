@@ -1,0 +1,47 @@
+# Council and room facts for westminster, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 0207 641 7500
+  label: Register office
+  url: https://www.westminster.gov.uk/registrars/contact-westminster-register-office
+  snippet: 'Contact us using our enquiry form Telephone: 0207 641 7500'
+- fact: step_free_access
+  value: false
+  rooms:
+  - westminster-room-the-mayfair-room-mayfair-library
+  - westminster-room-the-marylebone-room-mayfair-library
+  url: https://www.adaytoremember.london/venues/mayfair-library
+  snippet: Please note there is no step-free access at The Mayfair Library.
+- fact: music
+  value: true
+  condition: Non-religious music, live or recorded
+  rooms:
+  - westminster-room-the-westminster-room
+  - westminster-room-the-paddington-room
+  - westminster-room-the-knightsbridge-room
+  - westminster-room-the-mayfair-room-old-marylebone-town-hall
+  - westminster-room-the-marylebone-room-old-marylebone-town-hall
+  - westminster-room-the-soho-room
+  - westminster-room-the-pimlico-room
+  - westminster-room-the-mayfair-room-mayfair-library
+  - westminster-room-the-marylebone-room-mayfair-library
+  url: https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/civil-ceremonies
+  snippet: You are welcome to have non-religious music during your ceremony, either live or recorded.
+- fact: personal_vows
+  value: true
+  condition: Short and non-religious
+  rooms:
+  - westminster-room-the-westminster-room
+  - westminster-room-the-paddington-room
+  - westminster-room-the-knightsbridge-room
+  - westminster-room-the-mayfair-room-old-marylebone-town-hall
+  - westminster-room-the-marylebone-room-old-marylebone-town-hall
+  - westminster-room-the-soho-room
+  - westminster-room-the-pimlico-room
+  - westminster-room-the-mayfair-room-mayfair-library
+  - westminster-room-the-marylebone-room-mayfair-library
+  url: https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/civil-ceremonies
+  snippet: You are welcome to exchange short, non-religious personal vows during your ceremony.

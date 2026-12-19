@@ -19,9 +19,10 @@
       "address": "294 High Road, Wood Green",
       "postcode": "N22 8YX",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 22,
+      "capacity_source_snippet": "The Earlham Room seats 22 people, including the couple.",
       "capacity_includes": null,
+      "image_url": "https://www.haringey.gov.uk/sites/default/files/styles/freestyle_xs/public/2023-06/The_Earlham_Room.png.webp?itok=9gy2ZjAQ",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -53,9 +54,10 @@
       "address": "294 High Road, Wood Green",
       "postcode": "N22 8YX",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 52,
+      "capacity_source_snippet": "The Westbury Room seats up to 52 people, including the couple.",
       "capacity_includes": null,
+      "image_url": "https://www.haringey.gov.uk/sites/default/files/styles/freestyle_xs/public/2023-12/westbury_room_gmh.png.webp?itok=O0YHgo9m",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -87,9 +89,10 @@
       "address": "294 High Road, Wood Green",
       "postcode": "N22 8YX",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 79,
+      "capacity_source_snippet": "The Woodside Room seats 79 people, including the couple.",
       "capacity_includes": null,
+      "image_url": "https://www.haringey.gov.uk/sites/default/files/styles/freestyle_xs/public/2023-06/WoodsideRoom.png.webp?itok=qymEwwCK",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -877,5 +880,170 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Haringey Register Office By appointment only Phone 020 8489 1000 (option 7, then 3) Email registrars@haringey.gov.uk",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-phone-1b9f6de96a",
+      "authority_id": "haringey",
+      "fact": "phone",
+      "label": "Register office (option 7, then 3)",
+      "value": "020 8489 1000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Haringey Register Office By appointment only Phone 020 8489 1000 (option 7, then 3) Email registrars@haringey.gov.uk",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-email-25ece1eb4b",
+      "authority_id": "haringey",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registrars@haringey.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Type of appointment Fee from 6 April 2026 Standard appointment to give notice £46.50",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-notice-fee-0596039b01",
+      "authority_id": "haringey",
+      "fact": "notice_fee",
+      "label": "per person, standard appointment",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges",
+      "source_snippet": "Subject to immigration appointment to give notice £63",
+      "fetched_at": "2026-11-07T12:30:38.284225Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-notice-fee-22db154064",
+      "authority_id": "haringey",
+      "fact": "notice_fee",
+      "label": "per person, subject to immigration",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fee from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/contact-haringey-register-office",
+      "source_snippet": "The building is fully accessible with The Earlham Suite and Haringey Register Office located on the ground floor.",
+      "fetched_at": "2026-12-18T23:23:18.138354Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-step-free-access-6857c66f8c",
+      "authority_id": "haringey",
+      "room_ids": [
+        "haringey-room-earlham-room"
+      ],
+      "fact": "step_free_access",
+      "value": true,
+      "condition": null
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/your-ceremony",
+      "source_snippet": "playing your own music walking down the aisle",
+      "fetched_at": "2026-12-18T23:23:20.915840Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-music-61e9c9333a",
+      "authority_id": "haringey",
+      "room_ids": [
+        "haringey-room-earlham-room",
+        "haringey-room-westbury-room",
+        "haringey-room-woodside-room"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Must not be religious; equipment must be battery operated"
+    },
+    {
+      "source_url": "https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/your-ceremony",
+      "source_snippet": "saying words to one another – these words will be in addition to, and not in place of, the script used by the registrar",
+      "fetched_at": "2026-12-18T23:23:20.915840Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:18.680934Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "haringey-personal-vows-3969c61a45",
+      "authority_id": "haringey",
+      "room_ids": [
+        "haringey-room-earlham-room",
+        "haringey-room-westbury-room",
+        "haringey-room-woodside-room"
+      ],
+      "fact": "personal_vows",
+      "value": true,
+      "condition": "In addition to, not in place of, the registrar's script; must not be religious"
+    }
+  ]
 }

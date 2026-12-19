@@ -1,0 +1,10 @@
+# Council and room facts for kensington-and-chelsea, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 7361 4100
+  label: Registrars
+  url: https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room
+  snippet: Email us 020 7361 4100

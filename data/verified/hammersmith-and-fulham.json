@@ -22,6 +22,7 @@
       "capacity_total": 11,
       "capacity_source_snippet": "Capacity : 11 people (including the couple)",
       "capacity_includes": "including the couple",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -56,6 +57,7 @@
       "capacity_total": 23,
       "capacity_source_snippet": "Capacity : 23 people, including the couple",
       "capacity_includes": "including the couple",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -90,6 +92,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "Capacity : 40 people (including the couple)",
       "capacity_includes": "including the couple",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -124,6 +127,7 @@
       "capacity_total": 150,
       "capacity_source_snippet": "Capacity : 150 people (including the couple)",
       "capacity_includes": "including the couple",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -1117,5 +1121,81 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office",
+      "source_snippet": "Our 020 8753 2140 phone line is open Monday to Friday, 9am to 4.30pm",
+      "fetched_at": "2026-12-18T23:23:12.108534Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:16.646327Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hammersmith-and-fulham-phone-2c1f1d08f7",
+      "authority_id": "hammersmith-and-fulham",
+      "fact": "phone",
+      "label": "Register office (Monday to Friday, 9am to 4.30pm)",
+      "value": "020 8753 2140",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office",
+      "source_snippet": "For all other enquiries please email registeroffice@lbhf.gov.uk",
+      "fetched_at": "2026-12-18T23:23:12.108534Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:16.646327Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hammersmith-and-fulham-email-e2c9640159",
+      "authority_id": "hammersmith-and-fulham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registeroffice@lbhf.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies",
+      "source_snippet": "No religious content is permitted in the ceremony, but secular readings, music and other personal touches can be added which will ensure that the ceremony is unique to the couple.",
+      "fetched_at": "2026-12-18T23:23:14.091960Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:16.646327Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hammersmith-and-fulham-music-66e4dc6aaf",
+      "authority_id": "hammersmith-and-fulham",
+      "room_ids": [
+        "hammersmith-and-fulham-room-the-broadway-room",
+        "hammersmith-and-fulham-room-the-riverside-room",
+        "hammersmith-and-fulham-room-the-mayor-s-parlour",
+        "hammersmith-and-fulham-room-the-mayor-s-foyer"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Secular music only"
+    }
+  ]
 }

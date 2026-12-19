@@ -1,0 +1,10 @@
+# Council and room facts for southwark, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registrars@southwark.gov.uk
+  label: Registrars
+  url: https://www.perfectdaysouthwark.co.uk/welcome
+  snippet: Southwark Council Registry Office Ceremonies 34 Peckham Road Camberwell London SE5 8QA registrars@southwark.gov.uk

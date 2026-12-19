@@ -114,6 +114,16 @@
       "title": "Id",
       "type": "string"
     },
+    "info_page_urls": {
+      "items": {
+        "format": "uri",
+        "maxLength": 2083,
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Info Page Urls",
+      "type": "array"
+    },
     "meta": {
       "$ref": "#/$defs/RecordMeta"
     },

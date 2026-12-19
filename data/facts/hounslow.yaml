@@ -1,0 +1,43 @@
+# Council and room facts for hounslow, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registeroffice@hounslow.gov.uk
+  label: Register office
+  url: https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge/2
+  snippet: If you have further questions,email us at registeroffice@hounslow.gov.uk or visit Hounslow
+    Register Office, Feltham Lodge
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.hounslow.gov.uk/births-deaths-citizenship-ceremonies/fees-births-deaths-marriage-civil-partnerships-certificates
+  snippet: Entry of each notice of marriage for all other persons - £46.50
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person subject to the Home Office Referral and Investigation Scheme
+  url: https://www.hounslow.gov.uk/births-deaths-citizenship-ceremonies/fees-births-deaths-marriage-civil-partnerships-certificates
+  snippet: persons subject to the Home Office Referral and Investigation Scheme - £63 Entry of each notice
+    of marriage for all other persons
+  validity_basis: as_verified
+- fact: personal_vows
+  value: true
+  condition: Short and non-religious
+  rooms:
+  - hounslow-room-jasmine-room
+  url: https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge/2
+  snippet: Yes, you are welcome to exchange short, non-religious personal vows during your ceremony.
+- fact: music
+  value: false
+  rooms:
+  - hounslow-room-statutory-ceremony-room
+  url: https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge
+  snippet: A ceremony in this room is very basic with no enhancements.
+- fact: personal_vows
+  value: false
+  rooms:
+  - hounslow-room-statutory-ceremony-room
+  url: https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge
+  snippet: A ceremony in this room is very basic with no enhancements.

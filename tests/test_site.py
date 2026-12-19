@@ -198,3 +198,259 @@ def test_cli_site_build_fails_without_verified_data(tmp_path: Path) -> None:
     )
     assert result.exit_code == 1
     assert "no verified authority files" in result.output
+
+
+def test_map_page_pins_only_geocoded_rooms_with_their_lowest_day_fee(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    out_dir = tmp_path / "site"
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    result = build_site(verified_dir, registry, out_dir, geocode=cache)
+
+    assert (result.pinned_rooms, result.map_sites) == (1, 1)
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    sites = json.loads(payload)
+    assert len(sites) == 1
+    assert sites[0]["lowest_fee"] == "180"
+    card = sites[0]["rooms"][0]
+    assert card["room_name"] == "The Oak Room"
+    assert card["postcode"] == "EX1 1AA"
+    assert card["location_basis"] == "room_record"
+    assert "Not on the map yet" not in page
+
+
+def test_map_page_lists_rooms_without_a_geocoded_postcode(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    result = build_site(verified_dir, registry, out_dir)  # no geocode cache: nothing pinned
+    assert result.pinned_rooms == 0
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert "Not on the map yet (1 room)" in page
+
+
+def test_authority_page_shows_approved_venue_fees_and_index_does_not(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from londonrooms.models import ApprovedVenueFee
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    venue_fee = ApprovedVenueFee.model_validate(
+        {
+            "id": "example-borough-approved-venue-saturday",
+            "authority_id": AUTHORITY_ID,
+            "day_type": "Saturday",
+            "amount_gbp": "690.50",
+            "valid_from": "2026-04-01",
+            "source_url": "https://example.gov.uk/approved-venues",
+            "source_snippet": "Saturday £690.50",
+            "fetched_at": "2026-11-07T12:00:00+00:00",
+            "meta": {
+                "status": "verified",
+                "verified_by": "Jane Doe",
+                "verified_at": "2026-11-08T00:00:00+00:00",
+            },
+        }
+    )
+    records.approved_venue_fees = [venue_fee]
+    write_verified(verified_dir, records)
+
+    out_dir = tmp_path / "site"
+    result = build_site(verified_dir, registry, out_dir)
+    assert result.rooms == 1  # not counted as a room
+
+    page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    assert "Ceremonies at an approved venue" in page
+    assert "£690.50" in page
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "690.50" not in index
+
+
+def test_build_site_removes_pages_for_rooms_no_longer_published(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    stale = out_dir / "rooms" / "example-borough-old-room" / "index.html"
+    stale.parent.mkdir(parents=True)
+    stale.write_text("old", encoding="utf-8")
+    build_site(verified_dir, registry, out_dir)
+    assert not stale.exists()
+
+
+def _approved_type(room: Room, room_type: str) -> list[object]:
+    from londonrooms.room_types import RoomTypeEntry
+
+    return [
+        RoomTypeEntry.model_validate(
+            {
+                "room_id": room.id,
+                "authority_id": room.authority_id,
+                "room_name": room.room_name,
+                "type": room_type,
+                "basis": "room_name",
+                "reason": "test",
+                "approved_by": "Jane Doe",
+                "approved_at": "2026-12-01",
+            }
+        )
+    ]
+
+
+def test_index_and_room_page_show_an_approved_room_type_and_a_booking_link(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, room_types=_approved_type(room, "statutory"))  # type: ignore[arg-type]
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'data-value="Statutory"' in index
+    assert "On your date" in index
+    assert "data-booking-url=" in index
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert 'class="type-badge type-statutory"' in room_page
+    assert "Check availability and book with" in room_page
+
+
+def test_unapproved_room_types_are_not_shown(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    entries = _approved_type(room, "statutory")
+    unapproved = [e.model_copy(update={"approved_by": None}) for e in entries]  # type: ignore[attr-defined]
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, room_types=unapproved)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'data-value=""' in index
+    assert 'data-value="Statutory"' not in index
+    assert 'class="type-legend"' not in index
+
+
+def test_map_pin_price_leaves_out_statutory_rooms_unless_that_is_all(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir,
+        registry,
+        out_dir,
+        geocode=cache,
+        room_types=_approved_type(room, "statutory"),  # type: ignore[arg-type]
+    )
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    site = json.loads(payload)[0]
+    # Only a statutory room here, so its fee is still shown, flagged as such.
+    assert site["lowest_fee"] == "180"
+    assert site["only_statutory"] is True
+    assert site["rooms"][0]["room_type"] == "statutory"
+
+
+def test_map_rooms_carry_search_data_and_room_page_links_to_its_pin(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, geocode=cache)
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    card = json.loads(payload)[0]["rooms"][0]
+    assert any(option[1] == 180.0 for option in card["options"])
+    assert isinstance(card["available_days"], list)
+    assert 'id="map-guests"' in page and "dates.js" in page
+
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f"map/index.html#room={room.id}" in room_page
+
+
+def test_room_page_has_no_map_link_when_the_room_is_not_pinned(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert "View on map" not in room_page
+
+
+def test_index_rows_carry_quick_search_data(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'id="guests-input"' in index and 'id="budget-input"' in index
+    assert "data-capacity=" in index and "data-options=" in index
+
+
+def test_guide_page_is_built_linked_and_cites_gov_uk(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    guide = (out_dir / "guide" / "index.html").read_text(encoding="utf-8")
+    assert "How civil weddings work" in guide
+    assert "at least 29 days" in guide
+    assert "https://www.gov.uk/marriages-civil-partnerships/give-notice" in guide
+    assert "not legal advice" in guide
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./guide/index.html"' in index or 'href="guide/index.html"' in index
+
+
+def test_council_photos_are_marked_so_failed_loads_can_be_hidden(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert "static/images.js" in room_page
+    if room.image_url:
+        assert "data-council-photo" in room_page
+    assert (out_dir / "static" / "images.js").exists()
+
+
+def test_pages_use_the_local_photo_copy_when_one_is_saved(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    import io
+
+    from PIL import Image
+    from pydantic import HttpUrl
+
+    from londonrooms.photos import PhotoEntry, PhotoStore
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    room = records.rooms[0].model_copy(
+        update={"image_url": HttpUrl("https://example.gov.uk/oak.jpg")}
+    )
+    records.rooms = [room]
+    write_verified(verified_dir, records)
+    assert room.image_url is not None
+    photo_dir = tmp_path / "photos"
+    photo_dir.mkdir()
+    buffer = io.BytesIO()
+    Image.new("RGB", (40, 30)).save(buffer, "JPEG")
+    (photo_dir / f"{room.id}.jpg").write_bytes(buffer.getvalue())
+    store = PhotoStore(directory=photo_dir)
+    store.entries[room.id] = PhotoEntry(
+        room_id=room.id,
+        source_url=str(room.image_url),
+        file=f"{room.id}.jpg",
+        content_type="image/jpeg",
+        sha256="x",
+        bytes=len(buffer.getvalue()),
+        fetched_at=datetime(2026, 12, 18, tzinfo=UTC),
+    )
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, photos=store)
+    assert (out_dir / "photos" / f"{room.id}.webp").exists()
+    assert f'src="./photos/{room.id}.webp"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f'src="../../photos/{room.id}.webp"' in room_page
+    assert str(room.image_url) in room_page  # credit links to the original

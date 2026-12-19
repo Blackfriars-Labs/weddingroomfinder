@@ -19,9 +19,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 75,
+      "capacity_source_snippet": "licensed for 75 guests excluding the couple and those working",
       "capacity_includes": null,
+      "image_url": "https://www.richmond.gov.uk/media/koha5xpp/loggia_room_green_chairs.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -54,6 +55,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "The room is for a maximum of two guests only, plus the couple",
       "capacity_includes": "plus the couple",
+      "image_url": "https://www.richmond.gov.uk/media/7025/weddings-yorkhouse.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
@@ -86,6 +88,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
+      "image_url": "https://www.richmond.gov.uk/media/7025/weddings-yorkhouse.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -115,9 +118,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "licensed to accommodate 70 guests seated",
       "capacity_includes": null,
+      "image_url": "https://images-pw.pixieset.com/elementfield/K548lOk/york-house-wedding-photographer-gary-williams-12-ebbea3c1-1500.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -147,9 +151,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "licensed to accommodate 40 seated guests and 10 standing guest[s]",
       "capacity_includes": null,
+      "image_url": "https://www.richmond.gov.uk/media/7025/weddings-yorkhouse.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -179,9 +184,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "can seat between 40 and 60 seated guests depending on the layout of the room. 60 is the maximum",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/66bf0e4f6a2a996242bcdb71/63765d61-015b-4a38-9462-c51cc0dc111d/The+Winter+Garden+Wedding+at+York+House+Twickenham-8.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -214,6 +220,7 @@
       "capacity_total": 60,
       "capacity_source_snippet": "Orleans House Gallery provides the peace of the countryside within an urban landscape for up to 60 guests.",
       "capacity_includes": null,
+      "image_url": "https://www.richmond.gov.uk/media/17668/orleans_house_gallery_octagon_room.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -360,6 +367,521 @@
       "valid_to": null,
       "validity_text": null,
       "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-loggia-room-monday-to-thursday-3a138c31",
+      "room_id": "richmond-upon-thames-room-the-loggia-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "306.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-loggia-room-friday-6c7b37c1",
+      "room_id": "richmond-upon-thames-room-the-loggia-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "359.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-loggia-room-saturday-777f0357",
+      "room_id": "richmond-upon-thames-room-the-loggia-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "581.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-loggia-room-sunday-bank-holiday-7acc3239",
+      "room_id": "richmond-upon-thames-room-the-loggia-room",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "729.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-salon-monday-to-thursday-48f45bad",
+      "room_id": "richmond-upon-thames-room-the-salon",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "306.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-salon-friday-71ea9d0c",
+      "room_id": "richmond-upon-thames-room-the-salon",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "359.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-salon-saturday-9a467a9d",
+      "room_id": "richmond-upon-thames-room-the-salon",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "581.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-salon-sunday-bank-holiday-cc1db24e",
+      "room_id": "richmond-upon-thames-room-the-salon",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "729.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-terrace-room-monday-to-thursday-5fdb39a2",
+      "room_id": "richmond-upon-thames-room-the-terrace-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "306.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-terrace-room-friday-ccc93592",
+      "room_id": "richmond-upon-thames-room-the-terrace-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "359.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-terrace-room-saturday-79da6e5a",
+      "room_id": "richmond-upon-thames-room-the-terrace-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "581.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-terrace-room-sunday-bank-holiday-95d81060",
+      "room_id": "richmond-upon-thames-room-the-terrace-room",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "729.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-winter-garden-monday-to-thursday-4224d60e",
+      "room_id": "richmond-upon-thames-room-the-winter-garden",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "306.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-winter-garden-friday-54b8f91a",
+      "room_id": "richmond-upon-thames-room-the-winter-garden",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "359.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-winter-garden-saturday-dfd0019c",
+      "room_id": "richmond-upon-thames-room-the-winter-garden",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "581.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/registration_service_fees",
+      "source_snippet": "Fees from 1 January 2026: Mon-Thu £306.60; Fri £359.60; Sat £581.60; Sun/Bank Holiday £729.60",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-the-winter-garden-sunday-bank-holiday-6e7f26a4",
+      "room_id": "richmond-upon-thames-room-the-winter-garden",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "729.60",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/media/17666/octagon_room_hire_charges_for_weddings.pdf",
+      "source_snippet": "Monday - Wednesday | £1270",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-orleans-house-gallery-monday-wednesday-05f7d18e",
+      "room_id": "richmond-upon-thames-room-orleans-house-gallery",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "1270.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Schedule of Charges 1 January - 31 December 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/media/17666/octagon_room_hire_charges_for_weddings.pdf",
+      "source_snippet": "Thursday - Sunday | £1740",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-orleans-house-gallery-thursday-sunday-ab3cd033",
+      "room_id": "richmond-upon-thames-room-orleans-house-gallery",
+      "day_type": "Thursday - Sunday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "1740.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Schedule of Charges 1 January - 31 December 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.richmond.gov.uk/media/17666/octagon_room_hire_charges_for_weddings.pdf",
+      "source_snippet": "Bank Holidays | £1875",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "richmond-upon-thames-room-orleans-house-gallery-bank-holidays-1ae23fa1",
+      "room_id": "richmond-upon-thames-room-orleans-house-gallery",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1875.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Schedule of Charges 1 January - 31 December 2026",
+      "validity_basis": "stated_date"
     }
   ],
   "booking_terms": [
@@ -387,5 +909,33 @@
       "validity_basis": "stated_date"
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.richmond.gov.uk/services/registration_services/contact_registration_services",
+      "source_snippet": "Telephone 020 8891 7188 Monday to Friday: 9am to 5pm",
+      "fetched_at": "2026-12-18T23:22:24.731823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:51.512684Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "richmond-upon-thames-phone-6040c7517d",
+      "authority_id": "richmond-upon-thames",
+      "fact": "phone",
+      "label": "Registration services (Monday to Friday, 9am to 5pm)",
+      "value": "020 8891 7188",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": []
 }

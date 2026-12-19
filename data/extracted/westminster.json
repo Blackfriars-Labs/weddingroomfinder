@@ -92,7 +92,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "Only two guests are permitted, and they will need to act as witnesses.",
       "capacity_includes": "2 guests, who also act as witnesses",
-      "image_url": null,
+      "image_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/westminster-registry-office-photo.png",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -127,7 +127,7 @@
       "capacity_total": 100,
       "capacity_source_snippet": "The Westminster Room - 100 Guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.adaytoremember.london/sites/default/files/2025-10/Westminster%20Room%201_0.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -226,7 +226,7 @@
       "capacity_total": 30,
       "capacity_source_snippet": "The Mayfair Room - 30 Guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.adaytoremember.london/sites/default/files/2025-10/Mayfair%20Room%202.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -259,7 +259,7 @@
       "capacity_total": 12,
       "capacity_source_snippet": "The Marylebone Room - 12 Guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.adaytoremember.london/sites/default/files/2025-10/Marylebone%20Room%201.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -358,7 +358,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "The Mayfair Room - 50 Guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.adaytoremember.london/sites/default/files/2025-10/OMTH%20%26%20Mayfair%20Library%20interiors%20-67_websize.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -391,7 +391,7 @@
       "capacity_total": 24,
       "capacity_source_snippet": "The Marylebone Room - 24 Guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.adaytoremember.london/sites/default/files/2025-10/OMTH%20%26%20Mayfair%20Library%20interiors%20-23_websize.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -404,7 +404,1239 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/statutory-ceremonies",
+      "source_snippet": "This ceremony costs £84.50, which includes registrar's attendance and one certificate only.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-statutory-ceremony-westminster-register-office-fee-9368497b",
+      "room_id": "westminster-room-statutory-ceremony-westminster-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "84.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/westminster-room-100-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-westminster-room-monday-thursday-9de0501f",
+      "room_id": "westminster-room-the-westminster-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "1023.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/westminster-room-100-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-westminster-room-friday-770b1625",
+      "room_id": "westminster-room-the-westminster-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1523.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/westminster-room-100-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-westminster-room-saturday-f00ac750",
+      "room_id": "westminster-room-the-westminster-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1588.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/westminster-room-100-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-westminster-room-sunday-0f4af238",
+      "room_id": "westminster-room-the-westminster-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1753.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/westminster-room-100-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-westminster-room-bank-holiday-ed50faa6",
+      "room_id": "westminster-room-the-westminster-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1983.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/paddington-room-8-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-paddington-room-monday-thursday-6916046d",
+      "room_id": "westminster-room-the-paddington-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "1023.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/paddington-room-8-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-paddington-room-friday-f2e69087",
+      "room_id": "westminster-room-the-paddington-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1523.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/paddington-room-8-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-paddington-room-saturday-d90962d4",
+      "room_id": "westminster-room-the-paddington-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1588.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/paddington-room-8-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-paddington-room-sunday-97062f56",
+      "room_id": "westminster-room-the-paddington-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1753.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/paddington-room-8-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-paddington-room-bank-holiday-83e733a1",
+      "room_id": "westminster-room-the-paddington-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1983.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/marylebone-room-12-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-old-marylebone-town-hall-monday-thursday-630cca0c",
+      "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "1023.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/marylebone-room-12-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-old-marylebone-town-hall-friday-83fa77b8",
+      "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1523.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/marylebone-room-12-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-old-marylebone-town-hall-saturday-6c755d4c",
+      "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1588.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/marylebone-room-12-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-old-marylebone-town-hall-sunday-45f24df5",
+      "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1753.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/marylebone-room-12-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £1,023; Friday before 5pm £1,523; Saturday £1,588; Sunday £1,753; Bank Holiday £1,983",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-old-marylebone-town-hall-bank-holiday-e9eb1338",
+      "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1983.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/knightsbridge-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-knightsbridge-room-monday-thursday-69ef65eb",
+      "room_id": "westminster-room-the-knightsbridge-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "953.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/knightsbridge-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-knightsbridge-room-friday-e73e9e28",
+      "room_id": "westminster-room-the-knightsbridge-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1323.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/knightsbridge-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-knightsbridge-room-saturday-cc27ee86",
+      "room_id": "westminster-room-the-knightsbridge-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1388.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/knightsbridge-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-knightsbridge-room-sunday-ed9bd6b8",
+      "room_id": "westminster-room-the-knightsbridge-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1553.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/knightsbridge-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-knightsbridge-room-bank-holiday-9da70689",
+      "room_id": "westminster-room-the-knightsbridge-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1783.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/mayfair-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-old-marylebone-town-hall-monday-thursday-55547c3f",
+      "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "953.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/mayfair-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-old-marylebone-town-hall-friday-2c0b6304",
+      "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1323.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/mayfair-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-old-marylebone-town-hall-saturday-bc2a8c9e",
+      "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1388.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/mayfair-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-old-marylebone-town-hall-sunday-99711240",
+      "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1553.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/mayfair-room-30-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-old-marylebone-town-hall-bank-holiday-11fbcb24",
+      "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1783.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/soho-room-13-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-soho-room-monday-thursday-f513175e",
+      "room_id": "westminster-room-the-soho-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "953.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/soho-room-13-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-soho-room-friday-e26339bc",
+      "room_id": "westminster-room-the-soho-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1323.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/soho-room-13-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-soho-room-saturday-630210e8",
+      "room_id": "westminster-room-the-soho-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1388.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/soho-room-13-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-soho-room-sunday-07e5cfed",
+      "room_id": "westminster-room-the-soho-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1553.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/soho-room-13-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-soho-room-bank-holiday-e3f174b9",
+      "room_id": "westminster-room-the-soho-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1783.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/pimlico-room-20-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-pimlico-room-monday-thursday-2710788b",
+      "room_id": "westminster-room-the-pimlico-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "953.00",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/pimlico-room-20-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-pimlico-room-friday-3f0464bd",
+      "room_id": "westminster-room-the-pimlico-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1323.00",
+      "time_band": "before 5pm, peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/pimlico-room-20-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-pimlico-room-saturday-d13f32f8",
+      "room_id": "westminster-room-the-pimlico-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1388.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/pimlico-room-20-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-pimlico-room-sunday-2340c924",
+      "room_id": "westminster-room-the-pimlico-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1553.00",
+      "time_band": "peak season",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/old-marylebone-town-hall/pimlico-room-20-guests",
+      "source_snippet": "Peak season: Mon-Thu before 5pm £953; Friday before 5pm £1,323; Saturday £1,388; Sunday £1,553; Bank Holiday £1,783",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-pimlico-room-bank-holiday-11eade1f",
+      "room_id": "westminster-room-the-pimlico-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1783.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-weekdays-3f4d513c",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "1113.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-weekday-evenings-06d6204b",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Weekday evenings",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "1338.00",
+      "time_band": "evening",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-saturday-9d7e0d95",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1338.00",
+      "time_band": null,
+      "includes": "Mayfair Library is currently only available on select Saturdays",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-sunday-a4c3e47a",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1583.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-bank-holidays-49037a70",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1963.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-weekdays-b51e58c2",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "1113.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-weekday-evenings-adcd740e",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Weekday evenings",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "1338.00",
+      "time_band": "evening",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-saturday-2664c20c",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1338.00",
+      "time_band": null,
+      "includes": "Mayfair Library is currently only available on select Saturdays",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-sunday-e727ba5c",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1583.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-bank-holidays-0ccd5061",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1963.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
   "booking_terms": [],
   "notice_guidance": [],
   "warnings": [
@@ -467,5 +1699,111 @@
     "fee 'Sunday' for 'The Mayfair Room (Mayfair Library)' omitted: no explicit valid_from (page wording: April 2026 - March 2027)",
     "fee 'Bank Holidays' for 'The Mayfair Room (Mayfair Library)' omitted: no explicit valid_from (page wording: April 2025 - March 2026)",
     "fee 'Bank Holidays' for 'The Mayfair Room (Mayfair Library)' omitted: no explicit valid_from (page wording: April 2026 - March 2027)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.westminster.gov.uk/registrars/contact-westminster-register-office",
+      "source_snippet": "Contact us using our enquiry form Telephone: 0207 641 7500",
+      "fetched_at": "2026-12-18T23:22:43.098031Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-phone-90c614bcfb",
+      "authority_id": "westminster",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "0207 641 7500",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library",
+      "source_snippet": "Please note there is no step-free access at The Mayfair Library.",
+      "fetched_at": "2026-12-18T23:22:49.082057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-step-free-access-d7b4928494",
+      "authority_id": "westminster",
+      "room_ids": [
+        "westminster-room-the-mayfair-room-mayfair-library",
+        "westminster-room-the-marylebone-room-mayfair-library"
+      ],
+      "fact": "step_free_access",
+      "value": false,
+      "condition": null
+    },
+    {
+      "source_url": "https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/civil-ceremonies",
+      "source_snippet": "You are welcome to have non-religious music during your ceremony, either live or recorded.",
+      "fetched_at": "2026-12-18T23:22:45.121205Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-music-508148686f",
+      "authority_id": "westminster",
+      "room_ids": [
+        "westminster-room-the-westminster-room",
+        "westminster-room-the-paddington-room",
+        "westminster-room-the-knightsbridge-room",
+        "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+        "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+        "westminster-room-the-soho-room",
+        "westminster-room-the-pimlico-room",
+        "westminster-room-the-mayfair-room-mayfair-library",
+        "westminster-room-the-marylebone-room-mayfair-library"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Non-religious music, live or recorded"
+    },
+    {
+      "source_url": "https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/civil-ceremonies",
+      "source_snippet": "You are welcome to exchange short, non-religious personal vows during your ceremony.",
+      "fetched_at": "2026-12-18T23:22:45.121205Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-personal-vows-d9501a229d",
+      "authority_id": "westminster",
+      "room_ids": [
+        "westminster-room-the-westminster-room",
+        "westminster-room-the-paddington-room",
+        "westminster-room-the-knightsbridge-room",
+        "westminster-room-the-mayfair-room-old-marylebone-town-hall",
+        "westminster-room-the-marylebone-room-old-marylebone-town-hall",
+        "westminster-room-the-soho-room",
+        "westminster-room-the-pimlico-room",
+        "westminster-room-the-mayfair-room-mayfair-library",
+        "westminster-room-the-marylebone-room-mayfair-library"
+      ],
+      "fact": "personal_vows",
+      "value": true,
+      "condition": "Short and non-religious"
+    }
+  ],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

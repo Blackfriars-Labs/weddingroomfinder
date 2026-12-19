@@ -1,0 +1,620 @@
+# Building locations for the map (see londonrooms.locations).
+#
+# One entry per building. `postcode` is a CANDIDATE until a human has checked
+# it on `source_url` and approved it:
+#
+#   londonrooms locations approve --id <id> --by "Your Name" --source-url <url>
+#
+# Unapproved entries are never used. Rooms whose verified record already
+# states a postcode do not need an entry.
+
+locations:
+- id: brent-brent-civic-centre
+  authority_id: brent
+  building: Brent Civic Centre
+  rooms:
+  - brent-room-ceremony-suite
+  - brent-room-ceremony-gardens
+  - brent-room-amore-suite
+  - brent-room-blossom-suite
+  postcode: HA9 0FJ
+  source_url: https://www.google.com/maps/search/Brent+Civic+Centre+HA9+0FJ
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: croydon-town-hall
+  authority_id: croydon
+  building: Town Hall
+  rooms:
+  - croydon-room-clocktower-room
+  - croydon-room-arnhem-room
+  - croydon-room-register-office
+  postcode: CR0 1NX
+  source_url: https://www.google.com/maps/search/Croydon+Town+Hall+Katharine+Street
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Croydon Town Hall'', Katharine St, Croydon CR0 1NX.
+    Assumes these rooms are in Croydon Town Hall (the record says only ''Town Hall''). Confirm on the
+    council/venue page before approving and use that page as source_url. Approved in bulk by the project
+    owner on 2026-12-18; source_url is the Google Maps search used.'
+- id: ealing-the-brentham-club
+  authority_id: ealing
+  building: The Brentham Club
+  rooms:
+  - ealing-room-the-small-hall
+  postcode: W5 1NP
+  source_url: https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2180/ealing_register_office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate found on a saved council page (data/raw); confirm and add that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18.
+- id: greenwich-edwardian-room
+  authority_id: greenwich
+  building: Edwardian Room
+  rooms:
+  - greenwich-room-edwardian-room
+  postcode: SE18 6PW
+  source_url: https://www.google.com/maps/search/Greenwich+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Greenwich Register Office'', Town Hall, Wellington
+    St, SE18 6PW (Woolwich Town Hall). The council fees page does not name the room''s building; assumes
+    the room is at the register office. Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: greenwich-victoria-hall
+  authority_id: greenwich
+  building: Victoria Hall
+  rooms:
+  - greenwich-room-victoria-hall
+  postcode: SE18 6PW
+  source_url: https://www.google.com/maps/search/Victoria+Hall+Greenwich+register+office+wedding
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Greenwich Register Office'', Town Hall, Wellington
+    St, SE18 6PW (Woolwich Town Hall). The council fees page does not name the room''s building; assumes
+    the hall is at the register office. Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: hackney-hackney-town-hall
+  authority_id: hackney
+  building: Hackney Town Hall
+  rooms:
+  - hackney-room-lodge-suite
+  - hackney-room-lanchester-suite
+  - hackney-room-committee-rooms
+  - hackney-room-assembly-rooms
+  - hackney-room-council-chamber
+  - hackney-room-north-atria
+  postcode: E8 1EA
+  source_url: https://www.google.com/maps/search/Hackney+Town+Hall+E8+1EA
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: hackney-clissold-house
+  authority_id: hackney
+  building: Clissold House
+  rooms:
+  - hackney-room-clissold-house
+  postcode: N16 9HJ
+  source_url: https://www.google.com/maps/search/Clissold+House+N16+9HJ
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: hackney-abney-park-chapel
+  authority_id: hackney
+  building: Abney Park Chapel
+  rooms:
+  - hackney-room-abney-park-chapel
+  postcode: N16 0LH
+  source_url: https://www.google.com/maps/search/Abney+Park+Chapel+N16+0LH
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: hackney-the-glass-house
+  authority_id: hackney
+  building: The Glass House
+  rooms:
+  - hackney-room-the-glass-house
+  postcode: E5 9EF
+  source_url: https://www.google.com/maps/search/The+Glass+House+wedding+venue+Hackney
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Springfield - The Glass House'', Springfield, London
+    E5 9EF (website hackneyvenues.com). Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: hillingdon-hillingdon-register-office
+  authority_id: hillingdon
+  building: Hillingdon Register Office
+  rooms:
+  - hillingdon-room-hillingdon-register-office
+  postcode: UB8 1UW
+  source_url: https://www.google.com/maps/search/Hillingdon+Register+Office+Uxbridge
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Registration of Births Deaths & Marriages'', Civic
+    Centre, High St, Uxbridge UB8 1UW. Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: hillingdon-civic-centre-uxbridge
+  authority_id: hillingdon
+  building: Civic Centre, Uxbridge
+  rooms:
+  - hillingdon-room-nova-room
+  - hillingdon-room-astra-suite
+  postcode: UB8 1UW
+  source_url: https://www.google.com/maps/search/Civic+Centre%2C+Uxbridge+UB8+1UW
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: hillingdon-eastcote-house-gardens
+  authority_id: hillingdon
+  building: Eastcote House Gardens
+  rooms:
+  - hillingdon-room-the-stables
+  postcode: HA5 2FE
+  source_url: https://www.google.com/maps/search/Eastcote+House+Gardens
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Eastcote House Gardens'', High Road, Pinner HA5 2FE.
+    A second Maps result with the same name shows HA5 2RW; HA5 2FE is the main listing (1,020 reviews,
+    website eastcotehousegardens.org.uk). Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: hillingdon-battle-of-britain-bunker
+  authority_id: hillingdon
+  building: Battle of Britain Bunker
+  rooms:
+  - hillingdon-room-battle-of-britain-bunker
+  postcode: UB10 0GG
+  source_url: https://www.google.com/maps/search/Battle+of+Britain+Bunker+Uxbridge
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Battle of Britain Bunker'', Wren Ave, Uxbridge UB10
+    0GG. Confirm on the council/venue page before approving and use that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18; source_url is the Google Maps search used.'
+- id: hillingdon-manor-farm-ruislip
+  authority_id: hillingdon
+  building: Manor Farm, Ruislip
+  rooms:
+  - hillingdon-room-the-great-barn
+  postcode: HA4 8BN
+  source_url: https://www.google.com/maps/search/Manor+Farm%2C+Ruislip+HA4+8BN
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: hounslow-feltham-lodge
+  authority_id: hounslow
+  building: Feltham Lodge
+  rooms:
+  - hounslow-room-garden-room
+  - hounslow-room-jasmine-room
+  - hounslow-room-statutory-ceremony-room
+  postcode: TW14 0JJ
+  source_url: https://www.google.com/maps/search/Feltham+Lodge+38-40+Harlington+Road+West+Feltham
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Feltham Lodge'', Harlington Rd W, Feltham TW14 0JJ.
+    Confirm on the council/venue page before approving and use that page as source_url. Approved in bulk
+    by the project owner on 2026-12-18; source_url is the Google Maps search used.'
+- id: kingston-upon-thames-the-old-court-house
+  authority_id: kingston-upon-thames
+  building: The Old Court House
+  rooms:
+  - kingston-upon-thames-room-the-acorn-room
+  - kingston-upon-thames-room-statutory-ceremony-kingston-register-office
+  postcode: KT1 1EU
+  source_url: https://www.kingston.gov.uk/births-deaths-and-ceremonies
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate found on a saved council page (data/raw); confirm and add that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18.
+- id: lambeth-town-hall
+  authority_id: lambeth
+  building: Town Hall
+  rooms:
+  - lambeth-room-the-olive-morris-suite
+  - lambeth-room-the-circular-hall
+  postcode: SW2 1RW
+  source_url: https://www.google.com/maps/search/Town+Hall+SW2+1RW
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: lambeth-the-mayor-s-heritage-suites-lambeth-town-hall
+  authority_id: lambeth
+  building: The Mayor's Heritage Suites, Lambeth Town Hall
+  rooms:
+  - lambeth-room-suite-21
+  - lambeth-room-suite-20
+  - lambeth-room-suites-20-21-two-rooms-combined
+  - lambeth-room-suites-20-21-22-three-rooms-combined
+  postcode: SW2 1RW
+  source_url: https://www.google.com/maps/search/The+Mayor%27s+Heritage+Suites%2C+Lambeth+Town+Hall+SW2+1RW
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: lambeth-lambeth-town-hall
+  authority_id: lambeth
+  building: Lambeth Town Hall
+  rooms:
+  - lambeth-room-the-bowie-room
+  - lambeth-room-the-pauline-room
+  - lambeth-room-the-council-chamber
+  - lambeth-room-the-ante-chamber
+  postcode: SW2 1RW
+  source_url: https://www.google.com/maps/search/Lambeth+Town+Hall+SW2+1RW
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: lewisham-368-lewisham-high-street
+  authority_id: lewisham
+  building: 368 Lewisham High Street
+  rooms:
+  - lewisham-room-evelyn-suite
+  - lewisham-room-register-office-statutory-room
+  postcode: SE13 6LQ
+  source_url: https://www.lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/lewisham-register-office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate found on a saved council page (data/raw); confirm and add that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18.
+- id: newham-newham-register-office
+  authority_id: newham
+  building: Newham Register Office
+  rooms:
+  - newham-room-newham-register-office
+  postcode: E6 2RP
+  source_url: https://www.google.com/maps/search/Newham+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Newham Register Office'', 328 Barking Rd, London
+    E6 2RP (same postcode as East Ham Town Hall). Confirm on the council/venue page before approving and
+    use that page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the
+    Google Maps search used.'
+- id: newham-east-ham-town-hall
+  authority_id: newham
+  building: East Ham Town Hall
+  rooms:
+  - newham-room-the-old-court-room
+  postcode: E6 2RP
+  source_url: https://www.newham.gov.uk/births-deaths-marriages/newham-register-office/1
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate found on a saved council page (data/raw); confirm and add that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18.
+- id: redbridge-redbridge-town-hall
+  authority_id: redbridge
+  building: Redbridge Town Hall
+  rooms:
+  - redbridge-room-the-elizabeth-suite
+  - redbridge-room-roding-room
+  - redbridge-room-the-register-office
+  postcode: IG1 1DD
+  source_url: https://www.google.com/maps/search/Redbridge+Town+Hall+IG1+1DD
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: richmond-upon-thames-york-house-twickenham
+  authority_id: richmond-upon-thames
+  building: York House, Twickenham
+  rooms:
+  - richmond-upon-thames-room-the-loggia-room
+  - richmond-upon-thames-room-simple-ceremony-room
+  - richmond-upon-thames-room-any-room-york-house-twickenham
+  postcode: TW1 3AA
+  source_url: https://www.google.com/maps/search/York+House%2C+Twickenham+TW1+3AA
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: richmond-upon-thames-york-house
+  authority_id: richmond-upon-thames
+  building: York House
+  rooms:
+  - richmond-upon-thames-room-the-salon
+  - richmond-upon-thames-room-the-terrace-room
+  - richmond-upon-thames-room-the-winter-garden
+  postcode: TW1 3AA
+  source_url: https://www.google.com/maps/search/York+House+TW1+3AA
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: richmond-upon-thames-orleans-house-gallery
+  authority_id: richmond-upon-thames
+  building: Orleans House Gallery
+  rooms:
+  - richmond-upon-thames-room-orleans-house-gallery
+  postcode: TW1 3DJ
+  source_url: https://www.google.com/maps/search/Orleans+House+Gallery+TW1+3DJ
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: sutton-honeywood-drawing-room
+  authority_id: sutton
+  building: Honeywood Drawing Room
+  rooms:
+  - sutton-room-honeywood-drawing-room
+  postcode: SM5 3NX
+  source_url: https://www.google.com/maps/search/Honeywood+Drawing+Room+SM5+3NX
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is inside Honeywood Museum. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: sutton-the-oaks-room
+  authority_id: sutton
+  building: The Oaks Room
+  rooms:
+  - sutton-room-the-oaks-room
+  postcode: SM1 1EA
+  source_url: https://www.google.com/maps/search/Sutton+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Sutton Register Office'', Civic Offices, West Walk,
+    Sutton SM1 1EA. The council''s Oaks Room page gives no address (''in the heart of Sutton'', near Manor
+    Park); assumes the room is at the register office. Confirm on the council/venue page before approving
+    and use that page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is
+    the Google Maps search used.'
+- id: sutton-the-lavender-room
+  authority_id: sutton
+  building: The Lavender Room
+  rooms:
+  - sutton-room-the-lavender-room
+  postcode: SM1 1EA
+  source_url: https://www.google.com/maps/search/Sutton+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Sutton Register Office'', Civic Offices, West Walk,
+    Sutton SM1 1EA. The council''s Lavender Room page gives no address (''in the heart of Sutton''); assumes
+    the room is at the register office. Confirm on the council/venue page before approving and use that
+    page as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google
+    Maps search used.'
+- id: sutton-honeywood-museum
+  authority_id: sutton
+  building: Honeywood Museum
+  rooms:
+  - sutton-room-honeywood-museum
+  postcode: SM5 3NX
+  source_url: https://www.google.com/maps/search/Honeywood+Museum+SM5+3NX
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: sutton-oru-sutton
+  authority_id: sutton
+  building: Oru Sutton
+  rooms:
+  - sutton-room-oru-sutton
+  postcode: SM1 4AF
+  source_url: https://www.google.com/maps/search/Oru+Sutton
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Oru Sutton: Coworking + Cafe + Yoga'', 7 Throwley
+    Way, Sutton SM1 4AF. Confirm on the council/venue page before approving and use that page as source_url.
+    Approved in bulk by the project owner on 2026-12-18; source_url is the Google Maps search used.'
+- id: sutton-the-grange
+  authority_id: sutton
+  building: The Grange
+  rooms:
+  - sutton-room-the-grange
+  postcode: SM6 7BT
+  source_url: https://www.google.com/maps/search/The+Grange+Wallington+London+Road
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''The Grange Restaurant'', Beddington Park, London
+    Rd, Wallington SM6 7BT. Matches the council''s ''set within historic parklands''. Confirm on the council/venue
+    page before approving and use that page as source_url. Approved in bulk by the project owner on 2026-12-18;
+    source_url is the Google Maps search used.'
+- id: sutton-the-oaks-sports-club
+  authority_id: sutton
+  building: The Oaks Sports Club
+  rooms:
+  - sutton-room-the-oaks-sports-club
+  postcode: SM5 4AN
+  source_url: https://www.google.com/maps/search/The+Oaks+Sports+Club+Sutton
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''The Oaks'' (golf), Oaks Sports Centre, Woodmansterne
+    Rd, Carshalton SM5 4AN. Matches the council''s ''sweeping fairway views''. Confirm on the council/venue
+    page before approving and use that page as source_url. Approved in bulk by the project owner on 2026-12-18;
+    source_url is the Google Maps search used.'
+- id: tower-hamlets-st-george-s-town-hall
+  authority_id: tower-hamlets
+  building: St George's Town Hall
+  rooms:
+  - tower-hamlets-room-chesterfield-room
+  - tower-hamlets-room-fireplace-room
+  - tower-hamlets-room-tower-suite
+  - tower-hamlets-room-happily-ever-after-room
+  - tower-hamlets-room-hamlet-suite
+  - tower-hamlets-room-garden-suite
+  postcode: E1 0BL
+  source_url: https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Opening_hours_and_access.aspx
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from. On 2026-12-19 the postcode was confirmed on the council's own Opening hours and access page ("St Georges
+    Town Hall 236 Cable Street London E1 0BL"), now the source_url; rooms updated after the Tower Hamlets
+    re-extraction (six named rooms replace the single building record).
+- id: waltham-forest-waltham-forest-register-office
+  authority_id: waltham-forest
+  building: Waltham Forest Register Office
+  rooms:
+  - waltham-forest-room-waltham-forest-register-office
+  postcode: E17 7JN
+  source_url: https://www.google.com/maps/search/Waltham+Forest+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Waltham Forest Register Office at Walthamstow Library'',
+    206 High St, London E17 7JN. Confirm on the council/venue page before approving and use that page
+    as source_url. Approved in bulk by the project owner on 2026-12-18; source_url is the Google Maps
+    search used.'
+- id: waltham-forest-fellowship-square-town-hall-campus
+  authority_id: waltham-forest
+  building: Fellowship Square, Town Hall Campus
+  rooms:
+  - waltham-forest-room-marigold-room
+  - waltham-forest-room-lodden-suite
+  - waltham-forest-room-grand-civic-chamber
+  postcode: E17 4JF
+  source_url: https://www.google.com/maps/search/Fellowship+Square%2C+Town+Hall+Campus+E17+4JF
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: wandsworth-the-elizabeth-room
+  authority_id: wandsworth
+  building: The Elizabeth Room
+  rooms:
+  - wandsworth-room-the-elizabeth-room
+  postcode: SW18 2PU
+  source_url: https://www.google.com/maps/search/The+Elizabeth+Room+SW18+2PU
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is in Wandsworth Town Hall. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: wandsworth-the-victoria-room
+  authority_id: wandsworth
+  building: The Victoria Room
+  rooms:
+  - wandsworth-room-the-victoria-room
+  postcode: SW18 2PU
+  source_url: https://www.google.com/maps/search/The+Victoria+Room+SW18+2PU
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is in Wandsworth Town Hall. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: wandsworth-the-alexandra-room
+  authority_id: wandsworth
+  building: The Alexandra Room
+  rooms:
+  - wandsworth-room-the-alexandra-room
+  postcode: SW18 2PU
+  source_url: https://www.google.com/maps/search/The+Alexandra+Room+SW18+2PU
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is in Wandsworth Town Hall. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: wandsworth-the-grand-chamber
+  authority_id: wandsworth
+  building: The Grand Chamber
+  rooms:
+  - wandsworth-room-the-grand-chamber
+  postcode: SW18 2PU
+  source_url: https://www.google.com/maps/search/The+Grand+Chamber+SW18+2PU
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is in Wandsworth Town Hall. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: wandsworth-the-mayor-s-parlour
+  authority_id: wandsworth
+  building: The Mayor's Parlour
+  rooms:
+  - wandsworth-room-the-mayor-s-parlour
+  postcode: SW18 2PU
+  source_url: https://www.google.com/maps/search/The+Mayor%27s+Parlour+SW18+2PU
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Assumes the room is in Wandsworth Town Hall. Approved in bulk by the project
+    owner on 2026-12-18 without a separate source check; source_url is a Google Maps search for the building,
+    added at approval, not where the postcode came from.
+- id: westminster-317-harrow-road
+  authority_id: westminster
+  building: 317 Harrow Road
+  rooms:
+  - westminster-room-statutory-ceremony-westminster-register-office
+  postcode: W9 3RJ
+  source_url: https://www.google.com/maps/search/317+Harrow+Road+London+Westminster+Register+Office
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: 'Candidate from Google Maps on 2026-12-18: ''Westminster Register Office'', 317 Harrow Rd, London
+    W9 3RJ. Confirm on the council/venue page before approving and use that page as source_url. Approved
+    in bulk by the project owner on 2026-12-18; source_url is the Google Maps search used.'
+- id: westminster-the-old-marylebone-town-hall
+  authority_id: westminster
+  building: The Old Marylebone Town Hall
+  rooms:
+  - westminster-room-the-westminster-room
+  - westminster-room-the-paddington-room
+  - westminster-room-the-knightsbridge-room
+  - westminster-room-the-mayfair-room-old-marylebone-town-hall
+  - westminster-room-the-marylebone-room-old-marylebone-town-hall
+  - westminster-room-the-soho-room
+  - westminster-room-the-pimlico-room
+  postcode: NW1 5PT
+  source_url: https://www.google.com/maps/search/The+Old+Marylebone+Town+Hall+NW1+5PT
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.
+- id: westminster-the-mayfair-library
+  authority_id: westminster
+  building: The Mayfair Library
+  rooms:
+  - westminster-room-the-mayfair-room-mayfair-library
+  - westminster-room-the-marylebone-room-mayfair-library
+  postcode: W1K 2PB
+  source_url: https://www.google.com/maps/search/The+Mayfair+Library+W1K+2PB
+  approved_by: Project owner
+  approved_at: '2026-12-18'
+  note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
+    site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
+    check; source_url is a Google Maps search for the building, added at approval, not where the postcode
+    came from.

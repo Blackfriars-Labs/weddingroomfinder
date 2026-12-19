@@ -1,0 +1,534 @@
+(function () {
+  "use strict";
+
+  var container = document.getElementById("room-map");
+  var dataEl = document.getElementById("map-data");
+  if (!container || !dataEl || typeof L === "undefined") return;
+
+  var sites = JSON.parse(dataEl.textContent || "[]");
+  // Pages under map/ link back up one level to rooms/ and authorities/.
+  var ROOT = "..";
+
+  var map = L.map(container, { scrollWheelZoom: true, zoomControl: true });
+  // Standard OpenStreetMap tiles (free, attribution required). Colours are
+  // softened in CSS (.leaflet-tile-pane) to suit the site, and inverted in
+  // dark mode.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
+
+  // --- small DOM helpers (all data is set as text, never as HTML) ---
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+
+  function link(href, className, text) {
+    var a = el("a", className, text);
+    a.href = href;
+    return a;
+  }
+
+  function money(amount) {
+    return amount === null || amount === undefined ? null : "£" + amount;
+  }
+
+  var TYPE_DESCRIPTIONS = JSON.parse(
+    (document.getElementById("room-type-descriptions") || { textContent: "{}" }).textContent
+  );
+
+  function stated(value) {
+    return value !== null && value !== undefined && value !== "";
+  }
+
+  // --- ID card: only what the council states is shown ---
+
+  function idCard(room, compact) {
+    var card = el("article", "id-card" + (compact ? " is-compact" : ""));
+
+    if (room.image_url) {
+      var photo = el("div", "id-card-photo");
+      var img = el("img");
+      img.src = room.image_url;
+      img.alt = "";
+      // A council image that fails to load is dropped rather than shown broken.
+      img.addEventListener("error", function () {
+        photo.remove();
+      });
+      photo.appendChild(img);
+      card.appendChild(photo);
+    }
+
+    var body = el("div", "id-card-body");
+    if (!compact) {
+      body.appendChild(
+        link(ROOT + "/authorities/" + room.authority_id + "/index.html", "id-card-authority", room.authority_name)
+      );
+      body.appendChild(link(ROOT + "/rooms/" + room.room_id + "/index.html", "id-card-title", room.room_name));
+    }
+    if (room.room_type && !compact) {
+      var badge = el("span", "type-badge type-" + room.room_type, room.room_type_label);
+      badge.title = TYPE_DESCRIPTIONS[room.room_type] || "";
+      body.appendChild(badge);
+    }
+
+    var facts = el("dl", "id-card-facts");
+    function fact(list, label, value, className) {
+      if (!stated(value)) return;
+      var row = el("div", "id-card-fact" + (className ? " " + className : ""));
+      row.appendChild(el("dt", null, label));
+      row.appendChild(el("dd", null, value));
+      list.appendChild(row);
+    }
+    fact(facts, "Capacity", room.capacity === null ? null : String(room.capacity));
+    if (facts.childNodes.length) body.appendChild(facts);
+
+    var statedFees = (room.day_fees || []).filter(function (fee) {
+      return stated(fee.amount);
+    });
+    if (statedFees.length) {
+      body.appendChild(el("p", "id-card-label", "Price per day"));
+      var fees = el("div", "id-card-fees");
+      statedFees.forEach(function (fee) {
+        var cell = el("div", "id-card-fee");
+        cell.appendChild(el("span", "id-card-fee-day", fee.label));
+        cell.appendChild(
+          el("span", "id-card-fee-amount", (fee.note === "from" ? "from " : "") + money(fee.amount))
+        );
+        if (fee.note && fee.note !== "from") cell.appendChild(el("span", "id-card-fee-note", fee.note));
+        if (fee.detail) cell.appendChild(el("span", "id-card-fee-note", fee.detail));
+        fees.appendChild(cell);
+      });
+      body.appendChild(fees);
+    }
+
+    if (room.options && room.options.some(function (o) { return o[4]; })) {
+      body.appendChild(el("p", "id-card-flag", "Fees cover the registrars only: venue hire is extra."));
+    }
+
+    if (stated(room.address)) {
+      body.appendChild(el("p", "id-card-label", "Address"));
+      body.appendChild(el("p", "id-card-address", room.address));
+    }
+
+    if (room.booking_url) {
+      body.appendChild(link(room.booking_url, "id-card-check", "Check your date with the council"));
+    }
+
+    var footer = el("div", "id-card-footer");
+    footer.appendChild(link(ROOT + "/rooms/" + room.room_id + "/index.html", "id-card-more", "Room details →"));
+    var where = el("span", "id-card-where");
+    where.appendChild(document.createTextNode("Pinned at " + room.postcode + " · "));
+    var basis = room.location_basis === "room_record" ? "postcode from council page" : "reviewed postcode";
+    where.appendChild(link(room.location_source_url, null, basis));
+    footer.appendChild(where);
+    body.appendChild(footer);
+
+    card.appendChild(body);
+    return card;
+  }
+
+  // --- Search: date, guests, budget, kind of ceremony ---
+
+  var Dates = window.LondonRoomsDates;
+  var dateInput = document.getElementById("map-date");
+  var guestsInput = document.getElementById("map-guests");
+  var budgetInput = document.getElementById("map-budget");
+  var typeBoxes = Array.prototype.slice.call(document.querySelectorAll("input[data-room-type]"));
+  var resultEl = document.getElementById("map-result");
+  var clearBtn = document.getElementById("map-clear");
+
+  function numberFrom(input) {
+    if (!input || input.value === "") return null;
+    var n = Number(input.value);
+    return isNaN(n) || n < 0 ? null : n;
+  }
+
+  var councilSelect = document.getElementById("map-council");
+
+  function currentSearch() {
+    var types = {};
+    typeBoxes.forEach(function (box) {
+      types[box.getAttribute("data-room-type")] = box.checked;
+    });
+    var error = document.getElementById("map-date-error");
+    if (error && dateInput) error.hidden = !(dateInput.validity && dateInput.validity.badInput);
+    return {
+      council: councilSelect ? councilSelect.value : "",
+      date: dateInput && dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null,
+      guests: numberFrom(guestsInput),
+      budget: numberFrom(budgetInput),
+      types: types,
+    };
+  }
+
+  function isSearching(q) {
+    return (
+      !!q.council ||
+      q.date !== null ||
+      q.guests !== null ||
+      q.budget !== null ||
+      typeBoxes.some(function (box) { return !box.checked; })
+    );
+  }
+
+  // The fee that answers "what would this cost?": that day's fee when a date
+  // is picked, else the cheapest stated day fee. Null when not published.
+  // Same rule as the table: that date's fee (the last published one as a
+  // guide when the date's fee year is not out yet), else the cheapest today.
+  function relevantFee(room, q) {
+    var options = room.options || [];
+    if (q.date) {
+      var on = Dates.feeOn(options, q.date);
+      return on.status === "ok" ? on.amount : on.status === "unpublished" ? on.latest : null;
+    }
+    return Dates.cheapestToday(options);
+  }
+
+  function feeNotPublished(room, q) {
+    return !!q.date && Dates.feeOn(room.options || [], q.date).status === "unpublished";
+  }
+
+  function roomMatches(room, q) {
+    if (q.council && room.authority_name !== q.council) return false;
+    if (room.room_type && q.types[room.room_type] === false) return false;
+    if (q.guests !== null && (room.capacity === null || room.capacity < q.guests)) return false;
+    if (
+      q.date &&
+      !Dates.openOn(room.available_days || [], q.date) &&
+      (room.unclear_days || []).indexOf(Dates.DAY_NAMES[q.date.getDay()]) === -1
+    ) {
+      return false;
+    }
+    if (q.budget !== null) {
+      var fee = relevantFee(room, q);
+      if (fee === null || fee > q.budget) return false;
+    }
+    return true;
+  }
+
+  var formatPounds = Dates.formatPounds;
+
+  // A venue's pin price: the cheapest matching room that is not statutory,
+  // or the cheapest statutory one when that is all there is.
+  function pinPrice(rooms, q) {
+    var priced = rooms
+      .map(function (room) { return { room: room, fee: relevantFee(room, q) }; })
+      .filter(function (x) { return x.fee !== null; });
+    var nonStatutory = priced.filter(function (x) { return x.room.room_type !== "statutory"; });
+    var pool = nonStatutory.length ? nonStatutory : priced;
+    if (!pool.length) return { value: null, statutory: false };
+    return {
+      value: Math.min.apply(null, pool.map(function (x) { return x.fee; })),
+      statutory: !nonStatutory.length,
+    };
+  }
+
+  // --- Pop-up: a short list of the venue's rooms; a room expands its card ---
+
+  function priceNote(room, q) {
+    var fee = relevantFee(room, q);
+    if (fee === null) return "";
+    if (q.date) return formatPounds(fee) + (feeNotPublished(room, q) ? " (last published)" : " on your date");
+    var amounts = (room.options || []).map(function (o) { return o[1]; });
+    var distinct = amounts.filter(function (a, i) { return amounts.indexOf(a) === i; });
+    return (distinct.length > 1 ? "from " : "") + formatPounds(fee);
+  }
+
+  function popupContent(entry, expandRoomId) {
+    var q = currentSearch();
+    var rooms = entry.rooms;
+    var wrap = el("div", "id-card-stack");
+    if (entry.site.rooms.length === 1) {
+      wrap.appendChild(idCard(rooms[0], false));
+      return wrap;
+    }
+
+    var first = rooms[0];
+    var head = el("div", "venue-head");
+    head.appendChild(
+      link(ROOT + "/authorities/" + first.authority_id + "/index.html", "id-card-authority", first.authority_name)
+    );
+    if (first.building) head.appendChild(el("p", "venue-title", first.building));
+    head.appendChild(el("p", "venue-count", rooms.length + " room" + (rooms.length === 1 ? "" : "s") +
+      (isSearching(q) ? " here match your search" : " here") + ": choose one for details"));
+    wrap.appendChild(head);
+
+    var list = el("ul", "venue-rooms");
+    rooms.forEach(function (room) {
+      var item = el("li", "venue-room");
+      var toggle = el("button", "venue-room-toggle");
+      toggle.type = "button";
+      toggle.setAttribute("aria-expanded", "false");
+      if (room.image_url) {
+        var thumb = el("img", "venue-room-thumb");
+        thumb.src = room.image_url;
+        thumb.alt = "";
+        thumb.addEventListener("error", function () { thumb.remove(); });
+        toggle.appendChild(thumb);
+      }
+      var name = el("span", "venue-room-name", room.room_name);
+      toggle.appendChild(name);
+      var meta = el("span", "venue-room-meta");
+      if (room.room_type) meta.appendChild(el("span", "type-badge type-" + room.room_type, room.room_type_label));
+      if (room.capacity !== null) meta.appendChild(el("span", "venue-room-seats", room.capacity + " seats"));
+      toggle.appendChild(meta);
+      var price = priceNote(room, q);
+      if (price) toggle.appendChild(el("span", "venue-room-price", price));
+      item.appendChild(toggle);
+
+      var detail = el("div", "venue-room-detail");
+      detail.hidden = true;
+      item.appendChild(detail);
+
+      function setOpen(open) {
+        if (open && !detail.childNodes.length) detail.appendChild(idCard(room, true));
+        detail.hidden = !open;
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        item.classList.toggle("is-open", open);
+      }
+      toggle.addEventListener("click", function () {
+        var opening = detail.hidden;
+        // One room open at a time keeps the pop-up short.
+        Array.prototype.forEach.call(list.querySelectorAll(".venue-room.is-open"), function (other) {
+          if (other !== item) other.__setOpen(false);
+        });
+        setOpen(opening);
+        // Re-measure the pop-up without rebuilding it (its content is cached).
+        if (activePopup) activePopup.update();
+      });
+      item.__setOpen = setOpen;
+      if (room.room_id === expandRoomId) setOpen(true);
+      list.appendChild(item);
+    });
+    wrap.appendChild(list);
+
+    var hidden = entry.site.rooms.length - rooms.length;
+    if (hidden > 0) {
+      wrap.appendChild(el("p", "venue-hidden", hidden + " more room" + (hidden === 1 ? "" : "s") +
+        " here " + (hidden === 1 ? "does" : "do") + " not match your search."));
+    }
+    return wrap;
+  }
+
+  // --- Markers, grouped into clusters where venues overlap ---
+
+  var layer = L.layerGroup().addTo(map);
+  var activePopup = null;
+  var CLUSTER_RADIUS = 90; // px: about one bubble wide, so bubbles do not overlap
+  var CLUSTER_UNTIL_ZOOM = 15; // from this zoom every venue has its own pin
+
+  function pinIcon(entry) {
+    var price = entry.price;
+    var pin = el(
+      "div",
+      "fee-pin" + (price.value === null ? " is-unknown" : "") + (price.statutory ? " is-statutory" : "")
+    );
+    // A venue with no stated fee gets a plain pin, without a price.
+    if (price.value !== null) pin.appendChild(el("span", "fee-pin-amount", formatPounds(price.value)));
+    if (entry.rooms.length > 1) pin.appendChild(el("span", "fee-pin-count", String(entry.rooms.length)));
+    return L.divIcon({ className: "fee-pin-wrap", html: pin.outerHTML, iconSize: null, iconAnchor: [0, 0] });
+  }
+
+  function clusterIcon(members) {
+    var prices = members
+      .map(function (m) { return m.price.value; })
+      .filter(function (v) { return v !== null; });
+    var bubble = el("div", "fee-cluster");
+    bubble.appendChild(el("span", "fee-cluster-count", members.length + " venues"));
+    if (prices.length) bubble.appendChild(el("span", "fee-cluster-from", "from " + formatPounds(Math.min.apply(null, prices))));
+    return L.divIcon({ className: "fee-pin-wrap", html: bubble.outerHTML, iconSize: null, iconAnchor: [0, 0] });
+  }
+
+  function siteMarker(entry, expandRoomId) {
+    var marker = L.marker([entry.site.lat, entry.site.lng], {
+      icon: pinIcon(entry),
+      title: entry.rooms.map(function (r) { return r.room_name; }).join(", "),
+      riseOnHover: true,
+      keyboard: true,
+    });
+    // Build the content once per opening: Leaflet calls this again on
+    // update(), and rebuilding would collapse the room that was just opened.
+    var content = null;
+    marker.bindPopup(function () {
+      if (!content) content = popupContent(entry, marker.__expand);
+      return content;
+    }, {
+      maxWidth: 340,
+      minWidth: 300,
+      maxHeight: 440,
+      autoPanPadding: [24, 24],
+      className: "id-card-popup",
+    });
+    marker.__expand = expandRoomId;
+    marker.on("popupopen", function (e) { activePopup = e.popup; });
+    marker.on("popupclose", function () {
+      activePopup = null;
+      marker.__expand = null;
+      content = null;
+    });
+    return marker;
+  }
+
+  var markersByRoom = {};
+
+  function render() {
+    var q = currentSearch();
+    layer.clearLayers();
+    markersByRoom = {};
+    var entries = [];
+    var shownRooms = 0;
+    sites.forEach(function (site) {
+      var rooms = site.rooms.filter(function (room) { return roomMatches(room, q); });
+      if (!rooms.length) return;
+      shownRooms += rooms.length;
+      entries.push({ site: site, rooms: rooms, price: pinPrice(rooms, q) });
+    });
+
+    // Cheapest first, so each cluster forms around its cheapest venue.
+    entries.sort(function (a, b) {
+      var av = a.price.value === null ? Infinity : a.price.value;
+      var bv = b.price.value === null ? Infinity : b.price.value;
+      return av - bv;
+    });
+    var clustering = map.getZoom() < CLUSTER_UNTIL_ZOOM;
+    var points = entries.map(function (e) { return map.latLngToLayerPoint([e.site.lat, e.site.lng]); });
+    var used = entries.map(function () { return false; });
+    var groups = [];
+    for (var i = 0; i < entries.length; i++) {
+      if (used[i]) continue;
+      used[i] = true;
+      var group = [entries[i]];
+      if (clustering) {
+        for (var j = i + 1; j < entries.length; j++) {
+          if (!used[j] && points[i].distanceTo(points[j]) < CLUSTER_RADIUS) {
+            used[j] = true;
+            group.push(entries[j]);
+          }
+        }
+      }
+      groups.push(group);
+    }
+
+    // Draw the dearest first so the cheapest sit on top.
+    groups.reverse().forEach(function (group) {
+      if (group.length === 1) {
+        var marker = siteMarker(group[0], null);
+        group[0].rooms.forEach(function (room) { markersByRoom[room.room_id] = marker; });
+        marker.addTo(layer);
+        return;
+      }
+      var lat = 0;
+      var lng = 0;
+      group.forEach(function (m) { lat += m.site.lat; lng += m.site.lng; });
+      var cluster = L.marker([lat / group.length, lng / group.length], {
+        icon: clusterIcon(group),
+        title: group.length + " venues: zoom in",
+        riseOnHover: true,
+        keyboard: true,
+      });
+      cluster.on("click", function () {
+        // Always zoom in at least two levels, so a click never does nothing.
+        var groupBounds = L.latLngBounds(group.map(function (m) { return [m.site.lat, m.site.lng]; }));
+        var zoom = Math.max(map.getBoundsZoom(groupBounds.pad(0.4)), map.getZoom() + 2);
+        map.setView(groupBounds.getCenter(), Math.min(zoom, CLUSTER_UNTIL_ZOOM));
+      });
+      cluster.addTo(layer);
+    });
+
+    var searching = isSearching(q);
+    if (resultEl) {
+      resultEl.textContent = searching
+        ? shownRooms + " room" + (shownRooms === 1 ? "" : "s") + " at " + entries.length +
+          " venue" + (entries.length === 1 ? "" : "s") + " match"
+        : "";
+    }
+    if (clearBtn) clearBtn.hidden = !searching;
+    var placed = document.getElementById("map-placed");
+    if (placed) placed.hidden = searching;
+    return entries;
+  }
+
+  // After a search changes: redraw, show the matching venues, remember the search.
+  function onSearch() {
+    var entries = render();
+    var q = currentSearch();
+    if (isSearching(q) && entries.length) {
+      map.fitBounds(entries.map(function (e) { return [e.site.lat, e.site.lng]; }), {
+        padding: [48, 48],
+        maxZoom: 14,
+      });
+    }
+    Dates.writeSearch({
+      date: dateInput ? dateInput.value : "",
+      guests: guestsInput ? guestsInput.value : "",
+      budget: budgetInput ? budgetInput.value : "",
+      council: councilSelect ? councilSelect.value : "",
+      hide: typeBoxes
+        .filter(function (box) { return !box.checked; })
+        .map(function (box) { return box.getAttribute("data-room-type"); }),
+    });
+  }
+
+  var bounds = sites.map(function (site) { return [site.lat, site.lng]; });
+  if (bounds.length) {
+    map.fitBounds(bounds, { padding: [48, 48], maxZoom: 14 });
+  } else {
+    map.setView([51.5072, -0.1276], 10); // central London
+  }
+  // Start from the search in the URL (shared with the comparison table).
+  (function () {
+    var saved = Dates.readSearch();
+    if (dateInput && saved.date) dateInput.value = saved.date;
+    if (guestsInput && saved.guests) guestsInput.value = saved.guests;
+    if (budgetInput && saved.budget) budgetInput.value = saved.budget;
+    if (councilSelect && saved.council) councilSelect.value = saved.council;
+    typeBoxes.forEach(function (box) {
+      box.checked = saved.hide.indexOf(box.getAttribute("data-room-type")) === -1;
+    });
+  })();
+  if (window.location.hash) render();
+  else onSearch();
+  map.on("zoomend", render);
+
+  [dateInput, guestsInput, budgetInput].forEach(function (input) {
+    if (input) input.addEventListener("input", onSearch);
+    if (input) input.addEventListener("change", onSearch);
+  });
+  if (councilSelect) councilSelect.addEventListener("change", onSearch);
+  typeBoxes.forEach(function (box) { box.addEventListener("change", onSearch); });
+  if (clearBtn) {
+    clearBtn.addEventListener("click", function () {
+      [dateInput, guestsInput, budgetInput].forEach(function (input) { if (input) input.value = ""; });
+      if (councilSelect) councilSelect.value = "";
+      typeBoxes.forEach(function (box) { box.checked = true; });
+      onSearch();
+      map.fitBounds(bounds, { padding: [48, 48], maxZoom: 14 });
+    });
+  }
+
+  // "View on map" from a room page: map/index.html#room=<room id>
+  function openFromHash() {
+    var match = /^#room=(.+)$/.exec(window.location.hash);
+    if (!match) return;
+    var roomId = decodeURIComponent(match[1]);
+    var site = sites.filter(function (s) {
+      return s.rooms.some(function (r) { return r.room_id === roomId; });
+    })[0];
+    if (!site) return;
+    map.setView([site.lat, site.lng], CLUSTER_UNTIL_ZOOM, { animate: false });
+    render();
+    var marker = markersByRoom[roomId];
+    if (marker) {
+      marker.__expand = roomId;
+      marker.openPopup();
+    }
+    container.scrollIntoView({ block: "center" });
+  }
+  openFromHash();
+  window.addEventListener("hashchange", openFromHash);
+})();

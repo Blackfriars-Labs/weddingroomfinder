@@ -23,7 +23,21 @@ from londonrooms.extraction import (
     extract_registry,
     is_pdf_snapshot,
 )
+from londonrooms.fetching import PoliteClient
 from londonrooms.inbox import InboxPageExtractor, pending_requests, prepare_registry
+from londonrooms.locations import (
+    GeocodeCache,
+    LocationError,
+    approve_location,
+    approved_entries_by_room,
+    geocode_postcodes,
+    load_locations,
+    room_postcode,
+    sync_locations,
+    write_locations,
+)
+from londonrooms.models import Room
+from londonrooms.photos import PhotoError, PhotoStore, fetch_photos
 from londonrooms.refresh import refresh_registry
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
@@ -40,11 +54,20 @@ from londonrooms.review import (
     approve_records,
     describe,
     list_pending,
+    load_verified,
     reject_record,
     summarize,
 )
+from londonrooms.room_types import (
+    RoomTypeError,
+    approve_room_types,
+    load_room_types,
+    propose_type,
+    sync_room_types,
+    write_room_types,
+)
 from londonrooms.schema_export import export_schemas, schemas_are_current
-from londonrooms.site import SiteError, build_site
+from londonrooms.site import SiteError, build_site, load_site_data
 from londonrooms.snapshots import SnapshotStore, select_urls, snapshot_registry
 
 app = typer.Typer(
@@ -73,6 +96,31 @@ app.add_typer(schema_app, name="schema")
 app.add_typer(registry_app, name="registry")
 app.add_typer(review_app, name="review")
 app.add_typer(site_app, name="site")
+locations_app = typer.Typer(
+    name="locations",
+    help="Building postcodes for the map: review and geocode.",
+    no_args_is_help=True,
+)
+app.add_typer(locations_app, name="locations")
+room_types_app = typer.Typer(
+    name="room-types",
+    help="Room types (statutory / ceremony room / venue hire): propose and approve.",
+    no_args_is_help=True,
+)
+app.add_typer(room_types_app, name="room-types")
+photos_app = typer.Typer(
+    name="photos",
+    help="Local copies of room photos (so the site does not depend on council hosts).",
+    no_args_is_help=True,
+)
+app.add_typer(photos_app, name="photos")
+
+facts_app = typer.Typer(
+    name="facts",
+    help="Council facts (phone, email, notice fee) and room facts (step-free, music, vows).",
+    no_args_is_help=True,
+)
+app.add_typer(facts_app, name="facts")
 
 console = Console()
 
@@ -818,8 +866,20 @@ def site_build(
         raise typer.Exit(code=1) from exc
 
     try:
-        result = build_site(verified_dir, registry, out_dir)
-    except SiteError as exc:
+        locations = load_locations(settings.locations_path)
+        geocode = GeocodeCache.load(settings.geocode_cache_path)
+        room_types = load_room_types(settings.room_types_path)
+        photos = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+        result = build_site(
+            verified_dir,
+            registry,
+            out_dir,
+            locations=locations,
+            geocode=geocode,
+            room_types=room_types,
+            photos=photos,
+        )
+    except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
 
@@ -827,6 +887,119 @@ def site_build(
         f"[green]built site[/green]: {result.authorities} authorities, "
         f"{result.rooms} rooms, {result.fees} fees -> {result.out_dir}"
     )
+    console.print(
+        f"map: {result.pinned_rooms} of {result.rooms} rooms pinned at "
+        f"{result.map_sites} sites (see `londonrooms locations status`)"
+    )
+
+
+# --------------------------------------------------------------------------- #
+# locations (map)
+# --------------------------------------------------------------------------- #
+
+
+def _verified_rooms(verified_dir: Path) -> list[Room]:
+    rooms: list[Room] = []
+    for file in sorted(verified_dir.glob("*.json")):
+        rooms.extend(load_verified(verified_dir, file.stem).rooms)
+    return rooms
+
+
+@locations_app.command("sync")
+def locations_sync() -> None:
+    """Add an unapproved entry to data/locations.yaml for each room with no postcode."""
+    settings = get_settings()
+    try:
+        entries = load_locations(settings.locations_path)
+    except LocationError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    updated = sync_locations(entries, _verified_rooms(settings.verified_dir))
+    write_locations(settings.locations_path, updated)
+    console.print(
+        f"{len(updated) - len(entries)} new entries -> {settings.locations_path} "
+        f"({len(updated)} total)"
+    )
+
+
+@locations_app.command("status")
+def locations_status() -> None:
+    """Show which rooms can be pinned, and which entries await approval."""
+    settings = get_settings()
+    try:
+        entries = load_locations(settings.locations_path)
+    except LocationError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    cache = GeocodeCache.load(settings.geocode_cache_path)
+    approved = approved_entries_by_room(entries)
+    rooms = _verified_rooms(settings.verified_dir)
+    located = [room_postcode(room, approved) for room in rooms]
+    pinned = sum(1 for loc in located if loc and cache.get(loc.postcode))
+    needs_geocode = sorted({loc.postcode for loc in located if loc} - set(cache.points))
+    with_postcode = sum(1 for loc in located if loc)
+    console.print(f"rooms: {len(rooms)}; with a postcode: {with_postcode}; pinned: {pinned}")
+    if needs_geocode:
+        console.print(
+            f"[yellow]not geocoded yet[/yellow] ({len(needs_geocode)}): "
+            "run `londonrooms locations geocode`"
+        )
+    pending = [entry for entry in entries if not entry.approved]
+    console.print(f"location entries: {len(entries)}; approved: {len(entries) - len(pending)}")
+    for entry in pending:
+        candidate = entry.postcode or "[dim]no candidate[/dim]"
+        console.print(f"  [yellow]pending[/yellow] {entry.id}: {entry.building} -> {candidate}")
+
+
+@locations_app.command("approve")
+def locations_approve(
+    location_id: Annotated[str, typer.Option("--id", help="Entry id in data/locations.yaml.")],
+    by: Annotated[str, typer.Option("--by", help="Reviewer name.")],
+    source_url: Annotated[
+        str | None,
+        typer.Option("--source-url", help="Page where the postcode was confirmed."),
+    ] = None,
+) -> None:
+    """Approve one building's postcode after checking it on its source page."""
+    settings = get_settings()
+    try:
+        entry = approve_location(settings.locations_path, location_id, by=by, source_url=source_url)
+    except LocationError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    console.print(f"[green]approved[/green] {entry.id}: {entry.building} -> {entry.postcode}")
+
+
+@locations_app.command("geocode")
+def locations_geocode(
+    force: Annotated[bool, typer.Option("--force", help="Look up cached postcodes again.")] = False,
+) -> None:
+    """Look up coordinates for every known postcode via postcodes.io (cached)."""
+    settings = get_settings()
+    try:
+        entries = load_locations(settings.locations_path)
+    except LocationError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    approved = approved_entries_by_room(entries)
+    postcodes = {
+        loc.postcode
+        for room in _verified_rooms(settings.verified_dir)
+        if (loc := room_postcode(room, approved)) is not None
+    }
+    cache = GeocodeCache.load(settings.geocode_cache_path)
+    with PoliteClient(settings) as client:
+        report = geocode_postcodes(postcodes, cache, client, force=force)
+    cache.save(settings.geocode_cache_path)
+    console.print(
+        f"geocoded {len(report.looked_up)}, cached {report.cached}, "
+        f"not found {len(report.not_found)}, errors {len(report.errors)} "
+        f"-> {settings.geocode_cache_path}"
+    )
+    for postcode in report.not_found:
+        console.print(f"  [yellow]not found[/yellow] {postcode}")
+    for error in report.errors:
+        console.print(f"  [red]error[/red] {error}")
 
 
 # --------------------------------------------------------------------------- #
@@ -927,6 +1100,148 @@ def refresh(
         report.parent.mkdir(parents=True, exist_ok=True)
         report.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
         console.print(f"wrote {report}")
+
+
+# --------------------------------------------------------------------------- #
+# room types
+# --------------------------------------------------------------------------- #
+
+
+@room_types_app.command("sync")
+def room_types_sync(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read authority names/urls from.")
+    ] = DEFAULT_REGISTRY_PATH,
+) -> None:
+    """Propose a type for every verified room that has no entry yet."""
+    settings = get_settings()
+    try:
+        data = load_site_data(settings.verified_dir, load_registry(path))
+        entries = load_room_types(settings.room_types_path)
+    except (SiteError, RegistryError, RoomTypeError) as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    lowest = {row.room_id: row.lowest_day_fee for row in data.index_rows}
+    proposals = [
+        (room_page.room, *propose_type(room_page.room, room_page.fees, lowest[room_page.room.id]))
+        for page in data.authorities
+        for room_page in page.rooms
+    ]
+    updated = sync_room_types(entries, proposals)
+    write_room_types(settings.room_types_path, updated)
+    console.print(
+        f"{len(updated)} rooms in {settings.room_types_path} "
+        f"({sum(1 for e in updated if not e.approved)} awaiting approval)"
+    )
+
+
+@room_types_app.command("status")
+def room_types_status() -> None:
+    """Show proposed and approved room types."""
+    settings = get_settings()
+    try:
+        entries = load_room_types(settings.room_types_path)
+    except RoomTypeError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    for entry in sorted(entries, key=lambda e: (e.approved, e.basis, e.authority_id)):
+        state = "[green]approved[/green]" if entry.approved else "[yellow]pending[/yellow]"
+        console.print(
+            f"{state} {entry.type.label:<14} {entry.basis:<14} {entry.room_id}: {entry.reason}"
+        )
+    pending = sum(1 for entry in entries if not entry.approved)
+    console.print(f"{len(entries)} rooms; {len(entries) - pending} approved; {pending} pending")
+
+
+@room_types_app.command("approve")
+def room_types_approve(
+    by: Annotated[str, typer.Option("--by", help="Reviewer name.")],
+    room: Annotated[str | None, typer.Option("--room", help="Room id to approve.")] = None,
+    approve_all: Annotated[
+        bool, typer.Option("--all", help="Approve every pending entry.")
+    ] = False,
+) -> None:
+    """Approve one room's type, or every pending one with --all."""
+    settings = get_settings()
+    try:
+        approved = approve_room_types(
+            settings.room_types_path, by=by, room_id=room, approve_all=approve_all
+        )
+    except RoomTypeError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    console.print(f"[green]approved[/green] {len(approved)} room type(s)")
+
+
+# --------------------------------------------------------------------------- #
+# photos
+# --------------------------------------------------------------------------- #
+
+
+@photos_app.command("fetch")
+def photos_fetch(
+    force: Annotated[bool, typer.Option("--force", help="Fetch saved photos again.")] = False,
+) -> None:
+    """Save a local copy of each verified room's photo (polite, robots-respecting)."""
+    settings = get_settings()
+    try:
+        store = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+    except PhotoError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    rooms = _verified_rooms(settings.verified_dir)
+    with PoliteClient(settings) as client:
+        report = fetch_photos(rooms, store, client, force=force)
+    store.save(settings.photos_manifest_path)
+    console.print(
+        f"saved {len(report.saved)}, already saved {report.cached}, "
+        f"skipped {len(report.skipped)} -> {settings.photos_dir}"
+    )
+    for room_id, reason in sorted(report.skipped.items()):
+        console.print(
+            f"  [yellow]skipped[/yellow] {room_id}: {reason} (still linked to the original)"
+        )
+
+
+@facts_app.command("record")
+def facts_record(
+    authority: Annotated[
+        list[str] | None, typer.Option("--authority", help="Only this council (repeatable).")
+    ] = None,
+) -> None:
+    """Check data/facts/<council>.yaml against the stored pages and write the facts
+    into data/extracted/ as unverified records, for `londonrooms review`."""
+    from londonrooms.facts import FactsError, record_facts_file, write_into_extracted
+
+    settings = get_settings()
+    registry = load_registry(DEFAULT_REGISTRY_PATH)
+    names = {a.id: a.name for a in registry.authorities}
+    store = SnapshotStore(settings.raw_dir)
+    paths = sorted(settings.facts_dir.glob("*.yaml"))
+    if authority:
+        paths = [p for p in paths if p.stem in set(authority)]
+    if not paths:
+        console.print(f"[yellow]no facts files in {settings.facts_dir}[/yellow]")
+        raise typer.Exit(code=1)
+    now = datetime.now(UTC)
+    failed = False
+    for path in paths:
+        room_ids = {room.id for room in load_verified(settings.verified_dir, path.stem).rooms}
+        try:
+            recorded = record_facts_file(
+                path, store, authority_name=names.get(path.stem, path.stem), known_room_ids=room_ids
+            )
+            write_into_extracted(settings.extracted_dir, recorded, now=now)
+        except (FactsError, ValueError) as exc:
+            console.print(f"[red]{path.stem}: {exc}[/red]")
+            failed = True
+            continue
+        console.print(
+            f"{path.stem}: {len(recorded.council_facts)} council facts, "
+            f"{len(recorded.room_facts)} room facts (unverified)"
+        )
+    if failed:
+        raise typer.Exit(code=1)
 
 
 def main() -> None:

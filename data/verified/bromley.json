@@ -22,6 +22,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "Our new ceremony room is licensed for up to 50 guests.",
       "capacity_includes": null,
+      "image_url": "https://www.bromley.gov.uk/images/Bromley_Civic_Centre_Ceremony_Room.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -34,7 +35,166 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.bromley.gov.uk/homepage/210/booking-a-ceremony",
+      "source_snippet": "Fee's from April 2026 to March 2027",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bromley-room-the-ceremony-room-monday-to-friday-63950b7f",
+      "room_id": "bromley-room-the-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "400.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee's from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bromley.gov.uk/homepage/210/booking-a-ceremony",
+      "source_snippet": "Fee's from April 2026 to March 2027",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bromley-room-the-ceremony-room-weekends-and-bank-holidays-16022609",
+      "room_id": "bromley-room-the-ceremony-room",
+      "day_type": "Weekends and Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "525.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee's from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
   "booking_terms": [],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies",
+      "source_snippet": "Bromley Civic Centre, Churchill Court, 2 Westmoreland Road, Bromley, BR1 1AS. Telephone: 0300 303 8667 Email: registrars@bromley.gov.uk",
+      "fetched_at": "2026-11-07T12:29:27.840878Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:06.380110Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "bromley-phone-27e58d56aa",
+      "authority_id": "bromley",
+      "fact": "phone",
+      "label": "Registration service",
+      "value": "0300 303 8667",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies",
+      "source_snippet": "Bromley Civic Centre, Churchill Court, 2 Westmoreland Road, Bromley, BR1 1AS. Telephone: 0300 303 8667 Email: registrars@bromley.gov.uk",
+      "fetched_at": "2026-11-07T12:29:27.840878Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:06.380110Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "bromley-email-0b669c7996",
+      "authority_id": "bromley",
+      "fact": "email",
+      "label": "Registration service",
+      "value": "registrars@bromley.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies/2",
+      "source_snippet": "Each notice of marriage/civil partnership costs £46.50 which is a non-refundable fee.",
+      "fetched_at": "2026-12-18T23:21:22.746473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:06.380110Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "bromley-notice-fee-48637d13a9",
+      "authority_id": "bromley",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies/2",
+      "source_snippet": "The fee is £63 if it falls under the Home Office referral process.",
+      "fetched_at": "2026-12-18T23:21:22.746473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:06.380110Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "bromley-notice-fee-49c8d39c29",
+      "authority_id": "bromley",
+      "fact": "notice_fee",
+      "label": "per person, if it falls under the Home Office referral process",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": []
 }

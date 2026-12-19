@@ -92,7 +92,7 @@
       "capacity_total": 10,
       "capacity_source_snippet": "The Elizabeth Room\t10",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://static.wixstatic.com/media/49d796_d2ac94ccf50e4bbfabcf2e94153f542c~mv2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -125,7 +125,7 @@
       "capacity_total": 25,
       "capacity_source_snippet": "The Victoria Room accommodates up to 25 people.",
       "capacity_includes": "all attendees including the couple, witnesses, guests, children, and photographer",
-      "image_url": null,
+      "image_url": "https://static.wixstatic.com/media/49d796_97ef54dbda634a258bccbbe7095381b1~mv2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -158,7 +158,7 @@
       "capacity_total": 45,
       "capacity_source_snippet": "The Alexandra Room\t45",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://static.wixstatic.com/media/49d796_1c4d5055190a4abcab2527099125398d~mv2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -191,7 +191,7 @@
       "capacity_total": 100,
       "capacity_source_snippet": "The Grand Chamber\t100",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://static.wixstatic.com/media/49d796_20afd08d59eb424fa6468ad283e5a3e7~mv2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -224,7 +224,7 @@
       "capacity_total": 8,
       "capacity_source_snippet": "The Mayor's Parlour\t8",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://static.wixstatic.com/media/49d796_f47975d02c6f446bb4bd3e904aaf8cdd~mv2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -831,5 +831,81 @@
     "room 'The Alexandra Room' already extracted from another page; duplicate skipped",
     "room 'The Grand Chamber' already extracted from another page; duplicate skipped",
     "duplicate notice wording from https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/; skipped"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/register-office-location-and-accessibility/",
+      "source_snippet": "By phone 020 8871 6120",
+      "fetched_at": "2026-12-18T23:22:34.991005Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "wandsworth-phone-fa6c130bb9",
+      "authority_id": "wandsworth",
+      "fact": "phone",
+      "label": "Register office (weekdays, 9am to 4.30pm)",
+      "value": "020 8871 6120",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/register-office-location-and-accessibility/",
+      "source_snippet": "By email registeroffice@wandsworth.gov.uk (general)",
+      "fetched_at": "2026-12-18T23:22:34.991005Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "wandsworth-email-bada751e47",
+      "authority_id": "wandsworth",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registeroffice@wandsworth.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/",
+      "source_snippet": "In the Town Hall we offer a wide selection of classical and contemporary music but if there is any special music that you would like us to play please bring it along before the ceremony. Music systems with multi-functional output are available in each room.",
+      "fetched_at": "2026-12-18T23:22:39.000298Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "wandsworth-music-bac3c8b79f",
+      "authority_id": "wandsworth",
+      "room_ids": [
+        "wandsworth-room-the-elizabeth-room",
+        "wandsworth-room-the-alexandra-room",
+        "wandsworth-room-the-grand-chamber",
+        "wandsworth-room-the-mayor-s-parlour"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "The council offers classical and contemporary music, or will play music you bring"
+    }
+  ],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

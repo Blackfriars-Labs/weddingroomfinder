@@ -1,0 +1,56 @@
+# Council and room facts for haringey, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8489 1000
+  label: Register office (option 7, then 3)
+  url: https://www.haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges
+  snippet: Haringey Register Office By appointment only Phone 020 8489 1000 (option 7, then 3) Email registrars@haringey.gov.uk
+- fact: email
+  value: registrars@haringey.gov.uk
+  label: Register office
+  url: https://www.haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges
+  snippet: Haringey Register Office By appointment only Phone 020 8489 1000 (option 7, then 3) Email registrars@haringey.gov.uk
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person, standard appointment
+  url: https://www.haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges
+  snippet: Type of appointment Fee from 6 April 2026 Standard appointment to give notice £46.50
+  validity_basis: stated_date
+  valid_from: '2026-04-06'
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person, subject to immigration
+  url: https://www.haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges
+  snippet: Subject to immigration appointment to give notice £63
+  validity_basis: stated_date
+  valid_from: '2026-04-06'
+  validity_text: Fee from 6 April 2026
+- fact: step_free_access
+  value: true
+  rooms:
+  - haringey-room-earlham-room
+  url: https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/contact-haringey-register-office
+  snippet: The building is fully accessible with The Earlham Suite and Haringey Register Office located
+    on the ground floor.
+- fact: music
+  value: true
+  condition: Must not be religious; equipment must be battery operated
+  rooms:
+  - haringey-room-earlham-room
+  - haringey-room-westbury-room
+  - haringey-room-woodside-room
+  url: https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/your-ceremony
+  snippet: playing your own music walking down the aisle
+- fact: personal_vows
+  value: true
+  condition: In addition to, not in place of, the registrar's script; must not be religious
+  rooms:
+  - haringey-room-earlham-room
+  - haringey-room-westbury-room
+  - haringey-room-woodside-room
+  url: https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/your-ceremony
+  snippet: saying words to one another – these words will be in addition to, and not in place of, the
+    script used by the registrar

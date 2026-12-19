@@ -1,0 +1,23 @@
+# Council and room facts for waltham-forest, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8496 3000
+  label: Register office
+  url: https://www.walthamforest.gov.uk/content/register-office
+  snippet: The Register Office Walthamstow Library Walthamstow Central Library High Street E17 7JN 020
+    8496 3000
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person (non-refundable)
+  url: https://www.walthamforest.gov.uk/content/give-notice-marriage-or-civil-partnership
+  snippet: 'Notice appointment fee: £46.50 per person (non-refundable).'
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person, additional immigration control fee
+  url: https://www.walthamforest.gov.uk/content/give-notice-marriage-or-civil-partnership
+  snippet: 'Additional immigration control fee: £63 per person'
+  validity_basis: as_verified

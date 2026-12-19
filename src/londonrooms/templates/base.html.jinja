@@ -4,20 +4,51 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}London ceremony room comparison{% endblock %}</title>
+  <meta name="description" content="{{ site_disclaimer }}">
+  {% block head %}{% endblock %}
   <link rel="stylesheet" href="{{ static_prefix }}/static/style.css">
+  <script src="{{ static_prefix }}/static/images.js"></script>
 </head>
 <body>
-  <main>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="{{ static_prefix }}/index.html">
+        <span class="brand-mark" aria-hidden="true">◇</span>
+        <span class="brand-text">
+          <span class="brand-name">London Ceremony Rooms</span>
+          <span class="brand-tagline">Register office rooms, compared</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ static_prefix }}/index.html" data-keeps-search>Compare rooms</a>
+        <a href="{{ static_prefix }}/map/index.html" data-keeps-search>Map</a>
+        <a href="{{ static_prefix }}/guide/index.html" data-keeps-search>How it works</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
     {% block content %}{% endblock %}
   </main>
+
   <footer class="site-footer">
-    <p>{{ how_to_use_note }}</p>
-    <p>
-      Giving notice: <a href="{{ gov_uk_give_notice_url }}">GOV.UK guidance</a>.
-      Marriages and civil partnerships: <a href="{{ gov_uk_marriage_venues_url }}">GOV.UK guidance</a>.
-    </p>
-    <p>Generated {{ site.generated_at.strftime("%Y-%m-%d %H:%M UTC") }}.</p>
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">About this data</p>
+        <p>{{ site_disclaimer }}</p>
+        <p>{{ how_to_use_note }}</p>
+      </div>
+      <div>
+        <p class="footer-title">Official guidance</p>
+        <ul class="footer-links">
+          <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
+          <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>
+        </ul>
+        <p class="footer-meta">Generated {{ site.generated_at.strftime("%-d %B %Y, %H:%M UTC") }}</p>
+      </div>
+    </div>
   </footer>
+  <script src="{{ static_prefix }}/static/links.js"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

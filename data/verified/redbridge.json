@@ -19,9 +19,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "up to 30 guests. This includes children (over two years), photographers and videographers.",
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Ilford_Redbridge_Town_Hall.JPG/330px-Ilford_Redbridge_Town_Hall.JPG",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -53,9 +54,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "You can bring up to four guests. This includes children (over two years), photographers and videographers.",
       "capacity_includes": null,
+      "image_url": "https://www.redbridge.gov.uk/media/tezjrfwk/roding-room.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -87,9 +89,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "You'll only be allowed two guests that will act as your witnesses.",
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Ilford_Redbridge_Town_Hall.JPG/330px-Ilford_Redbridge_Town_Hall.JPG",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -102,7 +105,87 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "Tuesday to Friday: £500",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-the-elizabeth-suite-tuesday-to-friday-ce57a0ac",
+      "room_id": "redbridge-room-the-elizabeth-suite",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "500.00",
+      "time_band": null,
+      "includes": "One marriage or civil partnership certificate is included in the cost",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "Monday: £290",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-roding-room-monday-60a43b94",
+      "room_id": "redbridge-room-roding-room",
+      "day_type": "Monday",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "290.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
+      "source_snippet": "£62",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "redbridge-room-the-register-office-fee-a6df6b1e",
+      "room_id": "redbridge-room-the-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/",
@@ -128,5 +211,142 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.redbridge.gov.uk/discover/weddings-and-ceremonies/library-suite/",
+      "source_snippet": "you can email register.office@redbridge.gov.uk with your contact details and one of the team will call you back",
+      "fetched_at": "2026-12-18T23:23:43.159130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-email-3d53f01b4f",
+      "authority_id": "redbridge",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@redbridge.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/give-notice-of-your-marriage-or-civil-partnership/",
+      "source_snippet": "A notice costs £46.50 per person. If you’re subject to immigration control, the cost is £63 per person.",
+      "fetched_at": "2026-12-18T23:23:39.092183Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-notice-fee-d47699dde5",
+      "authority_id": "redbridge",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/give-notice-of-your-marriage-or-civil-partnership/",
+      "source_snippet": "A notice costs £46.50 per person. If you’re subject to immigration control, the cost is £63 per person.",
+      "fetched_at": "2026-12-18T23:23:39.092183Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-notice-fee-da041af1ba",
+      "authority_id": "redbridge",
+      "fact": "notice_fee",
+      "label": "per person, if you’re subject to immigration control",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/",
+      "source_snippet": "It's located on the first floor and reached by the Town Hall’s historic staircase, adding a sense of occasion as you arrive. There is no lift access.",
+      "fetched_at": "2026-12-18T23:23:41.152467Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-step-free-access-1025c267d5",
+      "authority_id": "redbridge",
+      "room_ids": [
+        "redbridge-room-the-elizabeth-suite"
+      ],
+      "fact": "step_free_access",
+      "value": false,
+      "condition": null
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/",
+      "source_snippet": "The Register Office is for simple legal ceremonies. It’s ideal if your main event is at another venue that is not licensed for ceremonies. You’ll only be allowed two guests that will act as your witnesses. You will not be allowed music, readings, personal vows or flowers.",
+      "fetched_at": "2026-12-18T23:23:41.152467Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-music-b6bda1edab",
+      "authority_id": "redbridge",
+      "room_ids": [
+        "redbridge-room-the-register-office"
+      ],
+      "fact": "music",
+      "value": false,
+      "condition": null
+    },
+    {
+      "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/",
+      "source_snippet": "The Register Office is for simple legal ceremonies. It’s ideal if your main event is at another venue that is not licensed for ceremonies. You’ll only be allowed two guests that will act as your witnesses. You will not be allowed music, readings, personal vows or flowers.",
+      "fetched_at": "2026-12-18T23:23:41.152467Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:47.022648Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "redbridge-personal-vows-b6bda1edab",
+      "authority_id": "redbridge",
+      "room_ids": [
+        "redbridge-room-the-register-office"
+      ],
+      "fact": "personal_vows",
+      "value": false,
+      "condition": null
+    }
+  ]
 }

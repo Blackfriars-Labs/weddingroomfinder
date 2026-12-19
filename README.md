@@ -144,6 +144,12 @@ londonrooms extract --authority sutton --limit 2
 londonrooms extract --kind fees_page
                                     # model extraction from stored snapshots
 
+londonrooms facts record            # check data/facts/<council>.yaml (phone, email,
+                                    # notice fee, step-free, music, vows: each quoted
+                                    # word for word from a stored council page) and
+                                    # write them as unverified records for review
+londonrooms facts record --authority haringey
+
 londonrooms extract-prepare --authority sutton  # no API key: queue pages for
 londonrooms extract-inbox                       # Claude Code to answer instead
                                     # (see "Extracting without an Anthropic API key")
@@ -159,6 +165,23 @@ londonrooms review reject --authority sutton --id <record-id> \
 
 londonrooms site build             # render site/ from data/verified/ only
 londonrooms site build --out dist
+
+londonrooms locations sync         # add an unapproved entry to data/locations.yaml
+                                    # for every room with no postcode
+londonrooms locations status       # pinned rooms + entries awaiting approval
+londonrooms locations approve --id <entry-id> --by "Jane Doe" --source-url <url>
+londonrooms locations geocode      # postcodes -> coordinates via postcodes.io,
+                                    # cached in data/geocode.json (site build stays offline)
+
+londonrooms room-types sync        # propose statutory / ceremony room / venue hire per room
+londonrooms room-types status      # proposals, their basis and reason
+londonrooms room-types approve --all --by "Jane Doe"   # or --room <room-id>
+
+londonrooms photos fetch           # save a local copy of each room photo into data/photos/
+                                    # (manifest: data/photos.json, source URL + sha256 + date);
+                                    # site build writes 1600px WebP copies to site/photos/.
+                                    # A photo behind bot protection or robots.txt is skipped
+                                    # and stays linked to the council's own URL.
 
 londonrooms refresh                             # re-fetch everything, diff, flag changes
 londonrooms refresh --authority sutton --report data/refresh_report.json

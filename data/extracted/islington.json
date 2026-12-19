@@ -52,39 +52,6 @@
   "failed_pages": [],
   "rooms": [
     {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Islington and the City of London have over 40 venues licenced for ceremonies to choose from, with everything from ancient Livery Halls to modern restaurants.",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues",
-      "authority_id": "islington",
-      "room_name": "Licenced venues",
-      "building_name": null,
-      "address": null,
-      "postcode": null,
-      "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
-      "capacity_includes": null,
-      "image_url": null,
-      "is_simple_ceremony_room": null,
-      "step_free_access": null,
-      "music_allowed": null,
-      "readings_allowed": true,
-      "personal_vows_allowed": true,
-      "photography_rules": null,
-      "ceremony_length_minutes": null,
-      "bookable_days": null,
-      "booking_method": null,
-      "notes": "Over 40 external venues across Islington and the City of London are licenced for ceremonies; Say I Do Islington provides registrars to attend but does not book or manage these venues — the venue itself must be booked directly before the registrar's attendance is booked."
-    },
-    {
       "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
       "source_snippet": "Our most popular ceremony room at Islington Town Hall, Room 99 is a high-ceilinged, airy room in keeping with the elegance of the building.",
       "fetched_at": "2026-11-07T12:31:25.729043Z",
@@ -105,7 +72,7 @@
       "capacity_total": 20,
       "capacity_source_snippet": "Capacity 20 guests",
       "capacity_includes": "witnesses/guests of any age, including children and babies; the couple, registrars and one professional photographer do not count toward this number",
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Islington_Town_Hall_-_geograph.org.uk_-_1272393.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -143,7 +110,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": "2 adult witnesses (plus the couple and the registrars); no guests, children or babies, and no pets",
-      "image_url": null,
+      "image_url": "https://sayidoislington-cdn-1.s3.eu-west-2.amazonaws.com/wp-content/uploads/2020/10/23073732/RO-5.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -157,172 +124,6 @@
     }
   ],
   "fees": [
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Monday to Thursday Ceremony start times between 9am and 4.45pm (inclusive) £727",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-monday-to-thursday-d0eed5c2",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Monday to Thursday",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday"
-      ],
-      "amount_gbp": "727.00",
-      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Friday Ceremony start times between 9am and 4.45pm (inclusive) £774",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-friday-8dc6e4c3",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Friday",
-      "day_type_normalised": [
-        "friday"
-      ],
-      "amount_gbp": "774.00",
-      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Saturday Ceremony start times between 9am and 4.45pm (inclusive) £826",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-saturday-57fd3dd8",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Saturday",
-      "day_type_normalised": [
-        "saturday"
-      ],
-      "amount_gbp": "826.00",
-      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Monday to Saturday Ceremony start times between 5pm and 9.45pm (inclusive) £941",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-monday-to-saturday-9480b9bd",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Monday to Saturday",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday",
-        "saturday"
-      ],
-      "amount_gbp": "941.00",
-      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 9am and 4.45pm (inclusive) £941",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-sunday-or-bank-holiday-78f8eaf3",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Sunday or Bank Holiday",
-      "day_type_normalised": [
-        "sunday",
-        "bank_holiday"
-      ],
-      "amount_gbp": "941.00",
-      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.sayidoislington.com/licenced-venues/",
-      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 5pm and 9.45pm (inclusive) £989",
-      "fetched_at": "2026-11-07T12:31:22.959518Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "islington-room-licenced-venues-sunday-or-bank-holiday-112cc8b4",
-      "room_id": "islington-room-licenced-venues",
-      "day_type": "Sunday or Bank Holiday",
-      "day_type_normalised": [
-        "sunday",
-        "bank_holiday"
-      ],
-      "amount_gbp": "989.00",
-      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-01-01",
-      "valid_to": "2027-12-31",
-      "validity_text": null,
-      "validity_basis": "stated_date"
-    },
     {
       "source_url": "https://www.sayidoislington.com/town-hall/room-99/",
       "source_snippet": "Monday to Thursday\tCeremony start times between 10.00am and 4pm (inclusive)\t£331",
@@ -754,6 +555,30 @@
       "valid_to": "2027-12-31",
       "validity_text": null,
       "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/town-hall/statutory-room/",
+      "source_snippet": "The fee for a statutory ceremony from April 2026 is £62.00 and a copy of the certificate is £12.50.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-room-statutory-room-fee-c1b96a1c",
+      "room_id": "islington-room-statutory-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "from April 2026",
+      "validity_basis": "stated_date"
     }
   ],
   "booking_terms": [],
@@ -761,5 +586,201 @@
   "warnings": [
     "fee 'unknown' for 'Statutory Room' omitted: no explicit valid_from (page wording: from April 2026)",
     "skipped https://islington.sishost.co.uk/Agenda/TelephoneRegistration/appointment.html: JavaScript-rendered page"
-  ]
+  ],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Monday to Thursday Ceremony start times between 9am and 4.45pm (inclusive) £727",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-monday-to-thursday-bd183d17",
+      "authority_id": "islington",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "727.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Friday Ceremony start times between 9am and 4.45pm (inclusive) £774",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-friday-b4d8e223",
+      "authority_id": "islington",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "774.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Saturday Ceremony start times between 9am and 4.45pm (inclusive) £826",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-saturday-fc9331a6",
+      "authority_id": "islington",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "826.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Monday to Saturday Ceremony start times between 5pm and 9.45pm (inclusive) £941",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-monday-to-saturday-9801eb3e",
+      "authority_id": "islington",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "941.00",
+      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 9am and 4.45pm (inclusive) £941",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-sunday-or-bank-holiday-046412c0",
+      "authority_id": "islington",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "941.00",
+      "time_band": "Ceremony start times between 9am and 4.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Sunday or Bank Holiday Ceremony start times between 5pm and 9.45pm (inclusive) £989",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "islington-approved-venue-sunday-or-bank-holiday-bc686b57",
+      "authority_id": "islington",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "989.00",
+      "time_band": "Ceremony start times between 5pm and 9.45pm (inclusive)",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.sayidoislington.com/licenced-venues/",
+      "source_snippet": "Contacting us Email: registrars@islington.gov.uk Town Hall Upper Street London N1 2UD",
+      "fetched_at": "2026-11-07T12:31:22.959518Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "islington-email-07028c9b25",
+      "authority_id": "islington",
+      "fact": "email",
+      "label": "Registrars",
+      "value": "registrars@islington.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

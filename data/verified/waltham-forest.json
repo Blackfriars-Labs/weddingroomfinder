@@ -22,6 +22,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Waltham_Forest_Registry_Office_-_geograph.org.uk_-_705179.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
@@ -51,9 +52,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "up to 20 (including the couple)",
       "capacity_includes": null,
+      "image_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2825%29.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -83,9 +85,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "up to 40 (including the couple)",
       "capacity_includes": null,
+      "image_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2826%29.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -115,9 +118,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 145,
+      "capacity_source_snippet": "up to 145 (including the couple)",
       "capacity_includes": null,
+      "image_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2827%29.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -130,7 +134,402 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/fees-marriage-and-civil-partnership",
+      "source_snippet": "Statutory Ceremony - Register Office: £62",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-waltham-forest-register-office-fee-2a4af23a",
+      "room_id": "waltham-forest-room-waltham-forest-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £715, Friday £775, Saturday £925, Sunday £1025, Bank Holidays £1195",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-marigold-room-monday-thursday-1559306f",
+      "room_id": "waltham-forest-room-marigold-room",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "715.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £715, Friday £775, Saturday £925, Sunday £1025, Bank Holidays £1195",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-marigold-room-friday-1d768309",
+      "room_id": "waltham-forest-room-marigold-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "775.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £715, Friday £775, Saturday £925, Sunday £1025, Bank Holidays £1195",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-marigold-room-saturday-e67adc29",
+      "room_id": "waltham-forest-room-marigold-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "925.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £715, Friday £775, Saturday £925, Sunday £1025, Bank Holidays £1195",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-marigold-room-sunday-aefeb545",
+      "room_id": "waltham-forest-room-marigold-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1025.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £715, Friday £775, Saturday £925, Sunday £1025, Bank Holidays £1195",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-marigold-room-bank-holidays-e39f8caa",
+      "room_id": "waltham-forest-room-marigold-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1195.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £380, Friday £465, Saturday £525, Sunday £625, Bank Holiday £850",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-lodden-suite-monday-thursday-c6466baf",
+      "room_id": "waltham-forest-room-lodden-suite",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "380.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £380, Friday £465, Saturday £525, Sunday £625, Bank Holiday £850",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-lodden-suite-friday-ca4c9ba4",
+      "room_id": "waltham-forest-room-lodden-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "465.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £380, Friday £465, Saturday £525, Sunday £625, Bank Holiday £850",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-lodden-suite-saturday-6cd744d4",
+      "room_id": "waltham-forest-room-lodden-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "525.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £380, Friday £465, Saturday £525, Sunday £625, Bank Holiday £850",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-lodden-suite-sunday-15ae8c26",
+      "room_id": "waltham-forest-room-lodden-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "625.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Monday-Thursday £380, Friday £465, Saturday £525, Sunday £625, Bank Holiday £850",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-lodden-suite-bank-holiday-2de68a9e",
+      "room_id": "waltham-forest-room-lodden-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "850.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Friday £1700, Saturday £1800, Sunday £2000, Bank Holidays £2200",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-grand-civic-chamber-friday-eb5fe622",
+      "room_id": "waltham-forest-room-grand-civic-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1700.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Friday £1700, Saturday £1800, Sunday £2000, Bank Holidays £2200",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-grand-civic-chamber-saturday-28fcd2e6",
+      "room_id": "waltham-forest-room-grand-civic-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1800.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Friday £1700, Saturday £1800, Sunday £2000, Bank Holidays £2200",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-grand-civic-chamber-sunday-852a0ab1",
+      "room_id": "waltham-forest-room-grand-civic-chamber",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "2000.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://walthamforestceremonies.co.uk/fellowship-square",
+      "source_snippet": "Friday £1700, Saturday £1800, Sunday £2000, Bank Holidays £2200",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "waltham-forest-room-grand-civic-chamber-bank-holidays-9edf4e27",
+      "room_id": "waltham-forest-room-grand-civic-chamber",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "2200.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/fees-marriage-and-civil-partnership",
@@ -156,5 +555,81 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.walthamforest.gov.uk/births-deaths-and-marriages/register-office",
+      "source_snippet": "The Register Office Walthamstow Library Walthamstow Central Library High Street E17 7JN 020 8496 3000",
+      "fetched_at": "2026-12-18T23:24:00.354356Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:23:02.440307Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "waltham-forest-phone-f4cbd92095",
+      "authority_id": "waltham-forest",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8496 3000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/give-notice-marriage",
+      "source_snippet": "Notice appointment fee: £46.50 per person (non-refundable).",
+      "fetched_at": "2026-12-18T23:23:57.505564Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:23:02.440307Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "waltham-forest-notice-fee-273ac83b75",
+      "authority_id": "waltham-forest",
+      "fact": "notice_fee",
+      "label": "per person (non-refundable)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/give-notice-marriage",
+      "source_snippet": "Additional immigration control fee: £63 per person",
+      "fetched_at": "2026-12-18T23:23:57.505564Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:23:02.440307Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "waltham-forest-notice-fee-b203368193",
+      "authority_id": "waltham-forest",
+      "fact": "notice_fee",
+      "label": "per person, additional immigration control fee",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": []
 }

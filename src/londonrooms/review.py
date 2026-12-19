@@ -27,21 +27,48 @@ from pathlib import Path
 from typing import Any, Literal, cast
 
 from londonrooms.models import (
+    ApprovedVenueFee,
     BookingTerms,
+    CouncilFact,
     FeeEntry,
     NoticeGuidance,
     RecordStatus,
     Room,
+    RoomFact,
 )
 
-RecordKind = Literal["room", "fee", "booking_terms", "notice_guidance"]
-RECORD_KINDS: tuple[RecordKind, ...] = ("room", "fee", "booking_terms", "notice_guidance")
+RecordKind = Literal[
+    "room",
+    "fee",
+    "booking_terms",
+    "notice_guidance",
+    "approved_venue_fee",
+    "council_fact",
+    "room_fact",
+]
+RECORD_KINDS: tuple[RecordKind, ...] = (
+    "room",
+    "fee",
+    "booking_terms",
+    "notice_guidance",
+    "approved_venue_fee",
+    "council_fact",
+    "room_fact",
+)
 
-_MODEL_BY_KIND: dict[RecordKind, type[Room | FeeEntry | BookingTerms | NoticeGuidance]] = {
+_MODEL_BY_KIND: dict[
+    RecordKind,
+    type[
+        Room | FeeEntry | BookingTerms | NoticeGuidance | ApprovedVenueFee | CouncilFact | RoomFact
+    ],
+] = {
     "room": Room,
     "fee": FeeEntry,
     "booking_terms": BookingTerms,
     "notice_guidance": NoticeGuidance,
+    "approved_venue_fee": ApprovedVenueFee,
+    "council_fact": CouncilFact,
+    "room_fact": RoomFact,
 }
 
 #: The JSON payload key each kind is stored under, matching extraction_payload.
@@ -50,6 +77,9 @@ _PAYLOAD_KEY_BY_KIND: dict[RecordKind, str] = {
     "fee": "fees",
     "booking_terms": "booking_terms",
     "notice_guidance": "notice_guidance",
+    "approved_venue_fee": "approved_venue_fees",
+    "council_fact": "council_facts",
+    "room_fact": "room_facts",
 }
 
 
@@ -59,13 +89,16 @@ class ReviewError(Exception):
 
 @dataclass
 class AuthorityRecords:
-    """The four extracted/verified record lists for one authority."""
+    """The extracted/verified record lists for one authority."""
 
     authority_id: str
     rooms: list[Room] = field(default_factory=list)
     fees: list[FeeEntry] = field(default_factory=list)
     booking_terms: list[BookingTerms] = field(default_factory=list)
     notice_guidance: list[NoticeGuidance] = field(default_factory=list)
+    approved_venue_fees: list[ApprovedVenueFee] = field(default_factory=list)
+    council_facts: list[CouncilFact] = field(default_factory=list)
+    room_facts: list[RoomFact] = field(default_factory=list)
 
     def records(self, kind: RecordKind) -> list[Any]:
         return cast(list[Any], getattr(self, _PAYLOAD_KEY_BY_KIND[kind]))
@@ -211,12 +244,18 @@ def describe(kind: RecordKind, record: Any) -> str:
     if kind == "room":
         suffix = f" — {record.building_name}" if record.building_name else ""
         return f"{record.room_name}{suffix}"
-    if kind == "fee":
+    if kind in ("fee", "approved_venue_fee"):
         amount = record.amount_gbp if record.amount_gbp is not None else record.certificate_fee_gbp
         label = record.day_type or "fee"
         return f"{label}: £{amount}" if amount is not None else label
     if kind == "booking_terms":
         return f"deposit={record.deposit_gbp_or_pct or 'not stated'}"
+    if kind == "council_fact":
+        shown = f"£{record.amount_gbp}" if record.amount_gbp is not None else record.value
+        return f"{record.fact}: {shown}" + (f" ({record.label})" if record.label else "")
+    if kind == "room_fact":
+        rooms = ", ".join(record.room_ids)
+        return f"{record.fact}={'yes' if record.value else 'no'} for {rooms}"
     text = record.exact_venue_wording_required or ""
     return text[:80] + ("…" if len(text) > 80 else "")
 

@@ -22,6 +22,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "You can hold your ceremony in our register office room with just your two witnesses present.",
       "capacity_includes": "the couple and two witnesses",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/East_Ham_Town_Hall_-_geograph.org.uk_-_575134.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -54,6 +55,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "The Old Court Room at East Ham Town Hall which can accommodate up to 50 people for a weekday ceremony",
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/East_Ham_Town_Hall_-_geograph.org.uk_-_575134.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -66,7 +68,193 @@
       "notes": "Can accommodate up to 80 people at weekend ceremonies by prior arrangement."
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "source_snippet": "Newham Register Office / For the couple and two witnesses only / £62.00",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-newham-register-office-fee-17a95eed",
+      "room_id": "newham-room-newham-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "source_snippet": "Monday to Friday - £280.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room-monday-to-friday-5ff44c11",
+      "room_id": "newham-room-the-old-court-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "280.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "source_snippet": "Saturday before 1.30pm - £451.00",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room-saturday-before-1-30pm-f4e9cced",
+      "room_id": "newham-room-the-old-court-room",
+      "day_type": "Saturday before 1.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "451.00",
+      "time_band": "before 1.30pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "source_snippet": "Saturday after 2pm - £660",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room-saturday-after-2pm-426bce9e",
+      "room_id": "newham-room-the-old-court-room",
+      "day_type": "Saturday after 2pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "660.00",
+      "time_band": "after 2pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/1",
+      "source_snippet": "Sunday and Bank Holidays - £830.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Blackfriars Labs",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newham-room-the-old-court-room-sunday-and-bank-holidays-a4d12b6d",
+      "room_id": "newham-room-the-old-court-room",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "830.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/newham-register-office",
+      "source_snippet": "East Ham Town Hall 324 Barking Road East Ham E6 2RP Phone: 020 8430 2000",
+      "fetched_at": "2026-12-18T23:23:34.836630Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:42.972853Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "newham-phone-f411377975",
+      "authority_id": "newham",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8430 2000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.newham.gov.uk/births-deaths-marriages/newham-register-office",
+      "source_snippet": "Alternatively you can contact us by email at register.office@newham.gov.uk .",
+      "fetched_at": "2026-12-18T23:23:34.836630Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:42.972853Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "newham-email-3621934cbb",
+      "authority_id": "newham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@newham.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": []
 }

@@ -1,56 +1,141 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ authority.authority.name }} — London ceremony room comparison{% endblock %}
 {% block content %}
-<p><a href="{{ static_prefix }}/index.html">&larr; all authorities</a></p>
-<h1>{{ authority.authority.name }}</h1>
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ static_prefix }}/index.html">All rooms</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ authority.authority.name }}</span>
+</nav>
 
-{% if authority.authority.registration_service_url %}
-<p>Registration service: <a href="{{ authority.authority.registration_service_url }}">council page</a></p>
-{% endif %}
-{% if authority.authority.notes %}
-<p class="notes">{{ authority.authority.notes }}</p>
-{% endif %}
+<header class="page-header">
+  <p class="eyebrow">Council</p>
+  <h1>{{ authority.authority.name }}</h1>
+  {% if authority.authority.registration_service_url %}
+  <p class="page-actions">
+    <a class="button" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page ↗</a>
+  </p>
+  {% endif %}
+</header>
 
-<section>
-  <h2>Rooms</h2>
-  {% if authority.rooms %}
-  <ul>
+{% if authority.rooms %}
+<section class="section">
+  <h2>Ceremony rooms</h2>
+  <ul class="room-grid">
     {% for room_page in authority.rooms %}
-    <li><a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/index.html">{{ room_page.room.room_name }}</a>
-      {% if room_page.room.capacity_total is not none %}— seats {{ room_page.room.capacity_total }}{% endif %}
+    <li class="room-card">
+      <a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/index.html">
+        {% if room_page.room.image_url %}
+        <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix) }}" alt="" loading="lazy" data-council-photo>
+        {% else %}
+        <span class="room-card-placeholder" aria-hidden="true">◇</span>
+        {% endif %}
+        <span class="room-card-body">
+          <span class="room-card-title">{{ room_page.room.room_name }}</span>
+          <span class="room-card-meta">
+            {% if room_page.room.capacity_total is not none %}Seats {{ room_page.room.capacity_total }}{% endif %}
+          </span>
+        </span>
+      </a>
     </li>
     {% endfor %}
   </ul>
-  {% else %}
-  <p>No verified rooms yet.</p>
-  {% endif %}
 </section>
+{% endif %}
 
-<section>
-  <h2>Booking terms</h2>
-  {% if authority.booking_terms %}
-  <table>
-    <tbody>
-      <tr><th>Deposit</th><td>{{ authority.booking_terms.deposit_gbp_or_pct or "not stated" }}</td></tr>
-      <tr><th>Balance due</th><td>{{ authority.booking_terms.balance_due_rule or "not stated" }}</td></tr>
-      <tr>
-        <th>Amendment fee</th>
-        <td>
-          {% if authority.booking_terms.amendment_fee_gbp is not none %}
-          £{{ authority.booking_terms.amendment_fee_gbp | money }} ({{ authority.booking_terms.validity_period }})
-          {% else %}not stated{% endif %}
-        </td>
-      </tr>
-      <tr><th>Cancellation</th><td>{{ authority.booking_terms.cancellation_rules or "not stated" }}</td></tr>
-      <tr><th>Discounts</th><td>{{ authority.booking_terms.discount_schemes or "not stated" }}</td></tr>
-    </tbody>
-  </table>
-  <p class="provenance">
-    Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> —
-    last verified {{ authority.booking_terms.meta.verified_at.strftime("%Y-%m-%d") }}.
-  </p>
-  {% else %}
-  <p>No verified booking terms yet.</p>
-  {% endif %}
+{% if authority.phones or authority.emails %}
+<section class="section" id="contact">
+  <h2>Contact the register office</h2>
+  <ul class="contact-list">
+    {% for c in authority.phones %}
+    <li><span class="contact-kind">Phone</span> <a href="tel:{{ c.value | replace(' ', '') }}">{{ c.value }}</a>{% if c.label %} <span class="muted">· {{ c.label }}</span>{% endif %} <a class="source-mini" href="{{ c.source_url }}" title="&ldquo;{{ c.source_snippet }}&rdquo;">source</a></li>
+    {% endfor %}
+    {% for c in authority.emails %}
+    <li><span class="contact-kind">Email</span> <a href="mailto:{{ c.value }}">{{ c.value }}</a>{% if c.label %} <span class="muted">· {{ c.label }}</span>{% endif %} <a class="source-mini" href="{{ c.source_url }}" title="&ldquo;{{ c.source_snippet }}&rdquo;">source</a></li>
+    {% endfor %}
+  </ul>
 </section>
+{% endif %}
+
+{% if authority.notice_fees %}
+<section class="section" id="notice">
+  <h2>Giving notice</h2>
+  <p class="section-lede">
+    You give notice at the register office where you live, so these fees apply if you live in this council's area.
+    <a href="{{ static_prefix }}/guide/index.html#timeline">When to give notice</a>.
+  </p>
+  <div class="card card-flush">
+    <div class="table-wrap">
+      <table class="data fees">
+        <thead>
+          <tr><th>Fee</th><th class="num">Amount</th><th>Valid</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          {% for fee in authority.notice_fees | fee_order %}
+          <tr>
+            <td>{{ fee.label or "Notice" }}{% if fee.day_type %}<br><span class="muted">{{ fee.day_type }}</span>{% endif %}</td>
+            <td class="num strong">{{ fee.amount_gbp | price }}</td>
+            <td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity }}</td>
+            <td><a href="{{ fee.source_url }}" title="&ldquo;{{ fee.source_snippet }}&rdquo;">council page</a></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if authority.approved_venue_fees %}
+<section class="section">
+  <h2>Ceremonies at an approved venue</h2>
+  <p class="section-lede">
+    You can also marry at a private venue that the council has licensed for ceremonies
+    (an "approved premises", such as a hotel or livery hall). The council charges the fees
+    below for its registrars to attend. <strong>Hiring the venue is a separate cost</strong>,
+    paid to the venue.
+  </p>
+  <div class="card card-flush">
+    <div class="table-wrap">
+      <table class="data">
+        <thead>
+          <tr><th>When</th><th class="num">Registrar fee</th><th>Includes</th><th>Valid</th><th>Source</th></tr>
+        </thead>
+        <tbody>
+          {% for fee in authority.approved_venue_fees | fee_order %}
+          <tr>
+            <td>{{ fee.day_type or "" }}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
+            <td class="num strong">{% if fee.amount_gbp is not none %}{{ fee.amount_gbp | price }}{% endif %}</td>
+            <td>{{ fee.includes or "" }}</td>
+            <td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity }}</td>
+            <td><a href="{{ fee.source_url }}">council page</a></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if authority.booking_terms %}
+<section class="section">
+  <h2>Booking terms</h2>
+  <div class="card">
+    <table class="facts">
+      <tbody>
+        {% set t = authority.booking_terms %}
+        {% if t.deposit_gbp_or_pct %}<tr><th>Deposit</th><td>{{ t.deposit_gbp_or_pct }}</td></tr>{% endif %}
+        {% if t.balance_due_rule %}<tr><th>Balance due</th><td>{{ t.balance_due_rule }}</td></tr>{% endif %}
+        {% if t.amendment_fee_gbp is not none %}<tr><th>Amendment fee</th><td>{{ t.amendment_fee_gbp | price }}{% if t | validity %} ({{ t | validity }}){% endif %}</td></tr>{% endif %}
+        {% if t.cancellation_rules %}<tr><th>Cancellation</th><td>{{ t.cancellation_rules }}</td></tr>{% endif %}
+        {% if t.discount_schemes %}<tr><th>Discounts</th><td>{{ t.discount_schemes }}</td></tr>{% endif %}
+      </tbody>
+    </table>
+    <p class="provenance">
+      Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> ·
+      last verified {{ authority.booking_terms.meta.verified_at.strftime("%-d %B %Y") }}
+    </p>
+  </div>
+</section>
+{% endif %}
 {% endblock %}

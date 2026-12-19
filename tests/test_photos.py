@@ -1,0 +1,117 @@
+"""Tests for local copies of room photos."""
+
+from __future__ import annotations
+
+import io
+from datetime import UTC, datetime
+from pathlib import Path
+
+import httpx
+import pytest
+from PIL import Image
+
+from londonrooms.config import Settings
+from londonrooms.fetching import PoliteClient
+from londonrooms.models import Room
+from londonrooms.photos import PhotoStore, fetch_photos, write_web_photos
+
+NOW = datetime(2026, 12, 18, tzinfo=UTC)
+
+
+@pytest.fixture
+def settings() -> Settings:
+    return Settings(
+        user_agent="LondonCeremonyRoomCompare/0.1 (+https://example.org/contact)",
+        request_delay_seconds=2.0,
+        request_timeout_seconds=5.0,
+    )
+
+
+@pytest.fixture(autouse=True)
+def no_sleep(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr("londonrooms.fetching.time.sleep", lambda _: None)
+
+
+def _png(size: tuple[int, int] = (2400, 1200)) -> bytes:
+    buffer = io.BytesIO()
+    Image.new("RGB", size, (200, 120, 80)).save(buffer, "PNG")
+    return buffer.getvalue()
+
+
+def _with_image(room: Room, url: str, room_id: str | None = None) -> Room:
+    return room.model_copy(update={"image_url": url, "id": room_id or room.id})
+
+
+def _host(request: httpx.Request) -> httpx.Response:
+    if request.url.path == "/robots.txt":
+        return httpx.Response(200, text="User-agent: *\nDisallow: /private/\n", request=request)
+    if request.url.path == "/ok.png":
+        return httpx.Response(200, content=_png(), headers={"content-type": "image/png"})
+    if request.url.path == "/challenge.png":
+        return httpx.Response(202, text="<html>checking your browser</html>", request=request)
+    if request.url.path == "/accepted.png":
+        return httpx.Response(202, text="<html>please wait</html>", request=request)
+    if request.url.path == "/page.png":
+        return httpx.Response(200, text="<html>not an image</html>", request=request)
+    return httpx.Response(404, request=request)
+
+
+def test_fetch_saves_images_and_skips_what_is_not_an_image(
+    settings: Settings, tmp_path: Path, room: Room
+) -> None:
+    rooms = [
+        _with_image(room, "https://council.example/ok.png", "r-ok"),
+        _with_image(room, "https://council.example/challenge.png", "r-challenge"),
+        _with_image(room, "https://council.example/accepted.png", "r-accepted"),
+        _with_image(room, "https://council.example/page.png", "r-page"),
+        _with_image(room, "https://council.example/private/x.png", "r-robots"),
+    ]
+    store = PhotoStore(directory=tmp_path / "photos")
+    with PoliteClient(settings, transport=httpx.MockTransport(_host)) as client:
+        report = fetch_photos(rooms, store, client, now=NOW)
+    assert report.saved == ["r-ok"]
+    assert report.skipped["r-challenge"] == "bot protection"
+    assert report.skipped["r-accepted"] == "HTTP 202"
+    assert report.skipped["r-page"].startswith("not an image")
+    assert report.skipped["r-robots"] == "robots.txt disallows it"
+    entry = store.entries["r-ok"]
+    assert (store.directory / entry.file).read_bytes() == _png()
+    assert entry.source_url == "https://council.example/ok.png"
+
+    manifest = tmp_path / "photos.json"
+    store.save(manifest)
+    reloaded = PhotoStore.load(manifest, store.directory)
+    with PoliteClient(settings, transport=httpx.MockTransport(_host)) as client:
+        again = fetch_photos(rooms[:1], reloaded, client, now=NOW)
+    assert again.cached == 1 and again.saved == []
+
+
+def test_a_changed_image_url_is_not_served_from_the_old_copy(
+    settings: Settings, tmp_path: Path, room: Room
+) -> None:
+    store = PhotoStore(directory=tmp_path / "photos")
+    first = _with_image(room, "https://council.example/ok.png")
+    with PoliteClient(settings, transport=httpx.MockTransport(_host)) as client:
+        fetch_photos([first], store, client, now=NOW)
+    changed = _with_image(room, "https://council.example/new.png")
+    assert store.local_files([first]) == {room.id: f"{room.id}.png"}
+    assert store.local_files([changed]) == {}
+
+
+def test_web_copies_are_resized_webp_and_stale_ones_removed(
+    settings: Settings, tmp_path: Path, room: Room
+) -> None:
+    store = PhotoStore(directory=tmp_path / "photos")
+    with PoliteClient(settings, transport=httpx.MockTransport(_host)) as client:
+        fetch_photos([_with_image(room, "https://council.example/ok.png")], store, client, now=NOW)
+    out = tmp_path / "site-photos"
+    out.mkdir()
+    (out / "gone-room.webp").write_bytes(b"old")
+    web = write_web_photos(
+        store, store.local_files([_with_image(room, "https://council.example/ok.png")]), out
+    )
+    assert web == {room.id: f"{room.id}.webp"}
+    with Image.open(out / web[room.id]) as image:
+        assert image.format == "WEBP"
+        assert max(image.size) == 1600
+    assert not (out / "gone-room.webp").exists()

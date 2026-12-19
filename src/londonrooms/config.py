@@ -62,6 +62,16 @@ class Settings(BaseSettings):
     extract_inbox_dir: Path = Path("data/extract_inbox")
     verified_dir: Path = Path("data/verified")
     site_out_dir: Path = Path("site")
+    #: Reviewed building postcodes for the map, and the postcode -> coordinates
+    #: cache filled by `londonrooms locations geocode`. See londonrooms.locations.
+    locations_path: Path = Path("data/locations.yaml")
+    geocode_cache_path: Path = Path("data/geocode.json")
+    #: Reviewed room types (statutory / ceremony room / venue hire).
+    room_types_path: Path = Path("data/room_types.yaml")
+    #: Local copies of room photos and the manifest saying where each came from.
+    photos_dir: Path = Path("data/photos")
+    facts_dir: Path = Path("data/facts")
+    photos_manifest_path: Path = Path("data/photos.json")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")

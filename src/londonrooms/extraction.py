@@ -5,10 +5,12 @@ trusted directly: drafts are converted to the domain models, record ids are
 generated locally, every snippet is checked against the page text, and invalid
 records are dropped with a warning. Output is always ``unverified``.
 
-A fee amount is only kept when the page states an exact ``valid_from`` date, or
-states an unambiguous two-year fee label (for example "2026-27") from which the
-UK financial year can be derived without inventing anything (project rule 3).
-Pages whose wording is ambiguous produce a warning and the fee is dropped.
+A fee amount is kept with ``valid_from`` taken from, in order: an exact date
+stated on the page; an unambiguous two-year fee label (for example "2026-27")
+from which the UK financial year can be derived without inventing anything
+(project rule 3); or, if the page states no date or fee-year at all, today's
+date (``ValidityBasis.AS_VERIFIED``) - a fact we can verify, not a guess about
+the council's own effective date.
 """
 
 from __future__ import annotations
@@ -33,6 +35,7 @@ from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, ValidationEr
 from londonrooms.config import Settings, get_settings
 from londonrooms.fee_years import parse_fee_year
 from londonrooms.models import (
+    ApprovedVenueFee,
     BookingTerms,
     ExtractionConfidence,
     FeeEntry,
@@ -111,6 +114,21 @@ class ExtractedFee(_Draft):
     source_snippet: str
 
 
+class ExtractedApprovedVenueFee(_Draft):
+    """The council's registrar-attendance charge at an approved/licensed venue."""
+
+    day_type: str | None = None
+    day_type_normalised: list[NormalisedDay] | None = None
+    amount_gbp: CleanMoney | None = None
+    time_band: str | None = None
+    includes: str | None = None
+    certificate_fee_gbp: CleanMoney | None = None
+    valid_from: date | None = None
+    valid_to: date | None = None
+    validity_text: str | None = None
+    source_snippet: str
+
+
 class ExtractedBookingTerms(_Draft):
     deposit_gbp_or_pct: str | None = None
     balance_due_rule: str | None = None
@@ -134,6 +152,7 @@ class PageExtraction(_Draft):
     fees: list[ExtractedFee] = Field(default_factory=list)
     booking_terms: ExtractedBookingTerms | None = None
     notice_guidance: list[ExtractedNotice] = Field(default_factory=list)
+    approved_venue_fees: list[ExtractedApprovedVenueFee] = Field(default_factory=list)
 
 
 TOOL_DEFINITION: ToolParam = {
@@ -179,7 +198,14 @@ that image depicts that specific room (for example its alt text names the room, 
 or it is the one photo clearly associated with that room's section of the page). \
 Never set it from a logo, icon, unrelated photo, or a guess. Leave it null if \
 no image is given or you are not sure.
-10. Return the emit_records tool call and nothing else."""
+10. A room is one specific ceremony room or venue you could book by name. \
+"Approved premises", "approved venues" or "licensed venues" are privately \
+owned venues (hotels, livery halls, restaurants) that the council has licensed \
+for ceremonies; a page about them is not a room. Never return them as a room. \
+Put the council's fees for registrars attending a ceremony at such a venue in \
+approved_venue_fees instead (venue hire is charged separately by the venue and \
+is not one of these fees).
+11. Return the emit_records tool call and nothing else."""
 
 
 # --------------------------------------------------------------------------- #
@@ -294,8 +320,13 @@ class AnthropicPageExtractor:
 def html_to_text(html: str) -> str:
     """Turn a council HTML page into readable text without scripts or navigation."""
     soup = BeautifulSoup(html, "html.parser")
-    for tag in soup(["script", "style", "noscript", "svg", "nav", "form", "button"]):
+    for tag in soup(["script", "style", "noscript", "svg", "nav", "button"]):
         tag.decompose()
+    for form in soup.find_all("form"):
+        # ASP.NET sites wrap the whole page in one <form>: keep a form that
+        # holds the page's main content, drop real forms (search, feedback).
+        if form.find(["main", "h1", "article"]) is None:
+            form.decompose()
     for br in soup.find_all("br"):
         br.replace_with("\n")
     # Keep table rows intelligible: fee tables often put the day and the amount
@@ -433,6 +464,7 @@ class AuthorityExtraction:
     fees: list[FeeEntry] = field(default_factory=list)
     booking_terms: list[BookingTerms] = field(default_factory=list)
     notice_guidance: list[NoticeGuidance] = field(default_factory=list)
+    approved_venue_fees: list[ApprovedVenueFee] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     snapshots: list[dict[str, Any]] = field(default_factory=list)
     failed_pages: list[str] = field(default_factory=list)
@@ -445,8 +477,15 @@ def merge_page(
     result: AuthorityExtraction,
     document: PageDocument,
     page: PageExtraction,
+    *,
+    now: date | None = None,
 ) -> None:
-    """Validate one page's drafts and merge them into ``result``."""
+    """Validate one page's drafts and merge them into ``result``.
+
+    ``now`` is the date a fee with no stated validity date is recorded as
+    valid from (see ``ValidityBasis.AS_VERIFIED``); defaults to today.
+    """
+    today = now or date.today()
     warnings = result.warnings
     rooms_by_key = {_room_key(room.room_name): room for room in result.rooms}
     page_rooms: list[Room] = []
@@ -492,30 +531,12 @@ def merge_page(
                 f"fee '{fee_draft.day_type or 'unknown'}' skipped: no room to link it to"
             )
             continue
-        has_money = fee_draft.amount_gbp is not None or fee_draft.certificate_fee_gbp is not None
-        valid_from = fee_draft.valid_from
-        valid_to = fee_draft.valid_to
-        validity_basis: ValidityBasis | None = None
-        if has_money and valid_from is None:
-            fee_year = parse_fee_year(fee_draft.validity_text) if fee_draft.validity_text else None
-            if fee_year is not None:
-                valid_from, valid_to = fee_year.valid_from, fee_year.valid_to
-                validity_basis = ValidityBasis.FEE_YEAR
-                warnings.append(
-                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': validity "
-                    f"derived from fee year wording '{fee_draft.validity_text}' "
-                    f"({valid_from.isoformat()} to {valid_to.isoformat()})"
-                )
-            else:
-                valid_from = document.fetched_at.date()
-                validity_basis = ValidityBasis.AS_VERIFIED
-                warnings.append(
-                    f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}': page states "
-                    f"no validity date; recorded as valid from the date checked "
-                    f"({valid_from.isoformat()})"
-                )
-        elif valid_from is not None:
-            validity_basis = ValidityBasis.STATED_DATE
+        valid_from, valid_to, validity_basis = _fee_validity(
+            fee_draft,
+            f"fee '{fee_draft.day_type or 'unknown'}' for '{room.room_name}'",
+            today,
+            warnings,
+        )
         fee = _build_fee(
             document,
             room,
@@ -528,6 +549,24 @@ def merge_page(
         )
         if fee is not None:
             _merge_fee(result, fee, warnings)
+
+    for venue_draft in page.approved_venue_fees:
+        label = f"approved-venue registrar fee '{venue_draft.day_type or 'unknown'}'"
+        valid_from, valid_to, validity_basis = _fee_validity(venue_draft, label, today, warnings)
+        venue_fee = _build_approved_venue_fee(
+            document,
+            venue_draft,
+            result.model,
+            warnings,
+            valid_from=valid_from,
+            valid_to=valid_to,
+            validity_basis=validity_basis,
+        )
+        if venue_fee is not None:
+            if any(existing.id == venue_fee.id for existing in result.approved_venue_fees):
+                warnings.append(f"duplicate approved-venue fee {venue_fee.id} skipped")
+            else:
+                result.approved_venue_fees.append(venue_fee)
 
     if page.booking_terms is not None:
         terms_draft = page.booking_terms
@@ -547,11 +586,11 @@ def merge_page(
                     f"({terms_valid_from.isoformat()} to {terms_valid_to.isoformat()})"
                 )
             else:
-                terms_valid_from = document.fetched_at.date()
+                terms_valid_from = today
                 terms_validity_basis = ValidityBasis.AS_VERIFIED
                 warnings.append(
                     "booking terms amendment fee: page states no validity date; recorded as "
-                    f"valid from the date checked ({terms_valid_from.isoformat()})"
+                    f"valid from today's date ({terms_valid_from.isoformat()})"
                 )
         elif terms_valid_from is not None:
             terms_validity_basis = ValidityBasis.STATED_DATE
@@ -678,7 +717,7 @@ def extract_registry(
                 result.failed_pages.append(url)
                 continue
 
-            merge_page(result, document, extraction.page)
+            merge_page(result, document, extraction.page, now=moment.date())
             if extraction.truncated:
                 result.warnings.append(
                     f"{url}: page text truncated to "
@@ -727,12 +766,24 @@ def extraction_payload(result: AuthorityExtraction) -> dict[str, Any]:
         "fees": [fee.model_dump(mode="json") for fee in result.fees],
         "booking_terms": [terms.model_dump(mode="json") for terms in result.booking_terms],
         "notice_guidance": [notice.model_dump(mode="json") for notice in result.notice_guidance],
+        "approved_venue_fees": [fee.model_dump(mode="json") for fee in result.approved_venue_fees],
         "warnings": result.warnings,
     }
 
 
+#: Record lists that are not produced by page extraction (council and room
+#: facts are recorded separately) and must survive a re-extraction.
+_KEPT_ON_REEXTRACT = ("council_facts", "room_facts")
+
+
 def write_extraction(path: Path, result: AuthorityExtraction) -> Path:
-    payload = json.dumps(extraction_payload(result), indent=2, ensure_ascii=False) + "\n"
+    data = extraction_payload(result)
+    if path.exists():
+        previous = json.loads(path.read_text(encoding="utf-8"))
+        for key in _KEPT_ON_REEXTRACT:
+            if previous.get(key):
+                data[key] = previous[key]
+    payload = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(path.name + ".tmp")
     temporary.write_text(payload, encoding="utf-8")
@@ -773,7 +824,7 @@ def _record_meta(model: str) -> RecordMeta:
     )
 
 
-def _validated[RecordT: (Room, FeeEntry, BookingTerms, NoticeGuidance)](
+def _validated[RecordT: (Room, FeeEntry, BookingTerms, NoticeGuidance, ApprovedVenueFee)](
     model_cls: type[RecordT],
     warnings: list[str],
     label: str,
@@ -787,7 +838,7 @@ def _validated[RecordT: (Room, FeeEntry, BookingTerms, NoticeGuidance)](
 
 
 def _verify(
-    record: Room | FeeEntry | BookingTerms | NoticeGuidance,
+    record: Room | FeeEntry | BookingTerms | NoticeGuidance | ApprovedVenueFee,
     text: str,
     warnings: list[str],
 ) -> None:
@@ -882,6 +933,77 @@ def _build_fee(
         f"fee '{draft.day_type or 'unknown'}' for '{room.room_name}'",
         id=_fee_id(room.id, draft, valid_from),
         room_id=room.id,
+        **fields,
+        valid_from=valid_from,
+        valid_to=valid_to,
+        validity_text=draft.validity_text if validity_basis is not None else None,
+        validity_basis=validity_basis,
+        source_url=document.url,
+        source_snippet=draft.source_snippet,
+        fetched_at=document.fetched_at,
+        meta=_record_meta(model),
+    )
+    if fee is not None:
+        _verify(fee, document.text, warnings)
+    return fee
+
+
+def _fee_validity(
+    draft: ExtractedFee | ExtractedApprovedVenueFee,
+    label: str,
+    today: date,
+    warnings: list[str],
+) -> tuple[date | None, date | None, ValidityBasis | None]:
+    """A fee's validity period and where it came from (stated, fee year, or as verified)."""
+    has_money = draft.amount_gbp is not None or draft.certificate_fee_gbp is not None
+    if draft.valid_from is not None:
+        return draft.valid_from, draft.valid_to, ValidityBasis.STATED_DATE
+    if not has_money:
+        return None, draft.valid_to, None
+    fee_year = parse_fee_year(draft.validity_text) if draft.validity_text else None
+    if fee_year is not None:
+        warnings.append(
+            f"{label}: validity derived from fee year wording '{draft.validity_text}' "
+            f"({fee_year.valid_from.isoformat()} to {fee_year.valid_to.isoformat()})"
+        )
+        return fee_year.valid_from, fee_year.valid_to, ValidityBasis.FEE_YEAR
+    warnings.append(
+        f"{label}: page states no validity date; recorded as valid from today's date "
+        f"({today.isoformat()})"
+    )
+    return today, draft.valid_to, ValidityBasis.AS_VERIFIED
+
+
+def _build_approved_venue_fee(
+    document: PageDocument,
+    draft: ExtractedApprovedVenueFee,
+    model: str,
+    warnings: list[str],
+    *,
+    valid_from: date | None,
+    valid_to: date | None,
+    validity_basis: ValidityBasis | None,
+) -> ApprovedVenueFee | None:
+    fields = draft.model_dump(exclude={"validity_text", "source_snippet", "valid_from", "valid_to"})
+    key = "|".join(
+        [
+            draft.day_type or "",
+            draft.time_band or "",
+            str(draft.amount_gbp or ""),
+            valid_from.isoformat() if valid_from else "",
+            draft.includes or "",
+        ]
+    )
+    digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:8]
+    stem = slugify(
+        f"{document.authority_id}-approved-venue-{draft.day_type or 'fee'}", max_length=100
+    )
+    fee = _validated(
+        ApprovedVenueFee,
+        warnings,
+        f"approved-venue registrar fee '{draft.day_type or 'unknown'}'",
+        id=f"{stem}-{digest}",
+        authority_id=document.authority_id,
         **fields,
         valid_from=valid_from,
         valid_to=valid_to,

@@ -1,0 +1,247 @@
+// Shared date helpers for the comparison table and the map.
+(function () {
+  "use strict";
+
+  // --- England & Wales bank holidays (New Year's Day, Good Friday, Easter
+  // Monday, early May, spring, summer bank holidays, Christmas, Boxing Day),
+  // including the standard weekend substitute-day rules. Scotland/NI differ;
+  // out of scope for a London dataset. ---
+
+  function easterSunday(year) {
+    var a = year % 19;
+    var b = Math.floor(year / 100);
+    var c = year % 100;
+    var d = Math.floor(b / 4);
+    var e = b % 4;
+    var f = Math.floor((b + 8) / 25);
+    var g = Math.floor((b - f + 1) / 3);
+    var h = (19 * a + b - d - g + 15) % 30;
+    var k = Math.floor(c / 4);
+    var m = c % 4;
+    var l = (32 + 2 * e + 2 * k - h - m) % 7;
+    var n = Math.floor((a + 11 * h + 22 * l) / 451);
+    var monthDay = h + l - 7 * n + 114;
+    var month = Math.floor(monthDay / 31);
+    var day = (monthDay % 31) + 1;
+    return new Date(year, month - 1, day);
+  }
+
+  function addDays(date, amount) {
+    var result = new Date(date.getTime());
+    result.setDate(result.getDate() + amount);
+    return result;
+  }
+
+  function firstMondayOfMonth(year, monthIndex) {
+    var d = new Date(year, monthIndex, 1);
+    var offset = (1 - d.getDay() + 7) % 7;
+    d.setDate(1 + offset);
+    return d;
+  }
+
+  function lastMondayOfMonth(year, monthIndex) {
+    var last = new Date(year, monthIndex + 1, 0);
+    var offset = (last.getDay() - 1 + 7) % 7;
+    last.setDate(last.getDate() - offset);
+    return last;
+  }
+
+  function newYearsDayObserved(year) {
+    var d = new Date(year, 0, 1);
+    if (d.getDay() === 6) return new Date(year, 0, 3);
+    if (d.getDay() === 0) return new Date(year, 0, 2);
+    return d;
+  }
+
+  function christmasAndBoxingDayObserved(year) {
+    var christmasDay = new Date(year, 11, 25).getDay();
+    if (christmasDay === 6) {
+      return [new Date(year, 11, 27), new Date(year, 11, 28)];
+    }
+    if (christmasDay === 0) {
+      return [new Date(year, 11, 27), new Date(year, 11, 26)];
+    }
+    if (christmasDay === 5) {
+      return [new Date(year, 11, 25), new Date(year, 11, 28)];
+    }
+    return [new Date(year, 11, 25), new Date(year, 11, 26)];
+  }
+
+  function bankHolidays(year) {
+    var easter = easterSunday(year);
+    return [
+      newYearsDayObserved(year),
+      addDays(easter, -2),
+      addDays(easter, 1),
+      firstMondayOfMonth(year, 4),
+      lastMondayOfMonth(year, 4),
+      lastMondayOfMonth(year, 7),
+    ].concat(christmasAndBoxingDayObserved(year));
+  }
+
+  function isSameDate(a, b) {
+    return (
+      a.getFullYear() === b.getFullYear() &&
+      a.getMonth() === b.getMonth() &&
+      a.getDate() === b.getDate()
+    );
+  }
+
+  function isBankHoliday(date) {
+    var holidays = bankHolidays(date.getFullYear());
+    for (var i = 0; i < holidays.length; i++) {
+      if (isSameDate(date, holidays[i])) return true;
+    }
+    return false;
+  }
+
+  var DAY_NAMES = [
+    "sunday",
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+  ];
+
+  function parseDateInputValue(value) {
+    var parts = value.split("-");
+    if (parts.length !== 3) return null;
+    return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+  }
+
+  // Which fee column applies on a date: 0 Mon–Thu, 1 Friday, 2 Saturday,
+  // 3 Sunday or bank holiday.
+  function feeColumnFor(date) {
+    if (isBankHoliday(date) || date.getDay() === 0) return 3;
+    if (date.getDay() === 6) return 2;
+    if (date.getDay() === 5) return 1;
+    return 0;
+  }
+
+  // Whether a room holding ceremonies on `days` (tokens such as "saturday",
+  // "bank_holiday") is open on the date.
+  function openOn(days, date) {
+    return (
+      days.indexOf(DAY_NAMES[date.getDay()]) !== -1 ||
+      (isBankHoliday(date) && days.indexOf("bank_holiday") !== -1)
+    );
+  }
+
+  function isoOf(date) {
+    var m = String(date.getMonth() + 1).padStart(2, "0");
+    var d = String(date.getDate()).padStart(2, "0");
+    return date.getFullYear() + "-" + m + "-" + d;
+  }
+
+  // The day token whose fees apply on a date: "bank_holiday" when the date is
+  // one and the room publishes a bank-holiday fee, else the weekday.
+  function dayTokenFor(options, date) {
+    if (isBankHoliday(date)) {
+      for (var i = 0; i < options.length; i++) {
+        if (options[i][0].indexOf("bank_holiday") !== -1) return "bank_holiday";
+      }
+    }
+    return DAY_NAMES[date.getDay()];
+  }
+
+  // The fee for a date, from a room's options ([days, amount, from, to, excludesHire]).
+  // Same rule as the site build (londonrooms.fee_view): options for that day
+  // valid on the date; a later fee year replaces an earlier one; cheapest wins.
+  // Returns {status: "ok", amount, excludesHire} | {status: "unpublished",
+  // latest, latestTo} (fees for that day all end before the date, or start
+  // after it) | {status: "none"} (no fee published for that day at all).
+  function feeOn(options, date) {
+    var token = dayTokenFor(options, date);
+    var iso = isoOf(date);
+    var forDay = options.filter(function (o) { return o[0].indexOf(token) !== -1; });
+    if (!forDay.length) return { status: "none" };
+    var valid = forDay.filter(function (o) {
+      return (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]);
+    });
+    if (!valid.length) {
+      var latest = forDay.slice().sort(function (a, b) {
+        return String(b[2] || "") < String(a[2] || "") ? -1 : 1;
+      })[0];
+      return { status: "unpublished", latest: latest[1], latestTo: latest[3], latestFrom: latest[2] };
+    }
+    var newest = valid.reduce(function (m, o) { return (o[2] || "") > m ? (o[2] || "") : m; }, "");
+    var current = valid.filter(function (o) { return (o[2] || "") === newest; });
+    var best = current.reduce(function (m, o) { return o[1] < m[1] ? o : m; });
+    return { status: "ok", amount: best[1], excludesHire: best[4] };
+  }
+
+  // The cheapest fee valid today, for a budget with no date picked.
+  function cheapestToday(options) {
+    var today = new Date();
+    var best = null;
+    ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "bank_holiday"].forEach(function (day) {
+      var iso = isoOf(today);
+      var valid = options.filter(function (o) {
+        return o[0].indexOf(day) !== -1 && (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]);
+      });
+      valid.forEach(function (o) { if (best === null || o[1] < best) best = o[1]; });
+    });
+    return best;
+  }
+
+  function formatPounds(value) {
+    var fixed = Number(value).toFixed(2).replace(/\.00$/, "");
+    var parts = fixed.split(".");
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return "£" + parts.join(".");
+  }
+
+  function niceDate(iso) {
+    if (!iso) return "";
+    var p = iso.split("-");
+    var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    return Number(p[2]) + " " + months[Number(p[1]) - 1] + " " + p[0];
+  }
+
+  // --- Search shared between the table and the map, kept in the URL ---
+  // ?date=YYYY-MM-DD&guests=N&budget=N&council=Name&hide=statutory,venue_hire
+  function readSearch() {
+    var params = new URLSearchParams(window.location.search);
+    return {
+      date: params.get("date") || "",
+      guests: params.get("guests") || "",
+      budget: params.get("budget") || "",
+      council: params.get("council") || "",
+      hide: (params.get("hide") || "").split(",").filter(Boolean),
+    };
+  }
+
+  function writeSearch(state) {
+    var params = new URLSearchParams();
+    if (state.date) params.set("date", state.date);
+    if (state.guests) params.set("guests", state.guests);
+    if (state.budget) params.set("budget", state.budget);
+    if (state.council) params.set("council", state.council);
+    if (state.hide && state.hide.length) params.set("hide", state.hide.join(","));
+    var query = params.toString();
+    var url = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
+    window.history.replaceState(null, "", url);
+    // Carry the search to the other page through the main navigation.
+    var links = document.querySelectorAll("a[data-keeps-search]");
+    for (var i = 0; i < links.length; i++) {
+      var base = links[i].getAttribute("href").split("?")[0];
+      links[i].setAttribute("href", base + (query ? "?" + query : ""));
+    }
+  }
+
+  window.LondonRoomsDates = {
+    feeOn: feeOn,
+    cheapestToday: cheapestToday,
+    formatPounds: formatPounds,
+    niceDate: niceDate,
+    readSearch: readSearch,
+    writeSearch: writeSearch,
+    DAY_NAMES: DAY_NAMES,
+    isBankHoliday: isBankHoliday,
+    parseDateInputValue: parseDateInputValue,
+    feeColumnFor: feeColumnFor,
+    openOn: openOn,
+  };
+})();

@@ -72,7 +72,7 @@
       "capacity_total": 30,
       "capacity_source_snippet": "The room can hold up to 30 guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.ealing.gov.uk/images/brentham_club_1.jpg?t=1760610333",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -85,7 +85,87 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "source_snippet": "Wednesday and Thursday £250 Friday £285 Saturday £385",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-room-the-small-hall-wednesday-and-thursday-efca68c8",
+      "room_id": "ealing-room-the-small-hall",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "250.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "source_snippet": "Wednesday and Thursday £250 Friday £285 Saturday £385",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-room-the-small-hall-friday-171e6a6f",
+      "room_id": "ealing-room-the-small-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "285.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "source_snippet": "Wednesday and Thursday £250 Friday £285 Saturday £385",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ealing-room-the-small-hall-saturday-49127480",
+      "room_id": "ealing-room-the-small-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "385.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
@@ -112,5 +192,81 @@
     }
   ],
   "notice_guidance": [],
-  "warnings": []
+  "warnings": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies",
+      "source_snippet": "Ealing Register Office Perceval House, 14/16 Uxbridge Road, Ealing W5 2HL Tel: 020 8825 7171",
+      "fetched_at": "2026-11-07T12:29:56.403360Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "ealing-phone-d96248fcdb",
+      "authority_id": "ealing",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8825 7171",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "source_snippet": "Notice of marriage and civil partnership £46.50/£63 plus a non-refundable admin fee of £7 per person",
+      "fetched_at": "2026-11-07T12:29:59.048205Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "ealing-notice-fee-1e2a1fa073",
+      "authority_id": "ealing",
+      "fact": "notice_fee",
+      "label": "per person, plus a non-refundable admin fee of £7 per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ealing.gov.uk/info/201034/births_deaths_marriages/735/fees_and_charges_for_births_deaths_and_marriages",
+      "source_snippet": "Notice of marriage and civil partnership £46.50/£63 plus a non-refundable admin fee of £7 per person",
+      "fetched_at": "2026-11-07T12:29:59.048205Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "ealing-notice-fee-99bf6a9b27",
+      "authority_id": "ealing",
+      "fact": "notice_fee",
+      "label": "per person where the higher fee applies, plus a non-refundable admin fee of £7 per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

@@ -1,0 +1,18 @@
+# Council and room facts for hillingdon, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registeroffice@hillingdon.gov.uk
+  label: Register office (ceremony bookings)
+  url: https://www.hillingdon.gov.uk/statutory-ceremony
+  snippet: book your ceremony by emailing registeroffice@hillingdon.gov.uk and include your telephone
+    number.
+- fact: personal_vows
+  value: false
+  rooms:
+  - hillingdon-room-hillingdon-register-office
+  url: https://www.hillingdon.gov.uk/statutory-ceremony
+  snippet: The ceremony cannot be personalised or enhanced with music, there is no exchange of rings and
+    no photographs are to be taken in the room.
