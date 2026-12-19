@@ -506,3 +506,15 @@ def test_shortlist_page_and_estimate_are_built(
     assert f'data-save-room="{room.id}"' in index
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert 'id="estimate"' in room_page and "static/estimate.js" in room_page
+
+
+def test_home_page_has_a_guided_start_hidden_until_scripts_run(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert '<section class="panel guided" id="guided"' in index
+    assert 'id="guided" aria-labelledby="guided-title" hidden' in index
+    assert "static/guided.js" in index
+    assert index.count('class="guided-step"') == 4

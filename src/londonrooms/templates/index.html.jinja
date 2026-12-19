@@ -32,6 +32,72 @@
     {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms ·
     updated {{ site.generated_at.strftime("%-d %B %Y") }}
   </p>
+  <button type="button" class="guided-open" id="guided-open" aria-controls="guided" aria-expanded="false" hidden>Help me choose: 4 quick questions</button>
+</section>
+
+{# Guided start: four questions that fill in the search below. guided.js
+   shows it on a first visit; without scripts it never appears. #}
+<section class="panel guided" id="guided" aria-labelledby="guided-title" hidden>
+  <div class="guided-head">
+    <p class="eyebrow" id="guided-progress">Question 1 of 4</p>
+    <button type="button" class="guided-close" id="guided-close">Skip, show all rooms</button>
+  </div>
+  <h2 class="visually-hidden" id="guided-title">Find your room in four questions</h2>
+
+  <div class="guided-step" data-step="date">
+    <h3 class="guided-q" tabindex="-1">When is your ceremony?</h3>
+    <p class="guided-help">Fees depend on the day of the week, and some councils change them each April.</p>
+    <div class="guided-answer">
+      <input type="date" id="guided-date" aria-label="Ceremony date">
+      <button type="button" class="guided-choice" data-value="">We don't have a date yet</button>
+    </div>
+  </div>
+
+  <div class="guided-step" data-step="guests" hidden>
+    <h3 class="guided-q" tabindex="-1">How many guests are coming?</h3>
+    <p class="guided-help">Count your two witnesses. Councils don't always say whether their limit includes the two of you, so check with them if you're close.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="2">Just our 2 witnesses</button>
+      <button type="button" class="guided-choice" data-value="10">Up to 10</button>
+      <button type="button" class="guided-choice" data-value="30">Up to 30</button>
+      <button type="button" class="guided-choice" data-value="60">Up to 60</button>
+      <button type="button" class="guided-choice" data-value="100">Up to 100</button>
+      <button type="button" class="guided-choice" data-value="101">More than 100</button>
+    </div>
+  </div>
+
+  <div class="guided-step" data-step="where" hidden>
+    <h3 class="guided-q" tabindex="-1">Where in London?</h3>
+    <p class="guided-help">Pick a part of London, or give a postcode to see the nearest rooms first.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="">Anywhere in London</button>
+      {% for area in site.areas %}{% if area.councils | selectattr("covered") | list %}
+      <button type="button" class="guided-choice" data-value="area:{{ area.name }}">{{ area.name }} London</button>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="guided-answer guided-near">
+      <label for="guided-postcode">Or near a postcode</label>
+      <input type="text" id="guided-postcode" maxlength="8" autocapitalize="characters" spellcheck="false" placeholder="e.g. SW11 1JA">
+      <button type="button" class="guided-choice" id="guided-postcode-go">Use this postcode</button>
+      <span class="field-status" id="guided-postcode-status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <div class="guided-step" data-step="budget" hidden>
+    <h3 class="guided-q" tabindex="-1">What can you spend on the ceremony fee?</h3>
+    <p class="guided-help">This is the council's fee for the room. Giving notice is a separate fee for each of you: each room page adds it all up.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="300">Up to £300</button>
+      <button type="button" class="guided-choice" data-value="500">Up to £500</button>
+      <button type="button" class="guided-choice" data-value="750">Up to £750</button>
+      <button type="button" class="guided-choice" data-value="1000">Up to £1,000</button>
+      <button type="button" class="guided-choice" data-value="">No limit</button>
+    </div>
+  </div>
+
+  <div class="guided-foot">
+    <button type="button" class="guided-back" id="guided-back" hidden>Back</button>
+  </div>
 </section>
 
 <section class="panel compare-panel view-cards">
@@ -205,4 +271,5 @@
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
 <script src="{{ static_prefix }}/static/near.js" defer></script>
 <script src="{{ static_prefix }}/static/compare.js" defer></script>
+<script src="{{ static_prefix }}/static/guided.js" defer></script>
 {% endblock %}
