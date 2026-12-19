@@ -454,3 +454,20 @@ def test_pages_use_the_local_photo_copy_when_one_is_saved(
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert f'src="../../photos/{room.id}.webp"' in room_page
     assert str(room.image_url) in room_page  # credit links to the original
+
+
+def test_rooms_carry_a_from_price_for_cards(
+    verified_dir: Path, registry: Registry, fee: FeeEntry, tmp_path: Path
+) -> None:
+    data = load_site_data(verified_dir, registry)
+    row = data.index_rows[0]
+    assert row.price_from is not None
+    assert row.price_from.amount == fee.amount_gbp
+    assert row.price_from.several is False
+
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'class="view-switch"' in index and 'class="cell-summary"' in index
+    authority = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    assert "summary-price" in authority

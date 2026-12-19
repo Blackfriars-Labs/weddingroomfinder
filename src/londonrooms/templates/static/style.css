@@ -1714,3 +1714,104 @@ table.compare th.filtered .th-button { color: var(--accent); }
 }
 .skip-link:focus { top: 0.75rem; color: var(--surface); }
 #results:focus, main:focus { outline: none; }
+
+/* ==========================================================================
+   Cards view (expert review, chunk 9): the same table rows, laid out as
+   photo cards. Filters, sorting and "On your date" work unchanged.
+   ========================================================================== */
+
+/* Results bar: "Sort by" and the Cards / Table switch. */
+.results-bar {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.75rem 1rem;
+  padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--border);
+}
+.results-sort select { min-width: 14rem; }
+.view-switch { display: inline-flex; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden; }
+.view-switch button {
+  height: 2.5rem; padding: 0 1rem; border: 0; background: var(--surface); color: var(--muted);
+  font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+}
+.view-switch button + button { border-left: 1px solid var(--border-strong); }
+.view-switch button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+
+/* The card-only summary cell and its heading never show in the table. */
+table.compare .cell-summary { display: none; }
+.summary-price { font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.summary-from { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+.summary-flag { display: inline-block; padding: 0 0.35rem; border-radius: 999px; font-size: 0.7rem; font-weight: 600;
+  background: var(--warn-bg); color: var(--warn-fg); vertical-align: 0.1em; }
+.summary-cap { font-size: 0.85rem; color: var(--muted); }
+
+@media (min-width: 761px) {
+  .view-cards .hint-wide { display: none; }
+  .view-cards .hint-narrow { display: inline; }
+  .compare-panel.view-cards .table-scroll { max-height: none; overflow: visible; }
+  .view-cards table.compare { display: block; min-width: 0; table-layout: auto; }
+  .view-cards table.compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .view-cards table.compare tbody {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(16.5rem, 1fr)); gap: 1.25rem; padding: 1.25rem;
+  }
+  .view-cards table.compare tbody tr {
+    position: relative; display: flex; flex-direction: column;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); overflow: hidden;
+    transition: box-shadow 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+  }
+  .view-cards table.compare tbody tr:hover { box-shadow: var(--shadow); transform: translateY(-2px); border-color: var(--border-strong); }
+  .view-cards table.compare tbody tr td,
+  .view-cards table.compare tbody tr:nth-child(even) td,
+  .view-cards table.compare tbody tr:hover td { display: none; width: auto; padding: 0 1rem; border: 0; background: transparent; }
+
+  /* Photo on top, 4:3, edge to edge; a quiet placeholder when there is none. */
+  .view-cards table.compare tbody tr td.picture-cell { display: block; order: 0; padding: 0; }
+  .view-cards .picture-cell img { width: 100%; max-width: none; height: auto; aspect-ratio: 4 / 3; border-radius: 0; }
+  .view-cards table.compare tbody tr td.picture-cell:not(:has(img)) { aspect-ratio: 4 / 3; background: var(--surface-2); display: grid; place-items: center; color: var(--faint); }
+  .view-cards table.compare tbody tr td.picture-cell:not(:has(img))::before {
+    content: ""; width: 2.2rem; height: 2.2rem; background-color: currentColor;
+    -webkit-mask: var(--icon-image) no-repeat center / contain; mask: var(--icon-image) no-repeat center / contain;
+  }
+  /* Council in small capitals, room name in the serif, then the type. */
+  .view-cards table.compare tbody tr td.cell-authority { display: block; order: 1; padding-top: 0.85rem; }
+  .view-cards table.compare .cell-authority a {
+    position: relative; z-index: 1; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--gold-text);
+  }
+  .view-cards table.compare tbody tr td.cell-room { display: block; order: 2; padding-top: 0.15rem; }
+  .view-cards table.compare .cell-room a { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; line-height: 1.25; color: var(--fg); }
+  /* The whole card opens the room page. */
+  .view-cards table.compare .cell-room a::after { content: ""; position: absolute; inset: 0; }
+  .view-cards table.compare tbody tr td.cell-type { display: block; order: 3; padding-top: 0.4rem; }
+  .view-cards table.compare tbody tr td.cell-summary {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem;
+    order: 4; margin-top: auto; padding-top: 0.75rem; padding-bottom: 1rem;
+  }
+  /* With a date: the room's answer for that day, under the summary. */
+  .view-cards table.compare tbody tr td.cell-available[data-avail] {
+    display: block; order: 5; margin: 0 1rem 1rem; padding: 0.5rem 0.7rem; border-radius: var(--radius-sm); text-align: left;
+  }
+  .view-cards table.compare tbody tr td[data-avail="yes"] { background: var(--yes-bg); }
+  .view-cards table.compare tbody tr td[data-avail="no"] { background: var(--no-bg); }
+  .view-cards table.compare tbody tr td[data-avail="check"] { background: var(--warn-bg); }
+  .view-cards table.compare td[data-avail] a { position: relative; z-index: 1; }
+  .view-cards .uncovered { border-top: 1px solid var(--border); }
+}
+
+@media (max-width: 760px) {
+  .results-bar { padding: 0.9rem 0 0; border: 0; }
+  .results-sort { flex: 1; }
+  .results-sort select { width: 100%; min-width: 0; }
+  .view-switch { display: none; }
+  /* Phones: the price line is the card's headline, under the room name. */
+  table.compare tbody tr td.cell-summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.6rem; grid-column: 1 / -1; order: -1; padding-bottom: 0.4rem; }
+  table.compare tbody tr td.cell-summary::before { content: none; }
+}
+.room-card-type { margin: 0.2rem 0 0.1rem; }
+.room-card-meta .summary-price { color: var(--fg); }
+.results-sort select {
+  box-sizing: border-box; height: 2.5rem; padding: 0 0.65rem;
+  font: inherit; color: inherit; background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+}
+.results-sort .field-label { display: block; margin-bottom: 0.3rem; }
+/* With a date, the price that matters is in "On your date": no second price. */
+table.compare:not(.no-date) .cell-summary .summary-price { display: none; }

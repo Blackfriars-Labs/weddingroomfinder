@@ -34,7 +34,7 @@
   </p>
 </section>
 
-<section class="panel compare-panel">
+<section class="panel compare-panel view-cards">
   <a class="skip-link" href="#results">Skip the search, go to the results</a>
   <div class="toolbar">
     <div class="quick-search" role="search" aria-label="Find a room">
@@ -78,20 +78,6 @@
     {% endif %}
     <div class="mobile-tools">
       <button type="button" class="more-filters" id="more-filters" aria-expanded="false">More filters</button>
-      <div class="field mobile-sort">
-        <label class="field-label" for="sort-select">Sort by</label>
-        <select id="sort-select">
-          <option value="">Council (A–Z)</option>
-          <option value="available:asc" disabled>Cheapest on your date</option>
-          <option value="day0:asc">Cheapest Mon–Thu</option>
-          <option value="day1:asc">Cheapest Friday</option>
-          <option value="day2:asc">Cheapest Saturday</option>
-          <option value="day3:asc">Cheapest Sun / bank hol.</option>
-          <option value="capacity:desc">Largest capacity</option>
-          <option value="capacity:asc">Smallest capacity</option>
-          <option value="custom" hidden>As sorted by a column</option>
-        </select>
-      </div>
     </div>
     <div class="quick-summary" aria-live="polite">
       <p class="quick-result" id="quick-result"></p>
@@ -121,6 +107,27 @@
     </details>
   </div>
 
+  <div class="results-bar">
+    <div class="field results-sort">
+      <label class="field-label" for="sort-select">Sort by</label>
+      <select id="sort-select">
+        <option value="">Council (A–Z)</option>
+        <option value="price:asc">Cheapest price, any day</option>
+        <option value="available:asc" disabled>Cheapest on your date</option>
+        <option value="day0:asc">Cheapest Mon–Thu</option>
+        <option value="day1:asc">Cheapest Friday</option>
+        <option value="day2:asc">Cheapest Saturday</option>
+        <option value="day3:asc">Cheapest Sun / bank hol.</option>
+        <option value="capacity:desc">Largest capacity</option>
+        <option value="capacity:asc">Smallest capacity</option>
+        <option value="custom" hidden>As sorted by a column</option>
+      </select>
+    </div>
+    <div class="view-switch" role="group" aria-label="Show rooms as">
+      <button type="button" data-view="cards" aria-pressed="true">Cards</button>
+      <button type="button" data-view="table" aria-pressed="false">Table</button>
+    </div>
+  </div>
   <div class="table-scroll" id="results" tabindex="-1" role="region" aria-label="Ceremony rooms">
     <table class="compare no-date">
       <caption class="visually-hidden">Ceremony rooms, one per row. Fees are the current published fees.</caption>
@@ -137,6 +144,7 @@
           <th scope="col" data-type="number" data-unit="gbp" data-day-col="3" class="num">Sun / bank hol.</th>
           <th scope="col">Address</th>
           <th scope="col" data-col="available" data-sort-type="number" data-unit="gbp" title="The fee for your date's day, and whether the room holds ceremonies on that day of the week. Your date may already be booked.">On your date</th>
+          <th scope="col" data-col="summary" data-type="number" data-unit="gbp" class="cell-summary">Price from</th>
         </tr>
       </thead>
       <tbody>
@@ -168,6 +176,12 @@
           {{ day_cell(row.cells[3], "Sun / bank hol.", 3) }}
           <td class="cell-address" data-label="Address">{{ row.address }}</td>
           <td class="cell-available" data-label="On your date"{% if row.booking_url %} data-booking-url="{{ row.booking_url }}"{% endif %}>–</td>
+          {# Cards only: the cheapest price and the capacity in one line. #}
+          {% set pf = row.price_from %}
+          <td class="cell-summary" data-sort="{{ pf.amount if pf else '' }}">
+            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}</span>{% endif %}
+            {% if row.capacity_total is not none %}<span class="summary-cap">up to {{ row.capacity_total }} guests</span>{% endif %}
+          </td>
         </tr>
         {% endfor %}
       </tbody>

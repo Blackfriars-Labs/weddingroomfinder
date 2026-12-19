@@ -500,6 +500,7 @@
       var th = headers[h];
       if (key === "available" && th.getAttribute("data-col") === "available") return h;
       if (key === "capacity" && th.getAttribute("data-col") === "capacity") return h;
+      if (key === "price" && th.getAttribute("data-col") === "summary") return h;
       if (key === "day" + th.getAttribute("data-day-col")) return h;
     }
     return -1;
@@ -979,6 +980,30 @@
       refresh();
     });
   }
+
+  // --- Cards or table (wider screens; phones always show cards) ---
+  var panel = document.querySelector(".compare-panel");
+  var viewButtons = Array.prototype.slice.call(document.querySelectorAll(".view-switch [data-view]"));
+  var VIEW_KEY = "londonrooms.view";
+
+  function setView(view, remember) {
+    if (!panel) return;
+    panel.classList.toggle("view-cards", view === "cards");
+    viewButtons.forEach(function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-view") === view ? "true" : "false");
+    });
+    if (remember) {
+      try { window.localStorage.setItem(VIEW_KEY, view); } catch (e) { /* private mode: not remembered */ }
+    }
+  }
+  viewButtons.forEach(function (button) {
+    button.addEventListener("click", function () { setView(button.getAttribute("data-view"), true); });
+  });
+  (function () {
+    var saved = null;
+    try { saved = window.localStorage.getItem(VIEW_KEY); } catch (e) { saved = null; }
+    setView(saved === "table" ? "table" : "cards", false);
+  })();
 
   // Start from the search in the URL (shared with the map page).
   (function () {

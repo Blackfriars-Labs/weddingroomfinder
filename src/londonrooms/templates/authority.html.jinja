@@ -31,8 +31,12 @@
         {% endif %}
         <span class="room-card-body">
           <span class="room-card-title">{{ room_page.room.room_name }}</span>
+          {% set row = site.row_by_id.get(room_page.room.id) %}
+          {% if row and row.room_type %}<span class="room-card-type"><span class="type-badge type-{{ row.room_type.value }}">{{ row.room_type.label }}</span></span>{% endif %}
           <span class="room-card-meta">
-            {% if room_page.room.capacity_total is not none %}Seats {{ room_page.room.capacity_total }}{% endif %}
+            {% set pf = row.price_from if row else none %}
+            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}</span>{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}{% endif %}
+            {% if room_page.room.capacity_total is not none %}<span class="summary-cap">{% if pf %} · {% endif %}up to {{ room_page.room.capacity_total }} guests</span>{% endif %}
           </span>
         </span>
       </a>

@@ -196,10 +196,38 @@ class IndexRow:
         ]
 
     @property
+    def price_from(self) -> PriceFrom | None:
+        """The cheapest price in the table cells, for cards: "from £X"."""
+        priced = [cell for cell in self.cells if cell.amount is not None]
+        if not priced:
+            return None
+        amounts = {cell.amount for cell in priced}
+        lowest = min(amounts)  # type: ignore[type-var]
+        return PriceFrom(
+            amount=lowest,  # type: ignore[arg-type]
+            several=len(amounts) > 1 or any(cell.several for cell in priced),
+            excludes_hire=any(cell.excludes_hire for cell in priced if cell.amount == lowest),
+            stale=all(cell.stale for cell in priced),
+        )
+
+    @property
     def lowest_day_fee(self) -> Decimal | None:
         """The cheapest stated day fee (registrar attendance fee excluded)."""
         stated = [amount for _, amount in self.day_fees if amount is not None]
         return min(stated) if stated else None
+
+
+@dataclass(frozen=True)
+class PriceFrom:
+    """A room's cheapest current price, as cards show it."""
+
+    amount: Decimal
+    #: Other days or kinds of ceremony cost more: say "from".
+    several: bool
+    #: The cheapest price leaves out venue hire.
+    excludes_hire: bool
+    #: Only last-published (ended or not yet started) fees are known.
+    stale: bool
 
 
 @dataclass
