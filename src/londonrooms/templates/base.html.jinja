@@ -28,6 +28,7 @@
         <a href="{{ static_prefix }}/index.html" data-keeps-search>Compare rooms</a>
         <a href="{{ static_prefix }}/map/index.html" data-keeps-search>Map</a>
         <a href="{{ static_prefix }}/guide/index.html" data-keeps-search>How it works</a>
+        <a href="{{ static_prefix }}/shortlist/index.html" data-keeps-search class="nav-shortlist">Shortlist<span class="nav-count" id="nav-shortlist-count" hidden></span></a>
       </nav>
     </div>
   </header>
@@ -54,6 +55,7 @@
     </div>
   </footer>
   <script src="{{ static_prefix }}/static/links.js"></script>
+  <script src="{{ static_prefix }}/static/shortlist.js"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

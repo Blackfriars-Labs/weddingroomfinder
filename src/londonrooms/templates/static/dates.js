@@ -181,12 +181,14 @@
       .slice()
       .sort(function (a, b) { return a[1] - b[1]; })
       .filter(function (o) {
-        var key = o[1] + "|" + (o[5] || "");
+        var key = o[1] + "|" + (o[5] || "") + "|" + (o[6] || "");
         if (seen[key]) return false;
         seen[key] = true;
         return true;
       })
-      .map(function (o) { return { amount: o[1], variant: o[5] || null }; });
+      .map(function (o) {
+        return { amount: o[1], variant: o[5] || null, excludesHire: !!o[4], certificate: o[6] == null ? null : o[6] };
+      });
     return { status: "ok", amount: best[1], excludesHire: !!best[4], choices: choices };
   }
 
@@ -248,6 +250,7 @@
       budget: params.get("budget") || "",
       council: params.get("council") || "",
       hide: (params.get("hide") || "").split(",").filter(Boolean),
+      sort: params.get("sort") || "",
     };
   }
 
@@ -258,6 +261,7 @@
     if (state.budget) params.set("budget", state.budget);
     if (state.council) params.set("council", state.council);
     if (state.hide && state.hide.length) params.set("hide", state.hide.join(","));
+    if (state.sort) params.set("sort", state.sort);
     var query = params.toString();
     var url = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
     window.history.replaceState(null, "", url);

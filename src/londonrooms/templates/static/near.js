@@ -133,3 +133,19 @@
     wire: wire, saved: saved, normalise: normalise,
   };
 })();
+
+/* "only" next to a kind-of-ceremony chip: tick that kind, untick the others. */
+document.addEventListener("click", function (event) {
+  var button = event.target.closest && event.target.closest("[data-only]");
+  if (!button) return;
+  var chips = button.closest(".type-chips");
+  if (!chips) return;
+  var wanted = button.getAttribute("data-only");
+  Array.prototype.forEach.call(chips.querySelectorAll("input[data-room-type]"), function (box) {
+    var on = box.getAttribute("data-room-type") === wanted;
+    if (box.checked !== on) {
+      box.checked = on;
+      box.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+  });
+});

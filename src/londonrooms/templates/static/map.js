@@ -521,6 +521,8 @@
       });
     }
     Dates.writeSearch({
+      // The table's order is kept for the way back.
+      sort: Dates.readSearch().sort,
       date: dateInput ? dateInput.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",

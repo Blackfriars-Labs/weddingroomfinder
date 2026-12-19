@@ -332,12 +332,22 @@
     if (quickClear) quickClear.hidden = !(searching || q.date || table.classList.contains("has-near"));
     renderActiveFilters();
     updateMoreFilters(q);
+    persistSearch(q);
+  }
+
+  // The search, and the order when it is one of "Sort by"'s choices, go in
+  // the URL so a link or the back button brings the same view.
+  function persistSearch(q) {
+    q = q || quickSearch();
+    var sort = sortSelect ? sortSelect.value : "";
+    if (sort === "custom" || sort === "distance:asc") sort = "";
     Dates.writeSearch({
       date: daySelect ? daySelect.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
       council: q.council,
       hide: q.hide,
+      sort: sort,
     });
   }
 
@@ -495,6 +505,8 @@
   // --- "Sort by" (phones have no column headings to click) ---
 
   var sortSelect = document.getElementById("sort-select");
+  // Set once the search in the URL has been read, so it is not overwritten first.
+  var restored = false;
 
   function columnForKey(key) {
     for (var h = 0; h < headers.length; h++) {
@@ -510,6 +522,11 @@
 
   function syncSortSelect() {
     if (!sortSelect) return;
+    syncSortValue();
+    if (restored) persistSearch();
+  }
+
+  function syncSortValue() {
     if (sortState.index === -1) { sortSelect.value = ""; return; }
     var wanted = null;
     Array.prototype.forEach.call(sortSelect.options, function (option) {
@@ -1054,6 +1071,12 @@
     typeBoxes.forEach(function (box) {
       box.checked = saved.hide.indexOf(box.getAttribute("data-room-type")) === -1;
     });
+    if (sortSelect && saved.sort && sortSelect.querySelector('option[value="' + saved.sort.replace(/[^a-z0-9:]/gi, "") + '"]')) {
+      var parts = saved.sort.split(":");
+      var index = columnForKey(parts[0]);
+      if (index !== -1) sortBy(index, parts[1] === "asc");
+    }
+    restored = true;
     refresh();
   })();
 })();

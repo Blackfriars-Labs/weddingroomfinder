@@ -2,7 +2,7 @@
 {% block title %}{{ room.room.room_name }} — {{ authority.authority.name }}{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ static_prefix }}/index.html">All rooms</a>
+  <a href="{{ static_prefix }}/index.html" data-keeps-search>All rooms</a>
   <span aria-hidden="true">/</span>
   <a href="{{ static_prefix }}/authorities/{{ authority.authority_id }}/index.html">{{ authority.authority.name }}</a>
   <span aria-hidden="true">/</span>
@@ -11,7 +11,10 @@
 
 <header class="page-header">
   <p class="eyebrow">{{ authority.authority.name }}</p>
-  <h1>{{ room.room.room_name }}</h1>
+  <div class="title-row">
+    <h1>{{ room.room.room_name }}</h1>
+    <button type="button" class="save-btn save-btn-labelled" data-save-room="{{ room.room.id }}" aria-pressed="false"><span class="save-label">Save</span></button>
+  </div>
   {% if room.room.building_name %}<p class="subtitle">{{ room.room.building_name }}</p>{% endif %}
   {% set room_type = site.room_type_by_id.get(room.room.id) %}
   {% if room_type %}
@@ -170,6 +173,54 @@
 </section>
 {% endif %}
 
+{% if row.options %}
+{# Cost estimate: adds up only prices the council publishes; filled in by estimate.js. #}
+{% set nn = namespace(fees=[]) %}
+{% for fee in authority.notice_fees %}{% if fee.valid_to is none or fee.valid_to >= today %}{% set nn.fees = nn.fees + [fee] %}{% endif %}{% endfor %}
+{% set notice_now = nn.fees %}
+<section class="section" id="estimate" hidden
+         data-options="{{ row.options_json | tojson | forceescape }}"
+         data-council="{{ a.name | short_council }}">
+  <h2>Estimate your total</h2>
+  <p class="section-lede">
+    Adds up the fees the council publishes for this room and for giving notice.
+    Nothing is guessed: anything without a published price is left out, and named below.
+  </p>
+  <div class="card estimate-card">
+    <div class="estimate-inputs">
+      <div class="field">
+        <label class="field-label" for="est-date">Ceremony date</label>
+        <input type="date" id="est-date">
+      </div>
+      <fieldset class="estimate-choices" id="est-choices" hidden>
+        <legend class="field-label">Which ceremony</legend>
+        <div id="est-choice-list"></div>
+      </fieldset>
+      <div class="field">
+        <label class="field-label" for="est-notice">Notice fee, per person (£)</label>
+        <input type="number" id="est-notice" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 42">
+        <p class="estimate-hint">
+          You each give notice at the register office where you live.
+          {% if notice_now %}If you live in {{ a.name | short_council }}:
+          {% for fee in notice_now | fee_order %}{% if fee.amount_gbp is not none %}
+          {% set lbl = (fee.label or "") | lower %}
+          {# A surcharge ("extra", "additional") is not a notice fee by itself: shown, not offered. #}
+          {% if "extra" in lbl or "additional" in lbl %}{{ fee.amount_gbp | price }}{% else %}<button type="button" class="estimate-pick" data-amount="{{ fee.amount_gbp }}">{{ fee.amount_gbp | price }}</button>{% endif %} {{ fee.label or "" }}{% if fee.day_type %} ({{ fee.day_type }}){% endif %}{% if not loop.last %};{% endif %}
+          {% endif %}{% endfor %}.
+          {% endif %}
+          Otherwise, your own council's page gives its fee.
+        </p>
+      </div>
+    </div>
+    <div class="estimate-result" aria-live="polite">
+      <dl class="estimate-lines" id="est-lines"></dl>
+      <p class="estimate-total" id="est-total"></p>
+      <ul class="estimate-missing" id="est-missing"></ul>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if room.notices %}
 <section class="section">
   <h2>What to write on your notice</h2>
@@ -188,4 +239,8 @@
   </p>
 </section>
 {% endif %}
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/estimate.js" defer></script>
 {% endblock %}

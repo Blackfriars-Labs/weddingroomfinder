@@ -493,3 +493,16 @@ def test_where_search_groups_councils_and_marks_uncovered_ones(
     assert "static/near.js" in index
     map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
     assert 'id="map-near"' in map_page and "static/near.js" in map_page
+
+
+def test_shortlist_page_and_estimate_are_built(
+    verified_dir: Path, registry: Registry, room: Room, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    shortlist = (out_dir / "shortlist" / "index.html").read_text(encoding="utf-8")
+    assert 'id="shortlist-data"' in shortlist and room.id in shortlist
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert f'data-save-room="{room.id}"' in index
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert 'id="estimate"' in room_page and "static/estimate.js" in room_page

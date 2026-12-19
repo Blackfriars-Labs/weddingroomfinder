@@ -1,0 +1,46 @@
+{% extends "base.html.jinja" %}
+{% block title %}Your shortlist — London ceremony room comparison{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Shortlist</p>
+  <h1>Your shortlist, side by side</h1>
+  <p class="lede" id="shortlist-lede">
+    Save rooms with <span class="save-sample" aria-hidden="true"></span> <strong>Save</strong> on the
+    comparison page or a room page, then compare them here.
+  </p>
+</section>
+
+<section class="panel shortlist-panel" id="shortlist-root" data-root="{{ static_prefix }}">
+  <div class="shortlist-bar">
+    <div class="field">
+      <label class="field-label" for="shortlist-date">Ceremony date</label>
+      <input type="date" id="shortlist-date">
+    </div>
+    <p class="shortlist-shared" id="shortlist-shared" hidden>
+      These rooms come from a shared link.
+      <button type="button" class="quick-clear" id="shortlist-keep">Save them to my shortlist</button>
+    </p>
+    <div class="shortlist-actions">
+      <button type="button" class="near-go" id="shortlist-copy" hidden>Copy link to this shortlist</button>
+      <span class="field-status" id="shortlist-copy-status" aria-live="polite"></span>
+    </div>
+  </div>
+  <p class="shortlist-empty" id="shortlist-empty" hidden>
+    Nothing saved yet. <a href="{{ static_prefix }}/index.html" data-keeps-search>Browse the rooms</a>
+    and press <strong>Save</strong> on the ones you like.
+  </p>
+  <div class="table-scroll shortlist-scroll">
+    <table class="shortlist-table" id="shortlist-table" hidden>
+      <caption class="visually-hidden">Saved rooms, one per column.</caption>
+      <thead><tr id="shortlist-head"><td></td></tr></thead>
+      <tbody id="shortlist-body"></tbody>
+    </table>
+  </div>
+  <p class="toolbar-hint">Prices are the council's published fees. Check your exact date with the council before booking.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script id="shortlist-data" type="application/json">{{ rooms_json | tojson }}</script>
+<script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/shortlist-page.js" defer></script>
+{% endblock %}

@@ -608,6 +608,59 @@ class SiteBuildResult:
     map_sites: int = 0
 
 
+def _money_text(value: Decimal | None) -> str | None:
+    if value is None:
+        return None
+    text = format(value, ",.2f")
+    return text[:-3] if text.endswith(".00") else text
+
+
+def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dict[str, Any]:
+    """One room for the pages' scripts (map pop-ups, shortlist): stated values only."""
+    money = _money_text
+    return {
+        "room_id": row.room_id,
+        "room_name": row.room_name,
+        "authority_id": row.authority_id,
+        "authority_name": row.authority_name,
+        "area": row.area,
+        # Map pages live in map/, so local photos are one level up.
+        "image_url": (
+            f"../photos/{local_photos[row.room_id]}"
+            if local_photos and row.room_id in local_photos
+            else row.image_url
+        ),
+        "capacity": row.capacity_total,
+        # Current fee per table column, with "Thu only" / "from" notes.
+        "day_fees": [
+            {
+                "label": label,
+                "amount": money(cell.amount),
+                "note": cell.note,
+                "several": cell.several,
+                "lines": list(cell.lines),
+                "changes_on": (cell.changes_on.strftime("%-d %b %Y") if cell.changes_on else None),
+            }
+            for (label, _), cell in zip(TABLE_COLUMNS, row.cells, strict=True)
+        ],
+        # Numbers for the map's search: fee per column
+        # (Mon–Thu, Fri, Sat, Sun/bank holiday) and the
+        # weekday tokens the room holds ceremonies on.
+        "options": row.options_json,
+        "available_days": row.available_days,
+        "unclear_days": row.open.unclear,
+        "building": row.building_name,
+        "registrar_fee": money(row.registrar_fee),
+        "room_type": row.room_type.value if row.room_type else None,
+        "room_type_label": row.room_type.label if row.room_type else None,
+        "booking_url": row.booking_url,
+        "address": row.address,
+        "postcode": row.postcode,
+        "location_basis": row.location_basis,
+        "location_source_url": row.location_source_url,
+    }
+
+
 def _map_sites(
     rows: list[IndexRow], local_photos: dict[str, str] | None = None
 ) -> list[dict[str, Any]]:
@@ -639,51 +692,7 @@ def _map_sites(
                 "lowest_fee_value": float(min(fees)) if fees else None,
                 "only_statutory": only_statutory,
                 "rooms": [
-                    {
-                        "room_id": row.room_id,
-                        "room_name": row.room_name,
-                        "authority_id": row.authority_id,
-                        "authority_name": row.authority_name,
-                        "area": row.area,
-                        # Map pages live in map/, so local photos are one level up.
-                        "image_url": (
-                            f"../photos/{local_photos[row.room_id]}"
-                            if local_photos and row.room_id in local_photos
-                            else row.image_url
-                        ),
-                        "capacity": row.capacity_total,
-                        # Current fee per table column, with "Thu only" / "from" notes.
-                        "day_fees": [
-                            {
-                                "label": label,
-                                "amount": money(cell.amount),
-                                "note": cell.note,
-                                "several": cell.several,
-                                "lines": list(cell.lines),
-                                "changes_on": (
-                                    cell.changes_on.strftime("%-d %b %Y")
-                                    if cell.changes_on
-                                    else None
-                                ),
-                            }
-                            for (label, _), cell in zip(TABLE_COLUMNS, row.cells, strict=True)
-                        ],
-                        # Numbers for the map's search: fee per column
-                        # (Mon–Thu, Fri, Sat, Sun/bank holiday) and the
-                        # weekday tokens the room holds ceremonies on.
-                        "options": row.options_json,
-                        "available_days": row.available_days,
-                        "unclear_days": row.open.unclear,
-                        "building": row.building_name,
-                        "registrar_fee": money(row.registrar_fee),
-                        "room_type": row.room_type.value if row.room_type else None,
-                        "room_type_label": row.room_type.label if row.room_type else None,
-                        "booking_url": row.booking_url,
-                        "address": row.address,
-                        "postcode": row.postcode,
-                        "location_basis": row.location_basis,
-                        "location_source_url": row.location_source_url,
-                    }
+                    _room_json(row, local_photos)
                     for row in sorted(site_rows, key=lambda r: r.room_name.casefold())
                 ],
             }
@@ -751,6 +760,14 @@ def build_site(
 
     _render(
         env, "guide.html.jinja", out_dir / "guide" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env,
+        "shortlist.html.jinja",
+        out_dir / "shortlist" / "index.html",
+        site=data,
+        rooms_json=[_room_json(row, local_photos) for row in data.index_rows],
+        static_prefix="..",
     )
 
     for page in data.authorities:

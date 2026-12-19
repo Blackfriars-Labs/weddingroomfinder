@@ -49,7 +49,8 @@
       </div>
       <div class="field">
         <label class="field-label" for="budget-input">Budget up to (£)</label>
-        <input type="number" id="budget-input" min="0" step="50" inputmode="numeric" placeholder="e.g. 700">
+        <input type="number" id="budget-input" min="0" step="50" inputmode="numeric" placeholder="e.g. 700" list="budget-input-presets">
+        <datalist id="budget-input-presets"><option value="300"><option value="500"><option value="750"><option value="1000"><option value="1500"></datalist>
       </div>
       {{ where_fields("council-select", "near-input", "extra-filter") }}
       <label class="check-field extra-filter" for="open-only">
@@ -62,10 +63,13 @@
       <legend class="field-label">Kind of ceremony</legend>
       <div class="type-chips">
         {% for value, label in room_type_labels.items() %}
-        <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
-          <input type="checkbox" data-type-label="{{ label }}" data-room-type="{{ value }}" checked>
-          <span>{{ label }}</span>
-        </label>
+        <span class="type-chip-wrap">
+          <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
+            <input type="checkbox" data-type-label="{{ label }}" data-room-type="{{ value }}" checked>
+            <span>{{ label }}</span>
+          </label>
+          <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
+        </span>
         {% endfor %}
       </div>
     </fieldset>
@@ -155,7 +159,8 @@
             data-room-type="{{ row.room_type.value if row.room_type else '' }}"
             data-options="{{ row.options_json | tojson | forceescape }}">
           <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/index.html" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
-          <td class="cell-room" data-label="Room"><a href="rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a></td>
+          <td class="cell-room" data-label="Room" data-value="{{ row.room_name }}"><a href="rooms/{{ row.room_id }}/index.html" data-keeps-search>{{ row.room_name }}</a>
+            <button type="button" class="save-btn" data-save-room="{{ row.room_id }}" aria-pressed="false"><span class="visually-hidden">Save {{ row.room_name }} to your shortlist</span></button></td>
           <td class="cell-type" data-label="Type" data-value="{{ row.room_type.label if row.room_type else '' }}">
             {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
           </td>

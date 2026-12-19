@@ -68,6 +68,8 @@ class FeeOption:
     #: council's words: a time ("before 4pm", "last ceremony 14:30") or a
     #: kind of ceremony ("Enhanced Ceremonies"). None when nothing does.
     variant: str | None = None
+    #: A certificate charge the council states separately for this fee.
+    certificate: Decimal | None = None
 
     def valid_on(self, on: date) -> bool:
         return (self.valid_from is None or self.valid_from <= on) and (
@@ -75,7 +77,8 @@ class FeeOption:
         )
 
     def to_json(self) -> list[Any]:
-        """Compact form for the pages' scripts: [days, amount, from, to, excludes_hire, variant]."""
+        """Compact form for the pages' scripts:
+        [days, amount, from, to, excludes_hire, variant, certificate]."""
         return [
             list(self.days),
             float(self.amount),
@@ -83,6 +86,7 @@ class FeeOption:
             self.valid_to.isoformat() if self.valid_to else None,
             self.excludes_hire,
             self.variant,
+            float(self.certificate) if self.certificate is not None else None,
         ]
 
 
@@ -140,6 +144,7 @@ def fee_options(fees: Iterable[FeeEntry]) -> list[FeeOption]:
             label=fee.day_type,
             excludes_hire=excludes_hire(fee),
             variant=_variant(fee, siblings(fee)),
+            certificate=fee.certificate_fee_gbp,
         )
         for fee in priced
     ]
