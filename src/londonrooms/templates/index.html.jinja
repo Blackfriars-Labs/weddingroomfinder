@@ -1,5 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}London ceremony room comparison{% endblock %}
+{% from "_where.html.jinja" import where_fields with context %}
 {% macro day_cell(cell, label, col) %}
 <td class="num cell-fee" data-label="{{ label }}" data-day-col="{{ col }}" data-sort="{{ cell.amount if cell.amount is not none else '' }}"{% if cell.detail %} title="{{ cell.detail }}{% if cell.conflict %}. The council lists this fee, but its stated bookable days leave this day out: check with the council.{% endif %}"{% endif %}>
   {% if cell.amount is not none %}
@@ -19,7 +20,6 @@
 {% block content %}
 {% set has_types = site.index_rows | selectattr("room_type") | list | length > 0 %}
 {% set authority_count = site.index_rows | map(attribute="authority_id") | unique | list | length %}
-{% set councils = site.index_rows | map(attribute="authority_name") | unique | sort %}
 <section class="hero">
   <p class="eyebrow">London register offices</p>
   <h1>Compare ceremony rooms across London</h1>
@@ -51,13 +51,7 @@
         <label class="field-label" for="budget-input">Budget up to (£)</label>
         <input type="number" id="budget-input" min="0" step="50" inputmode="numeric" placeholder="e.g. 700">
       </div>
-      <div class="field extra-filter">
-        <label class="field-label" for="council-select">Council</label>
-        <select id="council-select">
-          <option value="">Any council</option>
-          {% for name in councils %}<option value="{{ name }}">{{ name | short_council }}</option>{% endfor %}
-        </select>
-      </div>
+      {{ where_fields("council-select", "near-input", "extra-filter") }}
       <label class="check-field extra-filter" for="open-only">
         <input type="checkbox" id="open-only" checked>
         <span>Only rooms open that day</span>
@@ -118,6 +112,7 @@
         <option value="day1:asc">Cheapest Friday</option>
         <option value="day2:asc">Cheapest Saturday</option>
         <option value="day3:asc">Cheapest Sun / bank hol.</option>
+        <option value="distance:asc" disabled>Nearest to your postcode</option>
         <option value="capacity:desc">Largest capacity</option>
         <option value="capacity:asc">Smallest capacity</option>
         <option value="custom" hidden>As sorted by a column</option>
@@ -145,6 +140,7 @@
           <th scope="col">Address</th>
           <th scope="col" data-col="available" data-sort-type="number" data-unit="gbp" title="The fee for your date's day, and whether the room holds ceremonies on that day of the week. Your date may already be booked.">On your date</th>
           <th scope="col" data-col="summary" data-type="number" data-unit="gbp" class="cell-summary">Price from</th>
+          <th scope="col" data-col="distance" data-type="number" data-unit="km" class="num cell-distance">Distance</th>
         </tr>
       </thead>
       <tbody>
@@ -153,6 +149,9 @@
             data-unclear="{{ row.open.unclear | join(',') }}"
             data-capacity="{{ row.capacity_total if row.capacity_total is not none else '' }}"
             data-council="{{ row.authority_name }}"
+            data-area="{{ row.area }}"
+            data-lat="{{ row.lat if row.lat is not none else '' }}"
+            data-lng="{{ row.lng if row.lng is not none else '' }}"
             data-room-type="{{ row.room_type.value if row.room_type else '' }}"
             data-options="{{ row.options_json | tojson | forceescape }}">
           <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/index.html" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
@@ -181,7 +180,9 @@
           <td class="cell-summary" data-sort="{{ pf.amount if pf else '' }}">
             {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}</span>{% endif %}
             {% if row.capacity_total is not none %}<span class="summary-cap">up to {{ row.capacity_total }} guests</span>{% endif %}
+            <span class="summary-distance" hidden></span>
           </td>
+          <td class="num cell-distance" data-label="Distance" data-sort="">–</td>
         </tr>
         {% endfor %}
       </tbody>
@@ -197,5 +198,6 @@
 {% endblock %}
 {% block scripts %}
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/near.js" defer></script>
 <script src="{{ static_prefix }}/static/compare.js" defer></script>
 {% endblock %}

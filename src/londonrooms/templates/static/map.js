@@ -154,6 +154,9 @@
   }
 
   var councilSelect = document.getElementById("map-council");
+  var Near = window.LondonRoomsNear;
+  var nearPoint = null;
+  var nearMarker = null;
 
   function currentSearch() {
     var types = {};
@@ -190,7 +193,7 @@
   }
 
   function roomMatches(room, q) {
-    if (q.council && room.authority_name !== q.council) return false;
+    if (q.council && !Near.matchesWhere(q.council, room.authority_name, room.area)) return false;
     if (room.room_type && q.types[room.room_type] === false) return false;
     if (q.guests !== null && (room.capacity === null || room.capacity < q.guests)) return false;
     if (
@@ -244,6 +247,10 @@
     var q = currentSearch();
     var rooms = entry.rooms;
     var wrap = el("div", "id-card-stack");
+    if (nearPoint) {
+      var d = Near.km(nearPoint, entry.site);
+      wrap.appendChild(el("p", "near-note", Near.formatKm(d) + " from " + nearPoint.label + ", as the crow flies"));
+    }
     if (entry.site.rooms.length === 1) {
       wrap.appendChild(idCard(rooms[0], false));
       return wrap;
@@ -470,17 +477,44 @@
           " venue" + (entries.length === 1 ? "" : "s") + (shownRooms === 1 ? " matches" : " match")
         : "";
     }
-    if (clearBtn) clearBtn.hidden = !searching;
+    if (clearBtn) clearBtn.hidden = !(searching || nearPoint);
     var placed = document.getElementById("map-placed");
     if (placed) placed.hidden = searching;
     return entries;
   }
 
   // After a search changes: redraw, show the matching venues, remember the search.
+  // Show the postcode and the three nearest matching venues around it.
+  function fitNear(entries) {
+    var nearest = entries.slice().sort(function (a, b) {
+      return Near.km(nearPoint, a.site) - Near.km(nearPoint, b.site);
+    }).slice(0, 3);
+    var points = [[nearPoint.lat, nearPoint.lng]].concat(nearest.map(function (e) { return [e.site.lat, e.site.lng]; }));
+    map.fitBounds(points, { padding: [60, 60], maxZoom: 14 });
+  }
+
+  function setNear(point) {
+    nearPoint = point;
+    if (nearMarker) { nearMarker.remove(); nearMarker = null; }
+    if (point) {
+      var label = document.createElement("span");
+      label.className = "near-pin";
+      label.textContent = point.label;
+      nearMarker = L.marker([point.lat, point.lng], {
+        icon: L.divIcon({ className: "near-pin-wrap", html: label, iconSize: null }),
+        interactive: false,
+        keyboard: false,
+        zIndexOffset: 1000,
+      }).addTo(map);
+    }
+  }
+
   function onSearch() {
     var entries = render();
     var q = currentSearch();
-    if (isSearching(q) && entries.length) {
+    if (nearPoint && entries.length) {
+      fitNear(entries);
+    } else if (isSearching(q) && entries.length) {
       map.fitBounds(entries.map(function (e) { return [e.site.lat, e.site.lng]; }), {
         padding: [48, 48],
         maxZoom: 14,
@@ -514,6 +548,12 @@
       box.checked = saved.hide.indexOf(box.getAttribute("data-room-type")) === -1;
     });
   })();
+  var near = Near.wire(document.getElementById("map-near"), function (point) {
+    setNear(point);
+    onSearch();
+    if (!point) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
+  });
+  if (near && near.point) setNear(near.point);
   if (window.location.hash) render();
   else onSearch();
   map.on("zoomend", render);
@@ -529,6 +569,8 @@
       [dateInput, guestsInput, budgetInput].forEach(function (input) { if (input) input.value = ""; });
       if (councilSelect) councilSelect.value = "";
       typeBoxes.forEach(function (box) { box.checked = true; });
+      if (near) near.clear();
+      setNear(null);
       onSearch();
       map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
     });

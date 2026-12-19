@@ -471,3 +471,25 @@ def test_rooms_carry_a_from_price_for_cards(
     assert 'class="view-switch"' in index and 'class="cell-summary"' in index
     authority = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
     assert "summary-price" in authority
+
+
+def test_every_london_council_has_one_area() -> None:
+    from londonrooms.site import LONDON_AREAS, area_of
+
+    ids = [i for ids in LONDON_AREAS.values() for i in ids]
+    assert len(ids) == len(set(ids)) == 33
+    assert area_of("westminster") == "Central"
+    assert area_of("not-a-council") == "Other"
+
+
+def test_where_search_groups_councils_and_marks_uncovered_ones(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "<optgroup" in index and 'value="area:' in index
+    assert 'data-area="' in index and 'id="near-input"' in index
+    assert "static/near.js" in index
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert 'id="map-near"' in map_page and "static/near.js" in map_page

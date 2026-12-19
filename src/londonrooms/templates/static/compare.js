@@ -257,7 +257,7 @@
   // Why a row is hidden by the quick search, or null when it is shown.
   // Unpublished values never pass a set criterion.
   function quickReason(row, q) {
-    if (q.council && row.getAttribute("data-council") !== q.council) return "council";
+    if (q.council && !Near.matchesWhere(q.council, row.getAttribute("data-council"), row.getAttribute("data-area"))) return "council";
     var type = row.getAttribute("data-room-type");
     if (type && q.hide.indexOf(type) !== -1) return "type";
     if (q.guests !== null) {
@@ -283,7 +283,7 @@
     "over-budget": "over your budget",
     "no-fee": "no fee published for that day",
     "venue-hire": "need separate venue hire, not in the price",
-    council: "in other councils",
+    council: "outside the part of London you chose",
     type: "kinds of ceremony you unticked",
   };
 
@@ -329,7 +329,7 @@
       if (reasons.column) parts.push(reasons.column + " by a column filter");
       quickHidden.textContent = searching && parts.length ? "Not shown: " + parts.join(" · ") + "." : "";
     }
-    if (quickClear) quickClear.hidden = !(searching || q.date);
+    if (quickClear) quickClear.hidden = !(searching || q.date || table.classList.contains("has-near"));
     renderActiveFilters();
     updateMoreFilters(q);
     Dates.writeSearch({
@@ -354,6 +354,7 @@
       var isMoney = th.getAttribute("data-unit") === "gbp";
       var fmt = function (n) {
         if (isDate) return Dates.niceDate(dayToIso(n));
+        if (th.getAttribute("data-unit") === "km") return Near.formatKm(n);
         return isMoney ? Dates.formatPounds(n) : String(n);
       };
       var range = filter.min <= filter.lo ? "up to " + fmt(filter.max)
@@ -501,6 +502,7 @@
       if (key === "available" && th.getAttribute("data-col") === "available") return h;
       if (key === "capacity" && th.getAttribute("data-col") === "capacity") return h;
       if (key === "price" && th.getAttribute("data-col") === "summary") return h;
+      if (key === "distance" && th.getAttribute("data-col") === "distance") return h;
       if (key === "day" + th.getAttribute("data-day-col")) return h;
     }
     return -1;
@@ -556,8 +558,9 @@
 
   function buildMenu(th, colIndex) {
     var kind = columnKind(colIndex);
-    var sortLabels = th.getAttribute("data-unit") === "gbp"
-      ? ["Cheapest first", "Most expensive first"]
+    var unit = th.getAttribute("data-unit");
+    var sortLabels = unit === "gbp" ? ["Cheapest first", "Most expensive first"]
+      : unit === "km" ? ["Nearest first", "Furthest first"]
       : {
         number: ["Sort Smallest to Largest", "Sort Largest to Smallest"],
         date: ["Sort Earliest to Latest", "Sort Latest to Earliest"],
@@ -977,9 +980,45 @@
       if (councilSelect) councilSelect.value = "";
       typeBoxes.forEach(function (box) { box.checked = true; });
       columnFilters = {};
+      if (near) { near.clear(); setNear(null); }
       refresh();
     });
   }
+
+  // --- Near a postcode: distances, "Nearest first" ---
+  var Near = window.LondonRoomsNear;
+  var distanceCol = columnForKey("distance");
+
+  function setNear(point) {
+    table.classList.toggle("has-near", !!point);
+    for (var r = 0; r < tbody.rows.length; r++) {
+      var row = tbody.rows[r];
+      var cell = distanceCol === -1 ? null : row.cells[distanceCol];
+      var badge = row.querySelector(".summary-distance");
+      var lat = parseFloat(row.getAttribute("data-lat"));
+      var lng = parseFloat(row.getAttribute("data-lng"));
+      var known = point && !isNaN(lat) && !isNaN(lng);
+      var d = known ? Near.km(point, { lat: lat, lng: lng }) : null;
+      if (cell) {
+        cell.setAttribute("data-sort", d === null ? "" : d.toFixed(2));
+        cell.textContent = d === null ? "\u2013" : Near.formatKm(d);
+      }
+      if (badge) {
+        badge.hidden = !point;
+        badge.textContent = !point ? "" : d === null ? "distance unknown" : Near.formatKm(d) + " away";
+      }
+    }
+    var option = sortSelect && sortSelect.querySelector('option[value="distance:asc"]');
+    if (option) option.disabled = !point;
+    if (point && distanceCol !== -1) sortBy(distanceCol, true);
+    else if (!point && sortState.index === distanceCol) sortByCouncil();
+  }
+
+  var near = Near.wire(document.getElementById("near-input"), function (point) {
+    setNear(point);
+    applyAllFilters();
+  });
+  if (near && near.point) setNear(near.point);
 
   // --- Cards or table (wider screens; phones always show cards) ---
   var panel = document.querySelector(".compare-panel");

@@ -179,6 +179,10 @@ class IndexRow:
     booking_url: str | None = None
 
     @property
+    def area(self) -> str:
+        return area_of(self.authority_id)
+
+    @property
     def available_days(self) -> list[str]:
         return self.open.days
 
@@ -230,6 +234,65 @@ class PriceFrom:
     stale: bool
 
 
+#: Parts of London, as the London Plan's five sub-regions draw them. Used only
+#: to group councils in the search; a council missing here goes under "Other".
+LONDON_AREAS: dict[str, tuple[str, ...]] = {
+    "Central": (
+        "camden", "city-of-london", "islington", "kensington-and-chelsea",
+        "lambeth", "southwark", "westminster",
+    ),
+    "East": (
+        "barking-and-dagenham", "bexley", "greenwich", "hackney", "havering",
+        "lewisham", "newham", "redbridge", "tower-hamlets", "waltham-forest",
+    ),
+    "North": ("barnet", "enfield", "haringey"),
+    "South": (
+        "bromley", "croydon", "kingston-upon-thames", "merton",
+        "richmond-upon-thames", "sutton", "wandsworth",
+    ),
+    "West": (
+        "brent", "ealing", "hammersmith-and-fulham", "harrow", "hillingdon", "hounslow",
+    ),
+}  # fmt: skip
+
+
+def area_of(authority_id: str) -> str:
+    for area, ids in LONDON_AREAS.items():
+        if authority_id in ids:
+            return area
+    return "Other"
+
+
+@dataclass(frozen=True)
+class AreaCouncil:
+    name: str
+    #: False when no rooms of this council are published yet.
+    covered: bool
+
+
+@dataclass(frozen=True)
+class CouncilArea:
+    name: str
+    councils: list[AreaCouncil]
+
+
+def _council_areas(registry: Registry, covered_ids: set[str]) -> list[CouncilArea]:
+    grouped: dict[str, list[AreaCouncil]] = {}
+    for authority in registry.authorities:
+        grouped.setdefault(area_of(authority.id), []).append(
+            AreaCouncil(name=authority.name, covered=authority.id in covered_ids)
+        )
+    order = [*LONDON_AREAS, "Other"]
+    return [
+        CouncilArea(
+            name=area,
+            councils=sorted(grouped[area], key=lambda c: short_council(c.name).casefold()),
+        )
+        for area in order
+        if area in grouped
+    ]
+
+
 @dataclass
 class SiteData:
     """Everything the templates render, assembled from every verified authority."""
@@ -239,6 +302,8 @@ class SiteData:
     generated_at: datetime
     #: Registry authorities with no published rooms yet (names), so the site can say so.
     uncovered: list[str] = field(default_factory=list)
+    #: Every registry council grouped by part of London, for the "where" search.
+    areas: list[CouncilArea] = field(default_factory=list)
 
     @property
     def row_by_id(self) -> dict[str, IndexRow]:
@@ -439,6 +504,7 @@ def load_site_data(
             for a in registry.authorities
             if a.id not in {p.authority_id for p in authorities}
         ),
+        areas=_council_areas(registry, {p.authority_id for p in authorities}),
     )
 
 
@@ -578,6 +644,7 @@ def _map_sites(
                         "room_name": row.room_name,
                         "authority_id": row.authority_id,
                         "authority_name": row.authority_name,
+                        "area": row.area,
                         # Map pages live in map/, so local photos are one level up.
                         "image_url": (
                             f"../photos/{local_photos[row.room_id]}"

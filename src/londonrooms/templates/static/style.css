@@ -1815,3 +1815,61 @@ table.compare .cell-summary { display: none; }
 .results-sort .field-label { display: block; margin-bottom: 0.3rem; }
 /* With a date, the price that matters is in "On your date": no second price. */
 table.compare:not(.no-date) .cell-summary .summary-price { display: none; }
+
+/* ==========================================================================
+   Where: part of London or council, and distance from a postcode (chunk 10)
+   ========================================================================== */
+.near-input { display: flex; gap: 0.35rem; }
+.near-input input { width: 8.5rem; text-transform: uppercase; }
+.near-input input::placeholder { text-transform: none; }
+.near-go {
+  height: 2.5rem; padding: 0 0.8rem; border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--fg); font: inherit; font-weight: 600; cursor: pointer;
+}
+.near-go:hover { border-color: var(--accent); color: var(--accent); }
+.field-status { display: block; min-height: 1.1em; margin-top: 0.25rem; font-size: 0.75rem; color: var(--muted); max-width: 16rem; }
+.field-status.is-error { color: var(--no-fg, #9b2c2c); }
+.summary-distance { font-size: 0.85rem; font-weight: 600; color: var(--accent); }
+table.compare .cell-distance { display: none; }
+table.compare.has-near .cell-distance { display: table-cell; }
+@media (min-width: 761px) {
+  .view-cards table.compare.has-near .cell-distance { display: none; }
+}
+@media (max-width: 760px) {
+  table.compare.has-near tbody tr td.cell-distance { display: none; }
+}
+table.compare.has-near th:nth-child(10), table.compare.has-near td:nth-child(10) { width: 9%; }
+table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13) { width: 6%; }
+/* The postcode on the map: a dark label with a dot under it. */
+.near-pin-wrap { background: none; border: 0; }
+.near-pin {
+  position: absolute; transform: translate(-50%, calc(-100% - 8px)); white-space: nowrap;
+  padding: 0.2rem 0.55rem; border-radius: 999px; background: var(--fg); color: var(--bg);
+  font-size: 0.75rem; font-weight: 600; box-shadow: var(--shadow);
+}
+.near-pin::after {
+  content: ""; position: absolute; left: 50%; bottom: -10px; width: 10px; height: 10px; margin-left: -5px;
+  border-radius: 50%; background: var(--fg); border: 2px solid var(--bg);
+}
+.near-note { margin: 0 0 0.5rem; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+.near-input input {
+  box-sizing: border-box; height: 2.5rem; padding: 0 0.65rem; line-height: normal;
+  font: inherit; color: inherit; background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+}
+#council-select, #map-council { max-width: 15rem; }
+/* The status sits under the field without pushing the row's boxes out of line. */
+.near-field { position: relative; }
+.near-field .field-status { position: absolute; top: 100%; left: 0; width: max-content; max-width: 22rem; margin-top: 0.2rem; }
+.near-field .field-status:empty { display: none; }
+.quick-search, .map-filters { row-gap: 1.6rem; }
+@media (max-width: 760px) {
+  #council-select, #map-council { max-width: none; }
+  .near-input { width: 100%; }
+  .near-input input { flex: 1; width: auto; }
+  .near-field .field-status { position: static; max-width: none; }
+  .quick-search, .map-filters { row-gap: 0.75rem; }
+}
+.toolbar .quick-search:has(.field-status:not(:empty)) { margin-bottom: 0.9rem; }
+.map-filters:has(.field-status:not(:empty)) { padding-bottom: 0.9rem; }
+.near-note { padding-right: 1.75rem; }
