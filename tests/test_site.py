@@ -518,3 +518,18 @@ def test_home_page_has_a_guided_start_hidden_until_scripts_run(
     assert 'id="guided" aria-labelledby="guided-title" hidden' in index
     assert "static/guided.js" in index
     assert index.count('class="guided-step"') == 4
+
+
+def test_map_counts_every_room_with_the_tables_search_rule(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    # Rooms without a pin still count: their data is on the page too.
+    assert 'id="map-unmapped"' in map_page and 'id="map-open-only"' in map_page
+    dates_js = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
+    map_js = (out_dir / "static" / "map.js").read_text(encoding="utf-8")
+    compare_js = (out_dir / "static" / "compare.js").read_text(encoding="utf-8")
+    assert "function searchReason" in dates_js
+    assert "Dates.searchReason" in map_js and "Dates.searchReason" in compare_js

@@ -158,11 +158,18 @@
   var nearPoint = null;
   var nearMarker = null;
 
+  var openOnlyBox = document.getElementById("map-open-only");
+  // Every room, including those without a pin, for the counts.
+  var unmappedRooms = [];
+  try { unmappedRooms = JSON.parse(document.getElementById("map-unmapped").textContent); } catch (e) { unmappedRooms = []; }
+  var allRooms = [];
+  sites.forEach(function (site) { allRooms = allRooms.concat(site.rooms); });
+  allRooms = allRooms.concat(unmappedRooms);
+  var hiddenEl = document.getElementById("map-hidden");
+
+  // Same search as the comparison table (Dates.searchReason), so both pages
+  // count the same rooms.
   function currentSearch() {
-    var types = {};
-    typeBoxes.forEach(function (box) {
-      types[box.getAttribute("data-room-type")] = box.checked;
-    });
     var error = document.getElementById("map-date-error");
     if (error && dateInput) error.hidden = !(dateInput.validity && dateInput.validity.badInput);
     return {
@@ -170,18 +177,31 @@
       date: dateInput && dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null,
       guests: numberFrom(guestsInput),
       budget: numberFrom(budgetInput),
-      types: types,
+      hide: typeBoxes
+        .filter(function (box) { return !box.checked; })
+        .map(function (box) { return box.getAttribute("data-room-type"); }),
+      openOnly: !openOnlyBox || openOnlyBox.checked,
     };
   }
 
   function isSearching(q) {
-    return (
-      !!q.council ||
-      q.date !== null ||
-      q.guests !== null ||
-      q.budget !== null ||
-      typeBoxes.some(function (box) { return !box.checked; })
-    );
+    return Dates.isSearching(q);
+  }
+
+  // A map room as the shared search rule sees it.
+  function asSearchRoom(room) {
+    if (!room.__search) {
+      room.__search = {
+        council: room.authority_name,
+        area: room.area,
+        type: room.room_type,
+        capacity: room.capacity,
+        days: room.available_days || [],
+        unclear: room.unclear_days || [],
+        options: room.options || [],
+      };
+    }
+    return room.__search;
   }
 
   // The fee that answers "what would this cost?": that day's fee when a date
@@ -193,23 +213,7 @@
   }
 
   function roomMatches(room, q) {
-    if (q.council && !Near.matchesWhere(q.council, room.authority_name, room.area)) return false;
-    if (room.room_type && q.types[room.room_type] === false) return false;
-    if (q.guests !== null && (room.capacity === null || room.capacity < q.guests)) return false;
-    if (
-      q.date &&
-      !Dates.openOn(room.available_days || [], q.date) &&
-      (room.unclear_days || []).indexOf(Dates.DAY_NAMES[q.date.getDay()]) === -1
-    ) {
-      return false;
-    }
-    if (q.budget !== null) {
-      // Same rule as the table: venue hire is not in the price, so the total
-      // cannot be checked against a budget.
-      var quote = relevantQuote(room, q);
-      if (!quote || quote.amount > q.budget || quote.excludesHire) return false;
-    }
-    return true;
+    return Dates.searchReason(asSearchRoom(room), q) === null;
   }
 
   var formatPounds = Dates.formatPounds;
@@ -471,11 +475,26 @@
     });
 
     var searching = isSearching(q);
+    // Count every room, pinned or not, exactly as the table does.
+    var reasons = {};
+    var matching = 0;
+    allRooms.forEach(function (room) {
+      var reason = Dates.searchReason(asSearchRoom(room), q);
+      if (reason) reasons[reason] = (reasons[reason] || 0) + 1;
+      else matching++;
+    });
+    var offMap = matching - shownRooms;
     if (resultEl) {
       resultEl.textContent = searching
-        ? shownRooms + " room" + (shownRooms === 1 ? "" : "s") + " at " + entries.length +
-          " venue" + (entries.length === 1 ? "" : "s") + (shownRooms === 1 ? " matches" : " match")
+        ? matching + " of " + allRooms.length + " rooms match" +
+          (entries.length ? ", at " + entries.length + " venue" + (entries.length === 1 ? "" : "s") : "")
         : "";
+    }
+    if (hiddenEl) {
+      var extra = offMap > 0
+        ? [offMap + " matching room" + (offMap === 1 ? "" : "s") + " not on the map yet (listed below it)"]
+        : [];
+      hiddenEl.textContent = searching ? Dates.hiddenSummary(reasons, extra) : "";
     }
     if (clearBtn) clearBtn.hidden = !(searching || nearPoint);
     var placed = document.getElementById("map-placed");
@@ -530,6 +549,7 @@
       hide: typeBoxes
         .filter(function (box) { return !box.checked; })
         .map(function (box) { return box.getAttribute("data-room-type"); }),
+      openOnly: !openOnlyBox || openOnlyBox.checked,
     });
   }
 
@@ -546,6 +566,7 @@
     if (guestsInput && saved.guests) guestsInput.value = saved.guests;
     if (budgetInput && saved.budget) budgetInput.value = saved.budget;
     if (councilSelect && saved.council) councilSelect.value = saved.council;
+    if (openOnlyBox) openOnlyBox.checked = saved.openOnly;
     typeBoxes.forEach(function (box) {
       box.checked = saved.hide.indexOf(box.getAttribute("data-room-type")) === -1;
     });
@@ -565,11 +586,13 @@
     if (input) input.addEventListener("change", onSearch);
   });
   if (councilSelect) councilSelect.addEventListener("change", onSearch);
+  if (openOnlyBox) openOnlyBox.addEventListener("change", onSearch);
   typeBoxes.forEach(function (box) { box.addEventListener("change", onSearch); });
   if (clearBtn) {
     clearBtn.addEventListener("click", function () {
       [dateInput, guestsInput, budgetInput].forEach(function (input) { if (input) input.value = ""; });
       if (councilSelect) councilSelect.value = "";
+      if (openOnlyBox) openOnlyBox.checked = true;
       typeBoxes.forEach(function (box) { box.checked = true; });
       if (near) near.clear();
       setNear(null);

@@ -251,6 +251,8 @@
       council: params.get("council") || "",
       hide: (params.get("hide") || "").split(",").filter(Boolean),
       sort: params.get("sort") || "",
+      // "Only rooms open that day" is on unless the URL says open=all.
+      openOnly: params.get("open") !== "all",
     };
   }
 
@@ -262,6 +264,7 @@
     if (state.council) params.set("council", state.council);
     if (state.hide && state.hide.length) params.set("hide", state.hide.join(","));
     if (state.sort) params.set("sort", state.sort);
+    if (state.openOnly === false) params.set("open", "all");
     var query = params.toString();
     var url = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
     window.history.replaceState(null, "", url);
@@ -273,7 +276,66 @@
     }
   }
 
+  // --- One search rule for the table and the map ---
+  // room: {council, area, type, capacity (number|null), days, unclear, options}
+  // q: {date (Date|null), guests, budget (numbers|null), council ("", "area:X"
+  // or a name), hide (room types unticked), openOnly}
+  // Returns why the room is not shown (a SEARCH_REASONS key), or null.
+  // Unpublished values never pass a set criterion.
+  var SEARCH_REASONS = {
+    "too-small": "too small for your guests",
+    "no-capacity": "capacity not published",
+    closed: "not open on that day of the week",
+    "over-budget": "over your budget",
+    "no-fee": "no fee published for that day",
+    "venue-hire": "need separate venue hire, not in the price",
+    council: "outside the part of London you chose",
+    type: "kinds of ceremony you unticked",
+  };
+
+  function searchReason(room, q) {
+    if (q.council) {
+      var inPlace = q.council.indexOf("area:") === 0
+        ? room.area === q.council.slice(5)
+        : room.council === q.council;
+      if (!inPlace) return "council";
+    }
+    if (room.type && q.hide.indexOf(room.type) !== -1) return "type";
+    if (q.guests !== null) {
+      if (room.capacity === null) return "no-capacity";
+      if (room.capacity < q.guests) return "too-small";
+    }
+    if (q.date && q.openOnly && !openOn(room.days, q.date) &&
+        room.unclear.indexOf(DAY_NAMES[q.date.getDay()]) === -1) return "closed";
+    if (q.budget !== null) {
+      var quote = quoteFor(room.options, q.date);
+      if (!quote) return "no-fee";
+      if (quote.amount > q.budget) return "over-budget";
+      // The venue hire is not in the price, so the total cannot be checked.
+      if (quote.excludesHire) return "venue-hire";
+    }
+    return null;
+  }
+
+  function isSearching(q) {
+    return q.guests !== null || q.budget !== null || !!q.council || q.hide.length > 0 || !!(q.date && q.openOnly);
+  }
+
+  // "Not shown: 3 too small for your guests · 2 over your budget." (or "")
+  function hiddenSummary(reasons, extra) {
+    var parts = [];
+    Object.keys(SEARCH_REASONS).forEach(function (key) {
+      if (reasons[key]) parts.push(reasons[key] + " " + SEARCH_REASONS[key]);
+    });
+    (extra || []).forEach(function (text) { parts.push(text); });
+    return parts.length ? "Not shown: " + parts.join(" \u00b7 ") + "." : "";
+  }
+
   window.LondonRoomsDates = {
+    searchReason: searchReason,
+    isSearching: isSearching,
+    hiddenSummary: hiddenSummary,
+    SEARCH_REASONS: SEARCH_REASONS,
     feeOn: feeOn,
     cheapestToday: cheapestToday,
     quoteFor: quoteFor,

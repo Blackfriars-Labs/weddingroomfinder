@@ -31,6 +31,10 @@
         <datalist id="map-budget-presets"><option value="300"><option value="500"><option value="750"><option value="1000"><option value="1500"></datalist>
       </div>
       {{ where_fields("map-council", "map-near") }}
+      <label class="check-field" for="map-open-only">
+        <input type="checkbox" id="map-open-only" checked>
+        <span>Only rooms open that day</span>
+      </label>
       <fieldset class="type-filter">
         <legend class="field-label">Kind of ceremony</legend>
         <div class="type-chips">
@@ -45,8 +49,11 @@
           {% endfor %}
         </div>
       </fieldset>
-      <p class="quick-result" id="map-result" aria-live="polite"></p>
-      <button type="button" class="quick-clear" id="map-clear" hidden>Clear search</button>
+      <div class="map-summary" aria-live="polite">
+        <p class="quick-result" id="map-result"></p>
+        <button type="button" class="quick-clear" id="map-clear" hidden>Clear search</button>
+        <p class="quick-hidden" id="map-hidden"></p>
+      </div>
     </div>
     <details class="how-to">
       <summary>How the map works</summary>
@@ -93,6 +100,7 @@
 
 <script id="room-type-descriptions" type="application/json">{{ room_type_descriptions | tojson }}</script>
 <script id="map-data" type="application/json">{{ map_sites | tojson }}</script>
+<script id="map-unmapped" type="application/json">{{ unmapped_json | tojson }}</script>
 {% endblock %}
 {% block scripts %}
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"

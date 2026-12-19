@@ -254,38 +254,27 @@
     };
   }
 
-  // Why a row is hidden by the quick search, or null when it is shown.
-  // Unpublished values never pass a set criterion.
-  function quickReason(row, q) {
-    if (q.council && !Near.matchesWhere(q.council, row.getAttribute("data-council"), row.getAttribute("data-area"))) return "council";
-    var type = row.getAttribute("data-room-type");
-    if (type && q.hide.indexOf(type) !== -1) return "type";
-    if (q.guests !== null) {
+  // A row as the shared search rule (Dates.searchReason) sees it; the map
+  // uses the same rule, so both pages count the same rooms.
+  function rowRoom(row) {
+    if (!row.__room) {
       var cap = row.getAttribute("data-capacity");
-      if (cap === "") return "no-capacity";
-      if (Number(cap) < q.guests) return "too-small";
+      row.__room = {
+        council: row.getAttribute("data-council"),
+        area: row.getAttribute("data-area"),
+        type: row.getAttribute("data-room-type") || null,
+        capacity: cap === "" || cap === null ? null : Number(cap),
+        days: (row.getAttribute("data-days") || "").split(",").filter(Boolean),
+        unclear: (row.getAttribute("data-unclear") || "").split(",").filter(Boolean),
+        options: rowOptions(row),
+      };
     }
-    if (q.date && q.openOnly && !rowOpenOn(row, q.date) && !rowUnclearOn(row, q.date)) return "closed";
-    if (q.budget !== null) {
-      var quote = Dates.quoteFor(rowOptions(row), q.date);
-      if (!quote) return "no-fee";
-      if (quote.amount > q.budget) return "over-budget";
-      // The venue hire is not in the price, so the total cannot be checked.
-      if (quote.excludesHire) return "venue-hire";
-    }
-    return null;
+    return row.__room;
   }
 
-  var REASON_TEXT = {
-    "too-small": "too small for your guests",
-    "no-capacity": "capacity not published",
-    closed: "not open on that day of the week",
-    "over-budget": "over your budget",
-    "no-fee": "no fee published for that day",
-    "venue-hire": "need separate venue hire, not in the price",
-    council: "outside the part of London you chose",
-    type: "kinds of ceremony you unticked",
-  };
+  function quickReason(row, q) {
+    return Dates.searchReason(rowRoom(row), q);
+  }
 
   function applyAllFilters() {
     var q = quickSearch();
@@ -315,19 +304,13 @@
       describeHeader(h);
     }
 
-    var searching =
-      q.guests !== null || q.budget !== null || !!q.council || q.hide.length > 0 ||
-      (q.date && q.openOnly) || Object.keys(columnFilters).length > 0;
+    var searching = Dates.isSearching(q) || Object.keys(columnFilters).length > 0;
     if (quickResult) {
       quickResult.textContent = searching ? shown + " of " + tbody.rows.length + " rooms match" : "";
     }
     if (quickHidden) {
-      var parts = [];
-      Object.keys(REASON_TEXT).forEach(function (key) {
-        if (reasons[key]) parts.push(reasons[key] + " " + REASON_TEXT[key]);
-      });
-      if (reasons.column) parts.push(reasons.column + " by a column filter");
-      quickHidden.textContent = searching && parts.length ? "Not shown: " + parts.join(" · ") + "." : "";
+      var extra = reasons.column ? [reasons.column + " by a column filter (this page only)"] : [];
+      quickHidden.textContent = searching ? Dates.hiddenSummary(reasons, extra) : "";
     }
     if (quickClear) quickClear.hidden = !(searching || q.date || table.classList.contains("has-near"));
     renderActiveFilters();
@@ -348,6 +331,7 @@
       council: q.council,
       hide: q.hide,
       sort: sort,
+      openOnly: q.openOnly,
     });
   }
 
@@ -995,6 +979,7 @@
       if (guestsInput) guestsInput.value = "";
       if (budgetInput) budgetInput.value = "";
       if (councilSelect) councilSelect.value = "";
+      if (openOnly) openOnly.checked = true;
       typeBoxes.forEach(function (box) { box.checked = true; });
       columnFilters = {};
       if (near) { near.clear(); setNear(null); }
@@ -1068,6 +1053,7 @@
     if (guestsInput && saved.guests) guestsInput.value = saved.guests;
     if (budgetInput && saved.budget) budgetInput.value = saved.budget;
     if (councilSelect && saved.council) councilSelect.value = saved.council;
+    if (openOnly) openOnly.checked = saved.openOnly;
     typeBoxes.forEach(function (box) {
       box.checked = saved.hide.indexOf(box.getAttribute("data-room-type")) === -1;
     });

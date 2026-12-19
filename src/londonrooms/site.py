@@ -755,6 +755,7 @@ def build_site(
         site=data,
         map_sites=map_sites,
         unmapped_rows=[row for row in data.index_rows if row.lat is None],
+        unmapped_json=[_room_json(row, local_photos) for row in data.index_rows if row.lat is None],
         static_prefix="..",
     )
 
