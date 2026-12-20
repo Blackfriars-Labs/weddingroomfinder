@@ -533,3 +533,36 @@ def test_map_counts_every_room_with_the_tables_search_rule(
     compare_js = (out_dir / "static" / "compare.js").read_text(encoding="utf-8")
     assert "function searchReason" in dates_js
     assert "Dates.searchReason" in map_js and "Dates.searchReason" in compare_js
+
+
+def test_budget_has_a_minimum_and_a_maximum_with_a_slider(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    for page, min_id, max_id in (
+        (index, "budget-min-input", "budget-input"),
+        (map_page, "map-budget-min", "map-budget"),
+    ):
+        assert f'id="{min_id}"' in page and f'id="{max_id}"' in page
+        assert 'data-slide="min"' in page and 'data-slide="max"' in page
+        assert "budget.js" in page
+    dates_js = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
+    assert '"budgetmin"' in dates_js and '"under-budget"' in dates_js
+
+
+def test_budget_slider_tops_out_at_the_dearest_current_fee(
+    verified_dir: Path, registry: Registry
+) -> None:
+    from londonrooms.site import load_site_data
+
+    data = load_site_data(verified_dir, registry)
+    ceiling = data.budget_ceiling
+    assert ceiling % 100 == 0
+    dearest = max(
+        (o.amount for row in data.index_rows for o in row.options if o.days), default=None
+    )
+    if dearest is not None:
+        assert ceiling >= dearest

@@ -66,7 +66,9 @@
     remember();
     setField("day-select", answers.date, "change");
     setField("guests-input", answers.guests, "input");
+    setField("budget-min-input", "", "input");
     setField("budget-input", answers.budget, "input");
+    if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
     setField("council-select", answers.where, "change");
     var sort = document.getElementById("sort-select");
     if (answers.postcode) {

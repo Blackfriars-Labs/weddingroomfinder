@@ -224,6 +224,7 @@
 
   var guestsInput = document.getElementById("guests-input");
   var budgetInput = document.getElementById("budget-input");
+  var budgetMinInput = document.getElementById("budget-min-input");
   var councilSelect = document.getElementById("council-select");
   var openOnly = document.getElementById("open-only");
   var quickResult = document.getElementById("quick-result");
@@ -248,6 +249,7 @@
       date: chosenDate(),
       guests: numberFrom(guestsInput),
       budget: numberFrom(budgetInput),
+      budgetMin: numberFrom(budgetMinInput),
       council: councilSelect ? councilSelect.value : "",
       hide: hiddenTypes(),
       openOnly: !!(openOnly && openOnly.checked),
@@ -328,6 +330,7 @@
       date: daySelect ? daySelect.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
+      budgetMin: budgetMinInput ? budgetMinInput.value : "",
       council: q.council,
       hide: q.hide,
       sort: sort,
@@ -962,7 +965,7 @@
     if (sortState.index !== -1) sortBy(sortState.index, sortState.ascending);
     applyAllFilters();
   }
-  [guestsInput, budgetInput].forEach(function (input) {
+  [guestsInput, budgetInput, budgetMinInput].forEach(function (input) {
     if (input) input.addEventListener("input", applyAllFilters);
   });
   if (daySelect) {
@@ -978,6 +981,8 @@
       if (daySelect) daySelect.value = "";
       if (guestsInput) guestsInput.value = "";
       if (budgetInput) budgetInput.value = "";
+      if (budgetMinInput) budgetMinInput.value = "";
+      if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
       if (councilSelect) councilSelect.value = "";
       if (openOnly) openOnly.checked = true;
       typeBoxes.forEach(function (box) { box.checked = true; });
@@ -1052,6 +1057,8 @@
     if (daySelect && saved.date) daySelect.value = saved.date;
     if (guestsInput && saved.guests) guestsInput.value = saved.guests;
     if (budgetInput && saved.budget) budgetInput.value = saved.budget;
+    if (budgetMinInput && saved.budgetMin) budgetMinInput.value = saved.budgetMin;
+    if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
     if (councilSelect && saved.council) councilSelect.value = saved.council;
     if (openOnly) openOnly.checked = saved.openOnly;
     typeBoxes.forEach(function (box) {

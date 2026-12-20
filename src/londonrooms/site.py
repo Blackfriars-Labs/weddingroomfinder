@@ -14,6 +14,7 @@ lookup on the index page. No client-side framework; see the README for why.
 
 from __future__ import annotations
 
+import math
 import shutil
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -312,6 +313,21 @@ class SiteData:
     @property
     def room_type_by_id(self) -> dict[str, RoomType]:
         return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
+
+    @property
+    def budget_ceiling(self) -> int:
+        """Top of the budget slider: the dearest fee still valid when the site
+        was built, rounded up to the next £100 (a typed budget can go higher)."""
+        today = self.generated_at.date()
+        amounts = [
+            option.amount
+            for row in self.index_rows
+            for option in row.options
+            if option.days and (option.valid_to is None or option.valid_to >= today)
+        ]
+        if not amounts:
+            return 1000
+        return max(100, math.ceil(max(amounts) / 100) * 100)
 
 
 def short_council(name: str) -> str:

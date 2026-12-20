@@ -1670,7 +1670,7 @@ table.compare tbody tr:nth-child(even) td.is-chosen-day { background: color-mix(
 }
 @media (max-width: 760px) {
   .quick-search { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.6rem 0.75rem; }
-  .quick-search > .field:first-child, .quick-search > .extra-filter { grid-column: 1 / -1; }
+  .quick-search > .field:first-child, .quick-search .extra-filter { grid-column: 1 / -1; }
   .quick-summary { min-height: 0; }
   .quick-summary:not(:has(.quick-result:not(:empty))) { display: none; }
 }
@@ -2015,6 +2015,54 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
 }
 .guided-answer input[type="text"] { width: 9rem; text-transform: uppercase; }
 .guided-answer input[type="text"]::placeholder { text-transform: none; }
+
+/* --- Budget: a two-handle slider, always shown --- */
+
+.budget-field { width: 16rem; }
+/* On wider screens the budget slider and "Only rooms open that day" share
+   a line of their own under the other fields, so resizing the window never
+   squeezes the slider: it keeps 30rem (or the whole line, if narrower). */
+@media (min-width: 761px) {
+  .budget-row {
+    display: flex;
+    flex: 0 0 100%;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem 2rem;
+  }
+  .budget-row > .budget-field { width: 30rem; max-width: 100%; }
+}
+/* On phones the row's two parts stay separate items of the search grid. */
+@media (max-width: 760px) {
+  .budget-row { display: contents; }
+}
+.budget-head {
+  display: flex;
+  height: 1.1rem;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+.budget-readout {
+  font-size: 0.8rem;
+  line-height: 1.1rem;
+  height: 1.1rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+/* Slider plus scale take the height of the other search boxes. */
+.budget-field .range-slider { height: 1.6rem; margin: 0 0.5rem; }
+.budget-field .range-scale { height: 0.9rem; line-height: 0.9rem; margin: -0.3rem 0 0; }
+/* Bigger handles: easier to catch with a finger or a mouse. */
+.budget-field .range-slider input[type="range"]::-webkit-slider-thumb { width: 1.25rem; height: 1.25rem; }
+.budget-field .range-slider input[type="range"]::-moz-range-thumb { width: 1rem; height: 1rem; }
+
+@media (max-width: 760px) {
+  .budget-field { width: auto; }
+  .quick-search .budget-field,
+  .quick-search > .field:has(#guests-input) { grid-column: 1 / -1; }
+}
 .guided-near label { font-size: 0.9rem; color: var(--muted); }
 .guided-near .field-status { flex-basis: 100%; margin: 0; }
 .guided-foot { min-height: 1.5rem; margin-top: 1.25rem; }

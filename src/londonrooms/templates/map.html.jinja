@@ -5,6 +5,7 @@
       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 {% endblock %}
 {% from "_where.html.jinja" import where_fields with context %}
+{% from "_budget.html.jinja" import budget_field with context %}
 {% block content %}
 {% set pinned = map_sites | map(attribute="rooms") | map("length") | sum %}
 <section class="hero hero-compact">
@@ -25,16 +26,14 @@
         <label class="field-label" for="map-guests">Guests</label>
         <input type="number" id="map-guests" min="1" step="1" inputmode="numeric" placeholder="e.g. 60">
       </div>
-      <div class="field">
-        <label class="field-label" for="map-budget">Budget up to (£)</label>
-        <input type="number" id="map-budget" min="0" step="50" inputmode="numeric" placeholder="e.g. 700" list="map-budget-presets">
-        <datalist id="map-budget-presets"><option value="300"><option value="500"><option value="750"><option value="1000"><option value="1500"></datalist>
-      </div>
       {{ where_fields("map-council", "map-near") }}
-      <label class="check-field" for="map-open-only">
-        <input type="checkbox" id="map-open-only" checked>
-        <span>Only rooms open that day</span>
-      </label>
+      <div class="budget-row">
+        {{ budget_field("map-budget-min", "map-budget") }}
+        <label class="check-field" for="map-open-only">
+          <input type="checkbox" id="map-open-only" checked>
+          <span>Only rooms open that day</span>
+        </label>
+      </div>
       <fieldset class="type-filter">
         <legend class="field-label">Kind of ceremony</legend>
         <div class="type-chips">
@@ -106,6 +105,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/budget.js" defer></script>
 <script src="{{ static_prefix }}/static/near.js" defer></script>
 <script src="{{ static_prefix }}/static/map.js" defer></script>
 {% endblock %}

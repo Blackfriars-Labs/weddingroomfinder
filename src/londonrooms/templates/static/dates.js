@@ -241,13 +241,14 @@
   }
 
   // --- Search shared between the table and the map, kept in the URL ---
-  // ?date=YYYY-MM-DD&guests=N&budget=N&council=Name&hide=statutory,venue_hire
+  // ?date=YYYY-MM-DD&guests=N&budgetmin=N&budget=N&council=Name&hide=statutory,venue_hire
   function readSearch() {
     var params = new URLSearchParams(window.location.search);
     return {
       date: params.get("date") || "",
       guests: params.get("guests") || "",
       budget: params.get("budget") || "",
+      budgetMin: params.get("budgetmin") || "",
       council: params.get("council") || "",
       hide: (params.get("hide") || "").split(",").filter(Boolean),
       sort: params.get("sort") || "",
@@ -260,6 +261,7 @@
     var params = new URLSearchParams();
     if (state.date) params.set("date", state.date);
     if (state.guests) params.set("guests", state.guests);
+    if (state.budgetMin) params.set("budgetmin", state.budgetMin);
     if (state.budget) params.set("budget", state.budget);
     if (state.council) params.set("council", state.council);
     if (state.hide && state.hide.length) params.set("hide", state.hide.join(","));
@@ -278,7 +280,7 @@
 
   // --- One search rule for the table and the map ---
   // room: {council, area, type, capacity (number|null), days, unclear, options}
-  // q: {date (Date|null), guests, budget (numbers|null), council ("", "area:X"
+  // q: {date (Date|null), guests, budgetMin, budget (max) (numbers|null), council ("", "area:X"
   // or a name), hide (room types unticked), openOnly}
   // Returns why the room is not shown (a SEARCH_REASONS key), or null.
   // Unpublished values never pass a set criterion.
@@ -287,6 +289,7 @@
     "no-capacity": "capacity not published",
     closed: "not open on that day of the week",
     "over-budget": "over your budget",
+    "under-budget": "below your minimum budget",
     "no-fee": "no fee published for that day",
     "venue-hire": "need separate venue hire, not in the price",
     council: "outside the part of London you chose",
@@ -307,18 +310,23 @@
     }
     if (q.date && q.openOnly && !openOn(room.days, q.date) &&
         room.unclear.indexOf(DAY_NAMES[q.date.getDay()]) === -1) return "closed";
-    if (q.budget !== null) {
+    var min = q.budgetMin == null ? null : q.budgetMin;
+    var max = q.budget == null ? null : q.budget;
+    if (min !== null || max !== null) {
       var quote = quoteFor(room.options, q.date);
       if (!quote) return "no-fee";
-      if (quote.amount > q.budget) return "over-budget";
-      // The venue hire is not in the price, so the total cannot be checked.
-      if (quote.excludesHire) return "venue-hire";
+      if (max !== null && quote.amount > max) return "over-budget";
+      // The venue hire is not in the price, so the total is only known to be
+      // at least that price: it passes a minimum it already reaches, and
+      // cannot be checked against anything else.
+      if (quote.excludesHire && (max !== null || quote.amount < min)) return "venue-hire";
+      if (min !== null && quote.amount < min) return "under-budget";
     }
     return null;
   }
 
   function isSearching(q) {
-    return q.guests !== null || q.budget !== null || !!q.council || q.hide.length > 0 || !!(q.date && q.openOnly);
+    return q.guests !== null || q.budget != null || q.budgetMin != null || !!q.council || q.hide.length > 0 || !!(q.date && q.openOnly);
   }
 
   // "Not shown: 3 too small for your guests · 2 over your budget." (or "")

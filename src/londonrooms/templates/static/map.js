@@ -143,6 +143,7 @@
   var dateInput = document.getElementById("map-date");
   var guestsInput = document.getElementById("map-guests");
   var budgetInput = document.getElementById("map-budget");
+  var budgetMinInput = document.getElementById("map-budget-min");
   var typeBoxes = Array.prototype.slice.call(document.querySelectorAll("input[data-room-type]"));
   var resultEl = document.getElementById("map-result");
   var clearBtn = document.getElementById("map-clear");
@@ -177,6 +178,7 @@
       date: dateInput && dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null,
       guests: numberFrom(guestsInput),
       budget: numberFrom(budgetInput),
+      budgetMin: numberFrom(budgetMinInput),
       hide: typeBoxes
         .filter(function (box) { return !box.checked; })
         .map(function (box) { return box.getAttribute("data-room-type"); }),
@@ -545,6 +547,7 @@
       date: dateInput ? dateInput.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
+      budgetMin: budgetMinInput ? budgetMinInput.value : "",
       council: councilSelect ? councilSelect.value : "",
       hide: typeBoxes
         .filter(function (box) { return !box.checked; })
@@ -565,6 +568,8 @@
     if (dateInput && saved.date) dateInput.value = saved.date;
     if (guestsInput && saved.guests) guestsInput.value = saved.guests;
     if (budgetInput && saved.budget) budgetInput.value = saved.budget;
+    if (budgetMinInput && saved.budgetMin) budgetMinInput.value = saved.budgetMin;
+    if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
     if (councilSelect && saved.council) councilSelect.value = saved.council;
     if (openOnlyBox) openOnlyBox.checked = saved.openOnly;
     typeBoxes.forEach(function (box) {
@@ -581,7 +586,7 @@
   else onSearch();
   map.on("zoomend", render);
 
-  [dateInput, guestsInput, budgetInput].forEach(function (input) {
+  [dateInput, guestsInput, budgetInput, budgetMinInput].forEach(function (input) {
     if (input) input.addEventListener("input", onSearch);
     if (input) input.addEventListener("change", onSearch);
   });
@@ -590,7 +595,8 @@
   typeBoxes.forEach(function (box) { box.addEventListener("change", onSearch); });
   if (clearBtn) {
     clearBtn.addEventListener("click", function () {
-      [dateInput, guestsInput, budgetInput].forEach(function (input) { if (input) input.value = ""; });
+      [dateInput, guestsInput, budgetInput, budgetMinInput].forEach(function (input) { if (input) input.value = ""; });
+      if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
       if (councilSelect) councilSelect.value = "";
       if (openOnlyBox) openOnlyBox.checked = true;
       typeBoxes.forEach(function (box) { box.checked = true; });
