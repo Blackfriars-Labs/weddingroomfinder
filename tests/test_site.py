@@ -695,6 +695,14 @@ def test_headers_file_allows_each_inline_script_and_the_form_service(
     assert "/static/fonts/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
 
 
+def test_build_tells_the_host_to_skip_finder_files(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert ".DS_Store" in (out_dir / ".assetsignore").read_text(encoding="utf-8").splitlines()
+
+
 def test_privacy_page_names_the_host(
     verified_dir: Path, registry: Registry, tmp_path: Path
 ) -> None:

@@ -962,6 +962,8 @@ def build_site(
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
     write_headers_file(out_dir, contact)
+    # Files the host must never serve (Finder's folder notes, editor leftovers).
+    (out_dir / ".assetsignore").write_text(".DS_Store\n._*\n*.swp\n", encoding="utf-8")
 
     return SiteBuildResult(
         out_dir=out_dir,

@@ -1,5 +1,8 @@
 name: CI
 
+# Every push and pull request runs the checks. A push to main that passes
+# them also rebuilds the site and publishes it to weddingroomfinder.co.uk.
+
 on:
   push:
     branches: [main]
@@ -39,3 +42,44 @@ jobs:
 
       - name: Tests
         run: pytest --cov=londonrooms --cov-report=term-missing
+
+  deploy:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # One publish at a time; a newer push waits for the one before it.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    environment:
+      name: production
+      url: https://weddingroomfinder.co.uk
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Build the site
+        env:
+          LONDONROOMS_CONTACT_FORM_URL: https://api.web3forms.com/submit
+          LONDONROOMS_CONTACT_FORM_ACCESS_KEY: ${{ secrets.CONTACT_FORM_ACCESS_KEY }}
+        run: |
+          test -n "$LONDONROOMS_CONTACT_FORM_ACCESS_KEY" || { echo "CONTACT_FORM_ACCESS_KEY secret is missing"; exit 1; }
+          londonrooms site build
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Publish to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: npx --yes wrangler@4.176.0 deploy

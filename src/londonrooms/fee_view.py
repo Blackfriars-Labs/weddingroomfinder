@@ -132,12 +132,12 @@ def fee_options(fees: Iterable[FeeEntry]) -> list[FeeOption]:
             if other is not fee
             and other.amount_gbp != fee.amount_gbp
             and other.valid_from == fee.valid_from
-            and set(other.day_type_normalised) & set(fee.day_type_normalised)
+            and set(other.day_type_normalised or ()) & set(fee.day_type_normalised or ())
         ]
 
     return [
         FeeOption(
-            days=tuple(day for day in ALL_DAYS if day in fee.day_type_normalised),
+            days=tuple(day for day in ALL_DAYS if day in (fee.day_type_normalised or ())),
             amount=fee.amount_gbp,  # type: ignore[arg-type]
             valid_from=fee.valid_from,
             valid_to=fee.valid_to,
