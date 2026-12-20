@@ -26,6 +26,13 @@ LARGE_ROOM_MIN = 50
 #: The fee guides list this many rooms; the comparison table has them all.
 TOP_ROWS = 25
 
+#: Councils whose fees the guides leave out, and why. Their fees still show on
+#: their own room and council pages. Remove an entry once a current council
+#: page confirms the fees again.
+FEES_LEFT_OUT = {
+    "hillingdon": "no current council page confirms its fees (December 2026)",
+}
+
 
 @dataclass(frozen=True)
 class GuideRow:
@@ -121,10 +128,16 @@ def _rooms(pages: list[AuthorityPage]) -> list[tuple[AuthorityPage, Room, list[F
     return [(page, rp.room, rp.fees) for page in pages for rp in page.rooms]
 
 
+def _guide_fees(
+    page: AuthorityPage, fees: list[FeeEntry], on: date, day: str | None = None
+) -> list[FeeEntry]:
+    return [] if page.authority_id in FEES_LEFT_OUT else qualifying_fees(fees, on, day)
+
+
 def _lowest_rows(site: SiteData, on: date, day: str | None) -> list[GuideRow]:
     rows = []
     for page, room, fees in _rooms(site.authorities):
-        found = qualifying_fees(fees, on, day)
+        found = _guide_fees(page, fees, on, day)
         if found:
             fee = min(found, key=lambda f: (f.amount_gbp, f.id))
             rows.append(GuideRow(room, page.authority_id, page.authority.name, fee, fees))
@@ -147,7 +160,7 @@ def large_rows(site: SiteData, on: date) -> list[GuideRow]:
     rows = []
     for page, room, fees in _rooms(site.authorities):
         if room.capacity_total is not None and room.capacity_total >= LARGE_ROOM_MIN:
-            found = qualifying_fees(fees, on)
+            found = _guide_fees(page, fees, on)
             fee = min(found, key=lambda f: (f.amount_gbp, f.id)) if found else None
             rows.append(GuideRow(room, page.authority_id, page.authority.name, fee, fees))
     return sorted(rows, key=lambda r: (-(r.room.capacity_total or 0), r.room.room_name))
@@ -160,7 +173,7 @@ def council_costs(site: SiteData, on: date) -> list[CouncilCost]:
         rows = [
             GuideRow(rp.room, page.authority_id, page.authority.name, fee, rp.fees)
             for rp in page.rooms
-            for fee in qualifying_fees(rp.fees, on)
+            for fee in _guide_fees(page, rp.fees, on)
         ]
         if not rows:
             continue

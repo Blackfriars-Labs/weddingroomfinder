@@ -906,3 +906,17 @@ def test_guides_leave_out_fees_not_valid_on_the_day_or_without_hire() -> None:
     unpriced = fee(amount_gbp=None)
     assert qualifying_fees([ended, current, hire, unpriced], on) == [current]
     assert qualifying_fees([current], on, "monday") == []
+
+
+def test_guides_leave_out_fees_of_councils_listed_as_unconfirmed(
+    verified_dir: Path, registry: Registry, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from datetime import date
+
+    from londonrooms import guides
+
+    monkeypatch.setattr(guides, "FEES_LEFT_OUT", {"example-borough": "test"})
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, today=date(2025, 6, 1))
+    page = (out_dir / "guides" / guides.GUIDES[0].slug / "index.html").read_text(encoding="utf-8")
+    assert "council page" not in page
