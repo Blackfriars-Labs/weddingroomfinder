@@ -1,0 +1,18 @@
+{% extends "base.html.jinja" %}
+{% block title %}Guides — WeddingRoomFinder{% endblock %}
+{% block description %}Guides to London register office weddings: the lowest fees, Saturday ceremonies, rooms for larger groups and what a ceremony costs, from councils' own pages.{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Guides</p>
+  <h1>Guides to London register office weddings</h1>
+  <p class="lede">Short lists built from the fees and rooms London councils publish.</p>
+</section>
+<section class="section guide">
+  <ul class="guide-list">
+    {% for guide in guides %}
+    <li><a href="{{ static_prefix }}/guides/{{ guide.slug }}/">{{ guide.title }}</a><br><span class="muted">{{ guide.description }}</span></li>
+    {% endfor %}
+    <li><a href="{{ static_prefix }}/guide/">How civil weddings work</a><br><span class="muted">Giving notice, kinds of ceremony and your dates, step by step.</span></li>
+  </ul>
+</section>
+{% endblock %}

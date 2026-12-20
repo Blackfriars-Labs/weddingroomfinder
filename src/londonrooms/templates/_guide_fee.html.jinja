@@ -1,0 +1,12 @@
+{# One fee in a guide table: amount, the council's words, its dates, its source. #}
+{% macro fee_cells(row) %}
+{% set fee = row.fee %}
+{% if fee %}
+<td class="num strong">{{ fee.amount_gbp | price }}</td>
+<td>{{ fee.day_type or "" }}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
+<td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity(row.others) }}</td>
+<td><a href="{{ fee.source_url }}" title="&ldquo;{{ fee.source_snippet }}&rdquo;">council page</a></td>
+{% else %}
+<td></td><td></td><td></td><td></td>
+{% endif %}
+{% endmacro %}

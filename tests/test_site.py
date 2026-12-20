@@ -861,3 +861,48 @@ def test_pages_have_link_previews_with_a_picture(
     assert "og:image" in room_page
     shortlist = (out_dir / "shortlist" / "index.html").read_text(encoding="utf-8")
     assert "og:title" not in shortlist
+
+
+def test_guide_pages_list_dated_fees_from_the_data(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    from londonrooms.guides import GUIDES
+
+    out_dir = tmp_path / "site"
+    # The example fee runs from 1 April 2025 to 31 March 2026.
+    build_site(verified_dir, registry, out_dir, today=date(2025, 6, 1))
+    index = (out_dir / "guides" / "index.html").read_text(encoding="utf-8")
+    for guide in GUIDES:
+        page = (out_dir / "guides" / guide.slug / "index.html").read_text(encoding="utf-8")
+        assert guide.title in page and f'href="../guides/{guide.slug}/"' in index
+        # Every listed fee carries its validity cell and its source link.
+        assert page.count('class="num strong"') == page.count('class="cell-valid"')
+    cheapest = (out_dir / "guides" / GUIDES[0].slug / "index.html").read_text(encoding="utf-8")
+    assert "council page" in cheapest and "£" in cheapest
+    assert 'href="./guides/"' in (out_dir / "index.html").read_text(encoding="utf-8")
+
+
+def test_guides_leave_out_fees_not_valid_on_the_day_or_without_hire() -> None:
+    from datetime import date
+    from decimal import Decimal
+
+    from londonrooms.guides import qualifying_fees
+    from londonrooms.models import FeeEntry
+
+    def fee(**kw: object) -> FeeEntry:
+        base = dict(
+            id="f", room_id="r", amount_gbp=Decimal("100"), day_type_normalised=["saturday"]
+        )
+        return FeeEntry.model_construct(**{**base, **kw})
+
+    on = date(2026, 12, 20)
+    ended = fee(valid_from=date(2025, 4, 1), valid_to=date(2026, 3, 31))
+    current = fee(valid_from=date(2026, 4, 1), valid_to=date(2027, 3, 31))
+    hire = fee(
+        valid_from=date(2026, 4, 1), includes="Registrar fee only; venue hire is not included"
+    )
+    unpriced = fee(amount_gbp=None)
+    assert qualifying_fees([ended, current, hire, unpriced], on) == [current]
+    assert qualifying_fees([current], on, "monday") == []
