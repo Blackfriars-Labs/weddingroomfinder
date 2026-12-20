@@ -37,7 +37,6 @@ from londonrooms.constants import (
     GOV_UK_NOTICE_DOCUMENTS_URL,
     GOV_UK_PLAN_CEREMONY_URL,
     GUIDE_CHECKED_ON,
-    HOW_TO_USE_NOTE,
     SITE_DISCLAIMER,
 )
 from londonrooms.fee_view import (
@@ -340,21 +339,6 @@ class SiteData:
         return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
 
     @property
-    def fee_count(self) -> int:
-        return sum(len(r.fees) for page in self.authorities for r in page.rooms)
-
-    @property
-    def read_dates(self) -> tuple[date, date] | None:
-        """Oldest and newest date a published room or fee was read from its page."""
-        dates = [
-            record.fetched_at.date()
-            for page in self.authorities
-            for room_page in page.rooms
-            for record in [room_page.room, *room_page.fees]
-        ]
-        return (min(dates), max(dates)) if dates else None
-
-    @property
     def budget_ceiling(self) -> int:
         """Top of the budget slider: the dearest fee still valid when the site
         was built, rounded up to the next £100 (a typed budget can go higher)."""
@@ -591,7 +575,6 @@ def _environment() -> Environment:
     env.filters["fee_order"] = _fee_order
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
-        how_to_use_note=HOW_TO_USE_NOTE,
         room_type_descriptions={t.value: d for t, d in ROOM_TYPE_DESCRIPTIONS.items()},
         room_type_labels={t.value: t.label for t in RoomType},
         gov_uk_marriage_venues_url=GOV_UK_MARRIAGE_VENUES_URL,
@@ -680,6 +663,11 @@ CONTACT_TOPICS = {
     "other": "Something else",
 }
 
+
+#: The home page's "Help me choose: 4 quick questions" guided start. Hidden
+#: for now; set to True to bring it back (template, script and privacy line
+#: are all kept).
+GUIDED_START = False
 
 #: Outside hosts the site's own scripts fetch from (privacy page lists them).
 _CONNECT_HOSTS = ("https://api.postcodes.io",)
@@ -859,6 +847,7 @@ def build_site(
     photos: PhotoStore | None = None,
     today: date | None = None,
     contact: ContactForm | None = None,
+    guided_start: bool = GUIDED_START,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -897,6 +886,7 @@ def build_site(
 
     env.globals["photo_src"] = photo_src
     env.globals["contact_form"] = contact
+    env.globals["guided_start"] = guided_start
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")

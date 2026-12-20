@@ -37,7 +37,7 @@
         <a href="{{ static_prefix }}/index.html" data-keeps-search>Compare rooms</a>
         <a href="{{ static_prefix }}/map/index.html" data-keeps-search>Map</a>
         <a href="{{ static_prefix }}/guide/index.html" data-keeps-search>How it works</a>
-        <a href="{{ static_prefix }}/about/index.html" data-keeps-search>About the data</a>
+        <a href="{{ static_prefix }}/about/index.html" data-keeps-search>About</a>
         <a href="{{ static_prefix }}/shortlist/index.html" data-keeps-search class="nav-shortlist">Shortlist<span class="nav-count" id="nav-shortlist-count" hidden></span></a>
       </nav>
     </div>
@@ -52,8 +52,7 @@
       <div>
         <p class="footer-title">About this data</p>
         <p>{{ site_disclaimer }}</p>
-        <p>{{ how_to_use_note }}</p>
-        <p><a href="{{ static_prefix }}/about/index.html">Where the data comes from and how it is checked</a></p>
+        <p><a href="{{ static_prefix }}/about/index.html">About WeddingRoomFinder</a></p>
         {% if contact_form %}<p><a href="{{ static_prefix }}/contact/index.html">Contact us or report a mistake</a></p>{% endif %}
         <p><a href="{{ static_prefix }}/privacy/index.html">Privacy: no cookies, no tracking</a></p>
       </div>
@@ -63,7 +62,6 @@
           <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
           <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>
         </ul>
-        <p class="footer-meta">Generated {{ site.generated_at.strftime("%-d %B %Y, %H:%M UTC") }}</p>
       </div>
     </div>
   </footer>
