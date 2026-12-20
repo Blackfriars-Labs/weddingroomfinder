@@ -1553,6 +1553,7 @@ td > .source-mini { margin-left: 0.4rem; }
 .not-stated { color: var(--faint); }
 .quick-nudge { margin: 0.35rem 0 0; font-size: 0.85rem; color: var(--muted); }
 .quick-nudge { flex-basis: 100%; }
+.quick-nudge:empty { display: none; }
 
 /* "On your date" only means something once a date is entered. */
 table.compare.no-date th[data-col="available"],

@@ -79,12 +79,12 @@
       if (onDate) onDate.disabled = !date;
       if (!date && sortSelect.value === "available:asc") sortSelect.value = "";
     }
-    // The line stays (so nothing below moves) and says which prices are shown.
+    // With a date chosen, says where that day's prices are; otherwise empty (hidden).
     if (nudge) {
       nudge.textContent = date
         ? "Prices for " + Dates.niceDate(daySelect.value) + " are under \u201cOn your date\u201d; " +
           "the tinted column is that day of the week at today's prices."
-        : nudge.getAttribute("data-default");
+        : "";
     }
     dayColumns.forEach(function (th) {
       th.classList.toggle("is-chosen-day", th.getAttribute("data-day-col") === chosen);

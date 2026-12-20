@@ -21,14 +21,6 @@ GUIDE_CHECKED_ON = "18 December 2026"
 #: Shown on every published page.
 SITE_DISCLAIMER = (
     "This is an independent comparison of information published by London "
-    "councils. Fees and rules change: the validity period and 'last verified' "
-    "date are shown with every fee. Always confirm details with the council "
-    "before booking. Nothing here is legal advice."
-)
-
-#: Short note rendered on data tables.
-HOW_TO_USE_NOTE = (
-    "Every row links to the council page it came from and shows the date it was "
-    "last verified. Details a council does not publish are left out or left blank; "
-    "it is never an estimate."
+    "councils. Always confirm details with the council before booking. "
+    "Nothing here is legal advice."
 )

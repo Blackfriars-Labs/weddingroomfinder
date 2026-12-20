@@ -52,7 +52,6 @@
       <div>
         <p class="footer-title">About this data</p>
         <p>{{ site_disclaimer }}</p>
-        <p>{{ how_to_use_note }}</p>
         <p><a href="{{ static_prefix }}/about/index.html">Where the data comes from and how it is checked</a></p>
         {% if contact_form %}<p><a href="{{ static_prefix }}/contact/index.html">Contact us or report a mistake</a></p>{% endif %}
         <p><a href="{{ static_prefix }}/privacy/index.html">Privacy: no cookies, no tracking</a></p>
@@ -63,7 +62,6 @@
           <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
           <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>
         </ul>
-        <p class="footer-meta">Generated {{ site.generated_at.strftime("%-d %B %Y, %H:%M UTC") }}</p>
       </div>
     </div>
   </footer>

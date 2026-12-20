@@ -37,7 +37,6 @@ from londonrooms.constants import (
     GOV_UK_NOTICE_DOCUMENTS_URL,
     GOV_UK_PLAN_CEREMONY_URL,
     GUIDE_CHECKED_ON,
-    HOW_TO_USE_NOTE,
     SITE_DISCLAIMER,
 )
 from londonrooms.fee_view import (
@@ -591,7 +590,6 @@ def _environment() -> Environment:
     env.filters["fee_order"] = _fee_order
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
-        how_to_use_note=HOW_TO_USE_NOTE,
         room_type_descriptions={t.value: d for t, d in ROOM_TYPE_DESCRIPTIONS.items()},
         room_type_labels={t.value: t.label for t in RoomType},
         gov_uk_marriage_venues_url=GOV_UK_MARRIAGE_VENUES_URL,

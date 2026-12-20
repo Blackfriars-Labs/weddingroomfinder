@@ -29,8 +29,7 @@
     New to this? Read <a href="guide/index.html">how civil weddings work</a>.
   </p>
   <p class="stats-line">
-    {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms ·
-    updated {{ site.generated_at.strftime("%-d %B %Y") }}
+    {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms
   </p>
   {% if guided_start %}
   <button type="button" class="guided-open" id="guided-open" aria-controls="guided" aria-expanded="false" hidden>Help me choose: 4 quick questions</button>
@@ -151,7 +150,7 @@
       <p class="quick-hidden" id="quick-hidden"></p>
     </div>
     <div class="active-filters" id="active-filters" hidden></div>
-    <p class="quick-nudge" id="quick-nudge" data-default="Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.">Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.</p>
+    <p class="quick-nudge" id="quick-nudge"></p>
     <details class="how-to">
       <summary>How to read this table</summary>
       <div class="how-to-body">
