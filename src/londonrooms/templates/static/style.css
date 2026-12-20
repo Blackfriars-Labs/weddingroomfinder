@@ -38,30 +38,41 @@
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  /* Always the bright theme, whatever the device's light/dark setting. */
+  color-scheme: light;
 
-  --bg: #f7f6f3;
-  --surface: #ffffff;
-  --surface-2: #f1efea;
-  --fg: #1b2330;
-  --muted: #4a5360;
-  --faint: #6b7380;
-  --border: #e4e1da;
-  --border-strong: #d2cec5;
-  --accent: #1e4d5c;
-  --accent-hover: #163a46;
-  --accent-soft: #e6eff1;
-  --gold: #a5824a;
-  /* Gold dark enough for small text (4.5:1 on --bg); --gold stays for rules and ornaments. */
-  --gold-text: #7f6130;
-  --yes-bg: #e5f2ea;
-  --yes-fg: #1f6b3d;
-  --no-bg: #f6e8e6;
+  /* Palette: Sage #a8bba3, Cream #f7f4ea, Blush #ebd9d1, Caramel #b87c4c.
+     The palette has no dark colour, so text uses a deep green taken from
+     the sage (the logo's own green is close). Text colours are held to
+     WCAG AA (4.5:1) on every background they sit on; sage, blush and
+     caramel itself are used as fills, rules and ornaments in light mode. */
+  --sage: #a8bba3;
+  --cream: #f7f4ea;
+  --blush: #ebd9d1;
+  --caramel: #b87c4c;
+
+  --bg: var(--cream);
+  --surface: #fffdf8;
+  --surface-2: #f1ebe1;
+  --fg: #1f2f2a;
+  --muted: #4d5a54;
+  --faint: #5f6a63;
+  --border: #e6dfd2;
+  --border-strong: #d4cabb;
+  --accent: #3f5e48;
+  --accent-hover: #2e4636;
+  --accent-soft: #e5ece2;
+  /* Ornaments (rules, borders) and small coloured headings. */
+  --gold: var(--caramel);
+  --gold-text: #8a5530;
+  --yes-bg: #e5f0e3;
+  --yes-fg: #2a6438;
+  --no-bg: #f5e3dd;
   --no-fg: #9a3328;
-  --warn-bg: #fbf1dc;
+  --warn-bg: #f8eedb;
   --warn-fg: #7a5410;
-  --shadow-sm: 0 1px 2px rgba(27, 35, 48, 0.05);
-  --shadow: 0 1px 2px rgba(27, 35, 48, 0.04), 0 4px 16px rgba(27, 35, 48, 0.06);
+  --shadow-sm: 0 1px 2px rgba(31, 47, 42, 0.05);
+  --shadow: 0 1px 2px rgba(31, 47, 42, 0.04), 0 4px 16px rgba(31, 47, 42, 0.07);
   --radius: 10px;
   --radius-sm: 6px;
 
@@ -73,32 +84,6 @@
   --icon-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6'/%3E%3Cpath d='M16 13H8'/%3E%3Cpath d='M16 17H8'/%3E%3C/svg%3E");
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #12161c;
-    --surface: #1a2028;
-    --surface-2: #212833;
-    --fg: #e8eaed;
-    --muted: #a3abb6;
-    --faint: #7c8490;
-    --border: #2c3440;
-    --border-strong: #3a4350;
-    --accent: #7fbfd0;
-    --accent-hover: #a3d4e1;
-    --accent-soft: #1d3138;
-    --gold: #cfae76;
-    --gold-text: #d9bf8c;
-    --yes-bg: #183626;
-    --yes-fg: #8fd8a8;
-    --no-bg: #3b1f1c;
-    --no-fg: #f0a197;
-    --warn-bg: #3a2e17;
-    --warn-fg: #f0cf8f;
-    --shadow-sm: none;
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
-  }
 }
 
 /* ==========================================================================
@@ -178,6 +163,13 @@ main.container {
 .site-header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
+}
+/* The palette as a thin band across the top of every page. */
+.site-header::before {
+  content: "";
+  display: block;
+  height: 4px;
+  background: linear-gradient(90deg, var(--sage), var(--blush), var(--caramel));
 }
 
 .site-header-inner {
@@ -1061,11 +1053,6 @@ blockquote {
   font-size: 0.68rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  .fee-pin { background: #2c7389; }
-  .fee-pin::after { border-top-color: #2c7389; }
-}
-
 /* --- ID card pop-up --- */
 
 .id-card-popup .leaflet-popup-content-wrapper {
@@ -1243,14 +1230,8 @@ blockquote {
 
 .unmapped-list li { break-inside: avoid; padding: 0.2rem 0; }
 
-/* Quiet basemap: muted OpenStreetMap colours so the teal pins stand out. */
+/* Quiet basemap: muted OpenStreetMap colours so the green pins stand out. */
 .room-map .leaflet-tile-pane { filter: grayscale(0.75) brightness(1.06) contrast(0.92); }
-
-@media (prefers-color-scheme: dark) {
-  .room-map .leaflet-tile-pane {
-    filter: invert(1) hue-rotate(180deg) grayscale(0.7) brightness(0.85) contrast(0.9);
-  }
-}
 
 .section-lede {
   max-width: 70ch;
@@ -1280,7 +1261,7 @@ blockquote {
 }
 .type-badge.type-ceremony_room { background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
 .type-badge.type-statutory { background: color-mix(in srgb, var(--muted) 14%, transparent); color: var(--muted); border-color: color-mix(in srgb, var(--muted) 35%, transparent); }
-.type-badge.type-venue_hire { background: color-mix(in srgb, var(--gold, #a8782f) 16%, transparent); color: var(--gold, #a8782f); border-color: color-mix(in srgb, var(--gold, #a8782f) 40%, transparent); }
+.type-badge.type-venue_hire { background: color-mix(in srgb, var(--gold) 14%, transparent); color: var(--gold-text); border-color: color-mix(in srgb, var(--gold) 40%, transparent); }
 
 .type-filter { display: flex; flex-direction: column; gap: 0.35rem; }
 .type-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -1924,7 +1905,7 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
   -webkit-mask: var(--icon-heart) no-repeat center / contain; mask: var(--icon-heart) no-repeat center / contain;
 }
 .save-btn:hover { color: var(--accent); border-color: var(--accent); }
-.save-btn[aria-pressed="true"] { color: #b4415a; border-color: currentColor; }
+.save-btn[aria-pressed="true"] { color: var(--gold-text); border-color: currentColor; }
 .save-btn[aria-pressed="true"]::before { -webkit-mask-image: var(--icon-heart-filled); mask-image: var(--icon-heart-filled); }
 .save-btn-labelled { width: auto; gap: 0.4rem; grid-auto-flow: column; padding: 0 0.9rem 0 0.75rem; height: 2.4rem; border-radius: 999px; font: inherit; font-weight: 600; font-size: 0.9rem; }
 .title-row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
@@ -2018,6 +1999,22 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
 }
 .guided-answer input[type="text"] { width: 9rem; text-transform: uppercase; }
 .guided-answer input[type="text"]::placeholder { text-transform: none; }
+.guided-near label { font-size: 0.9rem; color: var(--muted); }
+.guided-near .field-status { flex-basis: 100%; margin: 0; }
+.guided-foot { min-height: 1.5rem; margin-top: 1.25rem; }
+@media (max-width: 760px) {
+  .guided { padding: 1.25rem 1rem; }
+  .guided-q { font-size: 1.3rem; }
+  .guided-choices .guided-choice { flex: 1 1 calc(50% - 0.6rem); }
+}
+.guided[hidden], .guided-step[hidden], .guided-back[hidden] { display: none; }
+.nav-count[hidden] { display: none; }
+@media (min-width: 1340px) {
+  .guided { margin-inline: calc((min(100vw - 4rem, 1600px) - 100%) / -2); }
+}
+.map-summary { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
+.map-summary p { margin: 0; padding: 0; }
+.map-summary:has(#map-result:empty):has(#map-clear[hidden]) { display: none; }
 
 /* --- Budget: a two-handle slider, always shown --- */
 
@@ -2066,19 +2063,3 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
   .quick-search .budget-field,
   .quick-search > .field:has(#guests-input) { grid-column: 1 / -1; }
 }
-.guided-near label { font-size: 0.9rem; color: var(--muted); }
-.guided-near .field-status { flex-basis: 100%; margin: 0; }
-.guided-foot { min-height: 1.5rem; margin-top: 1.25rem; }
-@media (max-width: 760px) {
-  .guided { padding: 1.25rem 1rem; }
-  .guided-q { font-size: 1.3rem; }
-  .guided-choices .guided-choice { flex: 1 1 calc(50% - 0.6rem); }
-}
-.guided[hidden], .guided-step[hidden], .guided-back[hidden] { display: none; }
-.nav-count[hidden] { display: none; }
-@media (min-width: 1340px) {
-  .guided { margin-inline: calc((min(100vw - 4rem, 1600px) - 100%) / -2); }
-}
-.map-summary { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; }
-.map-summary p { margin: 0; padding: 0; }
-.map-summary:has(#map-result:empty):has(#map-clear[hidden]) { display: none; }
