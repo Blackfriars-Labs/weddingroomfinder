@@ -647,3 +647,17 @@ def test_privacy_page_lists_browser_storage_and_outside_services(
     static = out_dir / "static"
     for host in ("api.postcodes.io", "tile.openstreetmap.org"):
         assert any(host in js.read_text(encoding="utf-8") for js in static.glob("*.js"))
+
+
+def test_map_loads_leaflet_from_the_site_itself(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert "unpkg.com" not in map_page
+    assert "static/vendor/leaflet-1.9.4/leaflet.js" in map_page
+    vendor = out_dir / "static" / "vendor" / "leaflet-1.9.4"
+    assert {p.name for p in vendor.iterdir()} >= {"leaflet.js", "leaflet.css", "LICENSE"}
+    for html in out_dir.rglob("*.html"):
+        assert "unpkg.com" not in html.read_text(encoding="utf-8")

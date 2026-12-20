@@ -1,8 +1,9 @@
 {% extends "base.html.jinja" %}
 {% block title %}Map — WeddingRoomFinder{% endblock %}
 {% block head %}
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+{# Leaflet 1.9.4 (BSD-2-Clause, see vendor/leaflet-1.9.4/LICENSE), served from this site. #}
+<link rel="stylesheet" href="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=">
 {% endblock %}
 {% from "_where.html.jinja" import where_fields with context %}
 {% from "_budget.html.jinja" import budget_field with context %}
@@ -102,8 +103,8 @@
 <script id="map-unmapped" type="application/json">{{ unmapped_json | tojson }}</script>
 {% endblock %}
 {% block scripts %}
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="></script>
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
 <script src="{{ static_prefix }}/static/budget.js" defer></script>
 <script src="{{ static_prefix }}/static/near.js" defer></script>
