@@ -5,6 +5,8 @@
   "compatibility_date": "2026-12-16",
   // Cloudflare creates the DNS record and HTTPS certificate for this domain.
   "routes": [{ "pattern": "weddingroomfinder.co.uk", "custom_domain": true }],
+  // No request logs are kept (the privacy page says so).
+  "observability": { "enabled": false },
   "assets": {
     "directory": "site",
     // Unknown addresses get site/404.html with a 404 status.

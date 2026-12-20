@@ -695,6 +695,15 @@ def test_headers_file_allows_each_inline_script_and_the_form_service(
     assert "/static/fonts/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
 
 
+def test_privacy_page_names_the_host(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "<strong>Cloudflare</strong> hosts the site" in page
+
+
 def test_not_found_page_uses_links_that_work_at_any_depth(
     verified_dir: Path, registry: Registry, tmp_path: Path
 ) -> None:
