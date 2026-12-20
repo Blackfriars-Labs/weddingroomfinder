@@ -84,12 +84,12 @@
     <summary>Not on the map yet ({{ unmapped_rows | length }} room{{ "s" if unmapped_rows | length != 1 }})</summary>
     <p class="muted">
       The council does not publish a postcode for these rooms, or their building's postcode
-      has not been approved yet. They are still in the <a href="../index.html">comparison table</a>.
+      has not been approved yet. They are still in the <a href="../">comparison table</a>.
     </p>
     <ul class="unmapped-list">
       {% for row in unmapped_rows %}
       <li>
-        <a href="../rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a>
+        <a href="../rooms/{{ row.room_id }}/">{{ row.room_name }}</a>
         <span class="muted">· {{ row.authority_name }}</span>
       </li>
       {% endfor %}

@@ -68,9 +68,9 @@
     var body = el("div", "id-card-body");
     if (!compact) {
       body.appendChild(
-        link(ROOT + "/authorities/" + room.authority_id + "/index.html", "id-card-authority", room.authority_name)
+        link(ROOT + "/authorities/" + room.authority_id + "/", "id-card-authority", room.authority_name)
       );
-      body.appendChild(link(ROOT + "/rooms/" + room.room_id + "/index.html", "id-card-title", room.room_name));
+      body.appendChild(link(ROOT + "/rooms/" + room.room_id + "/", "id-card-title", room.room_name));
     }
     if (room.room_type && !compact) {
       var badge = el("span", "type-badge type-" + room.room_type, room.room_type_label);
@@ -125,7 +125,7 @@
     }
 
     var footer = el("div", "id-card-footer");
-    footer.appendChild(link(ROOT + "/rooms/" + room.room_id + "/index.html", "id-card-more", "Room details →"));
+    footer.appendChild(link(ROOT + "/rooms/" + room.room_id + "/", "id-card-more", "Room details →"));
     var where = el("span", "id-card-where");
     where.appendChild(document.createTextNode("Pinned at " + room.postcode + " · "));
     var basis = room.location_basis === "room_record" ? "postcode from council page" : "reviewed postcode";
@@ -265,7 +265,7 @@
     var first = rooms[0];
     var head = el("div", "venue-head");
     head.appendChild(
-      link(ROOT + "/authorities/" + first.authority_id + "/index.html", "id-card-authority", first.authority_name)
+      link(ROOT + "/authorities/" + first.authority_id + "/", "id-card-authority", first.authority_name)
     );
     if (first.building) head.appendChild(el("p", "venue-title", first.building));
     head.appendChild(el("p", "venue-count", rooms.length + " room" + (rooms.length === 1 ? "" : "s") +

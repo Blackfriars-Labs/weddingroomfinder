@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -366,7 +367,7 @@ def test_map_rooms_carry_search_data_and_room_page_links_to_its_pin(
     assert 'id="map-guests"' in page and "dates.js" in page
 
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
-    assert f"map/index.html#room={room.id}" in room_page
+    assert f"map/#room={room.id}" in room_page
 
 
 def test_room_page_has_no_map_link_when_the_room_is_not_pinned(
@@ -399,7 +400,7 @@ def test_guide_page_is_built_linked_and_cites_gov_uk(
     assert "https://www.gov.uk/marriages-civil-partnerships/give-notice" in guide
     assert "not legal advice" in guide
     index = (out_dir / "index.html").read_text(encoding="utf-8")
-    assert 'href="./guide/index.html"' in index or 'href="guide/index.html"' in index
+    assert 'href="./guide/"' in index or 'href="guide/"' in index
 
 
 def test_council_photos_are_marked_so_failed_loads_can_be_hidden(
@@ -618,7 +619,7 @@ def test_about_page_explains_the_sources_and_is_linked_from_every_page(
     ):
         assert removed not in about
     index = (out_dir / "index.html").read_text(encoding="utf-8")
-    assert 'href="./about/index.html"' in index
+    assert 'href="./about/"' in index
 
 
 def test_contact_form_posts_to_the_form_service_and_shows_no_email(
@@ -633,7 +634,7 @@ def test_contact_form_posts_to_the_form_service_and_shows_no_email(
     assert 'name="botcheck"' in page and "static/contact.js" in page
     assert 'name="email"' not in page and 'name="name"' not in page
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
-    assert f"contact/index.html?topic=wrong-fee&amp;page=rooms/{room.id}/" in room_page
+    assert f"contact/?topic=wrong-fee&amp;page=rooms/{room.id}/" in room_page
     for html in out_dir.rglob("*.html"):
         assert "mailto:" not in html.read_text(encoding="utf-8") or "authorities" in str(html)
 
@@ -665,7 +666,7 @@ def test_privacy_page_lists_browser_storage_and_outside_services(
     assert "no cookies" in privacy
     for service in ("postcodes.io", "OpenStreetMap", "Web3Forms"):
         assert service in privacy
-    assert 'href="./privacy/index.html"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./privacy/"' in (out_dir / "index.html").read_text(encoding="utf-8")
     # The page must name every outside host the site's own code contacts.
     static = out_dir / "static"
     for host in ("api.postcodes.io", "tile.openstreetmap.org"):
@@ -737,4 +738,37 @@ def test_not_found_page_uses_links_that_work_at_any_depth(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir)
     page = (out_dir / "404.html").read_text(encoding="utf-8")
-    assert 'href="/static/style.css"' in page and 'href="/index.html"' in page
+    assert 'href="/static/style.css"' in page and 'href="/"' in page
+
+
+def test_sitemap_lists_every_public_page_by_its_clean_address(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, site_url="https://example.org/")
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    room_id = next(p.name for p in (out_dir / "rooms").iterdir() if p.is_dir())
+    assert "<loc>https://example.org/</loc>" in sitemap
+    assert f"<loc>https://example.org/rooms/{room_id}/</loc>" in sitemap
+    assert "<loc>https://example.org/map/</loc>" in sitemap
+    assert "index.html" not in sitemap and "shortlist" not in sitemap and "404" not in sitemap
+    robots = (out_dir / "robots.txt").read_text(encoding="utf-8")
+    assert "Sitemap: https://example.org/sitemap.xml" in robots and "Disallow" not in robots
+
+    room_page = (out_dir / "rooms" / room_id / "index.html").read_text(encoding="utf-8")
+    assert f'<link rel="canonical" href="https://example.org/rooms/{room_id}/">' in room_page
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert '<link rel="canonical" href="https://example.org/">' in index
+    assert "index.html" not in re.sub(r"<script.*?</script>", "", index, flags=re.S)
+    shortlist = (out_dir / "shortlist" / "index.html").read_text(encoding="utf-8")
+    assert '<meta name="robots" content="noindex">' in shortlist and "canonical" not in shortlist
+    assert "canonical" not in (out_dir / "404.html").read_text(encoding="utf-8")
+
+
+def test_without_a_site_address_there_is_no_sitemap(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert not (out_dir / "sitemap.xml").exists()
+    assert "Sitemap" not in (out_dir / "robots.txt").read_text(encoding="utf-8")

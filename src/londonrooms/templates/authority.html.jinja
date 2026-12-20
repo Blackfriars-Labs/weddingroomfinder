@@ -2,7 +2,7 @@
 {% block title %}{{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ static_prefix }}/index.html">All rooms</a>
+  <a href="{{ static_prefix }}/">All rooms</a>
   <span aria-hidden="true">/</span>
   <span aria-current="page">{{ authority.authority.name }}</span>
 </nav>
@@ -23,7 +23,7 @@
   <ul class="room-grid">
     {% for room_page in authority.rooms %}
     <li class="room-card">
-      <a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/index.html">
+      <a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/">
         {% if room_page.room.image_url %}
         <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo>
         {% else %}
@@ -65,7 +65,7 @@
   <h2>Giving notice</h2>
   <p class="section-lede">
     You give notice at the register office where you live, so these fees apply if you live in this council's area.
-    <a href="{{ static_prefix }}/guide/index.html#timeline">When to give notice</a>.
+    <a href="{{ static_prefix }}/guide/#timeline">When to give notice</a>.
   </p>
   <div class="card card-flush">
     <div class="table-wrap">
@@ -138,7 +138,7 @@
     <p class="provenance">
       Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> ·
       last verified {{ authority.booking_terms.meta.verified_at.strftime("%-d %B %Y") }}
-      {% if contact_form %}· <a href="{{ static_prefix }}/contact/index.html?topic=wrong-fee&amp;page=authorities/{{ authority.id }}/">Report a mistake on this page</a>{% endif %}
+      {% if contact_form %}· <a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;page=authorities/{{ authority.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </section>
