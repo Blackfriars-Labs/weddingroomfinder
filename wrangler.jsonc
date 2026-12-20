@@ -1,0 +1,15 @@
+{
+  // Cloudflare Worker that serves the built static site (site/).
+  // Publish: londonrooms site build, then wrangler deploy.
+  "name": "weddingroomfinder",
+  "compatibility_date": "2026-12-16",
+  // Cloudflare creates the DNS record and HTTPS certificate for this domain.
+  "routes": [{ "pattern": "weddingroomfinder.co.uk", "custom_domain": true }],
+  "assets": {
+    "directory": "site",
+    // Unknown addresses get site/404.html with a 404 status.
+    "not_found_handling": "404-page",
+    // rooms/x/ serves rooms/x/index.html.
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -665,3 +665,40 @@ def test_map_loads_leaflet_from_the_site_itself(
     assert {p.name for p in vendor.iterdir()} >= {"leaflet.js", "leaflet.css", "LICENSE"}
     for html in out_dir.rglob("*.html"):
         assert "unpkg.com" not in html.read_text(encoding="utf-8")
+
+
+def test_headers_file_allows_each_inline_script_and_the_form_service(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    import base64
+    import hashlib
+    import re
+
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, contact=ContactForm("https://api.web3forms.com/submit")
+    )
+    headers = (out_dir / "_headers").read_text(encoding="utf-8")
+    policy = next(line for line in headers.splitlines() if "Content-Security-Policy" in line)
+    inline = {
+        body
+        for html in out_dir.rglob("*.html")
+        for body in re.findall(r"<script>(.*?)</script>", html.read_text(encoding="utf-8"), re.S)
+    }
+    assert inline, "the home and guide pages have inline scripts"
+    for body in inline:
+        digest = base64.b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
+        assert f"'sha256-{digest}'" in policy
+    assert "connect-src 'self' https://api.postcodes.io https://api.web3forms.com" in policy
+    assert "form-action 'self' https://api.web3forms.com" in policy
+    assert "unsafe-eval" not in policy
+    assert "/static/fonts/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
+
+
+def test_not_found_page_uses_links_that_work_at_any_depth(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "404.html").read_text(encoding="utf-8")
+    assert 'href="/static/style.css"' in page and 'href="/index.html"' in page

@@ -1,0 +1,18 @@
+{% extends "base.html.jinja" %}
+{% block title %}Page not found — WeddingRoomFinder{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Page not found</p>
+  <h1>We could not find that page</h1>
+  <p class="lede">
+    The address may be mistyped, or the room may no longer be listed because its council changed its page.
+  </p>
+</section>
+<section class="section guide">
+  <ul class="guide-list">
+    <li><a href="{{ static_prefix }}/index.html">Compare all rooms</a></li>
+    <li><a href="{{ static_prefix }}/map/index.html">See the rooms on the map</a></li>
+    <li><a href="{{ static_prefix }}/guide/index.html">How civil weddings work</a></li>
+  </ul>
+</section>
+{% endblock %}

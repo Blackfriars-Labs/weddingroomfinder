@@ -14,7 +14,10 @@ lookup on the index page. No client-side framework; see the README for why.
 
 from __future__ import annotations
 
+import base64
+import hashlib
 import math
+import re
 import shutil
 from collections import defaultdict
 from dataclasses import dataclass, field
@@ -22,6 +25,7 @@ from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
@@ -677,6 +681,70 @@ CONTACT_TOPICS = {
 }
 
 
+#: Outside hosts the site's own scripts fetch from (privacy page lists them).
+_CONNECT_HOSTS = ("https://api.postcodes.io",)
+_INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
+
+
+def write_headers_file(out_dir: Path, contact: ContactForm | None) -> Path:
+    """Write ``_headers`` for Cloudflare Pages: security headers, and long
+    caching only for files whose names change when they do (fonts, Leaflet).
+
+    The content security policy allows scripts from this site plus each
+    inline script the built pages contain, by SHA-256 fingerprint, so an
+    injected script cannot run.
+    """
+    hashes = sorted(
+        {
+            "'sha256-"
+            + base64.b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
+            + "'"
+            for html in out_dir.rglob("*.html")
+            for body in _INLINE_SCRIPT_RE.findall(html.read_text(encoding="utf-8"))
+        }
+    )
+    form_origin = ""
+    if contact is not None:
+        parts = urlsplit(contact.url)
+        form_origin = f"{parts.scheme}://{parts.netloc}"
+    policy = "; ".join(
+        [
+            "default-src 'self'",
+            "script-src " + " ".join(["'self'", *hashes]),
+            # Leaflet positions the map with style attributes.
+            "style-src 'self' 'unsafe-inline'",
+            # Map tiles, and a council's own photo when no copy is saved.
+            "img-src 'self' data: https:",
+            "font-src 'self'",
+            "connect-src " + " ".join(["'self'", *_CONNECT_HOSTS, *filter(None, [form_origin])]),
+            "form-action " + " ".join(["'self'", *filter(None, [form_origin])]),
+            "frame-ancestors 'none'",
+            "base-uri 'self'",
+            "object-src 'none'",
+        ]
+    )
+    lines = [
+        "/*",
+        f"  Content-Security-Policy: {policy}",
+        "  X-Content-Type-Options: nosniff",
+        "  Referrer-Policy: strict-origin-when-cross-origin",
+        "  Permissions-Policy: geolocation=(), camera=(), microphone=(), interest-cohort=()",
+        "",
+        "/static/fonts/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "",
+        "/static/vendor/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "",
+        "/photos/*",
+        "  Cache-Control: public, max-age=604800",
+        "",
+    ]
+    path = out_dir / "_headers"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path
+
+
 @dataclass
 class SiteBuildResult:
     out_dir: Path
@@ -856,6 +924,8 @@ def build_site(
     _render(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
+    # Served by the host for any missing address, at any depth: root-absolute links.
+    _render(env, "404.html.jinja", out_dir / "404.html", site=data, static_prefix="")
     _render(
         env,
         "shortlist.html.jinja",
@@ -891,6 +961,7 @@ def build_site(
     if static_out.exists():
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
+    write_headers_file(out_dir, contact)
 
     return SiteBuildResult(
         out_dir=out_dir,
