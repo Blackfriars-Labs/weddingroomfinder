@@ -409,6 +409,104 @@ def authority_description(authority_name: str, room_count: int) -> str:
     return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
 
 
+def _breadcrumbs(site_url: str, trail: list[tuple[str, str]]) -> dict[str, Any]:
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name, "item": site_url + path}
+            for i, (name, path) in enumerate(trail, start=1)
+        ],
+    }
+
+
+def home_structured_data(site_url: str, description: str) -> list[dict[str, Any]]:
+    """schema.org data for the home page: the website itself."""
+    return [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "WeddingRoomFinder",
+            "url": site_url + "/",
+            "description": description,
+            "inLanguage": "en-GB",
+        }
+    ]
+
+
+def room_structured_data(
+    site_url: str,
+    room: Room,
+    authority_id: str,
+    authority_name: str,
+    row: IndexRow,
+    photo_file: str | None,
+) -> list[dict[str, Any]]:
+    """schema.org data for a room page: the room as an event venue, with only
+    the details the council publishes (and the map pin shown on the site),
+    plus the breadcrumb trail. Fees are left out: schema.org has no place for
+    a venue's dated fee list."""
+    page = f"/rooms/{room.id}/"
+    venue: dict[str, Any] = {
+        "@context": "https://schema.org",
+        "@type": "EventVenue",
+        "@id": site_url + page + "#venue",
+        "name": room.room_name,
+        "url": site_url + page,
+        "description": room_description(room, authority_name),
+    }
+    # The room's own postcode, else the reviewed building postcode the room
+    # page shows (data/locations.yaml).
+    postcode = room.postcode or (row.postcode if row.location_basis == "location_file" else None)
+    if room.address or postcode:
+        address: dict[str, Any] = {"@type": "PostalAddress", "addressCountry": "GB"}
+        if room.address:
+            address["streetAddress"] = room.address
+        if postcode:
+            address["postalCode"] = postcode
+        venue["address"] = address
+    if row.lat is not None and row.lng is not None:
+        venue["geo"] = {"@type": "GeoCoordinates", "latitude": row.lat, "longitude": row.lng}
+    if room.capacity_total is not None:
+        venue["maximumAttendeeCapacity"] = room.capacity_total
+    if photo_file:
+        venue["image"] = f"{site_url}/photos/{photo_file}"
+    if room.building_name:
+        venue["containedInPlace"] = {"@type": "Place", "name": room.building_name}
+    trail = [
+        ("All rooms", "/"),
+        (authority_name, f"/authorities/{authority_id}/"),
+        (room.room_name, page),
+    ]
+    return [venue, _breadcrumbs(site_url, trail)]
+
+
+def authority_structured_data(
+    site_url: str, authority_id: str, authority_name: str, rooms: list[Room]
+) -> list[dict[str, Any]]:
+    """schema.org data for a council page: its rooms as a list, and the
+    breadcrumb trail."""
+    page = f"/authorities/{authority_id}/"
+    return [
+        {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": f"{short_council(authority_name)} register office ceremony rooms",
+            "url": site_url + page,
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": i,
+                    "name": room.room_name,
+                    "url": f"{site_url}/rooms/{room.id}/",
+                }
+                for i, room in enumerate(rooms, start=1)
+            ],
+        },
+        _breadcrumbs(site_url, [("All rooms", "/"), (authority_name, page)]),
+    ]
+
+
 def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
     """A fee explicitly for registrar attendance, if the page ever stated one for this room."""
     for fee in fees:
@@ -971,6 +1069,10 @@ def build_site(
         return None if original is None else str(original)
 
     env.globals["photo_src"] = photo_src
+    env.globals["photo_file"] = local_photos.get
+    env.globals["home_structured_data"] = home_structured_data
+    env.globals["room_structured_data"] = room_structured_data
+    env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
     env.globals["guided_start"] = guided_start
     env.globals["site_url"] = site_url.rstrip("/") if site_url else None
