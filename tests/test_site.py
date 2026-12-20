@@ -450,7 +450,11 @@ def test_pages_use_the_local_photo_copy_when_one_is_saved(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir, photos=store)
     assert (out_dir / "photos" / f"{room.id}.webp").exists()
-    assert f'src="./photos/{room.id}.webp"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    # Tables and cards use the small copy; the room page uses the large one.
+    assert (out_dir / "photos" / "thumbs" / f"{room.id}.webp").exists()
+    assert f'src="./photos/thumbs/{room.id}.webp"' in (out_dir / "index.html").read_text(
+        encoding="utf-8"
+    )
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert f'src="../../photos/{room.id}.webp"' in room_page
     assert str(room.image_url) in room_page  # credit links to the original

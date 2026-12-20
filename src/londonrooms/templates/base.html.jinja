@@ -7,6 +7,9 @@
   <meta name="description" content="{{ site_disclaimer }}">
   {% block head %}{% endblock %}
   <link rel="icon" href="{{ static_prefix }}/static/favicon.svg" type="image/svg+xml">
+  {# The two fonts used above the fold, fetched early so text does not reflow when they arrive. #}
+  <link rel="preload" href="{{ static_prefix }}/static/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ static_prefix }}/static/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ static_prefix }}/static/style.css">
   <script src="{{ static_prefix }}/static/images.js"></script>
 </head>

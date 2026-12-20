@@ -756,6 +756,10 @@ table.data tbody tr:hover td { background: var(--accent-soft); }
 .room-photo {
   display: block;
   width: 100%;
+  /* A fixed shape reserves the photo's space before it loads, so the text
+     below never jumps (photos are cropped to fit, never stretched). */
+  aspect-ratio: 3 / 2;
+  height: auto;
   max-height: 32rem;
   object-fit: cover;
   border-radius: var(--radius);
@@ -2008,6 +2012,8 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
   .guided-choices .guided-choice { flex: 1 1 calc(50% - 0.6rem); }
 }
 .guided[hidden], .guided-step[hidden], .guided-back[hidden] { display: none; }
+/* First visit: the guided start takes its space from the first paint. */
+.guided-first .guided[hidden] { display: block; }
 .nav-count[hidden] { display: none; }
 @media (min-width: 1340px) {
   .guided { margin-inline: calc((min(100vw - 4rem, 1600px) - 100%) / -2); }

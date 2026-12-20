@@ -167,6 +167,11 @@ def fetch_photos(
 #: Web copies: longest side and WebP quality.
 WEB_MAX_SIDE = 1600
 WEB_QUALITY = 80
+#: Longest side of the small copy used in tables, cards and map pop-ups, which
+#: show a photo at most ~360px wide (720 device pixels on a 2x screen).
+THUMB_MAX_SIDE = 720
+#: Sub-folder of the web photos folder holding the small copies.
+THUMB_DIR = "thumbs"
 
 
 def write_web_photos(store: PhotoStore, files: dict[str, str], out_dir: Path) -> dict[str, str]:
@@ -179,21 +184,32 @@ def write_web_photos(store: PhotoStore, files: dict[str, str], out_dir: Path) ->
     from PIL import Image, UnidentifiedImageError
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    thumbs_dir = out_dir / THUMB_DIR
+    thumbs_dir.mkdir(exist_ok=True)
     result: dict[str, str] = {}
     for room_id, file_name in files.items():
         source = store.directory / file_name
-        target = out_dir / f"{room_id}.webp"
-        if not target.exists() or target.stat().st_mtime < source.stat().st_mtime:
+        targets = [
+            (out_dir / f"{room_id}.webp", WEB_MAX_SIDE),
+            (thumbs_dir / f"{room_id}.webp", THUMB_MAX_SIDE),
+        ]
+        stale = [
+            t for t, _ in targets if not t.exists() or t.stat().st_mtime < source.stat().st_mtime
+        ]
+        if stale:
             try:
                 with Image.open(source) as image:
                     image.seek(0)  # first frame of an animated GIF/WebP
                     frame = image.convert("RGBA" if image.mode in ("RGBA", "LA", "P") else "RGB")
-                    frame.thumbnail((WEB_MAX_SIDE, WEB_MAX_SIDE))
-                    frame.save(target, "WEBP", quality=WEB_QUALITY, method=4)
+                    for target, side in targets:
+                        copy = frame.copy()
+                        copy.thumbnail((side, side))
+                        copy.save(target, "WEBP", quality=WEB_QUALITY, method=4)
             except (OSError, UnidentifiedImageError):
                 continue
-        result[room_id] = target.name
-    for stale in out_dir.glob("*.webp"):
-        if stale.stem not in result:
-            stale.unlink()
+        result[room_id] = targets[0][0].name
+    for folder in (out_dir, thumbs_dir):
+        for old in folder.glob("*.webp"):
+            if old.stem not in result:
+                old.unlink()
     return result

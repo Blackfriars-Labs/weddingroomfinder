@@ -25,7 +25,7 @@
     <li class="room-card">
       <a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/index.html">
         {% if room_page.room.image_url %}
-        <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix) }}" alt="" loading="lazy" data-council-photo>
+        <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo>
         {% else %}
         <span class="room-card-placeholder" aria-hidden="true"></span>
         {% endif %}

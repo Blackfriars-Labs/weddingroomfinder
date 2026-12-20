@@ -232,7 +232,7 @@
           <td class="picture-cell" data-label="Picture">
             {% if row.image_url %}
             <a href="rooms/{{ row.room_id }}/index.html" tabindex="-1" aria-hidden="true">
-              <img src="{{ photo_src(row.room_id, row.image_url, '.') }}" alt="" loading="lazy" data-council-photo>
+              <img src="{{ photo_src(row.room_id, row.image_url, '.', small=True) }}" alt="" loading="lazy" data-council-photo>
             </a>
             {% endif %}
           </td>
@@ -271,6 +271,12 @@
   </p>
   {% endif %}
 </section>
+{% endblock %}
+{% block head %}
+{# Decide before the first paint whether the guided start opens (first visit,
+   no search in the address), so the results below never jump down. guided.js
+   makes the same decision once it runs. #}
+<script>try{if(localStorage.getItem("londonrooms.guided")!=="1"&&!location.search)document.documentElement.classList.add("guided-first")}catch(e){}</script>
 {% endblock %}
 {% block scripts %}
 <script src="{{ static_prefix }}/static/dates.js" defer></script>

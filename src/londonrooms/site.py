@@ -705,7 +705,7 @@ def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dic
         "area": row.area,
         # Map pages live in map/, so local photos are one level up.
         "image_url": (
-            f"../photos/{local_photos[row.room_id]}"
+            f"../photos/thumbs/{local_photos[row.room_id]}"
             if local_photos and row.room_id in local_photos
             else row.image_url
         ),
@@ -819,9 +819,12 @@ def build_site(
         if photos_out.exists():
             shutil.rmtree(photos_out)
 
-    def photo_src(room_id: str, original: object, prefix: str) -> str | None:
+    def photo_src(room_id: str, original: object, prefix: str, small: bool = False) -> str | None:
+        """The room's photo: the site's own copy (a small one for tables,
+        cards and lists), else the original URL."""
         if room_id in local_photos:
-            return f"{prefix}/photos/{local_photos[room_id]}"
+            folder = "photos/thumbs" if small else "photos"
+            return f"{prefix}/{folder}/{local_photos[room_id]}"
         return None if original is None else str(original)
 
     env.globals["photo_src"] = photo_src
