@@ -364,6 +364,51 @@ def short_council(name: str) -> str:
     return name.removesuffix(" Corporation")
 
 
+#: Search engines show about this many characters of a page description.
+DESCRIPTION_MAX = 160
+
+
+def room_description(room: Room, authority_name: str) -> str:
+    """Search-result summary of a room page, from published details only:
+    where it is and its capacity when the council states one. No fee amounts:
+    a search engine may keep showing a description after a fee changes."""
+    council = short_council(authority_name)
+    place = f"{room.room_name} at {room.building_name}" if room.building_name else room.room_name
+    if council.lower() not in place.lower():
+        place += f", {council}"
+    parts = [f"{place}: a London register office ceremony room."]
+    if room.capacity_total is not None:
+        parts.append(f"Capacity {room.capacity_total}.")
+    for tail in (
+        "Fees by day, rules and booking details, with links to the council's own pages.",
+        "Fees by day and booking details.",
+        "",
+    ):
+        text = " ".join([*parts, tail]).strip()
+        if len(text) <= DESCRIPTION_MAX:
+            return text
+    return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
+
+
+def authority_description(authority_name: str, room_count: int) -> str:
+    """Search-result summary of a council page."""
+    council = short_council(authority_name)
+    if room_count == 1:
+        return (
+            f"{council} register office ceremony room: capacity, fees by day "
+            "and the days it holds ceremonies."
+        )
+    rooms = f"{room_count} ceremony rooms"
+    for tail in (
+        ": capacity, fees by day and the days each holds ceremonies, side by side.",
+        ": capacity and fees by day, side by side.",
+    ):
+        text = f"{council} register office, {rooms} compared{tail}"
+        if len(text) <= DESCRIPTION_MAX:
+            return text
+    return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
+
+
 def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
     """A fee explicitly for registrar attendance, if the page ever stated one for this room."""
     for fee in fees:
@@ -571,6 +616,8 @@ def _environment() -> Environment:
     env.filters["money"] = lambda value: "" if value is None else format(value, ",.2f")
     env.filters["price"] = lambda value: "" if value is None else money(value)
     env.filters["short_council"] = short_council
+    env.globals["room_description"] = room_description
+    env.globals["authority_description"] = authority_description
     env.filters["nicedate"] = _nice_date
     env.filters["validity"] = _validity_text
     env.filters["fee_order"] = _fee_order

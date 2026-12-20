@@ -1,5 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
+{% block description %}{{ authority_description(authority.authority.name, authority.rooms | length) }}{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <a href="{{ static_prefix }}/">All rooms</a>

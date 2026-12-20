@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}</title>
-  <meta name="description" content="{{ site_disclaimer }}">
+  <meta name="description" content="{% block description %}{{ site_disclaimer }}{% endblock %}">
   {% if page_path in private_pages %}<meta name="robots" content="noindex">
   {% elif site_url and page_path %}<link rel="canonical" href="{{ site_url }}{{ page_path }}">
   {% endif %}
