@@ -138,6 +138,7 @@
     <p class="provenance">
       Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> ·
       last verified {{ authority.booking_terms.meta.verified_at.strftime("%-d %B %Y") }}
+      {% if contact_form %}· <a href="{{ static_prefix }}/contact/index.html?topic=wrong-fee&amp;page=authorities/{{ authority.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </section>

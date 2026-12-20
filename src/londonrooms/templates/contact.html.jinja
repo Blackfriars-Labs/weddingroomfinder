@@ -1,0 +1,52 @@
+{% extends "base.html.jinja" %}
+{% block title %}Contact us — WeddingRoomFinder{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Contact</p>
+  <h1>Contact us or report a mistake</h1>
+  <p class="lede">
+    Spotted a fee that has changed, a room that has closed, or a photo you would like removed? Tell us and we will
+    check it against the council's page. For bookings and dates, contact the council: we cannot book rooms
+    or answer questions.
+  </p>
+</section>
+
+<section class="section">
+{% if contact_form %}
+  <form class="panel contact-form" id="contact-form" method="post" action="{{ contact_form.url }}" novalidate>
+    {% if contact_form.access_key %}<input type="hidden" name="access_key" value="{{ contact_form.access_key }}">{% endif %}
+    <input type="hidden" name="subject" value="WeddingRoomFinder: message from the contact form" data-contact-subject>
+    <input type="hidden" name="from_name" value="WeddingRoomFinder contact form">
+    {# Spam trap: people never see or tick it; bots that fill every field do. #}
+    <input type="checkbox" name="botcheck" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <div class="field">
+      <label class="field-label" for="contact-topic">What is it about?</label>
+      <select id="contact-topic" name="topic" required>
+        {% for value, label in contact_topics.items() %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label class="field-label" for="contact-page">Page it is about <span class="optional">(optional)</span></label>
+      <input type="text" id="contact-page" name="page" maxlength="300" placeholder="e.g. the room or council name">
+    </div>
+    <div class="field">
+      <label class="field-label" for="contact-message">Your message</label>
+      <textarea id="contact-message" name="message" rows="6" maxlength="3000" required
+        aria-describedby="contact-message-hint"></textarea>
+      <span class="field-hint" id="contact-message-hint">If a fee is wrong, a link to the council's page that shows the right one helps most.</span>
+    </div>
+    <p class="contact-privacy">
+      This form asks for no name or contact details, so we cannot reply: please do not put any in your message.
+      It is sent to us by email through a form service, used only to correct the site, and never published or
+      passed on. See <a href="../privacy/index.html">privacy</a>.
+    </p>
+    <button type="submit" class="button">Send message</button>
+    <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+  </form>
+{% else %}
+  <p class="panel">The contact form is not available yet.</p>
+{% endif %}
+</section>
+{% if contact_form %}<script src="../static/contact.js" defer></script>{% endif %}
+{% endblock %}

@@ -51,6 +51,8 @@
         <p>{{ site_disclaimer }}</p>
         <p>{{ how_to_use_note }}</p>
         <p><a href="{{ static_prefix }}/about/index.html">Where the data comes from and how it is checked</a></p>
+        {% if contact_form %}<p><a href="{{ static_prefix }}/contact/index.html">Contact us or report a mistake</a></p>{% endif %}
+        <p><a href="{{ static_prefix }}/privacy/index.html">Privacy: no cookies, no tracking</a></p>
       </div>
       <div>
         <p class="footer-title">Official guidance</p>

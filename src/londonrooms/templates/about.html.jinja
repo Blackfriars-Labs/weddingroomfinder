@@ -57,7 +57,13 @@
   <h2>Photos</h2>
   <p>
     Room photos are copies of the photos on the councils' and venues' own pages, which keep their rights. Each
-    room page links to the page its photo comes from.
+    room page links to the page its photo comes from.{% if contact_form %} If a photo or text is yours and you
+    would like it changed or removed, <a href="../contact/index.html?topic=removal">tell us</a>.{% endif %}
   </p>
+  {% if contact_form %}
+  <h2>Spotted a mistake?</h2>
+  <p><a href="../contact/index.html?topic=wrong-fee">Tell us</a>: we check it against the council's page and correct the site.
+    The form asks for no contact details, so we cannot reply.</p>
+  {% endif %}
 </section>
 {% endblock %}

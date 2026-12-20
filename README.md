@@ -169,6 +169,11 @@ londonrooms review reject --authority sutton --id <record-id> \
 
 londonrooms site build             # render site/ from data/verified/ only
 londonrooms site build --out dist
+                                    # Contact form: set LONDONROOMS_CONTACT_FORM_URL
+                                    # (e.g. https://api.web3forms.com/submit) and
+                                    # LONDONROOMS_CONTACT_FORM_ACCESS_KEY in .env. The
+                                    # form service emails the owner; the owner's
+                                    # address is never in the repo or on the site.
 
 londonrooms locations sync         # add an unapproved entry to data/locations.yaml
                                     # for every room with no postcode

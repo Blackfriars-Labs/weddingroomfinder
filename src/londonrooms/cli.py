@@ -67,7 +67,7 @@ from londonrooms.room_types import (
     write_room_types,
 )
 from londonrooms.schema_export import export_schemas, schemas_are_current
-from londonrooms.site import SiteError, build_site, load_site_data
+from londonrooms.site import ContactForm, SiteError, build_site, load_site_data
 from londonrooms.snapshots import (
     SavedPageError,
     SnapshotStore,
@@ -963,6 +963,11 @@ def site_build(
             geocode=geocode,
             room_types=room_types,
             photos=photos,
+            contact=(
+                ContactForm(settings.contact_form_url, settings.contact_form_access_key)
+                if settings.contact_form_url
+                else None
+            ),
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")
@@ -976,6 +981,11 @@ def site_build(
         f"map: {result.pinned_rooms} of {result.rooms} rooms pinned at "
         f"{result.map_sites} sites (see `londonrooms locations status`)"
     )
+    if not settings.contact_form_url:
+        console.print(
+            "[yellow]no contact form: set LONDONROOMS_CONTACT_FORM_URL "
+            "(and LONDONROOMS_CONTACT_FORM_ACCESS_KEY) to add one[/yellow]"
+        )
 
 
 # --------------------------------------------------------------------------- #

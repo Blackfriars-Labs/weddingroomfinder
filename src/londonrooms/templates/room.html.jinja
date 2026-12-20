@@ -80,6 +80,7 @@
     </table>
     <p class="provenance">
       Details from the <a href="{{ r.source_url }}">council's page</a>, last checked {{ r.meta.verified_at | nicedate }}.
+      {% if contact_form %}<a href="{{ static_prefix }}/contact/index.html?topic=wrong-fee&amp;page=rooms/{{ r.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </div>

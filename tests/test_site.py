@@ -20,7 +20,7 @@ from londonrooms.models import (
 )
 from londonrooms.registry import Registry
 from londonrooms.review import AuthorityRecords, approve_all_pending, write_verified
-from londonrooms.site import SiteError, build_site, load_site_data
+from londonrooms.site import ContactForm, SiteError, build_site, load_site_data
 
 AUTHORITY_ID = "example-borough"
 
@@ -596,3 +596,54 @@ def test_about_page_explains_the_sources_and_is_linked_from_every_page(
     assert "read from those pages" in about
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert 'href="./about/index.html"' in index
+
+
+def test_contact_form_posts_to_the_form_service_and_shows_no_email(
+    verified_dir: Path, registry: Registry, room: Room, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    contact = ContactForm("https://api.web3forms.com/submit", "public-key-123")
+    build_site(verified_dir, registry, out_dir, contact=contact)
+    page = (out_dir / "contact" / "index.html").read_text(encoding="utf-8")
+    assert 'action="https://api.web3forms.com/submit"' in page
+    assert 'name="access_key" value="public-key-123"' in page
+    assert 'name="botcheck"' in page and "static/contact.js" in page
+    assert 'name="email"' not in page and 'name="name"' not in page
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f"contact/index.html?topic=wrong-fee&amp;page=rooms/{room.id}/" in room_page
+    for html in out_dir.rglob("*.html"):
+        assert "mailto:" not in html.read_text(encoding="utf-8") or "authorities" in str(html)
+
+
+def test_without_a_contact_form_no_link_points_to_it(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert "contact/index.html" not in (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "not available yet" in (out_dir / "contact" / "index.html").read_text(encoding="utf-8")
+
+
+def test_contact_form_settings_refuse_an_email_address_or_plain_http() -> None:
+    with pytest.raises(SiteError):
+        ContactForm("https://formsubmit.co/someone@example.org")
+    with pytest.raises(SiteError):
+        ContactForm("http://api.web3forms.com/submit")
+
+
+def test_privacy_page_lists_browser_storage_and_outside_services(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, contact=ContactForm("https://api.web3forms.com/submit")
+    )
+    privacy = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "no cookies" in privacy
+    for service in ("postcodes.io", "OpenStreetMap", "Web3Forms"):
+        assert service in privacy
+    assert 'href="./privacy/index.html"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    # The page must name every outside host the site's own code contacts.
+    static = out_dir / "static"
+    for host in ("api.postcodes.io", "tile.openstreetmap.org"):
+        assert any(host in js.read_text(encoding="utf-8") for js in static.glob("*.js"))

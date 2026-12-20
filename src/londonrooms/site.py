@@ -653,6 +653,30 @@ def _render(env: Environment, template_name: str, out_path: Path, **context: Any
     out_path.write_text(env.get_template(template_name).render(**context), encoding="utf-8")
 
 
+@dataclass(frozen=True)
+class ContactForm:
+    """Where the contact form posts. The owner's address is held by the form
+    service and never reaches the site."""
+
+    url: str
+    access_key: str | None = None
+
+    def __post_init__(self) -> None:
+        if not self.url.startswith("https://"):
+            raise SiteError(f"contact form URL must use https: {self.url}")
+        if "@" in self.url or (self.access_key and "@" in self.access_key):
+            raise SiteError("contact form settings must not contain an email address")
+
+
+CONTACT_TOPICS = {
+    "wrong-fee": "A fee is wrong or out of date",
+    "room-details": "Room details are wrong (capacity, days, address)",
+    "missing": "A room or council is missing",
+    "removal": "A photo or text should be removed",
+    "other": "Something else",
+}
+
+
 @dataclass
 class SiteBuildResult:
     out_dir: Path
@@ -766,6 +790,7 @@ def build_site(
     room_types: list[RoomTypeEntry] | None = None,
     photos: PhotoStore | None = None,
     today: date | None = None,
+    contact: ContactForm | None = None,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -781,7 +806,7 @@ def build_site(
     out_dir.mkdir(parents=True, exist_ok=True)
     # Generated page folders are rebuilt from scratch, so a room or authority
     # that is no longer verified never lingers as a stale page.
-    for generated in ("authorities", "rooms", "map", "guide", "about"):
+    for generated in ("authorities", "rooms", "map", "guide", "about", "contact", "privacy"):
         if (out_dir / generated).exists():
             shutil.rmtree(out_dir / generated)
     # Local web copies of room photos; anything not saved stays on its original URL.
@@ -800,6 +825,8 @@ def build_site(
         return None if original is None else str(original)
 
     env.globals["photo_src"] = photo_src
+    env.globals["contact_form"] = contact
+    env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")
     map_sites = _map_sites(data.index_rows, local_photos)
@@ -819,6 +846,12 @@ def build_site(
     )
     _render(
         env, "about.html.jinja", out_dir / "about" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "contact.html.jinja", out_dir / "contact" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
     _render(
         env,
