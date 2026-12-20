@@ -199,16 +199,19 @@ main.container {
 
 .brand:hover { color: var(--fg); }
 
-.brand-mark { display: block; width: 2.3rem; height: 2.3rem; flex: none; color: var(--accent); }
-.brand-mark .rings { stroke: var(--surface); }
-.brand-mark .gem { fill: var(--gold); }
+/* Logo colours from static/weddingroomfinder-logo.svg. */
+.brand { --logo: #25443e; --logo-dot: #b88268; }
+.brand-mark { display: block; width: 2.3rem; height: 2.3rem; flex: none; color: var(--logo); }
+.brand-mark .brand-dot { fill: var(--logo-dot); }
 
 .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
 
 .brand-name {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
-  font-weight: 600;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--logo);
 }
 
 .brand-tagline { font-size: 0.78rem; color: var(--muted); }

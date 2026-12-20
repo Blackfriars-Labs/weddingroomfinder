@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 0 106 106" fill="none">
+  <style>
+    .arch { stroke: #25443E; }
+    @media (prefers-color-scheme: dark) { .arch { stroke: #A8BBA3; } }
+  </style>
+  <g class="arch" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 96V42C18 18 34 8 57 8s39 10 39 34v54"/>
+    <path d="M34 96V46c0-15 9-24 23-24s23 9 23 24v50"/>
+    <path d="M12 96h90"/>
+  </g>
+  <circle cx="70" cy="64" r="4.5" fill="#B88268"/>
+</svg>

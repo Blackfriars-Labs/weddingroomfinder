@@ -1,5 +1,5 @@
 {% extends "base.html.jinja" %}
-{% block title %}How civil weddings work — London ceremony room comparison{% endblock %}
+{% block title %}How civil weddings work — WeddingRoomFinder{% endblock %}
 {% block content %}
 {% set types = site.index_rows | selectattr("room_type") | map(attribute="room_type") | map(attribute="value") | list %}
 <section class="hero hero-compact">
