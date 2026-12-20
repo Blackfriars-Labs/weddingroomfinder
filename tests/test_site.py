@@ -807,3 +807,37 @@ def test_room_description_states_only_published_details() -> None:
     assert "Capacity" not in text
     room = Room.model_construct(**base, building_name=None, capacity_total=40)
     assert "Capacity 40." in room_description(room, "London Borough of Example")
+
+
+def test_pages_carry_schema_org_data_built_from_published_details(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, site_url="https://example.org")
+
+    def blocks(page: Path) -> list[dict]:
+        html = page.read_text(encoding="utf-8")
+        found = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        return [item for blob in found for item in json.loads(blob)]
+
+    home = blocks(out_dir / "index.html")
+    assert home[0]["@type"] == "WebSite" and home[0]["url"] == "https://example.org/"
+
+    room_dir = next(p for p in (out_dir / "rooms").iterdir() if p.is_dir())
+    venue, crumbs = blocks(room_dir / "index.html")
+    assert venue["@type"] == "EventVenue"
+    assert venue["url"] == f"https://example.org/rooms/{room_dir.name}/"
+    assert "offers" not in venue and "priceRange" not in venue
+    assert [i["position"] for i in crumbs["itemListElement"]] == [1, 2, 3]
+
+    council_dir = next(p for p in (out_dir / "authorities").iterdir() if p.is_dir())
+    room_list, _ = blocks(council_dir / "index.html")
+    assert room_list["@type"] == "ItemList" and room_list["itemListElement"]
+
+
+def test_no_schema_org_data_without_a_site_address(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert "application/ld+json" not in (out_dir / "index.html").read_text(encoding="utf-8")

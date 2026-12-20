@@ -1,6 +1,9 @@
 {% extends "base.html.jinja" %}
 {% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}
 {% block description %}Compare {{ site.index_rows | length }} register office ceremony rooms across {{ site.index_rows | map(attribute="authority_id") | unique | list | length }} London councils: capacity, fees by day and the days each room holds ceremonies, side by side.{% endblock %}
+{% block structured_data %}
+<script type="application/ld+json">{{ home_structured_data(site_url, self.description()) | tojson }}</script>
+{% endblock %}
 {% from "_where.html.jinja" import where_fields with context %}
 {% from "_budget.html.jinja" import budget_field with context %}
 {% macro day_cell(cell, label, col) %}

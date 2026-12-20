@@ -1,6 +1,9 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block description %}{{ authority_description(authority.authority.name, authority.rooms | length) }}{% endblock %}
+{% block structured_data %}
+<script type="application/ld+json">{{ authority_structured_data(site_url, authority.authority_id, authority.authority.name, authority.rooms | map(attribute="room") | list) | tojson }}</script>
+{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
   <a href="{{ static_prefix }}/">All rooms</a>
