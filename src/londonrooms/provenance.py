@@ -1,12 +1,18 @@
-"""Verbatim-snippet checking (project rule 2).
+"""Snippet checking (project rule 2).
 
-Every extracted fee and capacity must be supported by a short excerpt of the
-source page. :func:`check_snippet` verifies that the excerpt really is on the
-page, tolerating only cosmetic differences: whitespace, case, curly vs straight
-quotes/dashes and non-breaking spaces. Wording is never tolerated to differ.
+Every extracted fee and capacity must be supported by a short snippet from the
+source page: either a quote, or a faithful summary with the same meaning
+(project owner's decision, 20 December 2026). :func:`check_snippet` accepts:
 
-Snippets that legitimately quote two separate passages may be joined with an
-ellipsis (``...`` or ``…``); each fragment must then appear on the page.
+* a quote, tolerating only cosmetic differences: whitespace, case, curly vs
+  straight quotes/dashes and non-breaking spaces;
+* passages joined with an ellipsis (``...`` or ``…``), each on the page;
+* a summary, when every figure in it (prices, capacities, dates, times) appears
+  on the page and most of its words do too. A figure is never allowed to
+  differ: "£180" on the page does not support "£190".
+
+Whether a summary keeps the page's meaning is checked by the human approver
+(project rule 4); summaries are marked ``summary`` so they can be spotted.
 """
 
 from __future__ import annotations
@@ -46,6 +52,7 @@ class MatchMethod(StrEnum):
     EXACT = "exact"
     NORMALISED = "normalised"
     MULTIPLE_PARTS = "multiple_parts"
+    SUMMARY = "summary"
     NOT_FOUND = "not_found"
 
 
@@ -72,6 +79,35 @@ def normalise_text(value: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+_NUMBER_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
+_WORD_RE = re.compile(r"[a-z]{4,}")
+#: Share of a summary's words (4+ letters) that must also be on the page.
+SUMMARY_WORD_SHARE = 0.6
+
+
+def _figures(text: str) -> set[str]:
+    """Numbers in ``text``, written one way: "£1,040.00" and "1040" both -> "1040"."""
+    out = set()
+    for raw in _NUMBER_RE.findall(text):
+        value = raw.replace(",", "")
+        if "." in value:
+            value = value.rstrip("0").rstrip(".")
+        out.add(value)
+    return out
+
+
+def is_faithful_summary(snippet: str, source_text: str) -> bool:
+    """True when every figure in ``snippet`` is on the page and most of its words are."""
+    figures = _figures(snippet)
+    if not figures <= _figures(source_text):
+        return False
+    words = _WORD_RE.findall(normalise_text(snippet))
+    if not words:
+        return bool(figures)
+    page_words = set(_WORD_RE.findall(normalise_text(source_text)))
+    return sum(word in page_words for word in words) >= SUMMARY_WORD_SHARE * len(words)
+
+
 def split_snippet_parts(snippet: str) -> list[str]:
     """Split a snippet on ellipses so multi-passage quotes can be checked."""
     parts = [part for part in ELLIPSIS_RE.split(snippet) if part.strip()]
@@ -79,7 +115,15 @@ def split_snippet_parts(snippet: str) -> list[str]:
 
 
 def check_snippet(snippet: str, source_text: str) -> SnippetMatch:
-    """Check that ``snippet`` is present in ``source_text``."""
+    """Check that ``snippet`` is quoted or faithfully summarised from ``source_text``."""
+    match = _check_quote(snippet, source_text)
+    if not match.found and is_faithful_summary(snippet, source_text):
+        return SnippetMatch(snippet=snippet, found=True, method=MatchMethod.SUMMARY)
+    return match
+
+
+def _check_quote(snippet: str, source_text: str) -> SnippetMatch:
+    """Check that ``snippet`` is quoted (cosmetic differences aside) in ``source_text``."""
     if snippet in source_text:
         return SnippetMatch(snippet=snippet, found=True, method=MatchMethod.EXACT)
 

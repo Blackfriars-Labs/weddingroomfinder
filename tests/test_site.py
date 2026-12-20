@@ -566,3 +566,33 @@ def test_budget_slider_tops_out_at_the_dearest_current_fee(
     )
     if dearest is not None:
         assert ceiling >= dearest
+
+
+def test_a_council_served_by_another_points_to_it_instead_of_not_covered(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    city = Authority(id="city-of-london", name="City of London Corporation", served_by=authority.id)
+    other = Authority(id="havering", name="London Borough of Havering")
+    registry = Registry([authority, city, other])
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert f'<option value="{authority.name}">City of London (see ' in index
+    assert "City of London:</strong> ceremonies are held by the" in index
+    assert "<strong>Not covered yet:</strong> London Borough of Havering." in index
+    assert not [p for p in registry.coverage_problems() if "served_by" in p]
+    bad = Registry([Authority(id="city-of-london", name="City", served_by="nowhere")])
+    assert any("served_by nowhere" in p for p in bad.coverage_problems())
+
+
+def test_about_page_explains_the_sources_and_is_linked_from_every_page(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    about = (out_dir / "about" / "index.html").read_text(encoding="utf-8")
+    assert "not run by, or connected to, any council" in about
+    assert "No legal advice." in about and "never an estimate" in about
+    assert "read from those pages" in about
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./about/index.html"' in index

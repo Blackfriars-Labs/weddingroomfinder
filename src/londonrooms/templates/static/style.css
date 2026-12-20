@@ -2063,3 +2063,8 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
   .quick-search .budget-field,
   .quick-search > .field:has(#guests-input) { grid-column: 1 / -1; }
 }
+
+/* About page lists */
+.guide-list { margin: 0 0 1rem; padding-left: 1.25rem; max-width: 46rem; }
+.guide-list li { margin: 0 0 0.4rem; }
+.guide-list + h2, .guide p + h2 { margin-top: 1.75rem; }

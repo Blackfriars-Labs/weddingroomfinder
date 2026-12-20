@@ -269,6 +269,8 @@ class AreaCouncil:
     name: str
     #: False when no rooms of this council are published yet.
     covered: bool
+    #: Name of the covered council whose register office serves this one, if any.
+    served_by: str | None = None
 
 
 @dataclass(frozen=True)
@@ -279,9 +281,14 @@ class CouncilArea:
 
 def _council_areas(registry: Registry, covered_ids: set[str]) -> list[CouncilArea]:
     grouped: dict[str, list[AreaCouncil]] = {}
+    served = _served_elsewhere(registry, covered_ids)
     for authority in registry.authorities:
         grouped.setdefault(area_of(authority.id), []).append(
-            AreaCouncil(name=authority.name, covered=authority.id in covered_ids)
+            AreaCouncil(
+                name=authority.name,
+                covered=authority.id in covered_ids,
+                served_by=served.get(authority.name),
+            )
         )
     order = [*LONDON_AREAS, "Other"]
     return [
@@ -294,6 +301,17 @@ def _council_areas(registry: Registry, covered_ids: set[str]) -> list[CouncilAre
     ]
 
 
+def _served_elsewhere(registry: Registry, covered_ids: set[str]) -> dict[str, str]:
+    """Uncovered council name -> name of the covered council whose register
+    office serves it (from the registry's ``served_by``)."""
+    names = {a.id: a.name for a in registry.authorities}
+    return {
+        a.name: names[a.served_by]
+        for a in registry.authorities
+        if a.id not in covered_ids and a.served_by in covered_ids
+    }
+
+
 @dataclass
 class SiteData:
     """Everything the templates render, assembled from every verified authority."""
@@ -303,6 +321,9 @@ class SiteData:
     generated_at: datetime
     #: Registry authorities with no published rooms yet (names), so the site can say so.
     uncovered: list[str] = field(default_factory=list)
+    #: Councils with no rooms of their own whose ceremonies another covered
+    #: council holds: (council name, serving council name).
+    served_elsewhere: list[tuple[str, str]] = field(default_factory=list)
     #: Every registry council grouped by part of London, for the "where" search.
     areas: list[CouncilArea] = field(default_factory=list)
 
@@ -313,6 +334,21 @@ class SiteData:
     @property
     def room_type_by_id(self) -> dict[str, RoomType]:
         return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
+
+    @property
+    def fee_count(self) -> int:
+        return sum(len(r.fees) for page in self.authorities for r in page.rooms)
+
+    @property
+    def read_dates(self) -> tuple[date, date] | None:
+        """Oldest and newest date a published room or fee was read from its page."""
+        dates = [
+            record.fetched_at.date()
+            for page in self.authorities
+            for room_page in page.rooms
+            for record in [room_page.room, *room_page.fees]
+        ]
+        return (min(dates), max(dates)) if dates else None
 
     @property
     def budget_ceiling(self) -> int:
@@ -331,11 +367,12 @@ class SiteData:
 
 
 def short_council(name: str) -> str:
-    """ "London Borough of Hackney" -> "Hackney": the full name stays on the council page."""
+    """ "London Borough of Hackney" -> "Hackney", "City of London Corporation" ->
+    "City of London": the full name stays on the council page."""
     for prefix in ("London Borough of ", "Royal Borough of "):
         if name.startswith(prefix):
             return name[len(prefix) :]
-    return name
+    return name.removesuffix(" Corporation")
 
 
 def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
@@ -505,6 +542,7 @@ def load_site_data(
         )
 
     authorities.sort(key=lambda page: page.authority.name.casefold())
+    covered = {page.authority_id for page in authorities}
     return SiteData(
         authorities=authorities,
         index_rows=_build_index_rows(
@@ -518,9 +556,10 @@ def load_site_data(
         uncovered=sorted(
             a.name
             for a in registry.authorities
-            if a.id not in {p.authority_id for p in authorities}
+            if a.id not in covered and a.name not in _served_elsewhere(registry, covered)
         ),
-        areas=_council_areas(registry, {p.authority_id for p in authorities}),
+        served_elsewhere=sorted(_served_elsewhere(registry, covered).items()),
+        areas=_council_areas(registry, covered),
     )
 
 
@@ -742,7 +781,7 @@ def build_site(
     out_dir.mkdir(parents=True, exist_ok=True)
     # Generated page folders are rebuilt from scratch, so a room or authority
     # that is no longer verified never lingers as a stale page.
-    for generated in ("authorities", "rooms", "map", "guide"):
+    for generated in ("authorities", "rooms", "map", "guide", "about"):
         if (out_dir / generated).exists():
             shutil.rmtree(out_dir / generated)
     # Local web copies of room photos; anything not saved stays on its original URL.
@@ -777,6 +816,9 @@ def build_site(
 
     _render(
         env, "guide.html.jinja", out_dir / "guide" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "about.html.jinja", out_dir / "about" / "index.html", site=data, static_prefix=".."
     )
     _render(
         env,

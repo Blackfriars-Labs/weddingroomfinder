@@ -160,6 +160,21 @@
       ],
       "default": null,
       "title": "Registration Service Url"
+    },
+    "served_by": {
+      "anyOf": [
+        {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Served By"
     }
   },
   "required": [

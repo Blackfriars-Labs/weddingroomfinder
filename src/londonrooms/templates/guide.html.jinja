@@ -171,10 +171,15 @@
   </div>
 </section>
 
-{% if site.uncovered %}
+{% if site.uncovered or site.served_elsewhere %}
 <section class="section guide">
-  <h2>Councils not covered yet</h2>
+  <h2>{% if site.uncovered %}Councils not covered yet{% else %}Councils served by another register office{% endif %}</h2>
+  {% for name, served_by in site.served_elsewhere %}
+  <p>{{ name | short_council }}: ceremonies are held by the {{ served_by | short_council }} Register Office, so its rooms are listed under {{ served_by | short_council }}.</p>
+  {% endfor %}
+  {% if site.uncovered %}
   <p>{{ site.uncovered | join(", ") }}. Their rooms are not on this site yet: check those councils' websites.</p>
+  {% endif %}
 </section>
 {% endif %}
 

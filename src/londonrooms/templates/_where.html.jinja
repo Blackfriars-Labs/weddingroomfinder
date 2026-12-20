@@ -11,6 +11,8 @@
       {% for council in area.councils %}
       {% if council.covered %}
       <option value="{{ council.name }}">{{ council.name | short_council }}</option>
+      {% elif council.served_by %}
+      <option value="{{ council.served_by }}">{{ council.name | short_council }} (see {{ council.served_by | short_council }})</option>
       {% else %}
       <option value="" disabled>{{ council.name | short_council }} (not on this site yet)</option>
       {% endif %}

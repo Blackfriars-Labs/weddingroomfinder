@@ -1,0 +1,63 @@
+{% extends "base.html.jinja" %}
+{% block title %}About the data — WeddingRoomFinder{% endblock %}
+{% block content %}
+{% set dates = site.read_dates %}
+<section class="hero hero-compact">
+  <p class="eyebrow">About the data</p>
+  <h1>Where the data comes from, and how it is checked</h1>
+  <p class="lede">
+    WeddingRoomFinder is an independent, free website. It is not run by, or connected to, any council,
+    the General Register Office or GOV.UK. Always confirm fees, rooms and dates with the council before you book.
+  </p>
+</section>
+
+<section class="section guide">
+  <h2>Where it comes from</h2>
+  <p>
+    Everything on this site comes from pages that London councils publish themselves, or that the venues and
+    booking sites they run publish for them. It covers {{ site.authorities | length }} councils,
+    {{ site.index_rows | length }} rooms and {{ site.fee_count }} fees{% if dates %}, read from those pages
+    between {{ dates[0].strftime("%-d %B %Y") }} and {{ dates[1].strftime("%-d %B %Y") }}{% endif %}.
+    Each room and council page links to the pages its details come from.
+  </p>
+  {% for name, served_by in site.served_elsewhere %}
+  <p>{{ name | short_council }}: ceremonies are held by the {{ served_by | short_council }} Register Office, so its rooms are listed under {{ served_by | short_council }}.</p>
+  {% endfor %}
+  {% if site.uncovered %}
+  <p>Not covered yet: {{ site.uncovered | join(", ") }}.</p>
+  {% endif %}
+
+  <h2>How each detail is checked</h2>
+  <ul class="guide-list">
+    <li>Every fee, capacity and rule keeps the address of the page it came from and the date that page was read.</li>
+    <li>It also keeps a short passage from that page: a quote, or a summary with the same meaning in which every
+      price, number and date is written exactly as the council writes it.</li>
+    <li>A person checks each detail against its page and approves it before it appears on this site.</li>
+    <li>When a council changes a page, the details taken from it are checked again.</li>
+  </ul>
+
+  <h2>What it never does</h2>
+  <ul class="guide-list">
+    <li><strong>No guesses.</strong> When a council does not publish something, such as a room's capacity, it is
+      left out or left blank. It is never an estimate.</li>
+    <li><strong>No fee without its dates.</strong> Every fee is shown with the period it applies to. When a page
+      gives no dates, the fee is shown as valid from the day the page was read, and says so.</li>
+    <li><strong>No legal advice.</strong> The <a href="../guide/index.html">guide</a> sums up GOV.UK in plain words
+      and links to each GOV.UK page it uses. GOV.UK and your council have the final word.</li>
+  </ul>
+
+  <h2>What it cannot tell you</h2>
+  <ul class="guide-list">
+    <li>Whether your date is still free: only the council's booking team knows.</li>
+    <li>Fees that changed after the page was read: check the date shown next to each fee.</li>
+    <li>What a privately owned approved venue (a hotel or a livery hall, for example) charges for hire. This site
+      shows only the council's fee for registrars to attend there.</li>
+  </ul>
+
+  <h2>Photos</h2>
+  <p>
+    Room photos are copies of the photos on the councils' and venues' own pages, which keep their rights. Each
+    room page links to the page its photo comes from.
+  </p>
+</section>
+{% endblock %}

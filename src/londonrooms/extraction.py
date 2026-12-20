@@ -173,10 +173,12 @@ for a comparison dataset.
 Rules, in order of importance:
 1. Only extract facts explicitly stated in the page text. Never infer, estimate, \
 or fill a gap from general knowledge or from another council's practice.
-2. Every record must carry a short verbatim source_snippet copied exactly from \
-the page text. Do not paraphrase inside source_snippet. The snippet must support \
-the record it is attached to. If capacity_total is stated, also copy the \
-capacity sentence into capacity_source_snippet.
+2. Every record must carry a short source_snippet taken from the page text: a \
+quote, or a faithful summary with exactly the same meaning. Every figure in it \
+(prices, capacities, dates, times) must be written as the page writes it, and \
+the snippet must not add anything the page does not say. The snippet must \
+support the record it is attached to. If capacity_total is stated, also put the \
+capacity statement into capacity_source_snippet.
 3. If a field is not stated, use null. Never turn "not stated" into false, 0, or \
 an empty list.
 4. A fee amount may only be returned when the page states exact dates for it. \

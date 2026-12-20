@@ -258,6 +258,12 @@
       </tbody>
     </table>
   </div>
+  {% for name, served_by in site.served_elsewhere %}
+  <p class="uncovered">
+    <strong>{{ name | short_council }}:</strong> ceremonies are held by the {{ served_by | short_council }} Register Office,
+    so its rooms are listed under {{ served_by | short_council }}.
+  </p>
+  {% endfor %}
   {% if site.uncovered %}
   <p class="uncovered">
     <strong>Not covered yet:</strong> {{ site.uncovered | join(", ") }}. Their rooms are not on this site:

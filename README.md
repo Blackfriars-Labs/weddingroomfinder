@@ -26,12 +26,16 @@ criteria for every change.
    _Enforced by: nullable models, `extra="forbid"`, no defaults that masquerade
    as data (`null` never means `false` or `0`)._
 2. **Every data point must be traceable.** Store the source URL, the date
-   fetched, and a short verbatim snippet from the page that supports each
-   extracted fee and capacity.
+   fetched, and a short snippet from the page that supports each extracted fee
+   and capacity. The snippet may be a quote or a faithful summary: its meaning
+   must be identical to the page's, but the wording need not be exact
+   (decided by the project owner on 2026-12-20).
    _Enforced by: `source_url` / `source_snippet` / `fetched_at` required on every
-   extracted record; `capacity_source_snippet` for capacity; the snippet must
-   actually occur in the page text (`londonrooms.provenance`) or the record is
-   marked low-confidence._
+   extracted record; `capacity_source_snippet` for capacity; the snippet must be
+   quoted from the page text, or be a summary whose every figure (price,
+   capacity, date, time) and most of whose words appear on the page
+   (`londonrooms.provenance`), or the record is marked low-confidence. Whether a
+   summary keeps the page's meaning is checked by the human approver._
 3. **Validity periods matter.** Store `valid_from` and `valid_to` for fees, and
    never show fees without that period.
    _Enforced by: a `FeeEntry` with an `amount_gbp` fails validation without
@@ -80,7 +84,7 @@ README.md                 this file
 .env.example              documented environment variables (no secrets)
 src/londonrooms/
   models.py               pydantic models + validation rules
-  provenance.py           verbatim snippet checking
+  provenance.py           snippet checking (quotes and faithful summaries)
   fetching.py             polite HTTP: rate limit, robots.txt, bot/JS detection
   snapshots.py            Phase 2: snapshot store, caching, evidence sidecars
   extraction.py           Phase 3: HTML/PDF text, Anthropic call, validation
@@ -182,6 +186,9 @@ londonrooms photos fetch           # save a local copy of each room photo into d
                                     # site build writes 1600px WebP copies to site/photos/.
                                     # A photo behind bot protection or robots.txt is skipped
                                     # and stays linked to the council's own URL.
+                                    # Hosting these copies on the public site was
+                                    # decided by the project owner on 2026-12-20;
+                                    # every photo keeps a "Photo source" link.
 
 londonrooms refresh                             # re-fetch everything, diff, flag changes
 londonrooms refresh --authority sutton --report data/refresh_report.json
@@ -300,7 +307,7 @@ It never publishes anything: review (Phase 4) is still required.
    generated from `PageExtraction`. The model is forced to call that tool and may
    return rooms, fees, booking terms and notice wording for **that page only**.
 3. The system prompt forbids inference: absent fields must be `null`, every
-   record needs a verbatim `source_snippet`, day types are kept in the council's
+   record needs a `source_snippet` (a quote or a faithful summary), day types are kept in the council's
    own wording, and notice wording is recorded without legal interpretation.
 4. Drafts are converted to the real models. Record ids are generated locally
    (stable slugs, not model output), provenance comes from the snapshot, and
@@ -576,7 +583,7 @@ fields, no second copy of the data:
 2. **Snippet-diff only what changed.** For a URL whose hash did change, every
    *verified* record sourced from that URL has its own `source_snippet` (and
    `capacity_source_snippet`) re-checked against the new page text, using the
-   exact verbatim check Phase 3 uses (`londonrooms.provenance`). A record
+   same snippet check Phase 3 uses (`londonrooms.provenance`). A record
    whose snippet still appears is left alone — project rule 2 is about the
    snippet that supports the record, not the whole page staying byte-identical.
    A record whose snippet no longer verifies (or whose page becomes unreadable,

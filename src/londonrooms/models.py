@@ -162,9 +162,9 @@ class MetaMixin(StrictModel):
 class ProvenanceMixin(StrictModel):
     """Adds page-level provenance to a record.
 
-    ``source_snippet`` must be a verbatim excerpt of the page (whitespace
-    differences are tolerated by the checker in :mod:`londonrooms.provenance`,
-    wording is not).
+    ``source_snippet`` must be a quote from the page or a faithful summary with
+    the same meaning, whose figures all appear on the page (checked by
+    :mod:`londonrooms.provenance`; the meaning is checked by the approver).
     """
 
     source_url: HttpUrl
@@ -200,6 +200,10 @@ class Authority(MetaMixin):
     booking_page_urls: list[HttpUrl] = Field(default_factory=list)
     #: Pages on giving notice, contacting the register office and access.
     info_page_urls: list[HttpUrl] = Field(default_factory=list)
+    #: Another authority whose register office holds this council's ceremonies,
+    #: when the council's own site says so (the City of London is served by
+    #: Islington). The site then sends searches for it to that authority.
+    served_by: Slug | None = None
     notes: FreeText | None = None
 
 
