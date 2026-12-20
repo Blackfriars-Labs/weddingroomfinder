@@ -8,6 +8,22 @@
   {% if page_path in private_pages %}<meta name="robots" content="noindex">
   {% elif site_url and page_path %}<link rel="canonical" href="{{ site_url }}{{ page_path }}">
   {% endif %}
+  {% if site_url and page_path and page_path not in private_pages %}
+  {# Link previews (WhatsApp, Facebook, iMessage, LinkedIn, X). #}
+  <meta property="og:site_name" content="WeddingRoomFinder">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="{{ site_url }}{{ page_path }}">
+  <meta property="og:title" content="{{ self.title() }}">
+  <meta property="og:description" content="{{ self.description() }}">
+  {% block share_image %}
+  <meta property="og:image" content="{{ site_url }}/static/share-card.png">
+  <meta property="og:image:alt" content="WeddingRoomFinder: compare register office ceremony rooms across London">
+  {% endblock %}
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
   {% if site_url %}{% block structured_data %}{% endblock %}{% endif %}
   {% block head %}{% endblock %}
   <link rel="icon" href="{{ static_prefix }}/static/favicon.svg" type="image/svg+xml">
