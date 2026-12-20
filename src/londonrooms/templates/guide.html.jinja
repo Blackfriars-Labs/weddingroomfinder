@@ -1,5 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}How civil weddings work — WeddingRoomFinder{% endblock %}
+{% block description %}How civil weddings and civil partnerships work in London, step by step: giving notice, kinds of ceremony and your dates, in plain words with links to GOV.UK.{% endblock %}
 {% block content %}
 {% set types = site.index_rows | selectattr("room_type") | map(attribute="room_type") | map(attribute="value") | list %}
 <section class="hero hero-compact">

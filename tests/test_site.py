@@ -772,3 +772,38 @@ def test_without_a_site_address_there_is_no_sitemap(
     build_site(verified_dir, registry, out_dir)
     assert not (out_dir / "sitemap.xml").exists()
     assert "Sitemap" not in (out_dir / "robots.txt").read_text(encoding="utf-8")
+
+
+def test_every_page_has_its_own_description(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+
+    def description(page: Path) -> str:
+        return re.search(r'<meta name="description" content="([^"]*)">', page.read_text("utf-8"))[1]  # type: ignore[index]
+
+    pages = [p for p in out_dir.rglob("index.html") if "shortlist" not in p.parts]
+    found = {description(p) for p in pages}
+    assert len(found) == len(pages), "no two pages share a description"
+    for text in found:
+        assert 50 <= len(text) <= 160, text
+    room_dir = next(p for p in (out_dir / "rooms").iterdir() if p.is_dir())
+    room_text = description(room_dir / "index.html")
+    assert "£" not in room_text and "register office ceremony room" in room_text
+    assert "Compare 1 register office ceremony rooms across 1 London councils" in description(
+        out_dir / "index.html"
+    )
+
+
+def test_room_description_states_only_published_details() -> None:
+    from londonrooms.models import Room
+    from londonrooms.site import room_description
+
+    base = dict(id="x-room-a", authority_id="x", room_name="Oak Room")
+    room = Room.model_construct(**base, building_name="Town Hall", capacity_total=None)
+    text = room_description(room, "London Borough of Example")
+    assert text.startswith("Oak Room at Town Hall, Example: ")
+    assert "Capacity" not in text
+    room = Room.model_construct(**base, building_name=None, capacity_total=40)
+    assert "Capacity 40." in room_description(room, "London Borough of Example")
