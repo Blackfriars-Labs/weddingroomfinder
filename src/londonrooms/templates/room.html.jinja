@@ -1,6 +1,12 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ room.room.room_name }} — {{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block description %}{{ room_description(room.room, authority.authority.name) }}{% endblock %}
+{% block share_image %}
+{% if photo_file(room.room.id) %}
+<meta property="og:image" content="{{ site_url }}/photos/share/{{ room.room.id }}.jpg">
+<meta property="og:image:alt" content="Photo of {{ room.room.room_name }}">
+{% else %}{{ super() }}{% endif %}
+{% endblock %}
 {% block structured_data %}
 <script type="application/ld+json">{{ room_structured_data(site_url, room.room, authority.authority_id, authority.authority.name, site.row_by_id[room.room.id], photo_file(room.room.id)) | tojson }}</script>
 {% endblock %}

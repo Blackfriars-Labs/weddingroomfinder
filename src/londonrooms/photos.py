@@ -172,6 +172,11 @@ WEB_QUALITY = 80
 THUMB_MAX_SIDE = 720
 #: Sub-folder of the web photos folder holding the small copies.
 THUMB_DIR = "thumbs"
+#: Link previews (WhatsApp, Facebook, iMessage...): JPEG, which every app
+#: reads, cropped to the 1.91:1 shape they show.
+SHARE_DIR = "share"
+SHARE_SIZE = (1200, 630)
+SHARE_QUALITY = 82
 
 
 def write_web_photos(store: PhotoStore, files: dict[str, str], out_dir: Path) -> dict[str, str]:
@@ -181,35 +186,41 @@ def write_web_photos(store: PhotoStore, files: dict[str, str], out_dir: Path) ->
     copies for rooms no longer published are removed. A file Pillow cannot read
     is left out, so the room falls back to the original URL.
     """
-    from PIL import Image, UnidentifiedImageError
+    from PIL import Image, ImageOps, UnidentifiedImageError
 
     out_dir.mkdir(parents=True, exist_ok=True)
     thumbs_dir = out_dir / THUMB_DIR
+    share_dir = out_dir / SHARE_DIR
     thumbs_dir.mkdir(exist_ok=True)
+    share_dir.mkdir(exist_ok=True)
     result: dict[str, str] = {}
     for room_id, file_name in files.items():
         source = store.directory / file_name
         targets = [
-            (out_dir / f"{room_id}.webp", WEB_MAX_SIDE),
-            (thumbs_dir / f"{room_id}.webp", THUMB_MAX_SIDE),
+            out_dir / f"{room_id}.webp",
+            thumbs_dir / f"{room_id}.webp",
+            share_dir / f"{room_id}.jpg",
         ]
-        stale = [
-            t for t, _ in targets if not t.exists() or t.stat().st_mtime < source.stat().st_mtime
-        ]
+        stale = [t for t in targets if not t.exists() or t.stat().st_mtime < source.stat().st_mtime]
         if stale:
             try:
                 with Image.open(source) as image:
                     image.seek(0)  # first frame of an animated GIF/WebP
                     frame = image.convert("RGBA" if image.mode in ("RGBA", "LA", "P") else "RGB")
-                    for target, side in targets:
+                    for target, side in zip(
+                        targets[:2], (WEB_MAX_SIDE, THUMB_MAX_SIDE), strict=True
+                    ):
                         copy = frame.copy()
                         copy.thumbnail((side, side))
                         copy.save(target, "WEBP", quality=WEB_QUALITY, method=4)
+                    # Cropped, never stretched; JPEG has no transparency.
+                    share = ImageOps.fit(frame.convert("RGB"), SHARE_SIZE, Image.Resampling.LANCZOS)
+                    share.save(targets[2], "JPEG", quality=SHARE_QUALITY, optimize=True)
             except (OSError, UnidentifiedImageError):
                 continue
-        result[room_id] = targets[0][0].name
-    for folder in (out_dir, thumbs_dir):
-        for old in folder.glob("*.webp"):
+        result[room_id] = targets[0].name
+    for folder, pattern in ((out_dir, "*.webp"), (thumbs_dir, "*.webp"), (share_dir, "*.jpg")):
+        for old in folder.glob(pattern):
             if old.stem not in result:
                 old.unlink()
     return result

@@ -453,6 +453,7 @@ def test_pages_use_the_local_photo_copy_when_one_is_saved(
     assert (out_dir / "photos" / f"{room.id}.webp").exists()
     # Tables and cards use the small copy; the room page uses the large one.
     assert (out_dir / "photos" / "thumbs" / f"{room.id}.webp").exists()
+    assert (out_dir / "photos" / "share" / f"{room.id}.jpg").exists()
     assert f'src="./photos/thumbs/{room.id}.webp"' in (out_dir / "index.html").read_text(
         encoding="utf-8"
     )
@@ -841,3 +842,22 @@ def test_no_schema_org_data_without_a_site_address(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir)
     assert "application/ld+json" not in (out_dir / "index.html").read_text(encoding="utf-8")
+
+
+def test_pages_have_link_previews_with_a_picture(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, site_url="https://example.org")
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert '<meta property="og:url" content="https://example.org/">' in index
+    assert '<meta property="og:image" content="https://example.org/static/share-card.png">' in index
+    assert '<meta name="twitter:card" content="summary_large_image">' in index
+    assert (out_dir / "static" / "share-card.png").exists()
+    room_dir = next(p for p in (out_dir / "rooms").iterdir() if p.is_dir())
+    room_page = (room_dir / "index.html").read_text(encoding="utf-8")
+    title = re.search(r"<title>(.*?)</title>", room_page)[1]  # type: ignore[index]
+    assert f'<meta property="og:title" content="{title}">' in room_page
+    assert "og:image" in room_page
+    shortlist = (out_dir / "shortlist" / "index.html").read_text(encoding="utf-8")
+    assert "og:title" not in shortlist
