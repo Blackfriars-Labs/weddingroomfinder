@@ -968,6 +968,7 @@ def site_build(
                 if settings.contact_form_url
                 else None
             ),
+            site_url=settings.site_url,
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")

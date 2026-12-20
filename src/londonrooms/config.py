@@ -38,6 +38,8 @@ class Settings(BaseSettings):
     #: The form service's public access key (Web3Forms puts it in the page by
     #: design; it can only send to the inbox it was issued for).
     contact_form_access_key: str | None = None
+    #: Public address of the site: canonical links, sitemap.xml, robots.txt.
+    site_url: str = "https://weddingroomfinder.co.uk"
 
     # --- Extraction --------------------------------------------------------
     extraction_model: str = Field(

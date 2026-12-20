@@ -26,6 +26,7 @@ from decimal import Decimal
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
+from xml.sax.saxutils import escape as xml_escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
@@ -636,8 +637,45 @@ def _fee_order(fees: list[Any]) -> list[Any]:
 
 
 def _render(env: Environment, template_name: str, out_path: Path, **context: Any) -> None:
+    """Render one page. ``page_path`` (its clean address, e.g. ``/rooms/x/``)
+    feeds the canonical link; the 404 page, served at every missing address,
+    has none."""
+    root: Path | None = env.globals.get("out_root")  # type: ignore[assignment]
+    if root is not None and out_path.name == "index.html":
+        folder = out_path.parent.relative_to(root).as_posix()
+        context.setdefault("page_path", "/" if folder == "." else f"/{folder}/")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(env.get_template(template_name).render(**context), encoding="utf-8")
+
+
+#: Pages left out of the sitemap and marked noindex: they hold nothing until
+#: a visitor fills them in their own browser.
+_PRIVATE_PAGES = ("/shortlist/",)
+
+
+def write_sitemap_and_robots(out_dir: Path, site_url: str | None) -> None:
+    """Write ``robots.txt`` (crawlers welcome) and, with a site address,
+    ``sitemap.xml`` listing every page by its clean address."""
+    robots = ["User-agent: *", "Allow: /"]
+    if site_url:
+        base = site_url.rstrip("/")
+        paths = sorted(
+            "/" if html.parent == out_dir else f"/{html.parent.relative_to(out_dir).as_posix()}/"
+            for html in out_dir.rglob("index.html")
+        )
+        entries = "".join(
+            f"  <url><loc>{xml_escape(base + path)}</loc></url>\n"
+            for path in paths
+            if path not in _PRIVATE_PAGES and not path.startswith("/static/")
+        )
+        (out_dir / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{entries}</urlset>\n",
+            encoding="utf-8",
+        )
+        robots += ["", f"Sitemap: {base}/sitemap.xml"]
+    (out_dir / "robots.txt").write_text("\n".join(robots) + "\n", encoding="utf-8")
 
 
 @dataclass(frozen=True)
@@ -848,6 +886,7 @@ def build_site(
     today: date | None = None,
     contact: ContactForm | None = None,
     guided_start: bool = GUIDED_START,
+    site_url: str | None = None,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -887,6 +926,9 @@ def build_site(
     env.globals["photo_src"] = photo_src
     env.globals["contact_form"] = contact
     env.globals["guided_start"] = guided_start
+    env.globals["site_url"] = site_url.rstrip("/") if site_url else None
+    env.globals["private_pages"] = _PRIVATE_PAGES
+    env.globals["out_root"] = out_dir
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")
@@ -952,6 +994,7 @@ def build_site(
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
     write_headers_file(out_dir, contact)
+    write_sitemap_and_robots(out_dir, site_url)
     # Files the host must never serve (Finder's folder notes, editor leftovers).
     (out_dir / ".assetsignore").write_text(".DS_Store\n._*\n*.swp\n", encoding="utf-8")
 

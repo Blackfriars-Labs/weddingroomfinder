@@ -26,7 +26,7 @@
   <h1>Compare ceremony rooms across London</h1>
   <p class="lede">
     Capacity, fees by day and the days each room holds ceremonies, side by side.
-    New to this? Read <a href="guide/index.html">how civil weddings work</a>.
+    New to this? Read <a href="guide/">how civil weddings work</a>.
   </p>
   <p class="stats-line">
     {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms
@@ -225,15 +225,15 @@
             data-lng="{{ row.lng if row.lng is not none else '' }}"
             data-room-type="{{ row.room_type.value if row.room_type else '' }}"
             data-options="{{ row.options_json | tojson | forceescape }}">
-          <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/index.html" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
-          <td class="cell-room" data-label="Room" data-value="{{ row.room_name }}"><a href="rooms/{{ row.room_id }}/index.html" data-keeps-search>{{ row.room_name }}</a>
+          <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
+          <td class="cell-room" data-label="Room" data-value="{{ row.room_name }}"><a href="rooms/{{ row.room_id }}/" data-keeps-search>{{ row.room_name }}</a>
             <button type="button" class="save-btn" data-save-room="{{ row.room_id }}" aria-pressed="false"><span class="visually-hidden">Save {{ row.room_name }} to your shortlist</span></button></td>
           <td class="cell-type" data-label="Type" data-value="{{ row.room_type.label if row.room_type else '' }}">
             {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
           </td>
           <td class="picture-cell" data-label="Picture">
             {% if row.image_url %}
-            <a href="rooms/{{ row.room_id }}/index.html" tabindex="-1" aria-hidden="true">
+            <a href="rooms/{{ row.room_id }}/" tabindex="-1" aria-hidden="true">
               <img src="{{ photo_src(row.room_id, row.image_url, '.', small=True) }}" alt="" loading="lazy" data-council-photo>
             </a>
             {% endif %}

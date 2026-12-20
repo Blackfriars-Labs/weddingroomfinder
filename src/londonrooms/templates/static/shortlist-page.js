@@ -102,7 +102,7 @@
       }
       th.appendChild(el("span", "shortlist-council", room.authority_name.replace(/^(London|Royal) Borough of /, "")));
       var a = el("a", "shortlist-name", room.room_name);
-      a.href = ROOT + "/rooms/" + room.room_id + "/index.html" + (dateInput.value ? "?date=" + dateInput.value : "");
+      a.href = ROOT + "/rooms/" + room.room_id + "/" + (dateInput.value ? "?date=" + dateInput.value : "");
       th.appendChild(a);
       if (!shared) {
         var remove = el("button", "shortlist-remove", "Remove");

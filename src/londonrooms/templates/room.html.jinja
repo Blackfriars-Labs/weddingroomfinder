@@ -2,9 +2,9 @@
 {% block title %}{{ room.room.room_name }} — {{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ static_prefix }}/index.html" data-keeps-search>All rooms</a>
+  <a href="{{ static_prefix }}/" data-keeps-search>All rooms</a>
   <span aria-hidden="true">/</span>
-  <a href="{{ static_prefix }}/authorities/{{ authority.authority_id }}/index.html">{{ authority.authority.name }}</a>
+  <a href="{{ static_prefix }}/authorities/{{ authority.authority_id }}/">{{ authority.authority.name }}</a>
   <span aria-hidden="true">/</span>
   <span aria-current="page">{{ room.room.room_name }}</span>
 </nav>
@@ -49,7 +49,7 @@
           <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a>
           {% endif %}
           {% if row.lat is not none %}
-          <br><a class="view-on-map" href="{{ static_prefix }}/map/index.html#room={{ r.id }}">View on map</a>
+          <br><a class="view-on-map" href="{{ static_prefix }}/map/#room={{ r.id }}">View on map</a>
           {% endif %}
         </td></tr>
         {% endif %}
@@ -80,7 +80,7 @@
     </table>
     <p class="provenance">
       Details from the <a href="{{ r.source_url }}">council's page</a>, last checked {{ r.meta.verified_at | nicedate }}.
-      {% if contact_form %}<a href="{{ static_prefix }}/contact/index.html?topic=wrong-fee&amp;page=rooms/{{ r.id }}/">Report a mistake on this page</a>{% endif %}
+      {% if contact_form %}<a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;page=rooms/{{ r.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </div>
@@ -97,8 +97,8 @@
       <h3>Give notice</h3>
       <p>At the register office where <em>you live</em> (it may be a different council), at least 29 days before the ceremony and no more than 12 months before.
         {% set nf = authority.notice_fees | selectattr("day_type", "none") | list %}
-        {% if nf %}If you live in {{ a.name | short_council }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/index.html#notice">all notice fees</a>.{% endif %}
-        <a href="{{ static_prefix }}/guide/index.html#timeline">Work out your dates</a>.</p>
+        {% if nf %}If you live in {{ a.name | short_council }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/#notice">all notice fees</a>.{% endif %}
+        <a href="{{ static_prefix }}/guide/#timeline">Work out your dates</a>.</p>
     </li>
     <li class="card">
       <h3>Ask what you need to know</h3>
