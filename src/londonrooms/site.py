@@ -323,6 +323,9 @@ class SiteData:
     authorities: list[AuthorityPage]
     index_rows: list[IndexRow]
     generated_at: datetime
+    #: The day the site's "valid today" choices are made for (the build date,
+    #: unless a test pins one).
+    built_on: date | None = None
     #: Registry authorities with no published rooms yet (names), so the site can say so.
     uncovered: list[str] = field(default_factory=list)
     #: Councils with no rooms of their own whose ceremonies another covered
@@ -685,6 +688,7 @@ def load_site_data(
             (today or datetime.now(UTC).date()),
         ),
         generated_at=datetime.now(UTC),
+        built_on=today or datetime.now(UTC).date(),
         uncovered=sorted(
             a.name
             for a in registry.authorities
@@ -779,6 +783,39 @@ def _fee_order(fees: list[Any]) -> list[Any]:
         return (first, start, getattr(fee, "time_band", None) or "")
 
     return sorted(fees, key=key)
+
+
+def _render_guides(env: Environment, data: SiteData, out_dir: Path) -> None:
+    """The guide pages for common searches (see londonrooms.guides)."""
+    from londonrooms import guides
+
+    on = data.built_on or data.generated_at.date()
+    _render(
+        env,
+        "guides.html.jinja",
+        out_dir / "guides" / "index.html",
+        site=data,
+        guides=guides.GUIDES,
+        static_prefix="..",
+    )
+    for guide in guides.GUIDES:
+        rows = {
+            "cheapest": guides.cheapest_rows,
+            "saturday": guides.saturday_rows,
+            "large": guides.large_rows,
+        }.get(guide.kind)
+        _render(
+            env,
+            "guide_list.html.jinja",
+            out_dir / "guides" / guide.slug / "index.html",
+            site=data,
+            guide=guide,
+            guides=guides.GUIDES,
+            rows=rows(data, on) if rows else [],
+            costs=guides.council_costs(data, on) if guide.kind == "cost" else [],
+            large_min=guides.LARGE_ROOM_MIN,
+            static_prefix="../..",
+        )
 
 
 def _render(env: Environment, template_name: str, out_path: Path, **context: Any) -> None:
@@ -1047,7 +1084,16 @@ def build_site(
     out_dir.mkdir(parents=True, exist_ok=True)
     # Generated page folders are rebuilt from scratch, so a room or authority
     # that is no longer verified never lingers as a stale page.
-    for generated in ("authorities", "rooms", "map", "guide", "about", "contact", "privacy"):
+    for generated in (
+        "authorities",
+        "rooms",
+        "map",
+        "guide",
+        "guides",
+        "about",
+        "contact",
+        "privacy",
+    ):
         if (out_dir / generated).exists():
             shutil.rmtree(out_dir / generated)
     # Local web copies of room photos; anything not saved stays on its original URL.
@@ -1105,6 +1151,7 @@ def build_site(
     _render(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
+    _render_guides(env, data, out_dir)
     # Served by the host for any missing address, at any depth: root-absolute links.
     _render(env, "404.html.jinja", out_dir / "404.html", site=data, static_prefix="")
     _render(

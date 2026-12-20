@@ -1,0 +1,96 @@
+{% extends "base.html.jinja" %}
+{% from "_guide_fee.html.jinja" import fee_cells %}
+{% block title %}{{ guide.title }} — WeddingRoomFinder{% endblock %}
+{% block description %}{{ guide.description }}{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ static_prefix }}/guides/">Guides</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ guide.title }}</span>
+</nav>
+<section class="hero hero-compact">
+  <p class="eyebrow">Guide</p>
+  <h1>{{ guide.title }}</h1>
+  <p class="lede">
+    {% if guide.kind == "cheapest" %}
+    The {{ rows | length }} London register office rooms with the lowest published ceremony fee, cheapest first.
+    The lowest fee is often for a particular day or time: the &ldquo;Covers&rdquo; column gives each council's own words.
+    {% elif guide.kind == "saturday" %}
+    The {{ rows | length }} London register office rooms with the lowest published Saturday ceremony fee, cheapest
+    first. Some councils charge differently by time of day: the &ldquo;Covers&rdquo; column gives each council's own words.
+    {% elif guide.kind == "large" %}
+    Rooms whose council says they hold {{ large_min }} people or more, largest first. Councils count differently:
+    some include the couple and witnesses, some do not, so check the room page and ask the council if you are close
+    to the limit.
+    {% elif guide.kind == "cost" %}
+    The lowest and highest ceremony fee each council publishes across its register office rooms, councils with the
+    lowest fees first. The fee you pay depends on the room, the day and sometimes the time.
+    {% endif %}
+    Always confirm with the council before booking.
+  </p>
+</section>
+
+<section class="section">
+  {% if guide.kind == "cost" %}
+  <div class="card card-flush">
+    <div class="table-wrap">
+      <table class="data fees">
+        <thead><tr><th>Council</th><th>Lowest fee</th><th>Highest fee</th><th class="num">Rooms</th></tr></thead>
+        <tbody>
+          {% for c in costs %}
+          <tr>
+            <td><a href="{{ static_prefix }}/authorities/{{ c.authority_id }}/">{{ c.authority_name | short_council }}</a></td>
+            {% for end in [c.lowest, c.highest] %}
+            <td><strong>{{ end.fee.amount_gbp | price }}</strong>
+              <br><a href="{{ static_prefix }}/rooms/{{ end.room.id }}/">{{ end.room.room_name }}</a>{% if end.fee.day_type %}, {{ end.fee.day_type }}{% endif %}
+              <br><span class="muted">{{ end.fee | validity(end.others) }}</span></td>
+            {% endfor %}
+            <td class="num">{{ c.rooms }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% else %}
+  <div class="card card-flush">
+    <div class="table-wrap">
+      <table class="data fees">
+        <thead>
+          <tr>
+            <th>Room</th><th>Council</th>
+            {% if guide.kind == "large" %}<th class="num">Capacity</th>{% endif %}
+            <th class="num">{% if guide.kind == "saturday" %}Saturday fee{% elif guide.kind == "large" %}Lowest fee{% else %}Fee{% endif %}</th>
+            <th>Covers</th><th>Valid</th><th>Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for row in rows %}
+          <tr>
+            <td><a href="{{ static_prefix }}/rooms/{{ row.room.id }}/">{{ row.room.room_name }}</a>{% if row.room.building_name %}<br><span class="muted">{{ row.room.building_name }}</span>{% endif %}</td>
+            <td><a href="{{ static_prefix }}/authorities/{{ row.authority_id }}/">{{ row.authority_name | short_council }}</a></td>
+            {% if guide.kind == "large" %}<td class="num">{{ row.room.capacity_total }}</td>{% endif %}
+            {{ fee_cells(row) }}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% endif %}
+  <p class="section-lede">
+    Fees shown are those valid when this page was built. Fees for venues that also charge their own hire are left
+    out, as their total is not published. <a href="{{ static_prefix }}/">Compare every room</a>, or pick a date there to see each room's fee for that day.
+  </p>
+</section>
+
+<section class="section guide">
+  <h2>More guides</h2>
+  <ul class="guide-list">
+    {% for other in guides if other.slug != guide.slug %}
+    <li><a href="{{ static_prefix }}/guides/{{ other.slug }}/">{{ other.title }}</a></li>
+    {% endfor %}
+    <li><a href="{{ static_prefix }}/guide/">How civil weddings work</a></li>
+  </ul>
+</section>
+{% endblock %}
