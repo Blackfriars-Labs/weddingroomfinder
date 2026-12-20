@@ -39,3 +39,6 @@ data/extract_inbox/
 .wrangler
 .dev.vars*
 !.dev.vars.example
+
+# Private quest log progress (audience numbers, achievements)
+quest/state.json

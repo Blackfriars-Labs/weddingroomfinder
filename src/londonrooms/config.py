@@ -73,6 +73,8 @@ class Settings(BaseSettings):
     #: answer instead of calling the Anthropic API. See londonrooms.inbox.
     extract_inbox_dir: Path = Path("data/extract_inbox")
     verified_dir: Path = Path("data/verified")
+    #: The owner's private quest log (`londonrooms quest`); see londonrooms.quest.
+    quest_dir: Path = Path("quest")
     site_out_dir: Path = Path("site")
     #: Reviewed building postcodes for the map, and the postcode -> coordinates
     #: cache filled by `londonrooms locations geocode`. See londonrooms.locations.

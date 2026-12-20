@@ -38,6 +38,18 @@ from londonrooms.locations import (
 )
 from londonrooms.models import Room
 from londonrooms.photos import PhotoError, PhotoStore, fetch_photos
+from londonrooms.quest import METRICS as QUEST_METRICS
+from londonrooms.quest import (
+    QuestError,
+    broken_quests,
+    collect_stats,
+    load_quests,
+    mark_done,
+    score,
+    tally_chapters,
+)
+from londonrooms.quest import State as QuestState
+from londonrooms.quest import render as render_quest
 from londonrooms.refresh import refresh_registry
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
@@ -129,6 +141,11 @@ facts_app = typer.Typer(
     no_args_is_help=True,
 )
 app.add_typer(facts_app, name="facts")
+quest_app = typer.Typer(
+    name="quest",
+    help="Your private quest log: levels, XP and achievements from real progress.",
+)
+app.add_typer(quest_app, name="quest")
 
 console = Console()
 
@@ -1338,6 +1355,95 @@ def facts_record(
         )
     if failed:
         raise typer.Exit(code=1)
+
+
+# --------------------------------------------------------------------------- #
+# quest log (private, for the project owner)
+# --------------------------------------------------------------------------- #
+
+
+@quest_app.callback(invoke_without_command=True)
+def quest_show(
+    ctx: typer.Context,
+    live: Annotated[
+        bool, typer.Option("--live", help="Also check that live quest addresses still answer.")
+    ] = False,
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+) -> None:
+    """Show your level, skills, chapters, bosses and achievements."""
+    if ctx.invoked_subcommand is not None:
+        return
+    settings = get_settings()
+    quest_dir = settings.quest_dir
+    try:
+        registry = load_registry(path)
+        chapters = load_quests(quest_dir / "quests.yaml")
+    except (RegistryError, QuestError) as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    today = datetime.now(UTC).date()
+    stats = collect_stats(
+        registry,
+        settings.verified_dir,
+        settings.extracted_dir,
+        settings.data_dir / "refresh_report.json",
+        today,
+    )
+    if live:
+        with PoliteClient(settings) as client:
+
+            def url_status(url: str) -> int:
+                return client.get(url).status_code or 0
+
+            broken = broken_quests(chapters, Path.cwd(), url_status)
+    else:
+        broken = broken_quests(chapters, Path.cwd())
+    tally_chapters(stats, chapters, broken)
+
+    state_path = quest_dir / "state.json"
+    state = QuestState.load(state_path)
+    report = score(stats, state)
+    state.save(state_path)
+    for line in render_quest(report):
+        console.print(line, highlight=False)
+
+
+@quest_app.command("done")
+def quest_done(
+    step: Annotated[int, typer.Argument(help="The step number from quests.yaml.")],
+) -> None:
+    """Mark a quest done today."""
+    settings = get_settings()
+    try:
+        quest = mark_done(settings.quest_dir / "quests.yaml", step, datetime.now(UTC).date())
+    except QuestError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    console.print(f"[green]quest complete[/green]: step {quest.step}, {quest.title}")
+    console.print("run `londonrooms quest` to see your new score")
+
+
+@quest_app.command("set")
+def quest_set(
+    metric: Annotated[str, typer.Argument(help=f"One of: {', '.join(QUEST_METRICS)}.")],
+    value: Annotated[int, typer.Argument(help="The number you read today.")],
+) -> None:
+    """Record an audience number (Search Console, analytics, links, replies)."""
+    settings = get_settings()
+    state_path = settings.quest_dir / "state.json"
+    state = QuestState.load(state_path)
+    try:
+        best = state.record(metric, value, datetime.now(UTC).date())
+    except QuestError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    state.save(state_path)
+    console.print(f"recorded {metric} = {value} ({QUEST_METRICS[metric]})")
+    if best:
+        console.print("[bold yellow]New personal best![/bold yellow]")
 
 
 def main() -> None:

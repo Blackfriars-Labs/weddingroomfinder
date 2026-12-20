@@ -1,0 +1,47 @@
+# WeddingRoomFinder quest log: the launch plan as chapters.
+#
+# `londonrooms quest` reads this file. Mark a quest done with
+# `londonrooms quest done <step>`, which writes today's date on its line.
+# A quest may carry a check that proves it is still true:
+#   file: a path in this repository that must exist
+#   url:  a live address that must answer 200 (checked with --live)
+# A done quest whose check fails shows as broken and earns no XP.
+
+chapters:
+  - name: Forge
+    quests:
+      - {step: 1, title: "Photos ready for a public site", done: 2026-12-20}
+      - {step: 2, title: "Every fee fresh", done: 2026-12-20}
+      - {step: 3, title: "Disclaimer", done: 2026-12-20}
+      - {step: 4, title: "Contact form", done: 2026-12-20, file: src/londonrooms/templates/static/contact.js}
+      - {step: 5, title: "Privacy page", done: 2026-12-20, file: src/londonrooms/templates/privacy.html.jinja}
+      - {step: 6, title: "Self-hosted Leaflet", done: 2026-12-20, file: src/londonrooms/templates/static/vendor}
+      - {step: 7, title: "Lighthouse 90+ everywhere", done: 2026-12-20}
+  - name: Launch
+    quests:
+      - {step: 8, title: "Claim the domain", done: 2026-12-20, url: "https://weddingroomfinder.co.uk/"}
+      - {step: 9, title: "Hosting on Cloudflare", done: 2026-12-20, file: wrangler.jsonc}
+      - {step: 10, title: "GitHub repo, protected main", done: 2026-12-20}
+      - {step: 11, title: "Build and deploy in CI", done: 2026-12-20, file: .github/workflows/ci.yml}
+      - {step: 12, title: "HTTPS, www and 404", done: 2026-12-20, url: "https://weddingroomfinder.co.uk/no-such-page-404-check/", status: 404}
+  - name: Be Found
+    quests:
+      - {step: 13, title: "Sitemap and robots.txt", done: 2026-12-20, url: "https://weddingroomfinder.co.uk/sitemap.xml"}
+      - {step: 14, title: "A description for every page", done: 2026-12-20}
+      - {step: 15, title: "Structured data", done: 2026-12-20}
+      - {step: 16, title: "Link preview pictures", done: 2026-12-20, url: "https://weddingroomfinder.co.uk/static/share-card.png"}
+      - {step: 17, title: "Search Console and sitemap", done: 2026-12-20}
+      - {step: 18, title: "Guide pages", done: 2026-12-20, url: "https://weddingroomfinder.co.uk/guides/"}
+  - name: Keep Watch
+    quests:
+      - {step: 19, title: "Monthly refresh on a schedule", done: null}
+      - {step: 20, title: "Show when fees were checked", done: null}
+      - {step: 21, title: "Privacy-friendly analytics", done: null}
+  - name: Gather the Crowd
+    quests:
+      - {step: 22, title: "Launch posts in wedding communities", done: null}
+      - {step: 23, title: "Tell the register offices", done: null}
+      - {step: 24, title: "Pitch the press", done: null}
+      - {step: 25, title: "Pinterest and Instagram", done: null}
+      - {step: 26, title: "Links from planners and blogs", done: null}
+      - {step: 27, title: "First monthly review", done: null}
