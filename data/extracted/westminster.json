@@ -366,7 +366,9 @@
       "personal_vows_allowed": null,
       "photography_rules": null,
       "ceremony_length_minutes": null,
-      "bookable_days": null,
+      "bookable_days": [
+        "Saturday"
+      ],
       "booking_method": null,
       "notes": "The library is currently only available on select Saturdays."
     },
@@ -1361,144 +1363,6 @@
       "validity_basis": "stated_date"
     },
     {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-mayfair-room-mayfair-library-weekdays-3f4d513c",
-      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
-      "day_type": "Weekdays",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday"
-      ],
-      "amount_gbp": "1113.00",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-mayfair-room-mayfair-library-weekday-evenings-06d6204b",
-      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
-      "day_type": "Weekday evenings",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday"
-      ],
-      "amount_gbp": "1338.00",
-      "time_band": "evening",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-mayfair-room-mayfair-library-saturday-9d7e0d95",
-      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
-      "day_type": "Saturday",
-      "day_type_normalised": [
-        "saturday"
-      ],
-      "amount_gbp": "1338.00",
-      "time_band": null,
-      "includes": "Mayfair Library is currently only available on select Saturdays",
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-mayfair-room-mayfair-library-sunday-a4c3e47a",
-      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
-      "day_type": "Sunday",
-      "day_type_normalised": [
-        "sunday"
-      ],
-      "amount_gbp": "1583.00",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-mayfair-room-mayfair-library-bank-holidays-49037a70",
-      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
-      "day_type": "Bank Holidays",
-      "day_type_normalised": [
-        "bank_holiday"
-      ],
-      "amount_gbp": "1963.00",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
       "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
       "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
       "fetched_at": "2026-11-15T11:00:00Z",
@@ -1634,6 +1498,84 @@
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
+      "fetched_at": "2026-12-20T11:03:34.430367+00:00",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:17:47.601771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-saturday-f2b54565",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1573.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
+      "fetched_at": "2026-12-20T11:03:34.430367+00:00",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:17:47.601771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-saturday-4a4424ea",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1878.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 - March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/mayfair-room-50-guests",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
+      "fetched_at": "2026-12-20T11:03:34.430367+00:00",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:17:47.601771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westminster-room-the-mayfair-room-mayfair-library-saturday-553c4c5b",
+      "room_id": "westminster-room-the-mayfair-room-mayfair-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1958.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 - March 2029",
       "validity_basis": "stated_date"
     }
   ],

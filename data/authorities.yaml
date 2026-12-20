@@ -65,9 +65,12 @@
 - id: bexley
   name: London Borough of Bexley
   registration_service_url: https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage
-  fees_page_urls: []
+  fees_page_urls:
+    - https://akentishceremony.com/weddings/fees-and-conditions/
+    - https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf
   booking_page_urls:
     - https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess
+    - https://akentishceremony.com/register-offices/danson-house
   notes: >-
     FEES PAGE NOT FOUND. Bexley's registration service is delivered by Kent
     County Council; the register office is Danson House, run by KCC on behalf
@@ -129,6 +132,7 @@
   registration_service_url: https://www.cityoflondon.gov.uk/services/births-deaths-citizenship-and-marriages
   fees_page_urls: []
   booking_page_urls: []
+  served_by: islington
   notes: >-
     FEES PAGE NOT FOUND. The Corporation's own site states that the Islington
     Register Office registers births, deaths, marriages and civil partnerships
@@ -191,6 +195,7 @@
   fees_page_urls:
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges
   booking_page_urls:
+    - https://www.royalgreenwich.gov.uk/download/downloads/id/3923/wedding_brochure.pdf
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/get-married-or
   info_page_urls:
@@ -269,8 +274,12 @@
   fees_page_urls:
     - https://www.havering.gov.uk/downloads/download/600/general-register-office-statutory-fees
     - https://www.langtons-house.co.uk/weddings-celebrations/fees-charges/
+    - https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf
   booking_page_urls:
     - https://www.langtons-house.co.uk/contact/
+    - https://www.langtons-house.co.uk/weddings-celebrations/marriages-civil-partnerships/
+    - https://www.langtons-house.co.uk/house-gardens/east-west-rooms/
+    - https://www.langtons-house.co.uk/house-gardens/langtons-hall/
   notes: >-
     Statutory register office fees are published as a PDF on the council's
     downloads page. Ceremony room fees for Langtons House, the council's own
@@ -372,6 +381,9 @@
     - https://loveat.lambeth.gov.uk/our-town-hall/mayors-heritage-suites
     - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms
   booking_page_urls:
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/bowie-room
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/council-chamber
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/ante-chamber
     - https://www.lambeth.gov.uk/choose-love/book-registrar
   info_page_urls:
     - https://www.lambeth.gov.uk/love-lambeth/marriages/give-notice-marriage
@@ -404,6 +416,9 @@
     - https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony
     - https://www.mordenparkhouse.com/rooms-and-fees
   booking_page_urls:
+    - https://www.mordenparkhouse.com/sheridan
+    - https://www.mordenparkhouse.com/lord-nelson
+    - https://www.mordenparkhouse.com/ewart
     - https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony
     - https://www.merton.gov.uk/births-marriages-and-deaths/approved-venues
   info_page_urls:
@@ -448,6 +463,8 @@
   fees_page_urls:
     - https://www.richmond.gov.uk/services/registration_services/registration_service_fees
   booking_page_urls:
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues/the_loggia_room/about_the_loggia_room
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues/york_house_licensed_venue
     - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/make_a_ceremony_booking
     - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues
   info_page_urls:
@@ -466,6 +483,8 @@
   fees_page_urls:
     - https://www.perfectdaysouthwark.co.uk/book-ceremony
   booking_page_urls:
+    - https://www.perfectdaysouthwark.co.uk/garden-room
+    - https://www.perfectdaysouthwark.co.uk/venues
     - https://www.perfectdaysouthwark.co.uk/welcome
   info_page_urls:
     - https://www.southwark.gov.uk/life-events/marriage-and-civil-partnership/give-notice-your-marriage-or-civil-partnership
@@ -481,6 +500,10 @@
   fees_page_urls:
     - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony
   booking_page_urls:
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oaks-room
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/lavender-room
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oru-sutton
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/grange-0
     - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues
   info_page_urls:
     - https://www.sutton.gov.uk/w/book-an-appointment-to-give-notice
@@ -514,6 +537,9 @@
   fees_page_urls:
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/fees-marriage-and-civil-partnership
   booking_page_urls:
+    - https://walthamforestceremonies.co.uk/ceremony-venues
+    - https://walthamforestceremonies.co.uk/fellowship-square
+    - https://walthamforestceremonies.co.uk/our-venues
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/book-wedding-or-ceremony
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/ceremony-venues
   info_page_urls:

@@ -1,0 +1,1516 @@
+{
+  "authority_id": "havering",
+  "rooms": [
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Register Office ... Held in Register Office ... Couple plus 2 witnesses ONLY (no guests)",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-register-office",
+      "authority_id": "havering",
+      "room_name": "Register Office",
+      "building_name": "Langtons House",
+      "address": "Billet Lane, Hornchurch",
+      "postcode": "RM11 1XJ",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Couple plus 2 witnesses ONLY (no guests)",
+      "capacity_includes": "the couple and 2 witnesses only",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Classic Ceremony ... Held in East or West Room",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room",
+      "authority_id": "havering",
+      "room_name": "East Room",
+      "building_name": "Langtons House",
+      "address": "Billet Lane, Hornchurch",
+      "postcode": "RM11 1XJ",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Maximum capacity 50 – Includes couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "capacity_includes": "couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Classic Ceremony ... Held in East or West Room",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room",
+      "authority_id": "havering",
+      "room_name": "West Room",
+      "building_name": "Langtons House",
+      "address": "Billet Lane, Hornchurch",
+      "postcode": "RM11 1XJ",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Maximum capacity 50 – Includes couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "capacity_includes": "couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Langtons Hall Ceremony ... Held in Langtons Hall",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall",
+      "authority_id": "havering",
+      "room_name": "Langtons Hall",
+      "building_name": "Langtons House",
+      "address": "Billet Lane, Hornchurch",
+      "postcode": "RM11 1XJ",
+      "nearest_station": null,
+      "capacity_total": 90,
+      "capacity_source_snippet": "Held in Langtons Hall ... Maximum capacity 90 – Includes couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "capacity_includes": "couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Orangery Ceremony ... Held at the Orangery ... March to October ONLY",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-the-orangery",
+      "authority_id": "havering",
+      "room_name": "The Orangery",
+      "building_name": "Langtons House",
+      "address": "Billet Lane, Hornchurch",
+      "postcode": "RM11 1XJ",
+      "nearest_station": null,
+      "capacity_total": 90,
+      "capacity_source_snippet": "Held at the Orangery ... Maximum capacity 90 – Includes couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "capacity_includes": "couple, guests & suppliers, for example photographer(s) & videographer(s)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Orangery ceremonies are March to October only, 1pm to 4pm."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Register Office ... Tuesdays ONLY ... 9:15am ... £62.00 / Plus, certificate fee",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-register-office-tuesday-only-e884a886",
+      "room_id": "havering-room-register-office",
+      "day_type": "Tuesday only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62.00",
+      "time_band": "9:15am",
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Cosy Ceremony ... Held in the West Room only ... Maximum 10 guests plus couple ... Tuesday only ... November, January & February\n£265.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-tuesday-only-e509ea3d",
+      "room_id": "havering-room-west-room",
+      "day_type": "Tuesday only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "265.00",
+      "time_band": "Cosy Ceremony, November, January & February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Cosy Ceremony ... Held in the West Room only ... Maximum 10 guests plus couple ... Tuesday only ... March - October \n£330.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-tuesday-only-38022ecb",
+      "room_id": "havering-room-west-room",
+      "day_type": "Tuesday only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "330.00",
+      "time_band": "Cosy Ceremony, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Wed – Thurs ... November - February ... £420.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-wed-thurs-98509365",
+      "room_id": "havering-room-east-room",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "420.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Wed – Thurs ... March – October ... £480.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-wed-thurs-235d582a",
+      "room_id": "havering-room-east-room",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "480.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Wed – Thurs ... November - February ... £420.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-wed-thurs-e1a8d224",
+      "room_id": "havering-room-west-room",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "420.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Wed – Thurs ... March – October ... £480.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-wed-thurs-a0962a84",
+      "room_id": "havering-room-west-room",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "480.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Friday ... November - February ... £590.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-friday-9de9b3cf",
+      "room_id": "havering-room-east-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "590.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Friday ... March – October ... £700.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-friday-13717d1e",
+      "room_id": "havering-room-east-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Friday ... November - February ... £590.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-friday-8a4d899f",
+      "room_id": "havering-room-west-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "590.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Friday ... March – October ... £700.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-friday-66851c00",
+      "room_id": "havering-room-west-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Saturday ... November - February ... £730.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-saturday-53db49e3",
+      "room_id": "havering-room-east-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Saturday ... March – October ... £870.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-saturday-d62cbfce",
+      "room_id": "havering-room-east-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "870.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Saturday ... November - February ... £730.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-saturday-8d189122",
+      "room_id": "havering-room-west-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Saturday ... March – October ... £870.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-saturday-ff1a20a2",
+      "room_id": "havering-room-west-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "870.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Sunday ... November - February ... £885.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-sunday-982fae99",
+      "room_id": "havering-room-east-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "885.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Sunday ... March – October ... £1040.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-sunday-ec69dfed",
+      "room_id": "havering-room-east-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1040.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Sunday ... November - February ... £885.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-sunday-52eb8a9f",
+      "room_id": "havering-room-west-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "885.00",
+      "time_band": "Classic Ceremony 11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Classic Ceremony ... Held in East or West Room ... Sunday ... March – October ... £1040.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-sunday-0858238a",
+      "room_id": "havering-room-west-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1040.00",
+      "time_band": "Classic Ceremony 11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Wed – Thurs ... November - February ... £595.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-wed-thurs-aad10dfe",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "595.00",
+      "time_band": "11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Wed – Thurs ... March – October ... £720.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-wed-thurs-cdffa4bd",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "720.00",
+      "time_band": "11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Friday ... November - February ... £750.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-friday-44c774ae",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "750.00",
+      "time_band": "11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Friday ... March – October ... £925.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-friday-89453ce5",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "925.00",
+      "time_band": "11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Saturday ... November - February ... £875.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-saturday-58cd1a1a",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Saturday ... March – October ... £1,130.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-saturday-441e4798",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1130.00",
+      "time_band": "11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Sunday ... November - February ... £985.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-sunday-aa871880",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "985.00",
+      "time_band": "11am–4pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Langtons Hall Ceremony ... Held in Langtons Hall ... Sunday ... March – October ... £1,440.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-sunday-e725afd4",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1440.00",
+      "time_band": "11am–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Orangery Ceremony ... Held at the Orangery ... March to October ONLY ... Wed – Thurs ... March – October ... £720.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-the-orangery-wed-thurs-bbace2f4",
+      "room_id": "havering-room-the-orangery",
+      "day_type": "Wed – Thurs",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "720.00",
+      "time_band": "1pm–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Orangery Ceremony ... Held at the Orangery ... March to October ONLY ... Friday ... March – October ... £925.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-the-orangery-friday-f7402906",
+      "room_id": "havering-room-the-orangery",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "925.00",
+      "time_band": "1pm–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Orangery Ceremony ... Held at the Orangery ... March to October ONLY ... Saturday ... March – October ... £1,130.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-the-orangery-saturday-60a6ccb6",
+      "room_id": "havering-room-the-orangery",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1130.00",
+      "time_band": "1pm–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Orangery Ceremony ... Held at the Orangery ... March to October ONLY ... Sunday ... March – October ... £1,440.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-the-orangery-sunday-b9323934",
+      "room_id": "havering-room-the-orangery",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1440.00",
+      "time_band": "1pm–4pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Thursday ... November - February ... £645.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-thursday-0ccc9292",
+      "room_id": "havering-room-east-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "645.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Thursday ... March – October ... £705.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-thursday-e426ec2c",
+      "room_id": "havering-room-east-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "705.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Thursday ... November - February ... £645.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-thursday-5d5bb3c8",
+      "room_id": "havering-room-west-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "645.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Thursday ... March – October ... £705.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-thursday-09b678c6",
+      "room_id": "havering-room-west-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "705.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Friday ... November - February ... £815.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-friday-623e224e",
+      "room_id": "havering-room-east-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "815.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Friday ... March – October ... £925.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-friday-7ca1cf9c",
+      "room_id": "havering-room-east-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "925.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Friday ... November - February ... £815.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-friday-2f2ac922",
+      "room_id": "havering-room-west-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "815.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... East or West / Friday ... March – October ... £925.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-friday-051a4852",
+      "room_id": "havering-room-west-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "925.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... Langtons Hall / Thursday ... November - February ... £820.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-thursday-cdb66e06",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "820.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... Langtons Hall / Thursday ... March – October ... £945.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-thursday-97dac521",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "945.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... Langtons Hall / Friday ... November - February ... £975.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-friday-f8b6a12f",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "975.00",
+      "time_band": "Evening Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Evening Ceremony ... From 5pm ... Langtons Hall / Friday ... March – October ... £1,150.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-langtons-hall-friday-503751bb",
+      "room_id": "havering-room-langtons-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1150.00",
+      "time_band": "Evening Ceremony from 5pm, March – October",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Candlelit Ceremony ... Held in East or West Room ONLY ... From 5pm ... Thursday ... November - February ... £680.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-thursday-73e9ba83",
+      "room_id": "havering-room-east-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "680.00",
+      "time_band": "Candlelit Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Candlelit Ceremony ... Held in East or West Room ONLY ... From 5pm ... Thursday ... November - February ... £680.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-thursday-cdc59774",
+      "room_id": "havering-room-west-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "680.00",
+      "time_band": "Candlelit Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Candlelit Ceremony ... Held in East or West Room ONLY ... From 5pm ... Friday ... November - February ... £850.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-east-room-friday-ae5f102e",
+      "room_id": "havering-room-east-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "850.00",
+      "time_band": "Candlelit Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Fees & Charges – April 2026 to March 2027 ... Candlelit Ceremony ... Held in East or West Room ONLY ... From 5pm ... Friday ... November - February ... £850.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-room-west-room-friday-c184d3fa",
+      "room_id": "havering-room-west-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "850.00",
+      "time_band": "Candlelit Ceremony from 5pm, November - February",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Non-refundable deposit = £100.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-booking-terms",
+      "authority_id": "havering",
+      "deposit_gbp_or_pct": "£100 non-refundable deposit",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Approved Premise Day of week ... Monday – Friday ... £755.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-approved-venue-monday-friday-9de9bd7b",
+      "authority_id": "havering",
+      "day_type": "Monday – Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "755",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Approved Premise Day of week ... Saturday ... £895.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-approved-venue-saturday-21d4cbcc",
+      "authority_id": "havering",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "895",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf",
+      "source_snippet": "Approved Premise Day of week ... Sunday / Bank Holiday ... £925.00",
+      "fetched_at": "2026-12-20T10:58:29.702452Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:19:57.517401Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "havering-approved-venue-sunday-bank-holiday-a587e64b",
+      "authority_id": "havering",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "925",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

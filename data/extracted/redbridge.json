@@ -78,8 +78,8 @@
     },
     {
       "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
-      "source_snippet": "Roding Room ceremony (Monday): £290",
-      "fetched_at": "2026-11-07T12:32:58.491533Z",
+      "source_snippet": "Roding Room ceremony (Monday): £316",
+      "fetched_at": "2026-12-20T11:01:51.408133+00:00",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -177,26 +177,26 @@
     },
     {
       "source_url": "https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/",
-      "source_snippet": "Monday: £290",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_snippet": "Roding Room ceremony (Monday): £316",
+      "fetched_at": "2026-12-20T11:01:51.408133+00:00",
       "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-20T11:17:47.601771Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "redbridge-room-roding-room-monday-60a43b94",
+      "id": "redbridge-room-roding-room-monday-9f117284",
       "room_id": "redbridge-room-roding-room",
       "day_type": "Monday",
       "day_type_normalised": [
         "monday"
       ],
-      "amount_gbp": "290.00",
+      "amount_gbp": "316.00",
       "time_band": null,
       "includes": null,
       "certificate_fee_gbp": null,
-      "valid_from": "2026-11-15",
+      "valid_from": "2026-12-20",
       "valid_to": null,
       "validity_text": null,
       "validity_basis": "as_verified"

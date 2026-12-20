@@ -969,3 +969,83 @@ rooms:
   reason: The council describes it as a simple/statutory ceremony room.
   approved_by: Project owner
   approved_at: '2026-12-20'
+- room_id: bexley-room-basic-registration
+  authority_id: bexley
+  room_name: Basic registration
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: bexley-room-sir-john-boyd-s-room
+  authority_id: bexley
+  room_name: Sir John Boyd's Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: bexley-room-the-dining-room
+  authority_id: bexley
+  room_name: The Dining Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: bexley-room-the-johnston-room
+  authority_id: bexley
+  room_name: The Johnston Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: bexley-room-the-salon
+  authority_id: bexley
+  room_name: The Salon
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: havering-room-east-room
+  authority_id: havering
+  room_name: East Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: havering-room-langtons-hall
+  authority_id: havering
+  room_name: Langtons Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: havering-room-register-office
+  authority_id: havering
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: havering-room-the-orangery
+  authority_id: havering
+  room_name: The Orangery
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: havering-room-west-room
+  authority_id: havering
+  room_name: West Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
