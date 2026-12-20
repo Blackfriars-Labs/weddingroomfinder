@@ -68,7 +68,15 @@ from londonrooms.room_types import (
 )
 from londonrooms.schema_export import export_schemas, schemas_are_current
 from londonrooms.site import SiteError, build_site, load_site_data
-from londonrooms.snapshots import SnapshotStore, select_urls, snapshot_registry
+from londonrooms.snapshots import (
+    SavedPageError,
+    SnapshotStore,
+    canonical_url,
+    import_saved_page,
+    read_saved_page,
+    select_urls,
+    snapshot_registry,
+)
 
 app = typer.Typer(
     name="londonrooms",
@@ -406,6 +414,83 @@ def fetch(
 
     if failures:
         raise typer.Exit(code=1)
+
+
+@app.command("fetch-import")
+def fetch_import(
+    authority: Annotated[str, typer.Argument(help="Authority id, e.g. barnet.")],
+    file: Annotated[
+        Path, typer.Argument(help="A page saved from your browser (.html, .webarchive or .pdf).")
+    ],
+    url: Annotated[
+        str,
+        typer.Option(
+            "--url",
+            help="The page's address. Default: the page's own canonical link.",
+        ),
+    ] = "",
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    out: Annotated[
+        Path | None,
+        typer.Option("--out", help="Raw snapshot directory (default: settings.raw_dir)."),
+    ] = None,
+) -> None:
+    """Import a page saved by hand from a browser, for a site that blocks our fetcher.
+
+    The address (by default the page's own canonical link) must be one of the
+    authority's registry URLs, so extraction reads it like any fetched page.
+    The snapshot is dated when the file was saved and marked as saved by hand.
+    """
+    registry = load_registry(path)
+    if authority not in registry.ids:
+        console.print(f"[red]unknown authority id: {authority}[/red]")
+        raise typer.Exit(code=1)
+    if not file.is_file():
+        console.print(f"[red]no such file: {file}[/red]")
+        raise typer.Exit(code=1)
+    address = url.strip()
+    if not address:
+        try:
+            content, content_type, _ = read_saved_page(file)
+        except SavedPageError as error:
+            console.print(f"[red]{error}[/red]")
+            raise typer.Exit(code=1) from error
+        if content_type == "text/html":
+            address = canonical_url(content.decode("utf-8", errors="replace")) or ""
+    if not address:
+        console.print("[red]the page does not state its address: pass --url[/red]")
+        raise typer.Exit(code=1)
+    known = {u: k for a, k, u in select_urls(registry, None, {authority})}
+    kind = known.get(address) or known.get(address.rstrip("/"))
+    if kind is None:
+        console.print(f"[red]{address} is not one of {authority}'s registry URLs:[/red]")
+        for listed in known:
+            console.print(f"    {listed}")
+        raise typer.Exit(code=1)
+    saved_at = datetime.fromtimestamp(file.stat().st_mtime, tz=UTC)
+    try:
+        meta = import_saved_page(
+            SnapshotStore(out or get_settings().raw_dir),
+            authority_id=authority,
+            kind=kind,
+            url=address if address in known else address.rstrip("/"),
+            file=file,
+            saved_at=saved_at,
+            source_note=(
+                f"Saved by hand from a web browser on {saved_at.date().isoformat()} "
+                "(the site blocks automated fetching) and imported unchanged."
+            ),
+        )
+    except SavedPageError as error:
+        console.print(f"[red]{error}[/red]")
+        raise typer.Exit(code=1) from error
+    style = "yellow" if meta.needs_manual_handling else "green"
+    note = meta.manual_reason or "ready to extract"
+    console.print(f"[{style}]{authority} {kind.value}: {note}[/{style}]")
+    console.print(f"    {meta.url}")
+    console.print(f"    -> {meta.relative_path} (saved {saved_at.isoformat()})")
 
 
 # --------------------------------------------------------------------------- #

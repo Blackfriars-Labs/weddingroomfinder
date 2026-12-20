@@ -618,3 +618,16 @@ locations:
     site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
     check; source_url is a Google Maps search for the building, added at approval, not where the postcode
     came from.
+- id: enfield-enfield-register-office
+  authority_id: enfield
+  building: Enfield Register Office
+  rooms:
+  - enfield-room-admiral-s-suite
+  postcode: EN2 6PT
+  source_url: https://www.google.com/maps/search/1+Gentleman%27s+Row+Enfield+EN2+6PT
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+  note: "Address given by the project owner in chat on 2026-12-20: 1 Gentleman's Row, Enfield EN2 6PT
+    (Admiral's Suite, Enfield Register Office). Not taken from a stored council page; source_url is a
+    Google Maps search for that address, added for checking. Covers only the Admiral's Suite: the
+    statutory ceremony room's location is not stated."

@@ -19,6 +19,33 @@
       "fetched_at": "2026-12-18T22:21:53.617334Z"
     },
     {
+      "room_id": "barnet-room-committee-rooms",
+      "source_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlycommitteerooms.jpg?itok=B2NX1GQS",
+      "file": "barnet-room-committee-rooms.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "5cfcb7afbf145c34723f3d59f747c14fa022920855b061f102a22191dd9d26da",
+      "bytes": 28449,
+      "fetched_at": "2026-12-20T00:12:49.552173Z"
+    },
+    {
+      "room_id": "barnet-room-council-chamber",
+      "source_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlychamber.jpg?itok=d8kFvAAT",
+      "file": "barnet-room-council-chamber.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4c196c9cdd84813611876cf8ab192bb1bcbd5860e6933ded892bf50ecd14c272",
+      "bytes": 36932,
+      "fetched_at": "2026-12-20T00:12:47.540767Z"
+    },
+    {
+      "room_id": "barnet-room-heritage-room",
+      "source_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlyheritage.jpg?itok=pu0ng0_T",
+      "file": "barnet-room-heritage-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ec21e968851516d6e7f46486b0ef8fc513b34ff0b30cb729c38574794e6e0234",
+      "bytes": 28964,
+      "fetched_at": "2026-12-20T00:12:45.535492Z"
+    },
+    {
       "room_id": "brent-room-amore-suite",
       "source_url": "https://www.brent.gov.uk/-/media/images/residents/birth-marriages-death/marriages/amore-suite.jpg?rev=972e2a31b3a2426aa4b09371297264ad",
       "file": "brent-room-amore-suite.jpg",
@@ -926,6 +953,66 @@
       "sha256": "53502bd2da32d207b03dbe5ce426bddb225b6b1aa030ffed847d190936406236",
       "bytes": 864136,
       "fetched_at": "2026-12-18T22:24:33.448588Z"
+    },
+    {
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/549459412/Primrose+Room+-+Nearest+and+Dearest+MAIN+IMAGE+large.jpg/a4951f0b-dbe1-02a1-b6ca-e0682d1d63ef?t=1674828847405",
+      "file": "camden-room-primrose-room-nearest-dearest.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "0c4671868eacd4503243c9781b2c62354c511b0c8e6c2f5dc461f61a6f057e52",
+      "bytes": 264713,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+    },
+    {
+      "room_id": "camden-room-regent-s-room",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/598770932/Regent%27s+Room+Main+NEW.png/1fb059a2-c3cc-ad8a-4f65-3d7185321b5a?t=1730305471452",
+      "file": "camden-room-regent-s-room.png",
+      "content_type": "image/png",
+      "sha256": "973eb36249927705133e5f51b23ef89544e171905e97f8043debfefeb8df6eb7",
+      "bytes": 721511,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+    },
+    {
+      "room_id": "camden-room-heath-suite",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/570831743/Heath+Suite+Main+Image+%281%29.jpg/abf71d28-9a34-20e0-da55-cabfa0f19ddf?t=1689593907220",
+      "file": "camden-room-heath-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "dc414dbfdad0433e0ba9feaf4a6d6dce49d9560e3b2fabf7d05edf38d14200e3",
+      "bytes": 770419,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+    },
+    {
+      "room_id": "camden-room-council-chamber",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/615917744/Council+Chamber+1.png/1f7c2cd6-f5e2-44c2-8592-815b2dee88da?t=1718977533641",
+      "file": "camden-room-council-chamber.png",
+      "content_type": "image/png",
+      "sha256": "d41d167c1c4fe99c3c70279016d6235f547d0f42948ec1c60af13367758121a5",
+      "bytes": 797065,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+    },
+    {
+      "room_id": "camden-room-heath-suite-combined",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/598620456/Heath+Room+Combined.jpg/c2ccf70f-0b71-5a04-a481-9844619c26a5?t=1707388638701",
+      "file": "camden-room-heath-suite-combined.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "5bcad5fdf3adb92fc4930e60391a489d89d6cd533c7278f224c5c959b9e98282",
+      "bytes": 472878,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+    },
+    {
+      "room_id": "camden-room-marble-staircase",
+      "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/549699790/Marble+Staircase+MAIN+IMAGE+large.jpg/8e212929-abf3-92ae-c369-1564f4388ccb?t=1674829151952",
+      "file": "camden-room-marble-staircase.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "7c90a06a1109e0ad9195c7570ff298c1a565aff2398b5c5ef7992675cc1d7b5b",
+      "bytes": 290151,
+      "fetched_at": "2026-12-20T00:00:36.362650Z",
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
     }
   ]
 }

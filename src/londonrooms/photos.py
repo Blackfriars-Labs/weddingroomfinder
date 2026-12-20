@@ -51,6 +51,9 @@ class PhotoEntry(BaseModel):
     sha256: str
     bytes: int
     fetched_at: datetime
+    #: How the photo was obtained when it was not fetched by us (for example,
+    #: taken from a page the project owner saved from their browser).
+    note: str | None = None
 
 
 @dataclass

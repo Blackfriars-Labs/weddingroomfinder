@@ -873,3 +873,99 @@ rooms:
   reason: Not marked statutory and no venue-hire wording in its fees.
   approved_by: Project owner
   approved_at: '2026-12-19'
+- room_id: barnet-room-committee-rooms
+  authority_id: barnet
+  room_name: Committee rooms
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: barnet-room-council-chamber
+  authority_id: barnet
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: barnet-room-heritage-room
+  authority_id: barnet
+  room_name: Heritage room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-council-chamber
+  authority_id: camden
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-heath-suite
+  authority_id: camden
+  room_name: Heath Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-heath-suite-combined
+  authority_id: camden
+  room_name: Heath Suite Combined
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-marble-staircase
+  authority_id: camden
+  room_name: Marble Staircase
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-primrose-room-nearest-dearest
+  authority_id: camden
+  room_name: Primrose Room - Nearest & Dearest
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-regent-s-room
+  authority_id: camden
+  room_name: Regent's Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: camden-room-register-office-statutory-ceremony
+  authority_id: camden
+  room_name: Register Office (Statutory Ceremony)
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: enfield-room-admiral-s-suite
+  authority_id: enfield
+  room_name: Admiral's Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-20'
+- room_id: enfield-room-register-office-statutory-ceremony
+  authority_id: enfield
+  room_name: Register office statutory ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-20'

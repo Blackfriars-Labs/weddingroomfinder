@@ -57,7 +57,10 @@
   notes: >-
     Room and registrar fees are stated on the marriage and civil partnership
     page. Barnet returns an anti-bot interstitial page to automated clients
-    (HTTP 200 with challenge content), so snapshots need manual handling.
+    (HTTP 200 with challenge content), so snapshots need manual handling:
+    pages saved by hand from a browser are imported with
+    `londonrooms fetch-import` (the Hendon Town Hall page was, on
+    2026-12-20).
 
 - id: bexley
   name: London Borough of Bexley
@@ -111,11 +114,15 @@
     - https://tietheknot.camden.gov.uk/fees
   booking_page_urls:
     - https://tietheknot.camden.gov.uk/book-your-ceremony
+    - https://tietheknot.camden.gov.uk/camden-town-hall
   notes: >-
     The registration service publishes its ceremonies content on a dedicated
     council site, Tie the Knot Camden (tietheknot.camden.gov.uk), with a
-    dedicated fees page. Camden returns HTTP 403 to automated clients, so
-    snapshots need manual handling.
+    dedicated fees page; the Camden Town Hall page lists the ceremony rooms
+    and their capacities. Camden returns HTTP 403 to automated clients, so
+    snapshots need manual handling: pages saved by hand from a browser are
+    imported with `londonrooms fetch-import` (the fees and Camden Town Hall
+    pages were, as Safari web archives, on 2026-12-20).
 
 - id: city-of-london
   name: City of London Corporation
@@ -169,10 +176,14 @@
     - https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees
   booking_page_urls:
     - https://www.enfield.gov.uk/services/births-deaths-and-marriages/the-admirals-suite
+  info_page_urls:
+    - https://www.enfield.gov.uk/services/births-deaths-and-marriages/marriages
   notes: >-
     Ceremony fees have a dedicated page; ceremonies take place in the Admiral's
     Suite at Enfield Register Office. Enfield returns HTTP 403 to automated
-    clients, so snapshots need manual handling.
+    clients, so snapshots need manual handling: pages saved by hand from a
+    browser are imported with `londonrooms fetch-import` (the fees and
+    marriages pages were, on 2026-12-20).
 
 - id: greenwich
   name: Royal Borough of Greenwich
