@@ -339,21 +339,6 @@ class SiteData:
         return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
 
     @property
-    def fee_count(self) -> int:
-        return sum(len(r.fees) for page in self.authorities for r in page.rooms)
-
-    @property
-    def read_dates(self) -> tuple[date, date] | None:
-        """Oldest and newest date a published room or fee was read from its page."""
-        dates = [
-            record.fetched_at.date()
-            for page in self.authorities
-            for room_page in page.rooms
-            for record in [room_page.room, *room_page.fees]
-        ]
-        return (min(dates), max(dates)) if dates else None
-
-    @property
     def budget_ceiling(self) -> int:
         """Top of the budget slider: the dearest fee still valid when the site
         was built, rounded up to the next £100 (a typed budget can go higher)."""

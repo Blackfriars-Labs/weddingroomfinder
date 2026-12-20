@@ -609,8 +609,14 @@ def test_about_page_explains_the_sources_and_is_linked_from_every_page(
     build_site(verified_dir, registry, out_dir)
     about = (out_dir / "about" / "index.html").read_text(encoding="utf-8")
     assert "not run by, or connected to, any council" in about
-    assert "No legal advice." in about and "never an estimate" in about
-    assert "read from those pages" in about
+    for removed in (
+        "Where it comes from",
+        "How each detail is checked",
+        "What it never does",
+        "What it cannot tell you",
+        "never an estimate",
+    ):
+        assert removed not in about
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert 'href="./about/index.html"' in index
 
