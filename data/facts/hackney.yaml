@@ -1,0 +1,23 @@
+# Council and room facts for hackney, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8356 3355
+  label: Ceremonies
+  url: https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/giving-notice-marry-or-form-civil-partnership
+  snippet: Ceremonies ceremonies@hackney.gov.uk 020 8356 3355 Opening times Monday to Friday 9am to 4.30pm
+- fact: email
+  value: ceremonies@hackney.gov.uk
+  label: Ceremonies
+  url: https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/giving-notice-marry-or-form-civil-partnership
+  snippet: Ceremonies ceremonies@hackney.gov.uk 020 8356 3355 Opening times Monday to Friday 9am to 4.30pm
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: each, weekday notice (£93 booking fee at the time of booking, offset against notice fees)
+  day_type: Weekday
+  url: https://hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees
+  snippet: Weekday notice (£93 booking fee payable at time of booking, offset against notice fees) £46.50
+    each
+  validity_basis: as_verified

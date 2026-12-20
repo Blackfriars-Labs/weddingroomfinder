@@ -1,0 +1,26 @@
+# Council and room facts for hammersmith-and-fulham, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8753 2140
+  label: Register office (Monday to Friday, 9am to 4.30pm)
+  url: https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office
+  snippet: Our 020 8753 2140 phone line is open Monday to Friday, 9am to 4.30pm
+- fact: email
+  value: registeroffice@lbhf.gov.uk
+  label: Register office
+  url: https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office
+  snippet: For all other enquiries please email registeroffice@lbhf.gov.uk
+- fact: music
+  value: true
+  condition: Secular music only
+  rooms:
+  - hammersmith-and-fulham-room-the-broadway-room
+  - hammersmith-and-fulham-room-the-riverside-room
+  - hammersmith-and-fulham-room-the-mayor-s-parlour
+  - hammersmith-and-fulham-room-the-mayor-s-foyer
+  url: https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies
+  snippet: No religious content is permitted in the ceremony, but secular readings, music and other personal
+    touches can be added which will ensure that the ceremony is unique to the couple.

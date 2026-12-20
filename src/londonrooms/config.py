@@ -29,6 +29,16 @@ class Settings(BaseSettings):
         validation_alias=AliasChoices("LONDONROOMS_ANTHROPIC_API_KEY", "ANTHROPIC_API_KEY"),
     )
 
+    # --- Contact form ------------------------------------------------------
+    #: Where the site's contact form posts, e.g. https://api.web3forms.com/submit.
+    #: The site has no server: a form service turns each message into an email
+    #: to the project owner, whose address is kept by that service and never
+    #: appears in this repository or on the site. Unset: no contact form.
+    contact_form_url: str | None = None
+    #: The form service's public access key (Web3Forms puts it in the page by
+    #: design; it can only send to the inbox it was issued for).
+    contact_form_access_key: str | None = None
+
     # --- Extraction --------------------------------------------------------
     extraction_model: str = Field(
         default="claude-sonnet-5-5",
@@ -62,6 +72,16 @@ class Settings(BaseSettings):
     extract_inbox_dir: Path = Path("data/extract_inbox")
     verified_dir: Path = Path("data/verified")
     site_out_dir: Path = Path("site")
+    #: Reviewed building postcodes for the map, and the postcode -> coordinates
+    #: cache filled by `londonrooms locations geocode`. See londonrooms.locations.
+    locations_path: Path = Path("data/locations.yaml")
+    geocode_cache_path: Path = Path("data/geocode.json")
+    #: Reviewed room types (statutory / ceremony room / venue hire).
+    room_types_path: Path = Path("data/room_types.yaml")
+    #: Local copies of room photos and the manifest saying where each came from.
+    photos_dir: Path = Path("data/photos")
+    facts_dir: Path = Path("data/facts")
+    photos_manifest_path: Path = Path("data/photos.json")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")

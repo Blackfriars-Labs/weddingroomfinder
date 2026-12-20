@@ -82,6 +82,10 @@ class UrlKind(StrEnum):
     REGISTRATION_SERVICE = "registration_service"
     FEES_PAGE = "fees_page"
     BOOKING_PAGE = "booking_page"
+    #: Council pages on giving notice, contact details and access: read for
+    #: council facts (phone, email, notice fee) and room facts (step-free
+    #: access, music, personal vows).
+    INFO_PAGE = "info_page"
 
 
 class Registry:
@@ -138,6 +142,10 @@ class Registry:
                     (authority.id, UrlKind.BOOKING_PAGE, str(url))
                     for url in authority.booking_page_urls
                 )
+            if UrlKind.INFO_PAGE in wanted:
+                triples.extend(
+                    (authority.id, UrlKind.INFO_PAGE, str(url)) for url in authority.info_page_urls
+                )
         return triples
 
     def coverage_problems(self) -> list[str]:
@@ -154,6 +162,12 @@ class Registry:
         if unexpected:
             problems.append(f"unexpected authority ids: {', '.join(unexpected)}")
         for authority in self.authorities:
+            if authority.served_by is not None and (
+                authority.served_by == authority.id or authority.served_by not in ids
+            ):
+                problems.append(
+                    f"{authority.id}: served_by {authority.served_by} is not another authority"
+                )
             for url in authority.fees_page_urls + authority.booking_page_urls:
                 if url.scheme != "https":
                     problems.append(f"{authority.id}: non-https URL {url}")

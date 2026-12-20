@@ -1,0 +1,53 @@
+# Council and room facts for greenwich, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8921 5015
+  label: Registrars team
+  url: https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/give-notice-your
+  snippet: 'Registrars team Email: registrars@royalgreenwich.gov.uk Phone: 020 8921 5015'
+- fact: email
+  value: registrars@royalgreenwich.gov.uk
+  label: Registrars team
+  url: https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/give-notice-your
+  snippet: 'Registrars team Email: registrars@royalgreenwich.gov.uk Phone: 020 8921 5015'
+- fact: email
+  value: registrar@royalgreenwich.gov.uk
+  label: Ceremony room enquiries
+  url: https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
+  snippet: To enquire about any of our ceremony rooms, email registrar@royalgreenwich.gov.uk .
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person (not subject to immigration)
+  url: https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
+  snippet: Notice charge per person (not subject to immigration) £46.50
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '126'
+  label: per couple (subject to immigration)
+  url: https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
+  snippet: Notice charge per couple (subject to immigration) £126
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '20.50'
+  label: extra for 1 person on a Saturday
+  day_type: Saturday
+  url: https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
+  snippet: Service Charge / 1 April 2026 to 31 March 2027 Notice appointment for 1 person on a Saturday
+    £20.50
+  validity_basis: fee_year
+  valid_from: '2026-04-01'
+  valid_to: '2027-03-31'
+  validity_text: 1 April 2026 to 31 March 2027
+- fact: notice_fee
+  amount_gbp: '36'
+  label: extra for a couple on a Saturday
+  day_type: Saturday
+  url: https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
+  snippet: Notice appointment for a couple on a Saturday £36
+  validity_basis: fee_year
+  valid_from: '2026-04-01'
+  valid_to: '2027-03-31'
+  validity_text: 1 April 2026 to 31 March 2027

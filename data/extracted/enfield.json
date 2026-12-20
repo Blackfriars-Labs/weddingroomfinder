@@ -1,21 +1,521 @@
 {
   "authority_id": "enfield",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-20T00:06:52.123766+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 0,
-  "snapshots": [],
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "final_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "fetched_at": "2026-12-19T23:56:54.414677+00:00",
+      "relative_path": "enfield/2026-12-19/fees_page-services-births-deaths-and-marriages-enfield-register-office-4f0a7386.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "02923708192c7c9e87720f35eb546d0bf6c898f8f88aa5355b472712800a6939"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/marriages",
+      "final_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/marriages",
+      "fetched_at": "2026-12-19T23:57:52.496694+00:00",
+      "relative_path": "enfield/2026-12-19/info_page-services-births-deaths-and-marriages-marriages-81b0f43a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "38a52c68cb08b37113a1c82377745cecb1dc54602ffb8702b181733f21239bc9"
+    }
+  ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
-  "booking_terms": [],
+  "rooms": [
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "Ceremonies in the Admiral's Suite, Enfield Register Office\nFees include use of the room and the attendance of a registrar.",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite",
+      "authority_id": "enfield",
+      "room_name": "Admiral's Suite",
+      "building_name": "Enfield Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "Register office statutory ceremonies and civil partnership signings\nThese ceremonies are basic. There is no music, exchange of rings, readings or guests. The couple and 2 witnesses only.",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-register-office-statutory-ceremony",
+      "authority_id": "enfield",
+      "room_name": "Register office statutory ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The couple and 2 witnesses only.",
+      "capacity_includes": "the couple and 2 witnesses only",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The page says there is no music, exchange of rings, readings or guests."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£310 – Monday to Thursday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite-monday-to-thursday-9b72f172",
+      "room_id": "enfield-room-admiral-s-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "310.00",
+      "time_band": "before 5pm",
+      "includes": "use of the room and the attendance of a registrar",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£475 – Friday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite-friday-bcc8c7f9",
+      "room_id": "enfield-room-admiral-s-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "475.00",
+      "time_band": "before 5pm",
+      "includes": "use of the room and the attendance of a registrar",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£475 – Saturday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite-saturday-fcebcc7f",
+      "room_id": "enfield-room-admiral-s-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "475.00",
+      "time_band": "before 5pm",
+      "includes": "use of the room and the attendance of a registrar",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£600 – Sunday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite-sunday-85db3fd7",
+      "room_id": "enfield-room-admiral-s-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "600.00",
+      "time_band": "before 5pm",
+      "includes": "use of the room and the attendance of a registrar",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£1,000 – Bank holidays (including Christmas Eve and New Year’s Eve)",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-admiral-s-suite-bank-holidays-including-christmas-eve-and-new-year-s-eve-c4513563",
+      "room_id": "enfield-room-admiral-s-suite",
+      "day_type": "Bank holidays (including Christmas Eve and New Year’s Eve)",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1000.00",
+      "time_band": null,
+      "includes": "use of the room and the attendance of a registrar",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£62 – Statutory marriage ceremony",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-register-office-statutory-ceremony-fee-dccddedc",
+      "room_id": "enfield-room-register-office-statutory-ceremony",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": "Statutory marriage ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£62 – Civil partnership signing",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-room-register-office-statutory-ceremony-fee-f435943b",
+      "room_id": "enfield-room-register-office-statutory-ceremony",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": "Civil partnership signing",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£100 – deposit for all provisional ceremony bookings",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-booking-terms",
+      "authority_id": "enfield",
+      "deposit_gbp_or_pct": "100.00",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£640 – Monday to Friday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-monday-to-friday-2c425b15",
+      "authority_id": "enfield",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "640.00",
+      "time_band": "before 5pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£710 – Saturday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-saturday-a3e91163",
+      "authority_id": "enfield",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "710.00",
+      "time_band": "before 5pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£710 – Sunday, before 5pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-sunday-14d7ab9a",
+      "authority_id": "enfield",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "710.00",
+      "time_band": "before 5pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£1,000 – Bank holidays, before 5pm (including Christmas Eve and New Year’s Eve)",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-bank-holidays-including-christmas-eve-and-new-year-s-eve-3b711320",
+      "authority_id": "enfield",
+      "day_type": "Bank holidays (including Christmas Eve and New Year’s Eve)",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1000.00",
+      "time_band": "before 5pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£800 – Monday to Friday, from 5pm to 8pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-monday-to-friday-1f919ab0",
+      "authority_id": "enfield",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "800.00",
+      "time_band": "from 5pm to 8pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£900 – Saturday or Sunday, from 5pm to 8pm",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-saturday-or-sunday-734ea05c",
+      "authority_id": "enfield",
+      "day_type": "Saturday or Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "900.00",
+      "time_band": "from 5pm to 8pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees",
+      "source_snippet": "£1,500 – Bank holidays, from 5pm to 8pm (including Christmas Eve and New Year’s Eve)",
+      "fetched_at": "2026-12-19T23:56:54.414677Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "enfield-approved-venue-bank-holidays-including-christmas-eve-and-new-year-s-eve-d726fb18",
+      "authority_id": "enfield",
+      "day_type": "Bank holidays (including Christmas Eve and New Year’s Eve)",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1500.00",
+      "time_band": "from 5pm to 8pm",
+      "includes": "the registrar's attendance only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "warnings": [
     "skipped https://www.enfield.gov.uk/services/births-deaths-and-marriages: bot protection",
-    "skipped https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees: bot protection",
+    "fee 'Monday to Thursday' for 'Admiral's Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Admiral's Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Admiral's Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Admiral's Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank holidays (including Christmas Eve and New Year’s Eve)' for 'Admiral's Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'unknown' for 'Register office statutory ceremony': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'unknown' for 'Register office statutory ceremony': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Sunday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Bank holidays (including Christmas Eve and New Year’s Eve)': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Saturday or Sunday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Bank holidays (including Christmas Eve and New Year’s Eve)': page states no validity date; recorded as valid from today's date (2026-12-20)",
     "skipped https://www.enfield.gov.uk/services/births-deaths-and-marriages/the-admirals-suite: bot protection"
   ]
 }

@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:32:31.049221Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:09.933012Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,7 +22,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "only 2 witnesses may attend (over the age of 18).",
       "capacity_includes": "2 witnesses",
-      "image_url": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/5a1ae3b9d0e62827bd717a27/1715696116798-HRFCFC8KDSIPLUCUFR16/mordenparkhallregisterofficeweddingphotography-1027.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -40,7 +40,7 @@
       "fetched_at": "2026-11-07T12:32:33.060811Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:18.207507Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -52,8 +52,8 @@
       "address": "London Road, Morden, Surrey",
       "postcode": "SM4 5QU",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "up to...30 guests",
       "capacity_includes": null,
       "image_url": "https://images.squarespace-cdn.com/content/v1/5c56bbfe7980b36ee3d50871/1554058133505-0VTI8A4RKWT34KM429HZ/Sheridan+4.jpg",
       "is_simple_ceremony_room": null,
@@ -73,7 +73,7 @@
       "fetched_at": "2026-11-07T12:32:33.060811Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:18.207507Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -85,8 +85,8 @@
       "address": "London Road, Morden, Surrey",
       "postcode": "SM4 5QU",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "up to 50 guests",
       "capacity_includes": null,
       "image_url": "https://images.squarespace-cdn.com/content/v1/5c56bbfe7980b36ee3d50871/e3ec3088-9d3e-48ce-bcb4-7a17dc7d5183/Lord+Nelson+Fireplace.jpg",
       "is_simple_ceremony_room": null,
@@ -106,7 +106,7 @@
       "fetched_at": "2026-11-07T12:32:33.060811Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:18.207507Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -118,8 +118,8 @@
       "address": "London Road, Morden, Surrey",
       "postcode": "SM4 5QU",
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "up to 100 guests",
       "capacity_includes": null,
       "image_url": "https://images.squarespace-cdn.com/content/v1/5c56bbfe7980b36ee3d50871/1554052629063-2CMCD962RPAQM5CRJDI4/Ewart%2Bthrough%2Bdoors.jpg",
       "is_simple_ceremony_room": null,
@@ -134,7 +134,269 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "source_snippet": "The total cost of a statutory ceremony is £62. Any certificates are an additional cost of £12.50 each.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-statutory-ceremony-merton-register-office-fee-cbe94f33",
+      "room_id": "merton-room-statutory-ceremony-merton-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/sheridan",
+      "source_snippet": "2026: Thu-Fri £325; Sat £375; Sun £700; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-sheridan-thursday-friday-44648778",
+      "room_id": "merton-room-sheridan",
+      "day_type": "Thursday-Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "325.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/sheridan",
+      "source_snippet": "2026: Thu-Fri £325; Sat £375; Sun £700; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-sheridan-saturday-f0231dc6",
+      "room_id": "merton-room-sheridan",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "375.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/sheridan",
+      "source_snippet": "2026: Thu-Fri £325; Sat £375; Sun £700; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-sheridan-sunday-dc637d98",
+      "room_id": "merton-room-sheridan",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/lord-nelson",
+      "source_snippet": "2026: Thu-Fri £350; Sat £450; Sun £725; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-lord-nelson-thursday-friday-3669a7c0",
+      "room_id": "merton-room-lord-nelson",
+      "day_type": "Thursday-Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "350.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/lord-nelson",
+      "source_snippet": "2026: Thu-Fri £350; Sat £450; Sun £725; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-lord-nelson-saturday-c20e2417",
+      "room_id": "merton-room-lord-nelson",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/lord-nelson",
+      "source_snippet": "2026: Thu-Fri £350; Sat £450; Sun £725; Outside normal hours £700",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-lord-nelson-sunday-13f47a45",
+      "room_id": "merton-room-lord-nelson",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "725.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/ewart",
+      "source_snippet": "2026: Thu-Fri £625; Sat £700; Sun £800; Outside normal hours £825",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-ewart-thursday-friday-684c34a0",
+      "room_id": "merton-room-ewart",
+      "day_type": "Thursday-Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "625.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/ewart",
+      "source_snippet": "2026: Thu-Fri £625; Sat £700; Sun £800; Outside normal hours £825",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-ewart-saturday-088a1f71",
+      "room_id": "merton-room-ewart",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.mordenparkhouse.com/ewart",
+      "source_snippet": "2026: Thu-Fri £625; Sat £700; Sun £800; Outside normal hours £825",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merton-room-ewart-sunday-02cc3579",
+      "room_id": "merton-room-ewart",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "800.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
@@ -142,7 +404,7 @@
       "fetched_at": "2026-11-07T12:32:31.049221Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:09.933012Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -160,5 +422,57 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "source_snippet": "Email: register.office@merton.gov.uk (Registration) mphreceptions@merton.gov.uk (Receptions & Events) Telephone: 020 8274 5777 (Registration)",
+      "fetched_at": "2026-11-07T12:32:35.186033Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:39.001015Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "merton-phone-261988c444",
+      "authority_id": "merton",
+      "fact": "phone",
+      "label": "Registration",
+      "value": "020 8274 5777",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony",
+      "source_snippet": "Email: register.office@merton.gov.uk (Registration) mphreceptions@merton.gov.uk (Receptions & Events) Telephone: 020 8274 5777 (Registration)",
+      "fetched_at": "2026-11-07T12:32:35.186033Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:39.001015Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "merton-email-b1937b563e",
+      "authority_id": "merton",
+      "fact": "email",
+      "label": "Registration",
+      "value": "register.office@merton.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": []
 }

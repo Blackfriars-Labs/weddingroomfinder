@@ -1,0 +1,27 @@
+# Council and room facts for sutton, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8770 6790
+  label: Register office
+  url: https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony
+  snippet: please contact the Register Office at 020 8770 6790.
+- fact: email
+  value: register.office@sutton.gov.uk
+  label: Register office
+  url: https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony
+  snippet: please contact the Register Office directly register.office@sutton.gov.uk
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.sutton.gov.uk/w/book-an-appointment-to-give-notice
+  snippet: the notice fee (per person) is £46.50 or £63.00 depending on your immigration status
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63.00'
+  label: per person, depending on your immigration status
+  url: https://www.sutton.gov.uk/w/book-an-appointment-to-give-notice
+  snippet: the notice fee (per person) is £46.50 or £63.00 depending on your immigration status
+  validity_basis: as_verified

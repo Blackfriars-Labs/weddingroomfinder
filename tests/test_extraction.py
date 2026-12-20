@@ -20,6 +20,7 @@ from londonrooms.extraction import (
     TOOL_NAME,
     AnthropicPageExtractor,
     AuthorityExtraction,
+    ExtractedApprovedVenueFee,
     ExtractedBookingTerms,
     ExtractedFee,
     ExtractedNotice,
@@ -581,7 +582,7 @@ def test_fee_with_ambiguous_wording_is_kept_as_verified_with_a_warning() -> None
     document = _document("The Rose Room\nMonday £180 (2026-27 and 2027-28)")
     result = _result()
 
-    merge_page(result, document, page)
+    merge_page(result, document, page, now=FIXED.date())
 
     assert len(result.fees) == 1
     assert result.fees[0].validity_basis is ValidityBasis.AS_VERIFIED
@@ -602,7 +603,7 @@ def test_certificate_fee_without_dates_is_kept_as_verified() -> None:
         ],
     )
     result = _result()
-    merge_page(result, _document("The Rose Room\nCertificate £12.50"), page)
+    merge_page(result, _document("The Rose Room\nCertificate £12.50"), page, now=FIXED.date())
     assert len(result.fees) == 1
     assert result.fees[0].validity_basis is ValidityBasis.AS_VERIFIED
     assert result.fees[0].valid_from == FIXED.date()
@@ -618,7 +619,12 @@ def test_amendment_fee_without_dates_is_kept_as_verified() -> None:
         )
     )
     result = _result()
-    merge_page(result, _document("A £50 deposit and a £30 amendment fee apply."), page)
+    merge_page(
+        result,
+        _document("A £50 deposit and a £30 amendment fee apply."),
+        page,
+        now=FIXED.date(),
+    )
 
     assert len(result.booking_terms) == 1
     assert result.booking_terms[0].amendment_fee_gbp == Decimal("30.00")
@@ -1181,3 +1187,58 @@ def test_cli_extract_rejects_an_unknown_authority(tmp_path: Path) -> None:
     )
     assert result.exit_code == 1
     assert "unknown authority ids" in result.output
+
+
+def test_approved_venue_fees_are_kept_off_the_rooms() -> None:
+    text = (
+        "We have many approved premises for civil ceremonies.\n"
+        "Registrar attendance at an approved venue from 1 April 2026: "
+        "Monday to Thursday £577.50. Sundays £765.50.\n"
+        "Venue hire is arranged directly with the venue.\n"
+    )
+    page = PageExtraction(
+        approved_venue_fees=[
+            ExtractedApprovedVenueFee(
+                day_type="Monday to Thursday",
+                amount_gbp=Decimal("577.50"),
+                valid_from="2026-04-01",
+                source_snippet="Monday to Thursday £577.50",
+            ),
+            ExtractedApprovedVenueFee(
+                day_type="Sundays",
+                amount_gbp=Decimal("765.50"),
+                source_snippet="Sundays £765.50",
+            ),
+        ]
+    )
+    result = _result()
+    merge_page(result, _document(text=text), page, now=FIXED.date())
+
+    assert result.rooms == [] and result.fees == []
+    assert len(result.approved_venue_fees) == 2
+    stated, undated = result.approved_venue_fees
+    assert stated.authority_id == "test-council"
+    assert stated.id.startswith("test-council-approved-venue-monday-to-thursday-")
+    assert stated.validity_basis is ValidityBasis.STATED_DATE
+    # No date on the page: same AS_VERIFIED rule as room fees, never left undated.
+    assert undated.validity_basis is ValidityBasis.AS_VERIFIED
+    assert undated.valid_from == FIXED.date()
+    assert extraction_payload(result)["approved_venue_fees"][0]["amount_gbp"] == "577.50"
+
+
+def test_prompt_tells_the_model_approved_premises_are_not_rooms() -> None:
+    from londonrooms.extraction import SYSTEM_PROMPT, TOOL_DEFINITION
+
+    assert "Never return them as a room" in SYSTEM_PROMPT
+    assert "approved_venue_fees" in TOOL_DEFINITION["input_schema"]["properties"]
+
+
+def test_html_to_text_keeps_a_page_wrapped_in_one_form() -> None:
+    html = (
+        "<html><body><form id='aspnetForm'><h1>Register office fees</h1>"
+        "<p>Notice per person £46.50</p></form>"
+        "<form><label>Search</label><input name='q'></form></body></html>"
+    )
+    text = html_to_text(html)
+    assert "Notice per person £46.50" in text
+    assert "Search" not in text

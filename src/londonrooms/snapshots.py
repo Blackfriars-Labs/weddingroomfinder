@@ -15,9 +15,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import plistlib
 import re
 from collections.abc import Iterable
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
@@ -26,7 +27,7 @@ from urllib.parse import urlparse
 import httpx
 
 from londonrooms.config import Settings, get_settings
-from londonrooms.fetching import FetchResult, PoliteClient
+from londonrooms.fetching import FetchResult, PoliteClient, looks_like_bot_challenge
 from londonrooms.registry import Registry, UrlKind
 
 #: Content types mapped to a sensible snapshot file extension.
@@ -58,6 +59,11 @@ class SnapshotMeta:
     blocked_by_bot_protection: bool
     needs_manual_handling: bool
     manual_reason: str | None
+    #: True when a person saved the page from their own browser and it was
+    #: imported (``londonrooms fetch-import``) rather than fetched by us.
+    saved_by_hand: bool = False
+    #: How the page was obtained, in words, for a hand-saved page.
+    source_note: str | None = None
 
     @property
     def problem(self) -> str | None:
@@ -260,6 +266,103 @@ def _store_result(
     payload = asdict(meta) | {"kind": kind.value}
     meta_json = json.dumps(payload, indent=2, sort_keys=True) + "\n"
     _write_text(directory / f"{name}.meta.json", meta_json)
+    return meta
+
+
+class SavedPageError(ValueError):
+    """A hand-saved page that cannot be imported."""
+
+
+#: File extensions a hand-saved page may have, and the content type stored.
+_SAVED_PAGE_TYPES = {".html": "text/html", ".htm": "text/html", ".pdf": "application/pdf"}
+
+
+def read_saved_page(file: Path) -> tuple[bytes, str, str | None]:
+    """The page body, its content type and a note on how it was unpacked.
+
+    A Safari ``.webarchive`` keeps the page as Safari showed it (including
+    content the site drew with JavaScript); its main HTML is taken out of
+    the archive and stored, and the note says so.
+    """
+    suffix = file.suffix.lower()
+    if suffix == ".webarchive":
+        try:
+            archive = plistlib.loads(file.read_bytes())
+            main = archive["WebMainResource"]
+            content = bytes(main["WebResourceData"])
+            mime = str(main.get("WebResourceMIMEType") or "")
+        except (plistlib.InvalidFileException, KeyError, TypeError, ValueError) as error:
+            raise SavedPageError(f"{file.name} is not a readable Safari web archive") from error
+        if not mime.startswith("text/html"):
+            raise SavedPageError(f"{file.name} does not hold an HTML page ({mime or 'unknown'})")
+        return content, "text/html", "the page's HTML was taken out of a Safari web archive"
+    content_type = _SAVED_PAGE_TYPES.get(suffix)
+    if content_type is None:
+        raise SavedPageError(
+            f"only .html, .htm, .webarchive or .pdf pages can be imported: {file.name}"
+        )
+    return file.read_bytes(), content_type, None
+
+
+def canonical_url(html: str) -> str | None:
+    """The page's own address: ``<link rel="canonical">``, else ``og:url``."""
+    for tag in re.findall(r"<link\b[^>]*>", html, flags=re.IGNORECASE):
+        if re.search(r"""rel\s*=\s*["']?canonical""", tag, flags=re.IGNORECASE):
+            match = re.search(r"""href\s*=\s*["']([^"']+)""", tag, flags=re.IGNORECASE)
+            if match:
+                return match.group(1).strip()
+    for tag in re.findall(r"<meta\b[^>]*>", html, flags=re.IGNORECASE):
+        if re.search(r"""property\s*=\s*["']og:url["']""", tag, flags=re.IGNORECASE):
+            match = re.search(r"""content\s*=\s*["']([^"']+)""", tag, flags=re.IGNORECASE)
+            if match:
+                return match.group(1).strip()
+    return None
+
+
+def import_saved_page(
+    store: SnapshotStore,
+    *,
+    authority_id: str,
+    kind: UrlKind,
+    url: str,
+    file: Path,
+    saved_at: datetime,
+    source_note: str,
+) -> SnapshotMeta:
+    """Store a page that a person saved from their own browser as a snapshot.
+
+    The page is stored exactly as saved, dated when it was saved, and marked
+    ``saved_by_hand`` so its provenance is never mistaken for our own fetch.
+    A saved bot-check screen is refused: it is not the council's content.
+    """
+    content, content_type, unpacked = read_saved_page(file)
+    if unpacked:
+        source_note = f"{source_note.rstrip('.')}; {unpacked}."
+    if not content:
+        raise SavedPageError(f"the saved page is empty: {file.name}")
+    if content_type == "text/html":
+        text = content.decode("utf-8", errors="replace")
+        if looks_like_bot_challenge(200, text):
+            raise SavedPageError(
+                f"{file.name} is a bot-check screen, not the council's page: "
+                "save the page again once it has loaded"
+            )
+    result = FetchResult(
+        url=url,
+        final_url=url,
+        status_code=200,
+        content_type=content_type,
+        text=content.decode("utf-8", errors="replace") if content_type == "text/html" else None,
+        content=content,
+    )
+    meta = _store_result(store, authority_id, kind, url, result, saved_at)
+    meta = replace(meta, saved_by_hand=True, source_note=source_note)
+    directory = store.raw_dir / Path(meta.relative_path or "").parent
+    name = Path(meta.relative_path or "").name
+    payload = asdict(meta) | {"kind": kind.value}
+    _write_text(
+        directory / f"{name}.meta.json", json.dumps(payload, indent=2, sort_keys=True) + "\n"
+    )
     return meta
 
 

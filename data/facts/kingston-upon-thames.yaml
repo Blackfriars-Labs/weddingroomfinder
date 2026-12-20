@@ -1,0 +1,23 @@
+# Council and room facts for kingston-upon-thames, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8547 6196
+  label: Births, notices, ceremonies and citizenship
+  url: https://www.kingston.gov.uk/births-deaths-and-ceremonies
+  snippet: 'Births, Notices, Ceremonies and Citizenship Services Email: registrars@kingston.gov.uk Phone:
+    020 8547 6196'
+- fact: email
+  value: registrars@kingston.gov.uk
+  label: Births, notices, ceremonies and citizenship
+  url: https://www.kingston.gov.uk/births-deaths-and-ceremonies
+  snippet: 'Births, Notices, Ceremonies and Citizenship Services Email: registrars@kingston.gov.uk Phone:
+    020 8547 6196'
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: each
+  url: https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/give-notice-marriage-or-civil-partnership
+  snippet: Completing a notice of marriage or civil partnership costs £46.50 each.
+  validity_basis: as_verified

@@ -62,7 +62,7 @@
       "capacity_total": 30,
       "capacity_source_snippet": "The room can accommodate up to 30 guests and is available for ceremonies on Thursdays, Fridays and Saturdays.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.hounslow.gov.uk/images/wedding_1.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": true,
@@ -134,7 +134,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": "the couple, two witnesses and two adult guests only",
-      "image_url": null,
+      "image_url": "https://www.hounslow.gov.uk/images/Statutory_Room_1.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": false,
       "music_allowed": null,
@@ -149,7 +149,139 @@
       "notes": "These ceremonies are very popular and there is a long wait for ceremony dates. The room is on the first floor and there is no lift."
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "Monday and Thursday - £325",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-garden-room-monday-and-thursday-d8b87270",
+      "room_id": "hounslow-room-garden-room",
+      "day_type": "Monday and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "325.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "Friday - £340",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-garden-room-friday-de862663",
+      "room_id": "hounslow-room-garden-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "340.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "Saturday - £355",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-garden-room-saturday-1e765a8f",
+      "room_id": "hounslow-room-garden-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "355.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "Fee: £175.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-jasmine-room-monday-917f791a",
+      "room_id": "hounslow-room-jasmine-room",
+      "day_type": "Monday",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "175.00",
+      "time_band": null,
+      "includes": "Room only available on Mondays",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "Fee: £62.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hounslow-room-statutory-ceremony-room-wednesday-bfa4c19b",
+      "room_id": "hounslow-room-statutory-ceremony-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": "Ceremonies are available on Wednesdays at 9.30am, 10am, 10.30am and 11am",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [],
   "notice_guidance": [
     {
@@ -207,5 +339,142 @@
     "room 'Statutory ceremony room' already extracted from another page; duplicate skipped",
     "fee 'unknown' for 'Statutory ceremony room' omitted: no explicit valid_from",
     "skipped https://hounslow.sishost.co.uk/Agenda/OnlineBookings/Appointment.html: JavaScript-rendered page"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge/2",
+      "source_snippet": "If you have further questions,email us at registeroffice@hounslow.gov.uk or visit Hounslow Register Office, Feltham Lodge",
+      "fetched_at": "2026-12-18T23:21:47.617664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-email-8cdff1f28b",
+      "authority_id": "hounslow",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registeroffice@hounslow.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/births-deaths-citizenship-ceremonies/fees-births-deaths-marriage-civil-partnerships-certificates",
+      "source_snippet": "Entry of each notice of marriage for all other persons - £46.50",
+      "fetched_at": "2026-11-07T12:31:12.784963Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-notice-fee-10a6935e9f",
+      "authority_id": "hounslow",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/births-deaths-citizenship-ceremonies/fees-births-deaths-marriage-civil-partnerships-certificates",
+      "source_snippet": "persons subject to the Home Office Referral and Investigation Scheme - £63 Entry of each notice of marriage for all other persons",
+      "fetched_at": "2026-11-07T12:31:12.784963Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-notice-fee-225a078cac",
+      "authority_id": "hounslow",
+      "fact": "notice_fee",
+      "label": "per person subject to the Home Office Referral and Investigation Scheme",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge/2",
+      "source_snippet": "Yes, you are welcome to exchange short, non-religious personal vows during your ceremony.",
+      "fetched_at": "2026-12-18T23:21:47.617664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-personal-vows-0d40bd9f9f",
+      "authority_id": "hounslow",
+      "room_ids": [
+        "hounslow-room-jasmine-room"
+      ],
+      "fact": "personal_vows",
+      "value": true,
+      "condition": "Short and non-religious"
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "A ceremony in this room is very basic with no enhancements.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-music-0787f79386",
+      "authority_id": "hounslow",
+      "room_ids": [
+        "hounslow-room-statutory-ceremony-room"
+      ],
+      "fact": "music",
+      "value": false,
+      "condition": null
+    },
+    {
+      "source_url": "https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge",
+      "source_snippet": "A ceremony in this room is very basic with no enhancements.",
+      "fetched_at": "2026-11-07T12:31:10.822672Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hounslow-personal-vows-0787f79386",
+      "authority_id": "hounslow",
+      "room_ids": [
+        "hounslow-room-statutory-ceremony-room"
+      ],
+      "fact": "personal_vows",
+      "value": false,
+      "condition": null
+    }
+  ],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

@@ -28,6 +28,9 @@ SCHEMAS: dict[str, type[BaseModel]] = {
     "fee_entry": models.FeeEntry,
     "booking_terms": models.BookingTerms,
     "notice_guidance": models.NoticeGuidance,
+    "approved_venue_fee": models.ApprovedVenueFee,
+    "council_fact": models.CouncilFact,
+    "room_fact": models.RoomFact,
 }
 
 BUNDLE_NAME = "bundle"

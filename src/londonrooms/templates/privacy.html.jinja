@@ -1,0 +1,54 @@
+{% extends "base.html.jinja" %}
+{% block title %}Privacy — WeddingRoomFinder{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Privacy</p>
+  <h1>Your privacy</h1>
+  <p class="lede">
+    WeddingRoomFinder uses no cookies, no advertising and no tracking. You do not need an account, and the site
+    does not know who you are.
+  </p>
+</section>
+
+<section class="section guide">
+  <h2>What stays in your browser</h2>
+  <p>A few choices are kept in your own browser so the site remembers them. They are never sent to us, and you
+    can delete them at any time by clearing this site's data in your browser settings.</p>
+  <ul class="guide-list">
+    <li><strong>Your shortlist</strong>: the rooms you save, until you remove them.</li>
+    <li><strong>Table or cards</strong>: how you last chose to see the rooms.</li>
+    <li><strong>The guided start</strong>: a note that you have already seen it, so it does not open again.</li>
+    <li><strong>Your postcode's location</strong>: kept only while this browser tab is open, to show distances.</li>
+  </ul>
+  <p>Your search (date, guests, budget, council) is written into the page address, so you can bookmark or share it.
+    It is not stored anywhere else.</p>
+
+  <h2>Other services the site uses</h2>
+  <ul class="guide-list">
+    <li><strong>Cloudflare</strong> hosts the site and delivers its pages. Like any web host it receives your IP
+      address and the address of the page you ask for. The site keeps no visit logs or statistics of its own.</li>
+    <li><strong>postcodes.io</strong> finds where a postcode is when you type one into "Near postcode". Only the
+      postcode is sent, with no cookies and without the address of the page you are on.</li>
+    <li><strong>OpenStreetMap</strong> supplies the map pictures on the map page. Your browser fetches them from
+      OpenStreetMap's servers, which receive your IP address as for any web request.</li>
+    {% if contact_form %}
+    <li><strong>Web3Forms</strong> delivers messages sent with the <a href="../contact/index.html">contact form</a>
+      to us by email.</li>
+    {% endif %}
+  </ul>
+  <p>Links to councils, venues and GOV.UK take you to their own websites, which have their own privacy policies.</p>
+
+  {% if contact_form %}
+  <h2>If you send us a message</h2>
+  <p>
+    The contact form sends only what it asks for: what your message is about, the page it concerns and the message
+    itself. It asks for no name, email or other contact details, so we cannot reply. We use messages only to correct
+    the site, never publish them, sell them or pass them on, and delete them when they are no longer needed.
+    Web3Forms, which delivers them, receives your IP address as for any web request.
+  </p>
+  {% endif %}
+
+  <h2>Changes</h2>
+  <p>If the site starts using anything new that affects your privacy, this page will say so first.</p>
+</section>
+{% endblock %}

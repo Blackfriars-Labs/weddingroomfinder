@@ -1,0 +1,19 @@
+{# Budget as a two-handle slider, always shown (budget.js). The values live
+   in two hidden inputs, which the search reads; the maximum keeps the id the
+   search has always used for "budget". A handle at either end means no limit. #}
+{% macro budget_field(min_id, max_id) -%}
+<div class="field budget-field" data-budget data-ceiling="{{ site.budget_ceiling }}">
+  <div class="budget-head">
+    <span class="field-label" id="{{ max_id }}-label">Budget</span>
+    <span class="budget-readout" aria-live="polite">Any price</span>
+  </div>
+  <input type="hidden" id="{{ min_id }}" data-budget-min>
+  <input type="hidden" id="{{ max_id }}" data-budget-max>
+  <div class="range-slider" role="group" aria-labelledby="{{ max_id }}-label">
+    <div class="range-track"><div class="range-fill"></div></div>
+    <input type="range" data-slide="min" min="0" max="{{ site.budget_ceiling }}" step="50" value="0" aria-label="Minimum budget">
+    <input type="range" data-slide="max" min="0" max="{{ site.budget_ceiling }}" step="50" value="{{ site.budget_ceiling }}" aria-label="Maximum budget">
+  </div>
+  <div class="range-scale"><span>£0</span><span>£{{ "{:,}".format(site.budget_ceiling) }}+</span></div>
+</div>
+{%- endmacro %}

@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:31:36.713222Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:59.308533Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,6 +22,7 @@
       "capacity_total": 38,
       "capacity_source_snippet": "it is able to seat parties of up to 38 guests.",
       "capacity_includes": null,
+      "image_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/sites/marry_me/files/styles/hero_tertiary_desktop/public/2024-05/017%20-%20COTH%20New%20Rooms%20%28April%202024%29%20-%20Emma%20Duggan%20Photography.jpg.webp?itok=7bA0t4Cw",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -36,7 +37,251 @@
       "notes": "The Brydon Room is available every day of the week."
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-mondays-to-thursdays-1d19c66e",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Mondays to Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "585.00",
+      "time_band": "mornings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-mondays-to-thursdays-ea54f949",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Mondays to Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "600.00",
+      "time_band": "afternoons",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-mondays-to-thursdays-c44d8621",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Mondays to Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "620.00",
+      "time_band": "evenings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-fridays-b707ce46",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "605.00",
+      "time_band": "mornings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-fridays-a41693d4",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "625.00",
+      "time_band": "afternoons",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-fridays-e70de006",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "650.00",
+      "time_band": "evenings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-saturdays-a76dff6f",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "760.00",
+      "time_band": "mornings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-saturdays-2a5e3ec5",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "790.00",
+      "time_band": "afternoons",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Mondays to Thursdays: £585 (mornings), £600 (afternoons), £620 (evenings)",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kensington-and-chelsea-room-the-brydon-room-saturdays-d64dc05c",
+      "room_id": "kensington-and-chelsea-room-the-brydon-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "810.00",
+      "time_band": "evenings",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Winter season (1 November 2026 to 31 March 2027)",
+      "validity_basis": "stated_date"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/about-registrars-service/fees-and-charges-registrations-and-related-services",
@@ -44,7 +289,7 @@
       "fetched_at": "2026-11-07T12:31:34.253600Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:59.308533Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -62,5 +307,33 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room",
+      "source_snippet": "Email us 020 7361 4100",
+      "fetched_at": "2026-12-18T23:21:56.131473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:29.669065Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "kensington-and-chelsea-phone-76caab8aeb",
+      "authority_id": "kensington-and-chelsea",
+      "fact": "phone",
+      "label": "Registrars",
+      "value": "020 7361 4100",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": []
 }

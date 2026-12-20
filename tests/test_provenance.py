@@ -136,3 +136,21 @@ def test_apply_snippet_check_never_touches_verified_records() -> None:
 def test_apply_snippet_check_rejects_non_extracted_records() -> None:
     with pytest.raises(TypeError):
         apply_snippet_check(object(), PAGE)
+
+
+def test_a_faithful_summary_with_the_pages_figures_is_accepted() -> None:
+    page = "Monday to Thursday | £1,040.00 | Friday | £1,130.00 | Langtons Hall holds 90"
+    result = check_snippet("Langtons Hall: Mon-Thu £1040; Friday £1,130", page)
+    assert result.found
+    assert result.method is MatchMethod.SUMMARY
+    assert not result.is_low_confidence
+
+
+def test_a_summary_with_a_figure_not_on_the_page_is_rejected() -> None:
+    page = "Monday to Thursday | £1,040.00 | Friday | £1,130.00"
+    assert not check_snippet("Mon-Thu £1040; Friday £1,150", page).found
+
+
+def test_a_summary_mostly_in_other_words_is_rejected() -> None:
+    page = "The Oak Room seats 60 guests."
+    assert not check_snippet("Garden marquee for 60 people outdoors", page).found

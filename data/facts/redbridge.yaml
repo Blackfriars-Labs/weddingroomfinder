@@ -1,0 +1,48 @@
+# Council and room facts for redbridge, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: register.office@redbridge.gov.uk
+  label: Register office
+  url: https://www.redbridge.gov.uk/discover/weddings-and-ceremonies/library-suite/
+  snippet: you can email register.office@redbridge.gov.uk with your contact details and one of the team
+    will call you back
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/give-notice-of-your-marriage-or-civil-partnership/
+  snippet: A notice costs £46.50 per person. If you’re subject to immigration control, the cost is £63
+    per person.
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person, if you’re subject to immigration control
+  url: https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/give-notice-of-your-marriage-or-civil-partnership/
+  snippet: A notice costs £46.50 per person. If you’re subject to immigration control, the cost is £63
+    per person.
+  validity_basis: as_verified
+- fact: step_free_access
+  value: false
+  rooms:
+  - redbridge-room-the-elizabeth-suite
+  url: https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/
+  snippet: It's located on the first floor and reached by the Town Hall’s historic staircase, adding a
+    sense of occasion as you arrive. There is no lift access.
+- fact: music
+  value: false
+  rooms:
+  - redbridge-room-the-register-office
+  url: https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/
+  snippet: The Register Office is for simple legal ceremonies. It’s ideal if your main event is at another
+    venue that is not licensed for ceremonies. You’ll only be allowed two guests that will act as your
+    witnesses. You will not be allowed music, readings, personal vows or flowers.
+- fact: personal_vows
+  value: false
+  rooms:
+  - redbridge-room-the-register-office
+  url: https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/
+  snippet: The Register Office is for simple legal ceremonies. It’s ideal if your main event is at another
+    venue that is not licensed for ceremonies. You’ll only be allowed two guests that will act as your
+    witnesses. You will not be allowed music, readings, personal vows or flowers.

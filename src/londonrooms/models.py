@@ -21,10 +21,11 @@ that the stored value is exact and never round-trips through binary floats.
 from __future__ import annotations
 
 import hashlib
+import re
 from datetime import date
 from decimal import Decimal
 from enum import StrEnum
-from typing import Annotated
+from typing import TYPE_CHECKING, Annotated, Literal, Self
 
 from pydantic import (
     AwareDatetime,
@@ -90,9 +91,10 @@ class ValidityBasis(StrEnum):
     gave a two-year label (for example ``2026-27``) and the pipeline applied the
     documented UK financial-year convention: 1 April to 31 March. ``as_verified``
     means the page gives an amount but no date or fee-year at all; ``valid_from``
-    is then the date the page was fetched (a fact we can verify, not a guess
-    about the council's own effective date), and ``valid_to`` stays null
-    (ongoing) until the next re-check either confirms or changes the amount.
+    is then today's date - the date we're recording the fee as current (a fact
+    we can verify, not a guess about the council's own effective date) - and
+    ``valid_to`` stays null (ongoing) until the next re-check either confirms
+    or changes the amount.
     """
 
     STATED_DATE = "stated_date"
@@ -160,9 +162,9 @@ class MetaMixin(StrictModel):
 class ProvenanceMixin(StrictModel):
     """Adds page-level provenance to a record.
 
-    ``source_snippet`` must be a verbatim excerpt of the page (whitespace
-    differences are tolerated by the checker in :mod:`londonrooms.provenance`,
-    wording is not).
+    ``source_snippet`` must be a quote from the page or a faithful summary with
+    the same meaning, whose figures all appear on the page (checked by
+    :mod:`londonrooms.provenance`; the meaning is checked by the approver).
     """
 
     source_url: HttpUrl
@@ -196,6 +198,12 @@ class Authority(MetaMixin):
     registration_service_url: HttpUrl | None = None
     fees_page_urls: list[HttpUrl] = Field(default_factory=list)
     booking_page_urls: list[HttpUrl] = Field(default_factory=list)
+    #: Pages on giving notice, contacting the register office and access.
+    info_page_urls: list[HttpUrl] = Field(default_factory=list)
+    #: Another authority whose register office holds this council's ceremonies,
+    #: when the council's own site says so (the City of London is served by
+    #: Islington). The site then sends searches for it to that authority.
+    served_by: Slug | None = None
     notes: FreeText | None = None
 
 
@@ -255,29 +263,23 @@ class Room(ExtractedRecord):
 # --------------------------------------------------------------------------- #
 
 
-class FeeEntry(ExtractedRecord):
-    """One fee as the council states it, for one room and one day grouping."""
+class _FeeRules(BaseModel):
+    """Validation and display rules shared by every fee-like record.
 
-    id: Slug
-    room_id: Slug
-    #: The council's own wording, e.g. "Monday to Thursday", "Saturday", "Bank Holidays".
-    day_type: FreeText | None = None
-    #: Canonical days, only filled in when the mapping is unambiguous. ``None``
-    #: means "cannot be compared on the by-day axis".
-    day_type_normalised: list[NormalisedDay] | None = None
-    amount_gbp: Money | None = None
-    time_band: FreeText | None = None
-    includes: FreeText | None = None
-    certificate_fee_gbp: Money | None = None
-    valid_from: date | None = None
-    valid_to: date | None = None
-    #: The page's own period wording, e.g. "2026-27" or "from 1 April 2026".
-    #: Kept even when dates are derived, so the derivation stays auditable.
-    validity_text: FreeText | None = None
-    #: Whether the dates were stated on the page or derived from a fee year.
-    validity_basis: ValidityBasis | None = None
+    Holds no fields itself, so subclasses keep their own field order; the
+    validators read the fee fields the subclass declares.
+    """
 
-    @field_validator("day_type_normalised")
+    if TYPE_CHECKING:  # declared by each subclass; listed here for type checkers only
+        day_type: str | None
+        day_type_normalised: list[NormalisedDay] | None
+        amount_gbp: Decimal | None
+        valid_from: date | None
+        valid_to: date | None
+        validity_text: str | None
+        validity_basis: ValidityBasis | None
+
+    @field_validator("day_type_normalised", check_fields=False)
     @classmethod
     def _normalise_days(cls, value: list[NormalisedDay] | None) -> list[NormalisedDay] | None:
         if value is None:
@@ -289,7 +291,7 @@ class FeeEntry(ExtractedRecord):
         return sorted(set(value), key=_DAY_ORDER.__getitem__)
 
     @model_validator(mode="after")
-    def _fees_need_a_period_and_evidence(self) -> FeeEntry:
+    def _fees_need_a_period_and_evidence(self) -> Self:
         if self.amount_gbp is not None and self.valid_from is None:
             raise ValueError(
                 "amount_gbp requires valid_from: fees must never be stored or shown "
@@ -332,8 +334,61 @@ class FeeEntry(ExtractedRecord):
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
         if self.validity_basis is ValidityBasis.AS_VERIFIED:
-            return f"no date published; recorded as valid from the date checked ({self.valid_from})"
+            return f"no date published; recorded as valid from today's date ({self.valid_from})"
         return "not stated"
+
+
+class FeeEntry(ExtractedRecord, _FeeRules):
+    """One fee as the council states it, for one room and one day grouping."""
+
+    id: Slug
+    room_id: Slug
+    #: The council's own wording, e.g. "Monday to Thursday", "Saturday", "Bank Holidays".
+    day_type: FreeText | None = None
+    #: Canonical days, only filled in when the mapping is unambiguous. ``None``
+    #: means "cannot be compared on the by-day axis".
+    day_type_normalised: list[NormalisedDay] | None = None
+    amount_gbp: Money | None = None
+    time_band: FreeText | None = None
+    includes: FreeText | None = None
+    certificate_fee_gbp: Money | None = None
+    valid_from: date | None = None
+    valid_to: date | None = None
+    #: The page's own period wording, e.g. "2026-27" or "from 1 April 2026".
+    #: Kept even when dates are derived, so the derivation stays auditable.
+    validity_text: FreeText | None = None
+    #: Whether the dates were stated on the page or derived from a fee year.
+    validity_basis: ValidityBasis | None = None
+
+
+class ApprovedVenueFee(ExtractedRecord, _FeeRules):
+    """The council's charge for registrars to attend a ceremony at an approved venue.
+
+    An "approved premises" (also called an approved or licensed venue) is a
+    private venue, such as a hotel or livery hall, that the council has
+    licensed for civil ceremonies. This fee pays for the registrars only;
+    hiring the venue is a separate cost. It belongs to the authority, not to a
+    room, so it is never shown as a ceremony room.
+    """
+
+    id: Slug
+    authority_id: Slug
+    #: The council's own wording, e.g. "Monday to Thursday", "Saturday", "Bank Holidays".
+    day_type: FreeText | None = None
+    #: Canonical days, only filled in when the mapping is unambiguous. ``None``
+    #: means "cannot be compared on the by-day axis".
+    day_type_normalised: list[NormalisedDay] | None = None
+    amount_gbp: Money | None = None
+    time_band: FreeText | None = None
+    includes: FreeText | None = None
+    certificate_fee_gbp: Money | None = None
+    valid_from: date | None = None
+    valid_to: date | None = None
+    #: The page's own period wording, e.g. "2026-27" or "from 1 April 2026".
+    #: Kept even when dates are derived, so the derivation stays auditable.
+    validity_text: FreeText | None = None
+    #: Whether the dates were stated on the page or derived from a fee year.
+    validity_basis: ValidityBasis | None = None
 
 
 # --------------------------------------------------------------------------- #
@@ -394,8 +449,82 @@ class BookingTerms(ExtractedRecord):
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
         if self.validity_basis is ValidityBasis.AS_VERIFIED:
-            return f"no date published; recorded as valid from the date checked ({self.valid_from})"
+            return f"no date published; recorded as valid from today's date ({self.valid_from})"
         return "not stated"
+
+
+# --------------------------------------------------------------------------- #
+# CouncilFact and RoomFact
+# --------------------------------------------------------------------------- #
+
+CouncilFactKind = Literal["phone", "email", "notice_fee"]
+RoomFactKind = Literal["step_free_access", "music", "personal_vows"]
+
+_EMAIL_RE = re.compile(r"^[\w.+-]+@[\w-]+(\.[\w-]+)+$")
+_PHONE_RE = re.compile(r"^[0-9 +()]{10,20}$")
+
+
+class CouncilFact(ExtractedRecord, _FeeRules):
+    """One fact about a council's register office: a phone number, an email
+    address, or a fee for giving notice.
+
+    Each fact is its own record so it carries its own source page and
+    verbatim snippet (project rule 2). A notice fee follows the same rules as
+    a ceremony fee: no amount without a validity period (project rule 3).
+    """
+
+    id: Slug
+    authority_id: Slug
+    fact: CouncilFactKind
+    #: The council's own words for what this is, e.g. "Register office" or
+    #: "per person (subject to immigration control)".
+    label: FreeText | None = None
+    #: The phone number or email address, as the page writes it.
+    value: NonEmpty | None = None
+    day_type: FreeText | None = None
+    day_type_normalised: list[NormalisedDay] | None = None
+    amount_gbp: Money | None = None
+    valid_from: date | None = None
+    valid_to: date | None = None
+    validity_text: FreeText | None = None
+    validity_basis: ValidityBasis | None = None
+
+    @model_validator(mode="after")
+    def _fact_shape(self) -> Self:
+        if self.fact == "notice_fee":
+            if self.amount_gbp is None:
+                raise ValueError("a notice_fee fact needs amount_gbp")
+            if self.value is not None:
+                raise ValueError("a notice_fee fact has no value: use amount_gbp")
+            return self
+        if self.value is None:
+            raise ValueError(f"a {self.fact} fact needs value")
+        if self.amount_gbp is not None:
+            raise ValueError(f"a {self.fact} fact has no amount_gbp")
+        if self.fact == "email" and not _EMAIL_RE.match(self.value):
+            raise ValueError(f"not an email address: {self.value!r}")
+        if self.fact == "phone" and not _PHONE_RE.match(self.value):
+            raise ValueError(f"not a phone number: {self.value!r}")
+        return self
+
+
+class RoomFact(ExtractedRecord):
+    """A yes/no fact the council states about one or more of its rooms:
+    step-free access, whether music is allowed, whether couples may say
+    personal vows.
+
+    A council often states this once for several rooms ("all our ceremony
+    rooms are on the ground floor"); ``room_ids`` lists the rooms the
+    statement covers, so one snippet supports each of them.
+    """
+
+    id: Slug
+    authority_id: Slug
+    room_ids: list[Slug] = Field(min_length=1)
+    fact: RoomFactKind
+    value: bool
+    #: Any condition the council attaches, in its own words.
+    condition: FreeText | None = None
 
 
 # --------------------------------------------------------------------------- #

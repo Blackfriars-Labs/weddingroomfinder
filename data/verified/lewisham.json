@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:07.456133Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,7 +22,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "The Evelyn Suite has a maximum capacity of 40 (36 guests plus the couple plus two witnesses).",
       "capacity_includes": "36 guests plus the couple plus two witnesses",
-      "image_url": null,
+      "image_url": "https://www.lewisham.gov.uk/-/media/services/births-deaths-marriages-civil-partnerships-and-citizenship/wedding-room-evelyn-suite.jpg?h=450&w=600",
       "is_simple_ceremony_room": null,
       "step_free_access": true,
       "music_allowed": null,
@@ -40,7 +40,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:22.026177Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -75,7 +75,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:07.456133Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -101,7 +101,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:07.456133Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -127,7 +127,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:07.456133Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -153,7 +153,7 @@
       "fetched_at": "2026-11-07T12:32:26.070020Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:07.456133Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -175,5 +175,57 @@
     }
   ],
   "booking_terms": [],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://lewisham.gov.uk//sitecore/content/global/organizations/register-office",
+      "source_snippet": "Telephone 020 8690 2128 Email register.office@lewisham.gov.uk",
+      "fetched_at": "2026-12-18T23:22:07.632324Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:36.736632Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lewisham-phone-e718fa2585",
+      "authority_id": "lewisham",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8690 2128",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://lewisham.gov.uk//sitecore/content/global/organizations/register-office",
+      "source_snippet": "Telephone 020 8690 2128 Email register.office@lewisham.gov.uk",
+      "fetched_at": "2026-12-18T23:22:07.632324Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:36.736632Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lewisham-email-8c367c21be",
+      "authority_id": "lewisham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@lewisham.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": []
 }

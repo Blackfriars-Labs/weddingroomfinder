@@ -447,3 +447,130 @@ def test_cli_fetch_rejects_an_unknown_authority(tmp_path: Path) -> None:
         ],
     )
     assert result.exit_code == 1
+
+
+SAVED_HTML = (
+    '<html><head><link rel="canonical" href="https://example.org/fees">'
+    "<title>Fees</title></head><body>Ceremony fees Monday to Thursday £180</body></html>"
+)
+CHALLENGE_HTML = "<html><head><title>Pardon Our Interruption</title></head><body></body></html>"
+
+
+def test_fetch_import_stores_a_hand_saved_page_with_its_provenance(tmp_path: Path) -> None:
+    registry_path = _write_one_authority_registry(tmp_path)
+    saved = tmp_path / "Fees | Test Council.html"
+    saved.write_text(SAVED_HTML, encoding="utf-8")
+    raw = tmp_path / "raw"
+
+    result = CliRunner().invoke(
+        app,
+        [
+            "fetch-import",
+            "test-council",
+            str(saved),
+            "--path",
+            str(registry_path),
+            "--out",
+            str(raw),
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    meta = SnapshotStore(raw).latest("test-council", "https://example.org/fees", UrlKind.FEES_PAGE)
+    assert meta is not None and meta.ok and not meta.needs_manual_handling
+    assert meta.saved_by_hand and meta.source_note and "by hand" in meta.source_note
+    # Stored byte for byte, dated when the file was saved.
+    assert (raw / str(meta.relative_path)).read_bytes() == saved.read_bytes()
+    saved_day = datetime.fromtimestamp(saved.stat().st_mtime, tz=UTC).date().isoformat()
+    assert meta.fetched_at.startswith(saved_day)
+
+
+def test_fetch_import_refuses_a_saved_bot_check_screen(tmp_path: Path) -> None:
+    registry_path = _write_one_authority_registry(tmp_path)
+    saved = tmp_path / "challenge.html"
+    saved.write_text(CHALLENGE_HTML, encoding="utf-8")
+    result = CliRunner().invoke(
+        app,
+        [
+            "fetch-import",
+            "test-council",
+            str(saved),
+            "--url",
+            "https://example.org/fees",
+            "--path",
+            str(registry_path),
+            "--out",
+            str(tmp_path / "raw"),
+        ],
+    )
+    assert result.exit_code == 1
+    assert "bot-check" in result.output
+    assert not (tmp_path / "raw").exists()
+
+
+def test_fetch_import_only_accepts_registry_urls(tmp_path: Path) -> None:
+    registry_path = _write_one_authority_registry(tmp_path)
+    saved = tmp_path / "other.html"
+    saved.write_text(SAVED_HTML.replace("/fees", "/elsewhere"), encoding="utf-8")
+    result = CliRunner().invoke(
+        app,
+        [
+            "fetch-import",
+            "test-council",
+            str(saved),
+            "--path",
+            str(registry_path),
+            "--out",
+            str(tmp_path / "raw"),
+        ],
+    )
+    assert result.exit_code == 1
+    assert "not one of" in result.output
+
+
+def test_fetch_import_reads_a_safari_web_archive(tmp_path: Path) -> None:
+    import plistlib
+
+    registry_path = _write_one_authority_registry(tmp_path)
+    archive = tmp_path / "Fees.webarchive"
+    archive.write_bytes(
+        plistlib.dumps(
+            {
+                "WebMainResource": {
+                    # Sites that draw pages with JavaScript keep their home page here.
+                    "WebResourceURL": "https://example.org/",
+                    "WebResourceMIMEType": "text/html",
+                    "WebResourceData": SAVED_HTML.encode("utf-8"),
+                }
+            },
+            fmt=plistlib.FMT_BINARY,
+        )
+    )
+    raw = tmp_path / "raw"
+    result = CliRunner().invoke(
+        app,
+        [
+            "fetch-import",
+            "test-council",
+            str(archive),
+            "--path",
+            str(registry_path),
+            "--out",
+            str(raw),
+        ],
+    )
+    assert result.exit_code == 0, result.output
+    meta = SnapshotStore(raw).latest("test-council", "https://example.org/fees", UrlKind.FEES_PAGE)
+    assert meta is not None and meta.relative_path and meta.relative_path.endswith(".html")
+    assert (raw / meta.relative_path).read_text(encoding="utf-8") == SAVED_HTML
+    assert meta.source_note and "Safari web archive" in meta.source_note
+
+
+def test_canonical_url_falls_back_to_og_url() -> None:
+    from londonrooms.snapshots import canonical_url
+
+    html = '<head><meta property="og:url" content="https://example.org/fees" /></head>'
+    assert canonical_url(html) == "https://example.org/fees"
+    both = '<link rel="canonical" href="https://example.org/a"><meta property="og:url" content="https://example.org/b">'
+    assert canonical_url(both) == "https://example.org/a"
+    assert canonical_url("<html></html>") is None

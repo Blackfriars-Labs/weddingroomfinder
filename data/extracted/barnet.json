@@ -1,21 +1,466 @@
 {
   "authority_id": "barnet",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-19T23:55:37.833060+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 0,
-  "snapshots": [],
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "booking_page",
+      "url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "final_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "fetched_at": "2026-12-19T23:52:20.259382+00:00",
+      "relative_path": "barnet/2026-12-19/booking_page-ceremonies-and-venues-ceremony-venues-barnet-hendon-town-hal-d08b5f0c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6ee2c717ea326599afae7db7cd31a1c918e206d392680d4ce2677f48b818dfb7"
+    }
+  ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
+  "rooms": [
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Our Heritage room is our most popular room. Ideal for intimate to medium sized ceremonies accommodating up to 45 seated guests.",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-heritage-room",
+      "authority_id": "barnet",
+      "room_name": "Heritage room",
+      "building_name": "Hendon Town Hall",
+      "address": "Hendon Town Hall, The Burroughs, London NW4 4AX",
+      "postcode": "NW4 4AX",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "Ideal for intimate to medium sized ceremonies accommodating up to 45 seated guests.",
+      "capacity_includes": "seated guests",
+      "image_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlyheritage.jpg?itok=pu0ng0_T",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Contact the ceremonies team on 020 8359 6400 or by email",
+      "notes": null
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Our Council Chamber is our grandest room. It can accommodate up to 100 seated guests.",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-council-chamber",
+      "authority_id": "barnet",
+      "room_name": "Council Chamber",
+      "building_name": "Hendon Town Hall",
+      "address": "Hendon Town Hall, The Burroughs, London NW4 4AX",
+      "postcode": "NW4 4AX",
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "It can accommodate up to 100 seated guests.",
+      "capacity_includes": "seated guests",
+      "image_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlychamber.jpg?itok=d8kFvAAT",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Contact the ceremonies team on 020 8359 6400 or by email",
+      "notes": null
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Our committee rooms are versatile and elegant. The 2 rooms are perfect for intimate to medium gatherings and can be opened up to accommodate 160 seated guests.",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-committee-rooms",
+      "authority_id": "barnet",
+      "room_name": "Committee rooms",
+      "building_name": "Hendon Town Hall",
+      "address": "Hendon Town Hall, The Burroughs, London NW4 4AX",
+      "postcode": "NW4 4AX",
+      "nearest_station": null,
+      "capacity_total": 160,
+      "capacity_source_snippet": "The 2 rooms are perfect for intimate to medium gatherings and can be opened up to accommodate 160 seated guests.",
+      "capacity_includes": "seated guests, with the 2 rooms opened up",
+      "image_url": "https://www.barnet.gov.uk/sites/default/files/styles/freestyle_xs/public/oneandonlycommitteerooms.jpg?itok=B2NX1GQS",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": "Contact the ceremonies team on 020 8359 6400 or by email",
+      "notes": "The fees section of the same page groups 'Committee Room 1 and 2 and the Chambers Room' under 'Space for up to 100 guests'."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Monday to Thursday before 4 pm: £315",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-heritage-room-monday-to-thursday-c20024c8",
+      "room_id": "barnet-room-heritage-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "315.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Friday before 4 pm: £349",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-heritage-room-friday-44c38764",
+      "room_id": "barnet-room-heritage-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "349.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Saturday before 4 pm: £415",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-heritage-room-saturday-fc538244",
+      "room_id": "barnet-room-heritage-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "415.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Sunday before 1 pm: £529",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-heritage-room-sunday-474613b1",
+      "room_id": "barnet-room-heritage-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "529.00",
+      "time_band": "before 1 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Monday to Thursday before 4 pm: £399",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-council-chamber-monday-to-thursday-29fb6ca9",
+      "room_id": "barnet-room-council-chamber",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "399.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Friday before 4 pm: £399",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-council-chamber-friday-9a77537a",
+      "room_id": "barnet-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "399.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Saturday before 4 pm: £449",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-council-chamber-saturday-5018a96b",
+      "room_id": "barnet-room-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "449.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Sunday before 1 pm: £549",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-council-chamber-sunday-41e31f1f",
+      "room_id": "barnet-room-council-chamber",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "549.00",
+      "time_band": "before 1 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Monday to Thursday before 4 pm: £399",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-committee-rooms-monday-to-thursday-4eb02706",
+      "room_id": "barnet-room-committee-rooms",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "399.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Friday before 4 pm: £399",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-committee-rooms-friday-ddc44937",
+      "room_id": "barnet-room-committee-rooms",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "399.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Saturday before 4 pm: £449",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-committee-rooms-saturday-9a57a530",
+      "room_id": "barnet-room-committee-rooms",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "449.00",
+      "time_band": "before 4 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue",
+      "source_snippet": "Sunday before 1 pm: £549",
+      "fetched_at": "2026-12-19T23:52:20.259382Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnet-room-committee-rooms-sunday-e31da1bb",
+      "room_id": "barnet-room-committee-rooms",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "549.00",
+      "time_band": "before 1 pm",
+      "includes": "the cost of the room and the registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-19",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [],
   "notice_guidance": [],
+  "approved_venue_fees": [],
   "warnings": [
     "skipped https://www.barnet.gov.uk/ceremonies-and-venues: bot protection",
     "skipped https://www.barnet.gov.uk/ceremonies-and-venues/ceremonies/marriage-and-civil-partnership: bot protection",
-    "skipped https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue: bot protection"
+    "fee 'Monday to Thursday' for 'Heritage room': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Friday' for 'Heritage room': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Saturday' for 'Heritage room': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Sunday' for 'Heritage room': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Monday to Thursday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Friday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Saturday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Sunday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Monday to Thursday' for 'Committee rooms': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Friday' for 'Committee rooms': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Saturday' for 'Committee rooms': page states no validity date; recorded as valid from today's date (2026-12-19)",
+    "fee 'Sunday' for 'Committee rooms': page states no validity date; recorded as valid from today's date (2026-12-19)"
   ]
 }

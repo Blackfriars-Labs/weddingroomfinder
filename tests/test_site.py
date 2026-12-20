@@ -20,7 +20,7 @@ from londonrooms.models import (
 )
 from londonrooms.registry import Registry
 from londonrooms.review import AuthorityRecords, approve_all_pending, write_verified
-from londonrooms.site import SiteError, build_site, load_site_data
+from londonrooms.site import ContactForm, SiteError, build_site, load_site_data
 
 AUTHORITY_ID = "example-borough"
 
@@ -198,3 +198,524 @@ def test_cli_site_build_fails_without_verified_data(tmp_path: Path) -> None:
     )
     assert result.exit_code == 1
     assert "no verified authority files" in result.output
+
+
+def test_map_page_pins_only_geocoded_rooms_with_their_lowest_day_fee(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    out_dir = tmp_path / "site"
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    result = build_site(verified_dir, registry, out_dir, geocode=cache)
+
+    assert (result.pinned_rooms, result.map_sites) == (1, 1)
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    sites = json.loads(payload)
+    assert len(sites) == 1
+    assert sites[0]["lowest_fee"] == "180"
+    card = sites[0]["rooms"][0]
+    assert card["room_name"] == "The Oak Room"
+    assert card["postcode"] == "EX1 1AA"
+    assert card["location_basis"] == "room_record"
+    assert "Not on the map yet" not in page
+
+
+def test_map_page_lists_rooms_without_a_geocoded_postcode(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    result = build_site(verified_dir, registry, out_dir)  # no geocode cache: nothing pinned
+    assert result.pinned_rooms == 0
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert "Not on the map yet (1 room)" in page
+
+
+def test_authority_page_shows_approved_venue_fees_and_index_does_not(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from londonrooms.models import ApprovedVenueFee
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    venue_fee = ApprovedVenueFee.model_validate(
+        {
+            "id": "example-borough-approved-venue-saturday",
+            "authority_id": AUTHORITY_ID,
+            "day_type": "Saturday",
+            "amount_gbp": "690.50",
+            "valid_from": "2026-04-01",
+            "source_url": "https://example.gov.uk/approved-venues",
+            "source_snippet": "Saturday £690.50",
+            "fetched_at": "2026-11-07T12:00:00+00:00",
+            "meta": {
+                "status": "verified",
+                "verified_by": "Jane Doe",
+                "verified_at": "2026-11-08T00:00:00+00:00",
+            },
+        }
+    )
+    records.approved_venue_fees = [venue_fee]
+    write_verified(verified_dir, records)
+
+    out_dir = tmp_path / "site"
+    result = build_site(verified_dir, registry, out_dir)
+    assert result.rooms == 1  # not counted as a room
+
+    page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    assert "Ceremonies at an approved venue" in page
+    assert "£690.50" in page
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "690.50" not in index
+
+
+def test_build_site_removes_pages_for_rooms_no_longer_published(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    stale = out_dir / "rooms" / "example-borough-old-room" / "index.html"
+    stale.parent.mkdir(parents=True)
+    stale.write_text("old", encoding="utf-8")
+    build_site(verified_dir, registry, out_dir)
+    assert not stale.exists()
+
+
+def _approved_type(room: Room, room_type: str) -> list[object]:
+    from londonrooms.room_types import RoomTypeEntry
+
+    return [
+        RoomTypeEntry.model_validate(
+            {
+                "room_id": room.id,
+                "authority_id": room.authority_id,
+                "room_name": room.room_name,
+                "type": room_type,
+                "basis": "room_name",
+                "reason": "test",
+                "approved_by": "Jane Doe",
+                "approved_at": "2026-12-01",
+            }
+        )
+    ]
+
+
+def test_index_and_room_page_show_an_approved_room_type_and_a_booking_link(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, room_types=_approved_type(room, "statutory"))  # type: ignore[arg-type]
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'data-value="Statutory"' in index
+    assert "On your date" in index
+    assert "data-booking-url=" in index
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert 'class="type-badge type-statutory"' in room_page
+    assert "Check availability and book with" in room_page
+
+
+def test_unapproved_room_types_are_not_shown(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    entries = _approved_type(room, "statutory")
+    unapproved = [e.model_copy(update={"approved_by": None}) for e in entries]  # type: ignore[attr-defined]
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, room_types=unapproved)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'data-value=""' in index
+    assert 'data-value="Statutory"' not in index
+    assert 'class="type-legend"' not in index
+
+
+def test_map_pin_price_leaves_out_statutory_rooms_unless_that_is_all(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir,
+        registry,
+        out_dir,
+        geocode=cache,
+        room_types=_approved_type(room, "statutory"),  # type: ignore[arg-type]
+    )
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    site = json.loads(payload)[0]
+    # Only a statutory room here, so its fee is still shown, flagged as such.
+    assert site["lowest_fee"] == "180"
+    assert site["only_statutory"] is True
+    assert site["rooms"][0]["room_type"] == "statutory"
+
+
+def test_map_rooms_carry_search_data_and_room_page_links_to_its_pin(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, geocode=cache)
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    card = json.loads(payload)[0]["rooms"][0]
+    assert any(option[1] == 180.0 for option in card["options"])
+    assert isinstance(card["available_days"], list)
+    assert 'id="map-guests"' in page and "dates.js" in page
+
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f"map/index.html#room={room.id}" in room_page
+
+
+def test_room_page_has_no_map_link_when_the_room_is_not_pinned(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert "View on map" not in room_page
+
+
+def test_index_rows_carry_quick_search_data(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'id="guests-input"' in index and 'id="budget-input"' in index
+    assert "data-capacity=" in index and "data-options=" in index
+
+
+def test_guide_page_is_built_linked_and_cites_gov_uk(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    guide = (out_dir / "guide" / "index.html").read_text(encoding="utf-8")
+    assert "How civil weddings work" in guide
+    assert "at least 29 days" in guide
+    assert "https://www.gov.uk/marriages-civil-partnerships/give-notice" in guide
+    assert "not legal advice" in guide
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./guide/index.html"' in index or 'href="guide/index.html"' in index
+
+
+def test_council_photos_are_marked_so_failed_loads_can_be_hidden(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert "static/images.js" in room_page
+    if room.image_url:
+        assert "data-council-photo" in room_page
+    assert (out_dir / "static" / "images.js").exists()
+
+
+def test_pages_use_the_local_photo_copy_when_one_is_saved(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    import io
+
+    from PIL import Image
+    from pydantic import HttpUrl
+
+    from londonrooms.photos import PhotoEntry, PhotoStore
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    room = records.rooms[0].model_copy(
+        update={"image_url": HttpUrl("https://example.gov.uk/oak.jpg")}
+    )
+    records.rooms = [room]
+    write_verified(verified_dir, records)
+    assert room.image_url is not None
+    photo_dir = tmp_path / "photos"
+    photo_dir.mkdir()
+    buffer = io.BytesIO()
+    Image.new("RGB", (40, 30)).save(buffer, "JPEG")
+    (photo_dir / f"{room.id}.jpg").write_bytes(buffer.getvalue())
+    store = PhotoStore(directory=photo_dir)
+    store.entries[room.id] = PhotoEntry(
+        room_id=room.id,
+        source_url=str(room.image_url),
+        file=f"{room.id}.jpg",
+        content_type="image/jpeg",
+        sha256="x",
+        bytes=len(buffer.getvalue()),
+        fetched_at=datetime(2026, 12, 18, tzinfo=UTC),
+    )
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, photos=store)
+    assert (out_dir / "photos" / f"{room.id}.webp").exists()
+    # Tables and cards use the small copy; the room page uses the large one.
+    assert (out_dir / "photos" / "thumbs" / f"{room.id}.webp").exists()
+    assert f'src="./photos/thumbs/{room.id}.webp"' in (out_dir / "index.html").read_text(
+        encoding="utf-8"
+    )
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f'src="../../photos/{room.id}.webp"' in room_page
+    assert str(room.image_url) in room_page  # credit links to the original
+
+
+def test_rooms_carry_a_from_price_for_cards(
+    verified_dir: Path, registry: Registry, fee: FeeEntry, tmp_path: Path
+) -> None:
+    data = load_site_data(verified_dir, registry)
+    row = data.index_rows[0]
+    assert row.price_from is not None
+    assert row.price_from.amount == fee.amount_gbp
+    assert row.price_from.several is False
+
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'class="view-switch"' in index and 'class="cell-summary"' in index
+    authority = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    assert "summary-price" in authority
+
+
+def test_every_london_council_has_one_area() -> None:
+    from londonrooms.site import LONDON_AREAS, area_of
+
+    ids = [i for ids in LONDON_AREAS.values() for i in ids]
+    assert len(ids) == len(set(ids)) == 33
+    assert area_of("westminster") == "Central"
+    assert area_of("not-a-council") == "Other"
+
+
+def test_where_search_groups_councils_and_marks_uncovered_ones(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "<optgroup" in index and 'value="area:' in index
+    assert 'data-area="' in index and 'id="near-input"' in index
+    assert "static/near.js" in index
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert 'id="map-near"' in map_page and "static/near.js" in map_page
+
+
+def test_shortlist_page_and_estimate_are_built(
+    verified_dir: Path, registry: Registry, room: Room, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    shortlist = (out_dir / "shortlist" / "index.html").read_text(encoding="utf-8")
+    assert 'id="shortlist-data"' in shortlist and room.id in shortlist
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert f'data-save-room="{room.id}"' in index
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert 'id="estimate"' in room_page and "static/estimate.js" in room_page
+
+
+def test_home_page_has_a_guided_start_hidden_until_scripts_run(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert '<section class="panel guided" id="guided"' in index
+    assert 'id="guided" aria-labelledby="guided-title" hidden' in index
+    assert "static/guided.js" in index
+    assert index.count('class="guided-step"') == 4
+
+
+def test_map_counts_every_room_with_the_tables_search_rule(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    # Rooms without a pin still count: their data is on the page too.
+    assert 'id="map-unmapped"' in map_page and 'id="map-open-only"' in map_page
+    dates_js = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
+    map_js = (out_dir / "static" / "map.js").read_text(encoding="utf-8")
+    compare_js = (out_dir / "static" / "compare.js").read_text(encoding="utf-8")
+    assert "function searchReason" in dates_js
+    assert "Dates.searchReason" in map_js and "Dates.searchReason" in compare_js
+
+
+def test_budget_has_a_minimum_and_a_maximum_with_a_slider(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    for page, min_id, max_id in (
+        (index, "budget-min-input", "budget-input"),
+        (map_page, "map-budget-min", "map-budget"),
+    ):
+        assert f'id="{min_id}"' in page and f'id="{max_id}"' in page
+        assert 'data-slide="min"' in page and 'data-slide="max"' in page
+        assert "budget.js" in page
+    dates_js = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
+    assert '"budgetmin"' in dates_js and '"under-budget"' in dates_js
+
+
+def test_budget_slider_tops_out_at_the_dearest_current_fee(
+    verified_dir: Path, registry: Registry
+) -> None:
+    from londonrooms.site import load_site_data
+
+    data = load_site_data(verified_dir, registry)
+    ceiling = data.budget_ceiling
+    assert ceiling % 100 == 0
+    dearest = max(
+        (o.amount for row in data.index_rows for o in row.options if o.days), default=None
+    )
+    if dearest is not None:
+        assert ceiling >= dearest
+
+
+def test_a_council_served_by_another_points_to_it_instead_of_not_covered(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    city = Authority(id="city-of-london", name="City of London Corporation", served_by=authority.id)
+    other = Authority(id="havering", name="London Borough of Havering")
+    registry = Registry([authority, city, other])
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert f'<option value="{authority.name}">City of London (see ' in index
+    assert "City of London:</strong> ceremonies are held by the" in index
+    assert "<strong>Not covered yet:</strong> London Borough of Havering." in index
+    assert not [p for p in registry.coverage_problems() if "served_by" in p]
+    bad = Registry([Authority(id="city-of-london", name="City", served_by="nowhere")])
+    assert any("served_by nowhere" in p for p in bad.coverage_problems())
+
+
+def test_about_page_explains_the_sources_and_is_linked_from_every_page(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    about = (out_dir / "about" / "index.html").read_text(encoding="utf-8")
+    assert "not run by, or connected to, any council" in about
+    assert "No legal advice." in about and "never an estimate" in about
+    assert "read from those pages" in about
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./about/index.html"' in index
+
+
+def test_contact_form_posts_to_the_form_service_and_shows_no_email(
+    verified_dir: Path, registry: Registry, room: Room, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    contact = ContactForm("https://api.web3forms.com/submit", "public-key-123")
+    build_site(verified_dir, registry, out_dir, contact=contact)
+    page = (out_dir / "contact" / "index.html").read_text(encoding="utf-8")
+    assert 'action="https://api.web3forms.com/submit"' in page
+    assert 'name="access_key" value="public-key-123"' in page
+    assert 'name="botcheck"' in page and "static/contact.js" in page
+    assert 'name="email"' not in page and 'name="name"' not in page
+    room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert f"contact/index.html?topic=wrong-fee&amp;page=rooms/{room.id}/" in room_page
+    for html in out_dir.rglob("*.html"):
+        assert "mailto:" not in html.read_text(encoding="utf-8") or "authorities" in str(html)
+
+
+def test_without_a_contact_form_no_link_points_to_it(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert "contact/index.html" not in (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "not available yet" in (out_dir / "contact" / "index.html").read_text(encoding="utf-8")
+
+
+def test_contact_form_settings_refuse_an_email_address_or_plain_http() -> None:
+    with pytest.raises(SiteError):
+        ContactForm("https://formsubmit.co/someone@example.org")
+    with pytest.raises(SiteError):
+        ContactForm("http://api.web3forms.com/submit")
+
+
+def test_privacy_page_lists_browser_storage_and_outside_services(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, contact=ContactForm("https://api.web3forms.com/submit")
+    )
+    privacy = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "no cookies" in privacy
+    for service in ("postcodes.io", "OpenStreetMap", "Web3Forms"):
+        assert service in privacy
+    assert 'href="./privacy/index.html"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    # The page must name every outside host the site's own code contacts.
+    static = out_dir / "static"
+    for host in ("api.postcodes.io", "tile.openstreetmap.org"):
+        assert any(host in js.read_text(encoding="utf-8") for js in static.glob("*.js"))
+
+
+def test_map_loads_leaflet_from_the_site_itself(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert "unpkg.com" not in map_page
+    assert "static/vendor/leaflet-1.9.4/leaflet.js" in map_page
+    vendor = out_dir / "static" / "vendor" / "leaflet-1.9.4"
+    assert {p.name for p in vendor.iterdir()} >= {"leaflet.js", "leaflet.css", "LICENSE"}
+    for html in out_dir.rglob("*.html"):
+        assert "unpkg.com" not in html.read_text(encoding="utf-8")
+
+
+def test_headers_file_allows_each_inline_script_and_the_form_service(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    import base64
+    import hashlib
+    import re
+
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, contact=ContactForm("https://api.web3forms.com/submit")
+    )
+    headers = (out_dir / "_headers").read_text(encoding="utf-8")
+    policy = next(line for line in headers.splitlines() if "Content-Security-Policy" in line)
+    inline = {
+        body
+        for html in out_dir.rglob("*.html")
+        for body in re.findall(r"<script>(.*?)</script>", html.read_text(encoding="utf-8"), re.S)
+    }
+    assert inline, "the home and guide pages have inline scripts"
+    for body in inline:
+        digest = base64.b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
+        assert f"'sha256-{digest}'" in policy
+    assert "connect-src 'self' https://api.postcodes.io https://api.web3forms.com" in policy
+    assert "form-action 'self' https://api.web3forms.com" in policy
+    assert "unsafe-eval" not in policy
+    assert "/static/fonts/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
+
+
+def test_build_tells_the_host_to_skip_finder_files(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    assert ".DS_Store" in (out_dir / ".assetsignore").read_text(encoding="utf-8").splitlines()
+
+
+def test_privacy_page_names_the_host(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "<strong>Cloudflare</strong> hosts the site" in page
+
+
+def test_not_found_page_uses_links_that_work_at_any_depth(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "404.html").read_text(encoding="utf-8")
+    assert 'href="/static/style.css"' in page and 'href="/index.html"' in page

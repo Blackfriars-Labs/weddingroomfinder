@@ -1,0 +1,319 @@
+{% extends "base.html.jinja" %}
+{% block title %}How civil weddings work — WeddingRoomFinder{% endblock %}
+{% block content %}
+{% set types = site.index_rows | selectattr("room_type") | map(attribute="room_type") | map(attribute="value") | list %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Beginner's guide</p>
+  <h1>How civil weddings work</h1>
+  <p class="lede">
+    The basics of getting married or forming a civil partnership at a London register office,
+    in plain words. This page is general information, not legal advice: GOV.UK and your council
+    have the final word, and every point below links to the GOV.UK page it comes from.
+  </p>
+</section>
+
+<section class="section guide">
+  <p class="guide-note">
+    <strong>For every couple.</strong> Civil marriage and civil partnership at a register office are open to
+    same-sex and opposite-sex couples alike: every room on this site can be booked by either.
+    <a class="guide-source" href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a>
+  </p>
+  <h2>The steps, in order</h2>
+  <ol class="guide-steps">
+    <li class="card">
+      <h3>1. Choose a room and check your date</h3>
+      <p>
+        <a href="../index.html">Compare rooms</a> or browse the <a href="../map/index.html">map</a>, then ask the
+        council whether your date is free. This site shows which days of the week a room holds ceremonies,
+        not which dates are still available.
+      </p>
+    </li>
+    <li class="card">
+      <h3>2. Give notice at your local register office</h3>
+      <p>
+        You each sign a legal statement at the register office for the area where you live. You must have lived
+        in that registration district for the past 7 days. If you live in different districts, you give notice
+        separately, each in your own.
+        <a class="guide-source" href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a>
+      </p>
+    </li>
+    <li class="card">
+      <h3>3. Wait at least 29 days</h3>
+      <p>
+        Notice must be given at least 29 days before the ceremony: notice given on 1 May means the earliest
+        ceremony date is 30 May. The ceremony must then take place within 12 months of giving notice.
+        <a class="guide-source" href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a>
+      </p>
+    </li>
+    <li class="card">
+      <h3>4. The ceremony</h3>
+      <p>
+        You need at least 2 witnesses. A civil ceremony must not include anything religious, such as hymns or
+        readings from religious texts, but a religious blessing can follow it.
+        <a class="guide-source" href="{{ gov_uk_plan_ceremony_url }}">GOV.UK: plan your ceremony</a>
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="section guide">
+  <h2>Kinds of ceremony</h2>
+  <p class="section-lede">
+    Councils offer very different things under similar names. This site labels each room so you can compare
+    like with like.
+  </p>
+  <dl class="guide-kinds">
+    <div class="card">
+      <dt><span class="guide-kind-title">Statutory</span></dt>
+      <dd>
+        {{ room_type_descriptions["statutory"] }}
+        GOV.UK gives the registrar's fee at a register office as £62.
+        <a class="guide-source" href="{{ gov_uk_plan_ceremony_url }}">GOV.UK: plan your ceremony</a>
+        {% if "statutory" in types %}<span class="guide-kind-count">{{ types | select("equalto", "statutory") | list | length }} rooms on this site, labelled <span class="type-badge type-statutory">Statutory</span></span>{% endif %}
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Ceremony room</span></dt>
+      <dd>
+        {{ room_type_descriptions["ceremony_room"] }} Usually a nicer room at a register office or town hall,
+        with guests, music and readings; prices vary by day.
+        {% if "ceremony_room" in types %}<span class="guide-kind-count">{{ types | select("equalto", "ceremony_room") | list | length }} rooms on this site, labelled <span class="type-badge type-ceremony_room">Ceremony room</span></span>{% endif %}
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Venue hire</span></dt>
+      <dd>
+        {{ room_type_descriptions["venue_hire"] }} The price covers the venue for a set time, not only the ceremony.
+        {% if "venue_hire" in types %}<span class="guide-kind-count">{{ types | select("equalto", "venue_hire") | list | length }} rooms on this site, labelled <span class="type-badge type-venue_hire">Venue hire</span></span>{% endif %}
+      </dd>
+    </div>
+  </dl>
+  <h3 class="guide-kinds-heading">Also possible, but not compared on this site</h3>
+  <dl class="guide-kinds guide-kinds-other">
+    <div class="card">
+      <dt><span class="guide-kind-title">Approved venue</span></dt>
+      <dd>
+        A civil ceremony can also take place at any venue approved by the local council, such as a hotel or
+        stately home. You book the venue yourself and the council's registrars attend. Where a council publishes
+        its registrars' fee for this, it is on that council's page here, under "Ceremonies at an approved venue".
+        <a class="guide-source" href="{{ gov_uk_plan_ceremony_url }}">GOV.UK: plan your ceremony</a>
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Religious building</span></dt>
+      <dd>
+        A religious wedding can take place at any registered religious building; for same-sex couples, the
+        building must be registered for same-sex marriage. A civil partnership cannot have a religious
+        ceremony. Religious buildings are not covered by this site.
+        <a class="guide-source" href="{{ gov_uk_plan_ceremony_url }}">GOV.UK: plan your ceremony</a>
+      </dd>
+    </div>
+  </dl>
+</section>
+
+<section class="section guide" id="timeline">
+  <h2>Your dates</h2>
+  <div class="card timeline-card">
+    <div class="field">
+      <label class="field-label" for="timeline-date">Your ceremony date</label>
+      <input type="date" id="timeline-date" aria-describedby="timeline-status">
+    </div>
+    <div aria-live="polite">
+      <p class="timeline-status" id="timeline-status" hidden></p>
+      <dl class="timeline" id="timeline-result" hidden>
+        <div><dt>Earliest you can give notice</dt><dd id="t-earliest"></dd></div>
+        <div><dt>Latest you can give notice</dt><dd id="t-latest"></dd></div>
+        <div><dt>If the Home Office extends it to 70 days</dt><dd id="t-extended"></dd></div>
+      </dl>
+    </div>
+    <p class="muted">Based on the 29-day minimum and 12-month maximum on GOV.UK. Register offices can be booked up
+      weeks ahead, so book your notice appointment early.
+      <a class="guide-source" href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></p>
+  </div>
+</section>
+
+<section class="section guide">
+  <h2>Before you give notice</h2>
+  <div class="guide-columns">
+    <div class="card">
+      <h3>What to bring</h3>
+      <p>Originals, not copies, of:</p>
+      <ul>
+        <li>details of the final venue for your ceremony</li>
+        <li>proof of your home address</li>
+        <li>a valid passport or UK birth certificate</li>
+        <li>proof of any name change</li>
+        <li>if you were married or in a civil partnership before: the decree absolute or final order, or your
+          former partner's death certificate</li>
+      </ul>
+      <p><a class="guide-source" href="{{ gov_uk_notice_documents_url }}">GOV.UK: documents you'll need</a></p>
+    </div>
+    <div class="card">
+      <h3>If one of you is from outside the UK or Ireland</h3>
+      <ul>
+        <li>Unless one of the exceptions on GOV.UK applies to you, you need a visa to give notice and marry here.
+          You cannot give notice, marry or form a civil partnership on a Standard Visitor visa.</li>
+        <li>You and your partner may have to give notice together.</li>
+        <li>Bring a passport-sized photo each, proof of your immigration status, and certified translations of
+          any documents not in English.</li>
+        <li>The Home Office may look into your notice, and the wait can then be up to 70 days instead of 29.
+          Plan for that when you choose your date.</li>
+      </ul>
+      <p class="muted">Whether your own visa or status allows you to marry is a question for GOV.UK or an immigration
+        adviser: this site cannot answer it.</p>
+      <p><a class="guide-source" href="{{ gov_uk_from_abroad_url }}">GOV.UK: partner from outside the UK or Ireland</a></p>
+    </div>
+    <div class="card">
+      <h3>Who can marry</h3>
+      <p>You must both be 18 or over.</p>
+      <p><a class="guide-source" href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></p>
+    </div>
+  </div>
+</section>
+
+{% if site.uncovered or site.served_elsewhere %}
+<section class="section guide">
+  <h2>{% if site.uncovered %}Councils not covered yet{% else %}Councils served by another register office{% endif %}</h2>
+  {% for name, served_by in site.served_elsewhere %}
+  <p>{{ name | short_council }}: ceremonies are held by the {{ served_by | short_council }} Register Office, so its rooms are listed under {{ served_by | short_council }}.</p>
+  {% endfor %}
+  {% if site.uncovered %}
+  <p>{{ site.uncovered | join(", ") }}. Their rooms are not on this site yet: check those councils' websites.</p>
+  {% endif %}
+</section>
+{% endif %}
+
+<p class="callout">
+  Checked against GOV.UK on {{ guide_checked_on }}. Rules can change, and councils add their own booking terms
+  and fees (including the fee for giving notice), so always confirm with GOV.UK and your council.
+  This is not legal advice.
+</p>
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/dates.js"></script>
+<script>
+  (function () {
+    "use strict";
+    var input = document.getElementById("timeline-date");
+    var result = document.getElementById("timeline-result");
+    var status = document.getElementById("timeline-status");
+    if (!input || !result || !status) return;
+    var Dates = window.LondonRoomsDates;
+    var months = ["January", "February", "March", "April", "May", "June", "July", "August",
+      "September", "October", "November", "December"];
+    var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    function nice(d) {
+      return days[d.getDay()] + " " + d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+    }
+    function iso(d) {
+      return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" +
+        String(d.getDate()).padStart(2, "0");
+    }
+    function plusDays(d, n) { var r = new Date(d); r.setDate(r.getDate() + n); return r; }
+    function daysBetween(a, b) { return Math.round((b - a) / 86400000); }
+    function closed(d) { return d.getDay() === 0 || d.getDay() === 6 || Dates.isBankHoliday(d); }
+    function whyClosed(d) { return Dates.isBankHoliday(d) ? "a bank holiday" : "a " + days[d.getDay()]; }
+    // The working day on or before (step -1) or after (step 1) a date.
+    function workingDay(d, step) { while (closed(d)) d = plusDays(d, step); return d; }
+
+    var today = new Date();
+    today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    // Notice is valid for 12 months, so a date more than about two years out
+    // is almost always a typing slip (a year such as 12027).
+    var maxDate = new Date(today.getFullYear() + 2, today.getMonth(), today.getDate());
+    input.min = iso(today);
+    input.max = iso(maxDate);
+
+    function show(statusText, tone) {
+      status.textContent = statusText;
+      status.className = "timeline-status" + (tone ? " is-" + tone : "");
+      status.hidden = !statusText;
+    }
+    function set(id, text, warn) {
+      var dd = document.getElementById(id);
+      dd.textContent = "";
+      dd.appendChild(document.createTextNode(text));
+      if (warn) {
+        var note = document.createElement("span");
+        note.className = "timeline-note";
+        note.textContent = warn;
+        dd.appendChild(note);
+      }
+    }
+    // A deadline that falls on a closed day: say so and name the working day before.
+    function deadline(d) {
+      if (!closed(d) || d < today) return [nice(d), ""];
+      return [nice(d), "That is " + whyClosed(d) + ", when register offices often take no notice " +
+        "appointments: aim for " + nice(workingDay(d, -1)) + " or earlier."];
+    }
+
+    function update() {
+      var ceremony = input.value ? Dates.parseDateInputValue(input.value) : null;
+      if (!ceremony || isNaN(ceremony)) {
+        result.hidden = true;
+        show(input.validity && input.validity.badInput ? "Enter the full date: day, month and year." : "", "warn");
+        return;
+      }
+      if (ceremony < today) {
+        result.hidden = true;
+        show("That date has already passed. Check the year.", "warn");
+        return;
+      }
+      if (ceremony > maxDate) {
+        result.hidden = true;
+        show("That date is more than two years away. Check the year: notice can only be given " +
+          "up to 12 months before the ceremony.", "warn");
+        return;
+      }
+      // Ceremony within 12 months of notice; notice at least 29 days before
+      // (notice on 1 May means the earliest ceremony is 30 May).
+      var earliest = new Date(ceremony);
+      earliest.setFullYear(earliest.getFullYear() - 1);
+      earliest = plusDays(earliest, 1);
+      var latest = plusDays(ceremony, -29);
+      var extended = plusDays(ceremony, -70);
+
+      if (earliest <= today) {
+        set("t-earliest", "Now", "The 12-month window opened on " + nice(earliest) + ".");
+      } else {
+        var wait = daysBetween(today, earliest);
+        set("t-earliest", nice(earliest), "In " + wait + " day" + (wait === 1 ? "" : "s") + "." +
+          (closed(earliest) ? " That is " + whyClosed(earliest) + ": the first working day after is " +
+            nice(workingDay(earliest, 1)) + "." : ""));
+      }
+
+      var l = deadline(latest);
+      set("t-latest", l[0], l[1]);
+      var e = deadline(extended);
+      set("t-extended", "give notice by " + e[0], e[1]);
+
+      if (latest < today) {
+        // The soonest notice is the next working day (today, if it is one).
+        var noticeDay = workingDay(today, 1);
+        show("Too late for this date: notice had to be given by " + nice(latest) + ". If you give notice " +
+          (noticeDay.getTime() === today.getTime() ? "today" : "on " + nice(noticeDay)) +
+          ", the earliest possible ceremony is " + nice(plusDays(noticeDay, 29)) +
+          ", and notice appointments are often booked up weeks ahead.", "danger");
+      } else {
+        var left = daysBetween(today, latest);
+        var parts = [];
+        if (left === 0) parts.push("Today is the last day to give notice for this date.");
+        else if (left <= 21) {
+          parts.push("Only " + left + " day" + (left === 1 ? "" : "s") + " left to give notice: " +
+            "book a notice appointment with your council now.");
+        }
+        if (extended < today) {
+          parts.push("If the Home Office extends the wait to 70 days, it is already too late for this date.");
+        }
+        show(parts.join(" "), parts.length ? "warn" : "");
+      }
+      result.hidden = false;
+    }
+    input.addEventListener("input", update);
+    input.addEventListener("change", update);
+    input.addEventListener("blur", update);
+    var saved = new URLSearchParams(window.location.search).get("date");
+    if (saved) { input.value = saved; update(); }
+  })();
+</script>
+{% endblock %}

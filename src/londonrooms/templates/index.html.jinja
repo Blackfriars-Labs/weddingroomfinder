@@ -1,99 +1,287 @@
 {% extends "base.html.jinja" %}
-{% block title %}London ceremony room comparison{% endblock %}
+{% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}
+{% from "_where.html.jinja" import where_fields with context %}
+{% from "_budget.html.jinja" import budget_field with context %}
+{% macro day_cell(cell, label, col) %}
+<td class="num cell-fee" data-label="{{ label }}" data-day-col="{{ col }}" data-sort="{{ cell.amount if cell.amount is not none else '' }}"{% if cell.detail %} title="{{ cell.detail }}{% if cell.conflict %}. The council lists this fee, but its stated bookable days leave this day out: check with the council.{% endif %}"{% endif %}>
+  {% if cell.amount is not none %}
+  {% if cell.several %}<span class="fee-note">from</span>{% endif %}
+  <span class="fee-amount">{{ cell.amount | price }}</span>
+  {% if cell.note and cell.note != "from" %}<span class="fee-note">{{ cell.note }}</span>{% endif %}
+  {% for text in cell.lines %}<span class="fee-detail">{{ text }}</span>{% endfor %}
+  {% if cell.excludes_hire %}<span class="fee-flag">+ venue hire</span>{% endif %}
+  {% if cell.conflict %}<span class="fee-flag">check day<span class="visually-hidden">: the council lists this fee, but its stated bookable days leave this day out</span></span>{% endif %}
+  {% if cell.stale %}<span class="fee-flag">last published fee: may have changed</span>{% endif %}
+  {% if cell.changes_on %}<span class="fee-change">new fee from {{ cell.changes_on.strftime("%-d %b %Y") }}</span>{% endif %}
+  {% else %}
+  <span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>
+  {% endif %}
+</td>
+{% endmacro %}
 {% block content %}
-<h1>Compare ceremony rooms across London</h1>
+{% set has_types = site.index_rows | selectattr("room_type") | list | length > 0 %}
+{% set authority_count = site.index_rows | map(attribute="authority_id") | unique | list | length %}
+<section class="hero">
+  <p class="eyebrow">London register offices</p>
+  <h1>Compare ceremony rooms across London</h1>
+  <p class="lede">
+    Capacity, fees by day and the days each room holds ceremonies, side by side.
+    Every figure comes from the council's own published pages and has been checked by hand.
+    New to this? Read <a href="guide/index.html">how civil weddings work</a>.
+  </p>
+  <p class="stats-line">
+    {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms ·
+    updated {{ site.generated_at.strftime("%-d %B %Y") }}
+  </p>
+  <button type="button" class="guided-open" id="guided-open" aria-controls="guided" aria-expanded="false" hidden>Help me choose: 4 quick questions</button>
+</section>
 
-<div class="toolbar">
-  <label for="day-select">Ceremony date:
-    <input type="date" id="day-select">
-  </label>
-</div>
+{# Guided start: four questions that fill in the search below. guided.js
+   shows it on a first visit; without scripts it never appears. #}
+<section class="panel guided" id="guided" aria-labelledby="guided-title" hidden>
+  <div class="guided-head">
+    <p class="eyebrow" id="guided-progress">Question 1 of 4</p>
+    <button type="button" class="guided-close" id="guided-close">Skip, show all rooms</button>
+  </div>
+  <h2 class="visually-hidden" id="guided-title">Find your room in four questions</h2>
 
-<div class="table-scroll">
-  <table class="compare">
-    <thead>
-      <tr>
-        <th>Authority</th>
-        <th>Room</th>
-        <th data-col="picture">Picture</th>
-        <th data-type="number">Capacity</th>
-        <th data-type="number">Monday–Thursday fee</th>
-        <th data-type="number">Friday fee</th>
-        <th data-type="number">Saturday fee</th>
-        <th data-type="number">Sunday / bank holiday fee</th>
-        <th data-type="number">Registrar attendance fee</th>
-        <th>Address</th>
-        <th>First day of availability</th>
-        <th data-col="available">Available on selected date?</th>
-      </tr>
-    </thead>
-    <tbody>
-      {% for row in site.index_rows %}
-      <tr data-days="{{ row.available_days | join(',') }}">
-        <td><a href="authorities/{{ row.authority_id }}/index.html">{{ row.authority_name }}</a></td>
-        <td><a href="rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a></td>
-        <td class="picture-cell">
-          {% if row.image_url %}
-          <a href="rooms/{{ row.room_id }}/index.html">
-            <img src="{{ row.image_url }}" alt="" loading="lazy">
-          </a>
-          {% else %}
-          <span class="no-picture" aria-hidden="true">–</span>
-          {% endif %}
-        </td>
-        <td data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
-          {{ row.capacity_total if row.capacity_total is not none else "not stated" }}
-        </td>
-        <td data-sort="{{ row.monday_to_thursday_fee if row.monday_to_thursday_fee is not none else '' }}">
-          {{ row.monday_to_thursday_fee | money }}
-        </td>
-        <td data-sort="{{ row.friday_fee if row.friday_fee is not none else '' }}">
-          {{ row.friday_fee | money }}
-        </td>
-        <td data-sort="{{ row.saturday_fee if row.saturday_fee is not none else '' }}">
-          {{ row.saturday_fee | money }}
-        </td>
-        <td data-sort="{{ row.sunday_bank_holiday_fee if row.sunday_bank_holiday_fee is not none else '' }}">
-          {{ row.sunday_bank_holiday_fee | money }}
-        </td>
-        <td data-sort="{{ row.registrar_fee if row.registrar_fee is not none else '' }}">
-          {{ row.registrar_fee | money }}
-        </td>
-        <td>{{ row.address }}</td>
-        <td>{{ row.first_availability }}</td>
-        <td>–</td>
-      </tr>
-      {% endfor %}
-    </tbody>
-  </table>
-</div>
+  <div class="guided-step" data-step="date">
+    <h3 class="guided-q" tabindex="-1">When is your ceremony?</h3>
+    <p class="guided-help">Fees depend on the day of the week, and some councils change them each April.</p>
+    <div class="guided-answer">
+      <input type="date" id="guided-date" aria-label="Ceremony date">
+      <button type="button" class="guided-choice" data-value="">We don't have a date yet</button>
+    </div>
+  </div>
 
-<section>
-  <h2>Booking terms</h2>
-  <table>
-    <thead>
-      <tr><th>Authority</th><th>Deposit</th><th>Balance due</th><th>Amendment fee</th><th>Last verified</th></tr>
-    </thead>
-    <tbody>
-      {% for page in site.authorities %}
-      {% if page.booking_terms %}
-      <tr>
-        <td><a href="authorities/{{ page.authority_id }}/index.html">{{ page.authority.name }}</a></td>
-        <td>{{ page.booking_terms.deposit_gbp_or_pct or "not stated" }}</td>
-        <td>{{ page.booking_terms.balance_due_rule or "not stated" }}</td>
-        <td>
-          {% if page.booking_terms.amendment_fee_gbp is not none %}
-          £{{ page.booking_terms.amendment_fee_gbp | money }} ({{ page.booking_terms.validity_period }})
-          {% else %}not stated{% endif %}
-        </td>
-        <td>{{ page.booking_terms.meta.verified_at.strftime("%Y-%m-%d") }}</td>
-      </tr>
-      {% endif %}
-      {% endfor %}
-    </tbody>
-  </table>
+  <div class="guided-step" data-step="guests" hidden>
+    <h3 class="guided-q" tabindex="-1">How many guests are coming?</h3>
+    <p class="guided-help">Count your two witnesses. Councils don't always say whether their limit includes the two of you, so check with them if you're close.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="2">Just our 2 witnesses</button>
+      <button type="button" class="guided-choice" data-value="10">Up to 10</button>
+      <button type="button" class="guided-choice" data-value="30">Up to 30</button>
+      <button type="button" class="guided-choice" data-value="60">Up to 60</button>
+      <button type="button" class="guided-choice" data-value="100">Up to 100</button>
+      <button type="button" class="guided-choice" data-value="101">More than 100</button>
+    </div>
+  </div>
+
+  <div class="guided-step" data-step="where" hidden>
+    <h3 class="guided-q" tabindex="-1">Where in London?</h3>
+    <p class="guided-help">Pick a part of London, or give a postcode to see the nearest rooms first.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="">Anywhere in London</button>
+      {% for area in site.areas %}{% if area.councils | selectattr("covered") | list %}
+      <button type="button" class="guided-choice" data-value="area:{{ area.name }}">{{ area.name }} London</button>
+      {% endif %}{% endfor %}
+    </div>
+    <div class="guided-answer guided-near">
+      <label for="guided-postcode">Or near a postcode</label>
+      <input type="text" id="guided-postcode" maxlength="8" autocapitalize="characters" spellcheck="false" placeholder="e.g. SW11 1JA">
+      <button type="button" class="guided-choice" id="guided-postcode-go">Use this postcode</button>
+      <span class="field-status" id="guided-postcode-status" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <div class="guided-step" data-step="budget" hidden>
+    <h3 class="guided-q" tabindex="-1">What can you spend on the ceremony fee?</h3>
+    <p class="guided-help">This is the council's fee for the room. Giving notice is a separate fee for each of you: each room page adds it all up.</p>
+    <div class="guided-answer guided-choices">
+      <button type="button" class="guided-choice" data-value="300">Up to £300</button>
+      <button type="button" class="guided-choice" data-value="500">Up to £500</button>
+      <button type="button" class="guided-choice" data-value="750">Up to £750</button>
+      <button type="button" class="guided-choice" data-value="1000">Up to £1,000</button>
+      <button type="button" class="guided-choice" data-value="">No limit</button>
+    </div>
+  </div>
+
+  <div class="guided-foot">
+    <button type="button" class="guided-back" id="guided-back" hidden>Back</button>
+  </div>
+</section>
+
+<section class="panel compare-panel view-cards">
+  <a class="skip-link" href="#results">Skip the search, go to the results</a>
+  <div class="toolbar">
+    <div class="quick-search" role="search" aria-label="Find a room">
+      <div class="field">
+        <label class="field-label" for="day-select">Ceremony date</label>
+        <input type="date" id="day-select" aria-describedby="date-error">
+        <span class="field-error" id="date-error" role="alert" hidden>Enter a full date (day, month and year).</span>
+      </div>
+      <div class="field">
+        <label class="field-label" for="guests-input">Guests</label>
+        <input type="number" id="guests-input" min="1" step="1" inputmode="numeric" placeholder="e.g. 60">
+      </div>
+      {{ where_fields("council-select", "near-input", "extra-filter") }}
+      <div class="budget-row">
+        {{ budget_field("budget-min-input", "budget-input") }}
+        <label class="check-field extra-filter" for="open-only">
+          <input type="checkbox" id="open-only" checked>
+          <span>Only rooms open that day</span>
+        </label>
+      </div>
+    </div>
+    {% if has_types %}
+    <fieldset class="type-filter extra-filter">
+      <legend class="field-label">Kind of ceremony</legend>
+      <div class="type-chips">
+        {% for value, label in room_type_labels.items() %}
+        <span class="type-chip-wrap">
+          <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
+            <input type="checkbox" data-type-label="{{ label }}" data-room-type="{{ value }}" checked>
+            <span>{{ label }}</span>
+          </label>
+          <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
+        </span>
+        {% endfor %}
+      </div>
+    </fieldset>
+    {% endif %}
+    <div class="mobile-tools">
+      <button type="button" class="more-filters" id="more-filters" aria-expanded="false">More filters</button>
+    </div>
+    <div class="quick-summary" aria-live="polite">
+      <p class="quick-result" id="quick-result"></p>
+      <button type="button" class="quick-clear" id="quick-clear" hidden>Clear search</button>
+      <p class="quick-hidden" id="quick-hidden"></p>
+    </div>
+    <div class="active-filters" id="active-filters" hidden></div>
+    <p class="quick-nudge" id="quick-nudge" data-default="Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.">Prices shown are today's. Add your ceremony date to see the price on that day: some councils change fees by season or from April.</p>
+    <details class="how-to">
+      <summary>How to read this table</summary>
+      <div class="how-to-body">
+        <p class="toolbar-hint">
+          With a date, "On your date" shows the fee for that day and whether the room holds ceremonies on that
+          <strong>day of the week</strong>. It cannot show whether your date is still free: check that with the council.
+          Rooms whose council does not publish the capacity or fee are left out when you search by guests or budget.
+          <span class="hint-wide">Click a column heading (or Tab to it and press Enter) to sort or filter.</span>
+          <span class="hint-narrow">Use "Sort by" to change the order of the rooms.</span>
+        </p>
+        {% if has_types %}
+        <dl class="type-legend">
+          {% for value, label in room_type_labels.items() %}
+          <div><dt><span class="type-badge type-{{ value }}">{{ label }}</span></dt><dd>{{ room_type_descriptions[value] }}</dd></div>
+          {% endfor %}
+        </dl>
+        {% endif %}
+      </div>
+    </details>
+  </div>
+
+  <div class="results-bar">
+    <div class="field results-sort">
+      <label class="field-label" for="sort-select">Sort by</label>
+      <select id="sort-select">
+        <option value="">Council (A–Z)</option>
+        <option value="price:asc">Cheapest price, any day</option>
+        <option value="available:asc" disabled>Cheapest on your date</option>
+        <option value="day0:asc">Cheapest Mon–Thu</option>
+        <option value="day1:asc">Cheapest Friday</option>
+        <option value="day2:asc">Cheapest Saturday</option>
+        <option value="day3:asc">Cheapest Sun / bank hol.</option>
+        <option value="distance:asc" disabled>Nearest to your postcode</option>
+        <option value="capacity:desc">Largest capacity</option>
+        <option value="capacity:asc">Smallest capacity</option>
+        <option value="custom" hidden>As sorted by a column</option>
+      </select>
+    </div>
+    <div class="view-switch" role="group" aria-label="Show rooms as">
+      <button type="button" data-view="cards" aria-pressed="true">Cards</button>
+      <button type="button" data-view="table" aria-pressed="false">Table</button>
+    </div>
+  </div>
+  <div class="table-scroll" id="results" tabindex="-1" role="region" aria-label="Ceremony rooms">
+    <table class="compare no-date">
+      <caption class="visually-hidden">Ceremony rooms, one per row. Fees are the current published fees.</caption>
+      <thead>
+        <tr>
+          <th scope="col">Council</th>
+          <th scope="col">Room</th>
+          <th scope="col" data-col="type">Type</th>
+          <th scope="col" data-col="picture">Picture</th>
+          <th scope="col" data-type="number" data-col="capacity" class="num">Capacity</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="0" class="num">Mon–Thu</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="1" class="num">Friday</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="2" class="num">Saturday</th>
+          <th scope="col" data-type="number" data-unit="gbp" data-day-col="3" class="num">Sun / bank hol.</th>
+          <th scope="col">Address</th>
+          <th scope="col" data-col="available" data-sort-type="number" data-unit="gbp" title="The fee for your date's day, and whether the room holds ceremonies on that day of the week. Your date may already be booked.">On your date</th>
+          <th scope="col" data-col="summary" data-type="number" data-unit="gbp" class="cell-summary">Price from</th>
+          <th scope="col" data-col="distance" data-type="number" data-unit="km" class="num cell-distance">Distance</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in site.index_rows %}
+        <tr data-days="{{ row.available_days | join(',') }}"
+            data-unclear="{{ row.open.unclear | join(',') }}"
+            data-capacity="{{ row.capacity_total if row.capacity_total is not none else '' }}"
+            data-council="{{ row.authority_name }}"
+            data-area="{{ row.area }}"
+            data-lat="{{ row.lat if row.lat is not none else '' }}"
+            data-lng="{{ row.lng if row.lng is not none else '' }}"
+            data-room-type="{{ row.room_type.value if row.room_type else '' }}"
+            data-options="{{ row.options_json | tojson | forceescape }}">
+          <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="authorities/{{ row.authority_id }}/index.html" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
+          <td class="cell-room" data-label="Room" data-value="{{ row.room_name }}"><a href="rooms/{{ row.room_id }}/index.html" data-keeps-search>{{ row.room_name }}</a>
+            <button type="button" class="save-btn" data-save-room="{{ row.room_id }}" aria-pressed="false"><span class="visually-hidden">Save {{ row.room_name }} to your shortlist</span></button></td>
+          <td class="cell-type" data-label="Type" data-value="{{ row.room_type.label if row.room_type else '' }}">
+            {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
+          </td>
+          <td class="picture-cell" data-label="Picture">
+            {% if row.image_url %}
+            <a href="rooms/{{ row.room_id }}/index.html" tabindex="-1" aria-hidden="true">
+              <img src="{{ photo_src(row.room_id, row.image_url, '.', small=True) }}" alt="" loading="lazy" data-council-photo>
+            </a>
+            {% endif %}
+          </td>
+          <td class="num" data-label="Capacity" data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
+            {% if row.capacity_total is not none %}{{ row.capacity_total }}{% else %}<span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>{% endif %}
+          </td>
+          {{ day_cell(row.cells[0], "Mon–Thu", 0) }}
+          {{ day_cell(row.cells[1], "Friday", 1) }}
+          {{ day_cell(row.cells[2], "Saturday", 2) }}
+          {{ day_cell(row.cells[3], "Sun / bank hol.", 3) }}
+          <td class="cell-address" data-label="Address">{{ row.address }}</td>
+          <td class="cell-available" data-label="On your date"{% if row.booking_url %} data-booking-url="{{ row.booking_url }}"{% endif %}>–</td>
+          {# Cards only: the cheapest price and the capacity in one line. #}
+          {% set pf = row.price_from %}
+          <td class="cell-summary" data-sort="{{ pf.amount if pf else '' }}">
+            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}</span>{% endif %}
+            {% if row.capacity_total is not none %}<span class="summary-cap">up to {{ row.capacity_total }} guests</span>{% endif %}
+            <span class="summary-distance" hidden></span>
+          </td>
+          <td class="num cell-distance" data-label="Distance" data-sort="">–</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% for name, served_by in site.served_elsewhere %}
+  <p class="uncovered">
+    <strong>{{ name | short_council }}:</strong> ceremonies are held by the {{ served_by | short_council }} Register Office,
+    so its rooms are listed under {{ served_by | short_council }}.
+  </p>
+  {% endfor %}
+  {% if site.uncovered %}
+  <p class="uncovered">
+    <strong>Not covered yet:</strong> {{ site.uncovered | join(", ") }}. Their rooms are not on this site:
+    check those councils' own websites.
+  </p>
+  {% endif %}
 </section>
 {% endblock %}
+{% block head %}
+{# Decide before the first paint whether the guided start opens (first visit,
+   no search in the address), so the results below never jump down. guided.js
+   makes the same decision once it runs. #}
+<script>try{if(localStorage.getItem("londonrooms.guided")!=="1"&&!location.search)document.documentElement.classList.add("guided-first")}catch(e){}</script>
+{% endblock %}
 {% block scripts %}
+<script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/budget.js" defer></script>
+<script src="{{ static_prefix }}/static/near.js" defer></script>
 <script src="{{ static_prefix }}/static/compare.js" defer></script>
+<script src="{{ static_prefix }}/static/guided.js" defer></script>
 {% endblock %}

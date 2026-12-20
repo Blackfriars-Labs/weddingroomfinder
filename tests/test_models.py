@@ -220,7 +220,7 @@ def test_as_verified_basis_with_only_valid_from_is_accepted_and_labelled(fee: Fe
     payload["validity_basis"] = ValidityBasis.AS_VERIFIED
     entry = FeeEntry.model_validate(payload)
     assert entry.validity_basis_label == (
-        f"no date published; recorded as valid from the date checked ({entry.valid_from})"
+        f"no date published; recorded as valid from today's date ({entry.valid_from})"
     )
 
 
@@ -362,3 +362,23 @@ def test_blank_strings_are_rejected(room: Room) -> None:
     payload["room_name"] = "   "
     with pytest.raises(ValidationError):
         Room.model_validate(payload)
+
+
+def test_approved_venue_fee_shares_the_fee_validity_rules() -> None:
+    from londonrooms.models import ApprovedVenueFee
+
+    base = {
+        "id": "example-borough-approved-venue-saturday",
+        "authority_id": "example-borough",
+        "day_type": "Saturday",
+        "amount_gbp": "690.50",
+        "source_url": "https://example.gov.uk/approved-venues",
+        "source_snippet": "Saturday £690.50",
+        "fetched_at": "2026-11-07T12:00:00+00:00",
+    }
+    with pytest.raises(ValidationError, match="requires valid_from"):
+        ApprovedVenueFee.model_validate(base)
+    fee = ApprovedVenueFee.model_validate({**base, "valid_from": "2026-04-01"})
+    assert fee.validity_period == "2026-04-01 to ongoing"
+    with pytest.raises(ValidationError):
+        ApprovedVenueFee.model_validate({**base, "valid_from": "2026-04-01", "room_id": "x"})

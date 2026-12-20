@@ -1,0 +1,46 @@
+# Council and room facts for tower-hamlets, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person (relevant nationals)
+  url: https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx
+  snippet: Notice of Marriage/Civil partnership (Relevant Nationals) (per person) £46.50
+  validity_basis: stated_date
+  valid_from: '2026-04-06'
+  validity_text: Price from 6 April 2026
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person (non-relevant nationals; payable even if one party is a relevant national)
+  url: https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx
+  snippet: Notice of Marriage/Civil partnership (non-relevant Nationals) (per person) / (payable even
+    if one party is a relevant national) £63
+  validity_basis: stated_date
+  valid_from: '2026-04-06'
+  validity_text: Price from 6 April 2026
+- fact: music
+  value: true
+  condition: Enhanced ceremony; with a Simple ceremony, music is optional from the council's set list
+  rooms:
+  - tower-hamlets-room-chesterfield-room
+  - tower-hamlets-room-fireplace-room
+  - tower-hamlets-room-tower-suite
+  - tower-hamlets-room-happily-ever-after-room
+  - tower-hamlets-room-hamlet-suite
+  - tower-hamlets-room-garden-suite
+  url: https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx
+  snippet: Music No No Optional from our set list (at STG) Yes
+- fact: personal_vows
+  value: true
+  condition: Enhanced ceremony only
+  rooms:
+  - tower-hamlets-room-chesterfield-room
+  - tower-hamlets-room-fireplace-room
+  - tower-hamlets-room-tower-suite
+  - tower-hamlets-room-happily-ever-after-room
+  - tower-hamlets-room-hamlet-suite
+  - tower-hamlets-room-garden-suite
+  url: https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx
+  snippet: Personal / Vows No No No Yes

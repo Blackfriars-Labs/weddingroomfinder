@@ -1,12 +1,12 @@
 {
   "authority_id": "tower-hamlets",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-19T13:31:27.865067+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 4,
+  "pages_extracted": 6,
   "snapshots": [
     {
       "kind": "registration_service",
@@ -47,14 +47,34 @@
       "status_code": 200,
       "content_type": "text/html",
       "sha256": "ce4e991eea504449e7569c0f5f250cb7185ba7cbdbeaa27d5db15e4c36cca4e8"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Opening_hours_and_access.aspx",
+      "final_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Opening_hours_and_access.aspx",
+      "fetched_at": "2026-12-18T23:23:51.430538+00:00",
+      "relative_path": "tower-hamlets/2026-12-18/info_page-lgnl-advice-and-benefits-births-deaths-and-marriages-opening-a92b46cf.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "fafef69b9952228fcdb1040ab04f81eea3b905c764d7bbb9af104646b25e980d"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Notice-of-Marriage-and-Civil-Partnerships.aspx",
+      "final_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Notice-of-Marriage-and-Civil-Partnerships.aspx",
+      "fetched_at": "2026-12-18T23:23:55.491714+00:00",
+      "relative_path": "tower-hamlets/2026-12-18/info_page-lgnl-advice-and-benefits-births-deaths-and-marriages-marriag-d4cabb76.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7889400c13798472b76829a4cf2d9eba5243f7283bccc90c244d5f1bac9b350f"
     }
   ],
   "failed_pages": [],
   "rooms": [
     {
-      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
-      "source_snippet": "St George's Town Hall",
-      "fetched_at": "2026-11-07T12:33:22.427786Z",
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -62,16 +82,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "tower-hamlets-room-st-george-s-town-hall",
+      "id": "tower-hamlets-room-chesterfield-room",
       "authority_id": "tower-hamlets",
-      "room_name": "St George's Town Hall",
-      "building_name": null,
+      "room_name": "Chesterfield Room",
+      "building_name": "St George's Town Hall",
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
-      "capacity_includes": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "able to seat up to 80 guests",
+      "capacity_includes": "guests",
       "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
@@ -83,10 +103,1453 @@
       "bookable_days": null,
       "booking_method": null,
       "notes": null
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room",
+      "authority_id": "tower-hamlets",
+      "room_name": "Fireplace Room",
+      "building_name": "St George's Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "you and up to 40 of your guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.towerhamlets.gov.uk/images_and_video/Registration-and-coroners/Marriage-services/St-George-Townhall/Fireplace-Suite.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite",
+      "authority_id": "tower-hamlets",
+      "room_name": "Tower Suite",
+      "building_name": "St George's Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 180,
+      "capacity_source_snippet": "able to seat up to 180 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.towerhamlets.gov.uk/images_and_video/Registration-and-coroners/Marriage-services/St-George-Townhall/Tower-Suite-from-Above.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The full Tower Suite combines the Chesterfield Room and the Fireplace Room."
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£190",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room",
+      "authority_id": "tower-hamlets",
+      "room_name": "Happily Ever After Room",
+      "building_name": "St George's Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "with a capacity of 10 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£190",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite",
+      "authority_id": "tower-hamlets",
+      "room_name": "Hamlet Suite",
+      "building_name": "St George's Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "with a capacity of 20 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.towerhamlets.gov.uk/images_and_video/Registration-and-coroners/Marriage-services/St-George-Townhall/Hamlet-Suite-Frame.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "The Garden Suite at St Georges Town Hall (Maximum 50 guests for a ceremony, no use of space after included) … Monday to Friday\t£333",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-garden-suite",
+      "authority_id": "tower-hamlets",
+      "room_name": "Garden Suite",
+      "building_name": "St George's Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "50 people seated in ceremony style",
+      "capacity_includes": "people seated in ceremony style",
+      "image_url": "https://www.towerhamlets.gov.uk/images_and_video/Registration-and-coroners/Garden-Suite.JPG",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Described on this page as a post-ceremony reception room; the council's fees page also lists ceremony fees for it."
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-monday-to-thursday-60fd6284",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Friday\t£365",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-friday-87edea1c",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Saturday (last ceremony 14:30)\t£435",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-saturday-last-ceremony-14-30-d7f2751d",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "435",
+      "time_band": "last ceremony 14:30",
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Sunday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-sunday-833e7fcc",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-monday-to-thursday-f8b725a3",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Friday\t£365",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-friday-70c22d0d",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Saturday (last ceremony 14:30)\t£435",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-saturday-last-ceremony-14-30-ea266444",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "435",
+      "time_band": "last ceremony 14:30",
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Sunday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-sunday-4862bde1",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£285",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-monday-to-thursday-060f45f9",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Friday\t£365",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-friday-0c849b5e",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Saturday (last ceremony 14:30)\t£435",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-saturday-last-ceremony-14-30-dcd1e216",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "435",
+      "time_band": "last ceremony 14:30",
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Registration Only / Simple Ceremonies … Sunday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-sunday-97b118a9",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Monday to Thursday\t£520",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-monday-to-thursday-4b303ba4",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Friday\t£580",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-friday-14f6582d",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Saturday (last ceremony 14:30)\t£730",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-saturday-last-ceremony-14-30-7c09dd20",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "last ceremony 14:30",
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-chesterfield-room-sunday-and-bank-holiday-ea99888f",
+      "room_id": "tower-hamlets-room-chesterfield-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Monday to Thursday\t£520",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-monday-to-thursday-3dcdbc33",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Friday\t£580",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-friday-de186c88",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Saturday (last ceremony 14:30)\t£730",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-saturday-last-ceremony-14-30-e20700fe",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "last ceremony 14:30",
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-fireplace-room-sunday-and-bank-holiday-debac812",
+      "room_id": "tower-hamlets-room-fireplace-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Monday to Thursday\t£520",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-monday-to-thursday-be81afda",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Friday\t£580",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-friday-2cdc2780",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Saturday (last ceremony 14:30)\t£730",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-saturday-last-ceremony-14-30-5cf79c7a",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "last ceremony 14:30",
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Chesterfield Room, Fireplace Room and Tower Suite - Enhanced Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-tower-suite-sunday-and-bank-holiday-c9e40078",
+      "room_id": "tower-hamlets-room-tower-suite",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£190",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-monday-to-thursday-2874fe50",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Friday\t£260",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-friday-c8d1eb40",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Saturday (last ceremony 14:30)\t£320",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-saturday-last-ceremony-14-30-b19d3c03",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "last ceremony 14:30",
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-sunday-and-bank-holiday-ce6fe09e",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Monday to Thursday\t£190",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-monday-to-thursday-8e606b0f",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Friday\t£260",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-friday-1e764d4e",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Saturday (last ceremony 14:30)\t£320",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-saturday-last-ceremony-14-30-553827c2",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "last ceremony 14:30",
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Registration Only / Simple Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-sunday-and-bank-holiday-cc9ff658",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Registration Only / Simple Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Monday to Thursday\t£260",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-monday-to-thursday-5be7eeb8",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Friday\t£320",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-friday-9ad8d98c",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Saturday (last ceremony 14:30)\t£380",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-saturday-last-ceremony-14-30-b736c13e",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": "last ceremony 14:30",
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-happily-ever-after-room-sunday-and-bank-holiday-4d28d9f9",
+      "room_id": "tower-hamlets-room-happily-ever-after-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Monday to Thursday\t£260",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-monday-to-thursday-78f4cb45",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Friday\t£320",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-friday-122d7587",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Saturday (last ceremony 14:30)\t£380",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-saturday-last-ceremony-14-30-c53932ad",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": "last ceremony 14:30",
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Ever After Room and Hamlet Suite - Enhanced Ceremonies … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-hamlet-suite-sunday-and-bank-holiday-58e94259",
+      "room_id": "tower-hamlets-room-hamlet-suite",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": "Enhanced Ceremonies",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "The Garden Suite at St Georges Town Hall (Maximum 50 guests for a ceremony, no use of space after included) … Monday to Friday\t£333",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-garden-suite-monday-to-friday-d5b35f15",
+      "room_id": "tower-hamlets-room-garden-suite",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "333",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "The Garden Suite at St Georges Town Hall (Maximum 50 guests for a ceremony, no use of space after included) … Saturday (last ceremony 14:30)\t£500",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-garden-suite-saturday-last-ceremony-14-30-0d38c089",
+      "room_id": "tower-hamlets-room-garden-suite",
+      "day_type": "Saturday (last ceremony 14:30)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "last ceremony 14:30",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "The Garden Suite at St Georges Town Hall (Maximum 50 guests for a ceremony, no use of space after included) … Sunday and Bank Holiday\t£1,140",
+      "fetched_at": "2026-11-07T12:33:18.471061Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "tower-hamlets-room-garden-suite-sunday-and-bank-holiday-28c73695",
+      "room_id": "tower-hamlets-room-garden-suite",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1140",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Price from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
   "booking_terms": [],
   "notice_guidance": [],
-  "warnings": []
+  "approved_venue_fees": [],
+  "warnings": [
+    "room 'Chesterfield Room' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Fireplace Room' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Tower Suite' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Happily Ever After Room' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Hamlet Suite' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Garden Suite' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Chesterfield Room' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
+    "room 'Fireplace Room' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
+    "room 'Tower Suite' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
+    "room 'Happily Ever After Room' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
+    "room 'Hamlet Suite' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx",
+    "room 'Garden Suite' enriched with fields from https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx"
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Notice of Marriage/Civil partnership (Relevant Nationals) (per person) £46.50",
+      "fetched_at": "2026-12-18T23:23:53.536554Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "tower-hamlets-notice-fee-07a8b19ae0",
+      "authority_id": "tower-hamlets",
+      "fact": "notice_fee",
+      "label": "per person (relevant nationals)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Price from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx",
+      "source_snippet": "Notice of Marriage/Civil partnership (non-relevant Nationals) (per person) / (payable even if one party is a relevant national) £63",
+      "fetched_at": "2026-12-18T23:23:53.536554Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "tower-hamlets-notice-fee-fe58fc87f3",
+      "authority_id": "tower-hamlets",
+      "fact": "notice_fee",
+      "label": "per person (non-relevant nationals; payable even if one party is a relevant national)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Price from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx",
+      "source_snippet": "Music No No Optional from our set list (at STG) Yes",
+      "fetched_at": "2026-11-07T12:33:20.649098Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "tower-hamlets-music-ceeeda0027",
+      "authority_id": "tower-hamlets",
+      "room_ids": [
+        "tower-hamlets-room-chesterfield-room",
+        "tower-hamlets-room-fireplace-room",
+        "tower-hamlets-room-tower-suite",
+        "tower-hamlets-room-happily-ever-after-room",
+        "tower-hamlets-room-hamlet-suite",
+        "tower-hamlets-room-garden-suite"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Enhanced ceremony; with a Simple ceremony, music is optional from the council's set list"
+    },
+    {
+      "source_url": "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx",
+      "source_snippet": "Personal / Vows No No No Yes",
+      "fetched_at": "2026-11-07T12:33:20.649098Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "tower-hamlets-personal-vows-bc185b1c63",
+      "authority_id": "tower-hamlets",
+      "room_ids": [
+        "tower-hamlets-room-chesterfield-room",
+        "tower-hamlets-room-fireplace-room",
+        "tower-hamlets-room-tower-suite",
+        "tower-hamlets-room-happily-ever-after-room",
+        "tower-hamlets-room-hamlet-suite",
+        "tower-hamlets-room-garden-suite"
+      ],
+      "fact": "personal_vows",
+      "value": true,
+      "condition": "Enhanced ceremony only"
+    }
+  ],
+  "facts_recorded_at": "2026-12-19T13:36:14.916948+00:00"
 }

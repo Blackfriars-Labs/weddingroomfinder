@@ -62,7 +62,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "The Evelyn Suite has a maximum capacity of 40 (36 guests plus the couple plus two witnesses).",
       "capacity_includes": "36 guests plus the couple plus two witnesses",
-      "image_url": null,
+      "image_url": "https://www.lewisham.gov.uk/-/media/services/births-deaths-marriages-civil-partnerships-and-citizenship/wedding-room-evelyn-suite.jpg?h=450&w=600",
       "is_simple_ceremony_room": null,
       "step_free_access": true,
       "music_allowed": null,
@@ -221,5 +221,57 @@
     "fee 'Friday' for 'Evelyn Suite': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "fee 'Saturday' for 'Evelyn Suite': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "fee 'Wednesday only' for 'Register Office (statutory room)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://lewisham.gov.uk//sitecore/content/global/organizations/register-office",
+      "source_snippet": "Telephone 020 8690 2128 Email register.office@lewisham.gov.uk",
+      "fetched_at": "2026-12-18T23:22:07.632324Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lewisham-phone-e718fa2585",
+      "authority_id": "lewisham",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8690 2128",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://lewisham.gov.uk//sitecore/content/global/organizations/register-office",
+      "source_snippet": "Telephone 020 8690 2128 Email register.office@lewisham.gov.uk",
+      "fetched_at": "2026-12-18T23:22:07.632324Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lewisham-email-8c367c21be",
+      "authority_id": "lewisham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@lewisham.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

@@ -52,39 +52,6 @@
   "failed_pages": [],
   "rooms": [
     {
-      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/approved-ceremony-venues",
-      "source_snippet": "In Hillingdon, we have many approved premises, providing pleasing settings for the smallest and most intimate to the largest and most public civil marriage ceremonies.",
-      "fetched_at": "2026-11-07T12:31:02.643582Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "hillingdon-room-approved-ceremony-venues",
-      "authority_id": "hillingdon",
-      "room_name": "Approved ceremony venues",
-      "building_name": null,
-      "address": null,
-      "postcode": null,
-      "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
-      "capacity_includes": null,
-      "image_url": null,
-      "is_simple_ceremony_room": null,
-      "step_free_access": null,
-      "music_allowed": null,
-      "readings_allowed": null,
-      "personal_vows_allowed": null,
-      "photography_rules": null,
-      "ceremony_length_minutes": null,
-      "bookable_days": null,
-      "booking_method": null,
-      "notes": "Approved premises include: Battle of Britain Bunker, Hillingdon House, The Crown and Treaty, The Mallard Suite, The Waters Edge, Eastcote House Gardens and Stables, Savera Hotel, The Cavendish, The Grange, Hyatt Place West London/Hayes, Marriott Hotel, Courtyard by Marriott, Navnat Centre, Radisson Hotel and Conference Centre, Sheraton Skyline Hotel, Sheraton - Harmondsworth, The Riverside Heathrow, The Sofitel London Heathrow Hotel."
-    },
-    {
       "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/statutory-ceremony",
       "source_snippet": "A statutory ceremony is a brief and simple signing that is held in the Hillingdon Register Office, in the council's Civic Centre.",
       "fetched_at": "2026-11-07T12:31:04.588208Z",
@@ -102,10 +69,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "Only 2 guests are permitted and they will also act as your witnesses.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Civic_Centre%2C_High_Street%2C_Uxbridge_-_geograph.org.uk_-_1779437.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -138,7 +105,7 @@
       "capacity_total": 20,
       "capacity_source_snippet": "For ceremonies of up 20 people.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://pre.hillingdon.gov.uk/images/Nova_Room__Uxbridge.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -171,7 +138,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "For up to 50 guests.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://pre.hillingdon.gov.uk/images/IMG_3143.JPG",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -204,7 +171,7 @@
       "capacity_total": 80,
       "capacity_source_snippet": "For ceremonies of up to 80 people.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://pre.hillingdon.gov.uk/images/IMG_4325.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -237,7 +204,7 @@
       "capacity_total": 90,
       "capacity_source_snippet": "For ceremonies of up to 90 people.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Spitfire_outside_Battle_of_Britain_Bunker%2C_RAF_Uxbridge.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -270,7 +237,7 @@
       "capacity_total": 200,
       "capacity_source_snippet": "A ceremonies of up to 200 people.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://pre.hillingdon.gov.uk/images/DSC_1812edit_960__Oakwoodevents.co.uk_.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -283,7 +250,469 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.hillingdon.gov.uk/statutory-ceremony",
+      "source_snippet": "The fee is £56 plus £12.50 per certificate. The fee is payable in full at the time of booking.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-hillingdon-register-office-fee-1bf12f73",
+      "room_id": "hillingdon-room-hillingdon-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "56.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/nova-room",
+      "source_snippet": "Tuesday to Thursday £307.50 / Friday £390.50 / Saturday £443.50 / Sunday £622.50 / Bank holiday £690.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-nova-room-tuesday-to-thursday-db033e03",
+      "room_id": "hillingdon-room-nova-room",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "307.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/nova-room",
+      "source_snippet": "Tuesday to Thursday £307.50 / Friday £390.50 / Saturday £443.50 / Sunday £622.50 / Bank holiday £690.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-nova-room-friday-cc42d76f",
+      "room_id": "hillingdon-room-nova-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "390.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/nova-room",
+      "source_snippet": "Tuesday to Thursday £307.50 / Friday £390.50 / Saturday £443.50 / Sunday £622.50 / Bank holiday £690.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-nova-room-saturday-7e925a52",
+      "room_id": "hillingdon-room-nova-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "443.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/nova-room",
+      "source_snippet": "Tuesday to Thursday £307.50 / Friday £390.50 / Saturday £443.50 / Sunday £622.50 / Bank holiday £690.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-nova-room-sunday-567b094b",
+      "room_id": "hillingdon-room-nova-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "622.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/nova-room",
+      "source_snippet": "Tuesday to Thursday £307.50 / Friday £390.50 / Saturday £443.50 / Sunday £622.50 / Bank holiday £690.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-nova-room-bank-holiday-4e0002de",
+      "room_id": "hillingdon-room-nova-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "690.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-astra-suite-tuesday-to-thursday-6c577423",
+      "room_id": "hillingdon-room-astra-suite",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "542.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-astra-suite-friday-19cf80b8",
+      "room_id": "hillingdon-room-astra-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "652.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-astra-suite-saturday-afceb039",
+      "room_id": "hillingdon-room-astra-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "652.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-astra-suite-sunday-8c9746df",
+      "room_id": "hillingdon-room-astra-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "727.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-astra-suite-bank-holiday-216e8401",
+      "room_id": "hillingdon-room-astra-suite",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1032.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Monday to Thursday (all day): £1,595",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-the-stables-monday-to-thursday-e0cac0b8",
+      "room_id": "hillingdon-room-the-stables",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "1595.00",
+      "time_band": "all day",
+      "includes": "Hillingdon resident rate; minimum 5 hour hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Friday to Sunday and bank holidays (all day): £1,760",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-the-stables-friday-to-sunday-and-bank-holidays-fcf42fbe",
+      "room_id": "hillingdon-room-the-stables",
+      "day_type": "Friday to Sunday and bank holidays",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1760.00",
+      "time_band": "all day",
+      "includes": "Hillingdon resident rate; minimum 5 hour hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://battleofbritainbunker.co.uk/ceremonies-celebrations/",
+      "source_snippet": "AUDITORIUM (90 guests) Monday-Thursday: £220/hour or £2,420/day",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-battle-of-britain-bunker-monday-to-thursday-0324666b",
+      "room_id": "hillingdon-room-battle-of-britain-bunker",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "2420.00",
+      "time_band": "all day (12 hours)",
+      "includes": "Auditorium (90 guests); minimum 5 hour hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://battleofbritainbunker.co.uk/ceremonies-celebrations/",
+      "source_snippet": "AUDITORIUM (90 guests) Friday-Sunday: £242/hour or £2,662/day",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-battle-of-britain-bunker-friday-to-sunday-b60b0adf",
+      "room_id": "hillingdon-room-battle-of-britain-bunker",
+      "day_type": "Friday to Sunday",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "2662.00",
+      "time_band": "all day (12 hours)",
+      "includes": "Auditorium (90 guests); minimum 5 hour hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Monday to Thursday, all day: Hillingdon resident £3,089",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-the-great-barn-monday-to-thursday-16de22df",
+      "room_id": "hillingdon-room-the-great-barn",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "3089.00",
+      "time_band": "all day",
+      "includes": "Hillingdon resident rate; includes set up, duty manager and access from 10am to 11pm",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
+      "source_snippet": "Friday to Sunday or bank holiday, all day: Hillingdon resident £3,661",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-room-the-great-barn-friday-to-sunday-or-bank-holiday-0c2af79e",
+      "room_id": "hillingdon-room-the-great-barn",
+      "day_type": "Friday to Sunday or bank holiday",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "3661.00",
+      "time_band": "all day",
+      "includes": "Hillingdon resident rate; includes set up, duty manager and access from 10am to 11pm",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [],
   "notice_guidance": [
     {
@@ -310,5 +739,164 @@
     "fee 'unknown' for 'Approved ceremony venues' omitted: no explicit valid_from",
     "fee 'unknown' for 'Hillingdon Register Office' omitted: no explicit valid_from",
     "fee 'unknown' for 'Hillingdon Register Office' omitted: no explicit valid_from (page wording: From Monday 6 April)"
-  ]
+  ],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.hillingdon.gov.uk/approved-ceremony-venues",
+      "source_snippet": "Monday to Thursday | £577.50 | Friday and Saturday | £690.50 | Sundays | £765.50 | Bank Holidays | £1,087.50 | Out of hours (any day before 10am and after 4pm) | £1,087.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-approved-venue-monday-to-thursday-ef150d7e",
+      "authority_id": "hillingdon",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "577.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/approved-ceremony-venues",
+      "source_snippet": "Monday to Thursday | £577.50 | Friday and Saturday | £690.50 | Sundays | £765.50 | Bank Holidays | £1,087.50 | Out of hours (any day before 10am and after 4pm) | £1,087.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-approved-venue-friday-and-saturday-aea8a122",
+      "authority_id": "hillingdon",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "690.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/approved-ceremony-venues",
+      "source_snippet": "Monday to Thursday | £577.50 | Friday and Saturday | £690.50 | Sundays | £765.50 | Bank Holidays | £1,087.50 | Out of hours (any day before 10am and after 4pm) | £1,087.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-approved-venue-sundays-4ad85d4d",
+      "authority_id": "hillingdon",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "765.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.hillingdon.gov.uk/approved-ceremony-venues",
+      "source_snippet": "Monday to Thursday | £577.50 | Friday and Saturday | £690.50 | Sundays | £765.50 | Bank Holidays | £1,087.50 | Out of hours (any day before 10am and after 4pm) | £1,087.50",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hillingdon-approved-venue-bank-holidays-f0645d5a",
+      "authority_id": "hillingdon",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1087.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/statutory-ceremony",
+      "source_snippet": "book your ceremony by emailing registeroffice@hillingdon.gov.uk and include your telephone number.",
+      "fetched_at": "2026-12-18T23:21:41.523480Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hillingdon-email-ea462fe172",
+      "authority_id": "hillingdon",
+      "fact": "email",
+      "label": "Register office (ceremony bookings)",
+      "value": "registeroffice@hillingdon.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/statutory-ceremony",
+      "source_snippet": "The ceremony cannot be personalised or enhanced with music, there is no exchange of rings and no photographs are to be taken in the room.",
+      "fetched_at": "2026-12-18T23:21:41.523480Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hillingdon-personal-vows-9284a87c35",
+      "authority_id": "hillingdon",
+      "room_ids": [
+        "hillingdon-room-hillingdon-register-office"
+      ],
+      "fact": "personal_vows",
+      "value": false,
+      "condition": null
+    }
+  ],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

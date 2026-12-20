@@ -1,5 +1,197 @@
 {
   "$defs": {
+    "ApprovedVenueFee": {
+      "additionalProperties": false,
+      "description": "The council's charge for registrars to attend a ceremony at an approved venue.\n\nAn \"approved premises\" (also called an approved or licensed venue) is a\nprivate venue, such as a hotel or livery hall, that the council has\nlicensed for civil ceremonies. This fee pays for the registrars only;\nhiring the venue is a separate cost. It belongs to the authority, not to a\nroom, so it is never shown as a ceremony room.",
+      "properties": {
+        "amount_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Gbp"
+        },
+        "authority_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "certificate_fee_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Certificate Fee Gbp"
+        },
+        "day_type": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type"
+        },
+        "day_type_normalised": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/NormalisedDay"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type Normalised"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "includes": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Includes"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "time_band": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Time Band"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        },
+        "validity_basis": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ValidityBasis"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "validity_text": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Validity Text"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "authority_id"
+      ],
+      "title": "ApprovedVenueFee",
+      "type": "object"
+    },
     "Authority": {
       "additionalProperties": false,
       "description": "One of the 33 London local authorities (32 boroughs + City of London).\n\nThis is registry data authored by hand during Phase 1, so it does not carry\npage provenance; ``meta.status`` still applies.",
@@ -30,6 +222,16 @@
           "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
           "title": "Id",
           "type": "string"
+        },
+        "info_page_urls": {
+          "items": {
+            "format": "uri",
+            "maxLength": 2083,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Info Page Urls",
+          "type": "array"
         },
         "meta": {
           "$ref": "#/$defs/RecordMeta"
@@ -67,6 +269,21 @@
           ],
           "default": null,
           "title": "Registration Service Url"
+        },
+        "served_by": {
+          "anyOf": [
+            {
+              "maxLength": 120,
+              "minLength": 2,
+              "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Served By"
         }
       },
       "required": [
@@ -248,6 +465,190 @@
         "authority_id"
       ],
       "title": "BookingTerms",
+      "type": "object"
+    },
+    "CouncilFact": {
+      "additionalProperties": false,
+      "description": "One fact about a council's register office: a phone number, an email\naddress, or a fee for giving notice.\n\nEach fact is its own record so it carries its own source page and\nverbatim snippet (project rule 2). A notice fee follows the same rules as\na ceremony fee: no amount without a validity period (project rule 3).",
+      "properties": {
+        "amount_gbp": {
+          "anyOf": [
+            {
+              "maximum": 1000000.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount Gbp"
+        },
+        "authority_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "day_type": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type"
+        },
+        "day_type_normalised": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/NormalisedDay"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day Type Normalised"
+        },
+        "fact": {
+          "enum": [
+            "phone",
+            "email",
+            "notice_fee"
+          ],
+          "title": "Fact",
+          "type": "string"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        },
+        "validity_basis": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ValidityBasis"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "validity_text": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Validity Text"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "authority_id",
+        "fact"
+      ],
+      "title": "CouncilFact",
       "type": "object"
     },
     "ExtractionConfidence": {
@@ -903,8 +1304,99 @@
       "title": "Room",
       "type": "object"
     },
+    "RoomFact": {
+      "additionalProperties": false,
+      "description": "A yes/no fact the council states about one or more of its rooms:\nstep-free access, whether music is allowed, whether couples may say\npersonal vows.\n\nA council often states this once for several rooms (\"all our ceremony\nrooms are on the ground floor\"); ``room_ids`` lists the rooms the\nstatement covers, so one snippet supports each of them.",
+      "properties": {
+        "authority_id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Authority Id",
+          "type": "string"
+        },
+        "condition": {
+          "anyOf": [
+            {
+              "maxLength": 20000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Condition"
+        },
+        "fact": {
+          "enum": [
+            "step_free_access",
+            "music",
+            "personal_vows"
+          ],
+          "title": "Fact",
+          "type": "string"
+        },
+        "fetched_at": {
+          "format": "date-time",
+          "title": "Fetched At",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 120,
+          "minLength": 2,
+          "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "meta": {
+          "$ref": "#/$defs/RecordMeta"
+        },
+        "room_ids": {
+          "items": {
+            "maxLength": 120,
+            "minLength": 2,
+            "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Room Ids",
+          "type": "array"
+        },
+        "source_snippet": {
+          "maxLength": 20000,
+          "minLength": 1,
+          "title": "Source Snippet",
+          "type": "string"
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "source_url",
+        "source_snippet",
+        "fetched_at",
+        "id",
+        "authority_id",
+        "room_ids",
+        "fact",
+        "value"
+      ],
+      "title": "RoomFact",
+      "type": "object"
+    },
     "ValidityBasis": {
-      "description": "How a fee's validity period was obtained.\n\n``stated_date`` means the page gave exact dates. ``fee_year`` means the page\ngave a two-year label (for example ``2026-27``) and the pipeline applied the\ndocumented UK financial-year convention: 1 April to 31 March. ``as_verified``\nmeans the page gives an amount but no date or fee-year at all; ``valid_from``\nis then the date the page was fetched (a fact we can verify, not a guess\nabout the council's own effective date), and ``valid_to`` stays null\n(ongoing) until the next re-check either confirms or changes the amount.",
+      "description": "How a fee's validity period was obtained.\n\n``stated_date`` means the page gave exact dates. ``fee_year`` means the page\ngave a two-year label (for example ``2026-27``) and the pipeline applied the\ndocumented UK financial-year convention: 1 April to 31 March. ``as_verified``\nmeans the page gives an amount but no date or fee-year at all; ``valid_from``\nis then today's date - the date we're recording the fee as current (a fact\nwe can verify, not a guess about the council's own effective date) - and\n``valid_to`` stays null (ongoing) until the next re-check either confirms\nor changes the amount.",
       "enum": [
         "stated_date",
         "fee_year",

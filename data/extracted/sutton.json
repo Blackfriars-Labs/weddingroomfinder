@@ -62,7 +62,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "Honeywood Drawing Room 40 guests.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.sutton.gov.uk/sites/default/files/2026-06/hwood.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -92,10 +92,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "seating for up to 50 guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.sutton.gov.uk/sites/default/files/2026-08/iframe%20%281%29.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -125,10 +125,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "designed for intimate gatherings with up to 6 guests",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.sutton.gov.uk/sites/default/files/2026-08/iframe%20%282%29.png",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -158,10 +158,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "the room seats 40 guests plus the couple to be",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Honeywood_House.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -191,10 +191,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 160,
+      "capacity_source_snippet": "160 for licensed ceremonies, 236 for wedding receptions",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63d2989b2d4c0421d7d241d5/0e8e4f5c-1c66-4d5e-9030-0727147ddf06/DSC00026-2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -224,10 +224,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 144,
+      "capacity_source_snippet": "up to 144 seated for civil ceremonies",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://grangerestaurant.co.uk/assets/frontend/images/new/civil-8.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -260,7 +260,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://hub.theconfettigroup.co.uk/images/870413/normal/1200x800/the-oaks-sports-centre-ltd-sm5-4an_bcde8b24bb0bede5648b8b03b90ed4ba.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -273,7 +273,282 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-drawing-room-monday-friday-9726ac20",
+      "room_id": "sutton-room-honeywood-drawing-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-drawing-room-saturday-c0eed6b8",
+      "room_id": "sutton-room-honeywood-drawing-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-drawing-room-sunday-6a07de76",
+      "room_id": "sutton-room-honeywood-drawing-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "800.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-museum-monday-friday-2df96090",
+      "room_id": "sutton-room-honeywood-museum",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-museum-saturday-f20fb608",
+      "room_id": "sutton-room-honeywood-museum",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/honeywood-museum",
+      "source_snippet": "Monday - Friday £600 + £50 booking fee; Saturday £700 + £50 booking fee; Sunday £800 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-honeywood-museum-sunday-215af68c",
+      "room_id": "sutton-room-honeywood-museum",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "800.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oaks-room",
+      "source_snippet": "Monday - Friday £310 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-the-oaks-room-monday-friday-076d22e9",
+      "room_id": "sutton-room-the-oaks-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "310.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oaks-room",
+      "source_snippet": "Saturday £410 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-the-oaks-room-saturday-f2873cc2",
+      "room_id": "sutton-room-the-oaks-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "410.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/lavender-room",
+      "source_snippet": "Monday - Friday £210 + £50 booking fee",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-the-lavender-room-monday-friday-b1702e18",
+      "room_id": "sutton-room-the-lavender-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "210.00",
+      "time_band": null,
+      "includes": "plus £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.grangerestaurant.co.uk/assets/frontend/pdf/the-grange-weddings-brochure-2021.pdf",
+      "source_snippet": "Civil Ceremony Room Hire £300.00",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sutton-room-the-grange-fee-a9ea2d3f",
+      "room_id": "sutton-room-the-grange",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "300.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony",
@@ -302,5 +577,105 @@
   "notice_guidance": [],
   "warnings": [
     "booking terms amendment fee omitted: no explicit valid_from"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony",
+      "source_snippet": "please contact the Register Office at 020 8770 6790.",
+      "fetched_at": "2026-11-07T12:28:14.202890Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sutton-phone-7996f7659c",
+      "authority_id": "sutton",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8770 6790",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony",
+      "source_snippet": "please contact the Register Office directly register.office@sutton.gov.uk",
+      "fetched_at": "2026-11-07T12:28:14.202890Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sutton-email-8778edad60",
+      "authority_id": "sutton",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@sutton.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/giving-notice-marriage-or-civil-partnership/book-appointment-give-notice",
+      "source_snippet": "the notice fee (per person) is £46.50 or £63.00 depending on your immigration status",
+      "fetched_at": "2026-12-18T23:23:45.166956Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sutton-notice-fee-59c2b9d35c",
+      "authority_id": "sutton",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/giving-notice-marriage-or-civil-partnership/book-appointment-give-notice",
+      "source_snippet": "the notice fee (per person) is £46.50 or £63.00 depending on your immigration status",
+      "fetched_at": "2026-12-18T23:23:45.166956Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sutton-notice-fee-3e9ce2dcff",
+      "authority_id": "sutton",
+      "fact": "notice_fee",
+      "label": "per person, depending on your immigration status",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63.00",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

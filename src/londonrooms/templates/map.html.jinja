@@ -1,0 +1,112 @@
+{% extends "base.html.jinja" %}
+{% block title %}Map — WeddingRoomFinder{% endblock %}
+{% block head %}
+{# Leaflet 1.9.4 (BSD-2-Clause, see vendor/leaflet-1.9.4/LICENSE), served from this site. #}
+<link rel="stylesheet" href="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=">
+{% endblock %}
+{% from "_where.html.jinja" import where_fields with context %}
+{% from "_budget.html.jinja" import budget_field with context %}
+{% block content %}
+{% set pinned = map_sites | map(attribute="rooms") | map("length") | sum %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Map</p>
+  <h1>Ceremony rooms on the map</h1>
+  <p class="lede">Each pin is a venue with its lowest fee. Click a pin to see each room there.</p>
+</section>
+
+<section class="panel">
+  <div class="map-toolbar">
+    <div class="map-filters" role="search" aria-label="Find a room on the map">
+      <div class="field">
+        <label class="field-label" for="map-date">Ceremony date</label>
+        <input type="date" id="map-date" aria-describedby="map-date-error">
+        <span class="field-error" id="map-date-error" role="alert" hidden>Enter a full date (day, month and year).</span>
+      </div>
+      <div class="field">
+        <label class="field-label" for="map-guests">Guests</label>
+        <input type="number" id="map-guests" min="1" step="1" inputmode="numeric" placeholder="e.g. 60">
+      </div>
+      {{ where_fields("map-council", "map-near") }}
+      <div class="budget-row">
+        {{ budget_field("map-budget-min", "map-budget") }}
+        <label class="check-field" for="map-open-only">
+          <input type="checkbox" id="map-open-only" checked>
+          <span>Only rooms open that day</span>
+        </label>
+      </div>
+      <fieldset class="type-filter">
+        <legend class="field-label">Kind of ceremony</legend>
+        <div class="type-chips">
+          {% for value, label in room_type_labels.items() %}
+          <span class="type-chip-wrap">
+            <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
+              <input type="checkbox" data-room-type="{{ value }}" checked>
+              <span>{{ label }}</span>
+            </label>
+            <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
+          </span>
+          {% endfor %}
+        </div>
+      </fieldset>
+      <div class="map-summary" aria-live="polite">
+        <p class="quick-result" id="map-result"></p>
+        <button type="button" class="quick-clear" id="map-clear" hidden>Clear search</button>
+        <p class="quick-hidden" id="map-hidden"></p>
+      </div>
+    </div>
+    <details class="how-to">
+      <summary>How the map works</summary>
+      <div class="how-to-body">
+    <p class="toolbar-hint">
+      Pins show the lowest fee for a ceremony with guests: statutory two-witness ceremonies are left
+      out unless that is all a venue offers (grey pins). Numbered circles group nearby venues: click
+      one to zoom in.
+    </p>
+    <p class="toolbar-hint">
+      With a date, only rooms that hold ceremonies on that day of the week are shown and pins show
+      that day's fee; check your exact date with the council. Rooms whose council does not publish
+      the capacity or fee are left out when you search by guests or budget.
+    </p>
+    <p class="toolbar-hint" id="map-placed">
+      {{ pinned }} of {{ site.index_rows | length }} rooms placed at {{ map_sites | length }} venues.
+      Pins sit at the centre of the venue's postcode, so they are approximate.
+    </p>
+      </div>
+    </details>
+  </div>
+  <div id="room-map" class="room-map" role="region" aria-label="Map of ceremony rooms"></div>
+</section>
+
+{% if unmapped_rows %}
+<section class="section">
+  <details class="unmapped">
+    <summary>Not on the map yet ({{ unmapped_rows | length }} room{{ "s" if unmapped_rows | length != 1 }})</summary>
+    <p class="muted">
+      The council does not publish a postcode for these rooms, or their building's postcode
+      has not been approved yet. They are still in the <a href="../index.html">comparison table</a>.
+    </p>
+    <ul class="unmapped-list">
+      {% for row in unmapped_rows %}
+      <li>
+        <a href="../rooms/{{ row.room_id }}/index.html">{{ row.room_name }}</a>
+        <span class="muted">· {{ row.authority_name }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+</section>
+{% endif %}
+
+<script id="room-type-descriptions" type="application/json">{{ room_type_descriptions | tojson }}</script>
+<script id="map-data" type="application/json">{{ map_sites | tojson }}</script>
+<script id="map-unmapped" type="application/json">{{ unmapped_json | tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="></script>
+<script src="{{ static_prefix }}/static/dates.js" defer></script>
+<script src="{{ static_prefix }}/static/budget.js" defer></script>
+<script src="{{ static_prefix }}/static/near.js" defer></script>
+<script src="{{ static_prefix }}/static/map.js" defer></script>
+{% endblock %}

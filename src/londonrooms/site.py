@@ -14,38 +14,68 @@ lookup on the index page. No client-side framework; see the README for why.
 
 from __future__ import annotations
 
+import base64
+import hashlib
+import math
 import re
 import shutil
 from collections import defaultdict
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup
 
 from londonrooms.constants import (
+    GOV_UK_FROM_ABROAD_URL,
     GOV_UK_GIVE_NOTICE_URL,
     GOV_UK_MARRIAGE_VENUES_URL,
+    GOV_UK_NOTICE_DOCUMENTS_URL,
+    GOV_UK_PLAN_CEREMONY_URL,
+    GUIDE_CHECKED_ON,
     HOW_TO_USE_NOTE,
     SITE_DISCLAIMER,
 )
-from londonrooms.models import Authority, BookingTerms, FeeEntry, NoticeGuidance, RecordStatus, Room
+from londonrooms.fee_view import (
+    ALL_DAYS,
+    TABLE_COLUMNS,
+    FeeOption,
+    OpenDays,
+    TableCell,
+    fee_options,
+    money,
+    open_days,
+    table_cell,
+)
+from londonrooms.locations import (
+    GeocodeCache,
+    LocationEntry,
+    approved_entries_by_room,
+    room_postcode,
+)
+from londonrooms.models import (
+    ApprovedVenueFee,
+    Authority,
+    BookingTerms,
+    CouncilFact,
+    FeeEntry,
+    NoticeGuidance,
+    RecordStatus,
+    Room,
+    RoomFact,
+)
+from londonrooms.photos import PhotoStore, write_web_photos
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
-
-#: Canonical weekly order; "bank_holiday" is handled separately since it is
-#: not a day of the week and never implied by a "Monday to Friday"-style range.
-_DAY_ORDER = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
-_MONDAY_TO_THURSDAY_DAYS = {"monday", "tuesday", "wednesday", "thursday"}
-_FRIDAY_DAYS = {"friday"}
-_SATURDAY_DAYS = {"saturday"}
-_SUNDAY_OR_BANK_HOLIDAY_DAYS = {"sunday", "bank_holiday"}
-_DAY_RANGE_RE = re.compile(
-    r"(monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
-    r"\s*(?:to|-|–|—)\s*"
-    r"(monday|tuesday|wednesday|thursday|friday|saturday|sunday)"
+from londonrooms.room_types import (
+    ROOM_TYPE_DESCRIPTIONS,
+    RoomType,
+    RoomTypeEntry,
+    approved_types_by_room,
 )
 
 _TEMPLATES_DIR = Path(__file__).parent / "templates"
@@ -57,12 +87,34 @@ class SiteError(Exception):
 
 
 @dataclass
+class FactView:
+    """One yes/no fact about a room, with where it comes from."""
+
+    value: bool
+    source_url: str
+    condition: str | None = None
+    #: The council's words, shown as a tooltip.
+    snippet: str | None = None
+
+
+#: Room facts shown on room pages, in display order: (key, label, Room field).
+ROOM_FACTS: tuple[tuple[str, str, str], ...] = (
+    ("step_free_access", "Step-free access", "step_free_access"),
+    ("music", "Music allowed", "music_allowed"),
+    ("personal_vows", "Personal vows allowed", "personal_vows_allowed"),
+)
+
+
+@dataclass
 class RoomPage:
     """A room and the fees/notices that reference it."""
 
     room: Room
     fees: list[FeeEntry] = field(default_factory=list)
     notices: list[NoticeGuidance] = field(default_factory=list)
+    #: Step-free access, music, personal vows: the room record's own value when
+    #: it has one, else a verified RoomFact. Absent when nothing is stated.
+    facts: dict[str, FactView] = field(default_factory=dict)
 
 
 @dataclass
@@ -72,6 +124,22 @@ class AuthorityPage:
     authority: Authority
     rooms: list[RoomPage] = field(default_factory=list)
     booking_terms: BookingTerms | None = None
+    #: Registrar-attendance fees for ceremonies at approved (licensed) venues.
+    approved_venue_fees: list[ApprovedVenueFee] = field(default_factory=list)
+    #: Verified phone numbers, email addresses and notice fees.
+    council_facts: list[CouncilFact] = field(default_factory=list)
+
+    @property
+    def phones(self) -> list[CouncilFact]:
+        return [f for f in self.council_facts if f.fact == "phone"]
+
+    @property
+    def emails(self) -> list[CouncilFact]:
+        return [f for f in self.council_facts if f.fact == "email"]
+
+    @property
+    def notice_fees(self) -> list[CouncilFact]:
+        return [f for f in self.council_facts if f.fact == "notice_fee"]
 
     @property
     def authority_id(self) -> str:
@@ -94,8 +162,158 @@ class IndexRow:
     sunday_bank_holiday_fee: Decimal | None
     registrar_fee: Decimal | None
     address: str
-    first_availability: str
-    available_days: list[str]
+    building_name: str | None
+    #: Days the room holds ceremonies, and days where the council contradicts itself.
+    open: OpenDays
+    #: Every priced fee with its days and validity, for the date search.
+    options: list[FeeOption] = field(default_factory=list)
+    #: The four day-column cells (Mon–Thu, Fri, Sat, Sun / bank holiday).
+    cells: list[TableCell] = field(default_factory=list)
+    #: Map pin, only when a postcode is known *and* geocoded; never guessed.
+    postcode: str | None = None
+    lat: float | None = None
+    lng: float | None = None
+    #: "room_record" (postcode on the verified record) or "location_file"
+    #: (approved entry in data/locations.yaml).
+    location_basis: str | None = None
+    location_source_url: str | None = None
+    #: Approved entry in data/room_types.yaml; None until a human approves one.
+    room_type: RoomType | None = None
+    #: Where to check a date and book: the council's booking page, else its
+    #: registration service page.
+    booking_url: str | None = None
+
+    @property
+    def area(self) -> str:
+        return area_of(self.authority_id)
+
+    @property
+    def available_days(self) -> list[str]:
+        return self.open.days
+
+    @property
+    def options_json(self) -> list[list[Any]]:
+        return [option.to_json() for option in self.options]
+
+    @property
+    def day_fees(self) -> list[tuple[str, Decimal | None]]:
+        return [
+            ("Mon–Thu", self.monday_to_thursday_fee),
+            ("Friday", self.friday_fee),
+            ("Saturday", self.saturday_fee),
+            ("Sun / bank holiday", self.sunday_bank_holiday_fee),
+        ]
+
+    @property
+    def price_from(self) -> PriceFrom | None:
+        """The cheapest price in the table cells, for cards: "from £X"."""
+        priced = [cell for cell in self.cells if cell.amount is not None]
+        if not priced:
+            return None
+        amounts = {cell.amount for cell in priced}
+        lowest = min(amounts)  # type: ignore[type-var]
+        return PriceFrom(
+            amount=lowest,  # type: ignore[arg-type]
+            several=len(amounts) > 1 or any(cell.several for cell in priced),
+            excludes_hire=any(cell.excludes_hire for cell in priced if cell.amount == lowest),
+            stale=all(cell.stale for cell in priced),
+        )
+
+    @property
+    def lowest_day_fee(self) -> Decimal | None:
+        """The cheapest stated day fee (registrar attendance fee excluded)."""
+        stated = [amount for _, amount in self.day_fees if amount is not None]
+        return min(stated) if stated else None
+
+
+@dataclass(frozen=True)
+class PriceFrom:
+    """A room's cheapest current price, as cards show it."""
+
+    amount: Decimal
+    #: Other days or kinds of ceremony cost more: say "from".
+    several: bool
+    #: The cheapest price leaves out venue hire.
+    excludes_hire: bool
+    #: Only last-published (ended or not yet started) fees are known.
+    stale: bool
+
+
+#: Parts of London, as the London Plan's five sub-regions draw them. Used only
+#: to group councils in the search; a council missing here goes under "Other".
+LONDON_AREAS: dict[str, tuple[str, ...]] = {
+    "Central": (
+        "camden", "city-of-london", "islington", "kensington-and-chelsea",
+        "lambeth", "southwark", "westminster",
+    ),
+    "East": (
+        "barking-and-dagenham", "bexley", "greenwich", "hackney", "havering",
+        "lewisham", "newham", "redbridge", "tower-hamlets", "waltham-forest",
+    ),
+    "North": ("barnet", "enfield", "haringey"),
+    "South": (
+        "bromley", "croydon", "kingston-upon-thames", "merton",
+        "richmond-upon-thames", "sutton", "wandsworth",
+    ),
+    "West": (
+        "brent", "ealing", "hammersmith-and-fulham", "harrow", "hillingdon", "hounslow",
+    ),
+}  # fmt: skip
+
+
+def area_of(authority_id: str) -> str:
+    for area, ids in LONDON_AREAS.items():
+        if authority_id in ids:
+            return area
+    return "Other"
+
+
+@dataclass(frozen=True)
+class AreaCouncil:
+    name: str
+    #: False when no rooms of this council are published yet.
+    covered: bool
+    #: Name of the covered council whose register office serves this one, if any.
+    served_by: str | None = None
+
+
+@dataclass(frozen=True)
+class CouncilArea:
+    name: str
+    councils: list[AreaCouncil]
+
+
+def _council_areas(registry: Registry, covered_ids: set[str]) -> list[CouncilArea]:
+    grouped: dict[str, list[AreaCouncil]] = {}
+    served = _served_elsewhere(registry, covered_ids)
+    for authority in registry.authorities:
+        grouped.setdefault(area_of(authority.id), []).append(
+            AreaCouncil(
+                name=authority.name,
+                covered=authority.id in covered_ids,
+                served_by=served.get(authority.name),
+            )
+        )
+    order = [*LONDON_AREAS, "Other"]
+    return [
+        CouncilArea(
+            name=area,
+            councils=sorted(grouped[area], key=lambda c: short_council(c.name).casefold()),
+        )
+        for area in order
+        if area in grouped
+    ]
+
+
+def _served_elsewhere(registry: Registry, covered_ids: set[str]) -> dict[str, str]:
+    """Uncovered council name -> name of the covered council whose register
+    office serves it (from the registry's ``served_by``)."""
+    names = {a.id: a.name for a in registry.authorities}
+    return {
+        a.name: names[a.served_by]
+        for a in registry.authorities
+        if a.id not in covered_ids and a.served_by in covered_ids
+    }
 
 
 @dataclass
@@ -105,65 +323,60 @@ class SiteData:
     authorities: list[AuthorityPage]
     index_rows: list[IndexRow]
     generated_at: datetime
+    #: Registry authorities with no published rooms yet (names), so the site can say so.
+    uncovered: list[str] = field(default_factory=list)
+    #: Councils with no rooms of their own whose ceremonies another covered
+    #: council holds: (council name, serving council name).
+    served_elsewhere: list[tuple[str, str]] = field(default_factory=list)
+    #: Every registry council grouped by part of London, for the "where" search.
+    areas: list[CouncilArea] = field(default_factory=list)
+
+    @property
+    def row_by_id(self) -> dict[str, IndexRow]:
+        return {row.room_id: row for row in self.index_rows}
+
+    @property
+    def room_type_by_id(self) -> dict[str, RoomType]:
+        return {row.room_id: row.room_type for row in self.index_rows if row.room_type}
+
+    @property
+    def fee_count(self) -> int:
+        return sum(len(r.fees) for page in self.authorities for r in page.rooms)
+
+    @property
+    def read_dates(self) -> tuple[date, date] | None:
+        """Oldest and newest date a published room or fee was read from its page."""
+        dates = [
+            record.fetched_at.date()
+            for page in self.authorities
+            for room_page in page.rooms
+            for record in [room_page.room, *room_page.fees]
+        ]
+        return (min(dates), max(dates)) if dates else None
+
+    @property
+    def budget_ceiling(self) -> int:
+        """Top of the budget slider: the dearest fee still valid when the site
+        was built, rounded up to the next £100 (a typed budget can go higher)."""
+        today = self.generated_at.date()
+        amounts = [
+            option.amount
+            for row in self.index_rows
+            for option in row.options
+            if option.days and (option.valid_to is None or option.valid_to >= today)
+        ]
+        if not amounts:
+            return 1000
+        return max(100, math.ceil(max(amounts) / 100) * 100)
 
 
-def _expand_day_text(text: str) -> set[str]:
-    """Canonical day tokens implied by one free-text ``bookable_days`` entry."""
-    lowered = text.lower()
-    days: set[str] = set()
-    if "bank holiday" in lowered:
-        days.add("bank_holiday")
-    match = _DAY_RANGE_RE.search(lowered)
-    if match:
-        start, end = _DAY_ORDER.index(match.group(1)), _DAY_ORDER.index(match.group(2))
-        if start <= end:
-            days.update(_DAY_ORDER[start : end + 1])
-        else:
-            days.update(_DAY_ORDER[start:] + _DAY_ORDER[: end + 1])
-        return days
-    for day in _DAY_ORDER:
-        if day in lowered:
-            days.add(day)
-    return days
-
-
-def _available_days(room: Room, fees: list[FeeEntry]) -> list[str]:
-    """Days a room is known to be bookable on, from its fees and its own text."""
-    days: set[str] = set()
-    for fee in fees:
-        if fee.day_type_normalised:
-            days.update(fee.day_type_normalised)
-    if room.bookable_days:
-        for text in room.bookable_days:
-            days.update(_expand_day_text(text))
-    order = [*_DAY_ORDER, "bank_holiday"]
-    return sorted(days, key=order.index)
-
-
-def _fee_bucket_amount(fees: list[FeeEntry], bucket_days: set[str]) -> Decimal | None:
-    """The lowest current (earliest valid_from) fee per day_type overlapping ``bucket_days``.
-
-    A room can have more than one price for the same bucket (different day_types,
-    or a daytime/evening time_band on the same day_type); showing a single plain
-    number means picking one, so this takes the cheapest of the currently-applicable
-    options rather than inventing or arbitrarily picking the first.
-    """
-    best: dict[tuple[str | None, str | None], FeeEntry] = {}
-    for fee in fees:
-        if fee.amount_gbp is None or not fee.day_type_normalised:
-            continue
-        if not (set(fee.day_type_normalised) & bucket_days):
-            continue
-        key = (fee.day_type, fee.time_band)
-        current = best.get(key)
-        if current is None or (
-            fee.valid_from is not None
-            and (current.valid_from is None or fee.valid_from < current.valid_from)
-        ):
-            best[key] = fee
-    if not best:
-        return None
-    return min(fee.amount_gbp for fee in best.values() if fee.amount_gbp is not None)
+def short_council(name: str) -> str:
+    """ "London Borough of Hackney" -> "Hackney", "City of London Corporation" ->
+    "City of London": the full name stays on the council page."""
+    for prefix in ("London Borough of ", "Royal Borough of "):
+        if name.startswith(prefix):
+            return name[len(prefix) :]
+    return name.removesuffix(" Corporation")
 
 
 def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
@@ -174,22 +387,64 @@ def _registrar_attendance_fee_amount(fees: list[FeeEntry]) -> Decimal | None:
     return None
 
 
-def _first_availability_display(fees: list[FeeEntry]) -> str:
-    dates = [fee.valid_from for fee in fees if fee.valid_from is not None]
-    return min(dates).isoformat() if dates else "not stated"
+def _room_facts(room: Room, room_facts: list[RoomFact]) -> dict[str, FactView]:
+    """Merge the room record's own yes/no fields with verified room facts.
+
+    The room record wins: it was read from the room's own page. A room fact
+    fills a gap; if two facts disagree, neither is shown (never guess).
+    """
+    merged: dict[str, FactView] = {}
+    for key, _label, field_name in ROOM_FACTS:
+        own = getattr(room, field_name)
+        if own is not None:
+            merged[key] = FactView(value=own, source_url=str(room.source_url))
+            continue
+        matching = [f for f in room_facts if f.fact == key]
+        if matching and len({f.value for f in matching}) == 1:
+            chosen = matching[0]
+            merged[key] = FactView(
+                value=chosen.value,
+                source_url=str(chosen.source_url),
+                condition=chosen.condition,
+                snippet=chosen.source_snippet,
+            )
+    return merged
 
 
 def _format_room_address(room: Room) -> str:
     parts = [part for part in (room.building_name, room.address, room.postcode) if part]
-    return ", ".join(parts) if parts else "not stated"
+    return ", ".join(parts) if parts else ""
 
 
-def _build_index_rows(authorities: list[AuthorityPage]) -> list[IndexRow]:
+def _booking_url(authority: Authority) -> str | None:
+    if authority.booking_page_urls:
+        return str(authority.booking_page_urls[0])
+    if authority.registration_service_url:
+        return str(authority.registration_service_url)
+    return None
+
+
+def _build_index_rows(
+    authorities: list[AuthorityPage],
+    locations: list[LocationEntry],
+    geocode: GeocodeCache,
+    room_types: list[RoomTypeEntry],
+    today: date,
+) -> list[IndexRow]:
+    approved = approved_entries_by_room(locations)
+    types = approved_types_by_room(room_types)
     rows: list[IndexRow] = []
     for page in authorities:
         for room_page in page.rooms:
             room = room_page.room
             fees = room_page.fees
+            located = room_postcode(room, approved)
+            options = fee_options(fees)
+            days = open_days(room, options)
+            cells = [
+                table_cell(options, col_days, today, days.unclear) for _, col_days in TABLE_COLUMNS
+            ]
+            point = geocode.get(located.postcode) if located else None
             rows.append(
                 IndexRow(
                     authority_name=page.authority.name,
@@ -198,14 +453,23 @@ def _build_index_rows(authorities: list[AuthorityPage]) -> list[IndexRow]:
                     room_name=room.room_name,
                     image_url=str(room.image_url) if room.image_url is not None else None,
                     capacity_total=room.capacity_total,
-                    monday_to_thursday_fee=_fee_bucket_amount(fees, _MONDAY_TO_THURSDAY_DAYS),
-                    friday_fee=_fee_bucket_amount(fees, _FRIDAY_DAYS),
-                    saturday_fee=_fee_bucket_amount(fees, _SATURDAY_DAYS),
-                    sunday_bank_holiday_fee=_fee_bucket_amount(fees, _SUNDAY_OR_BANK_HOLIDAY_DAYS),
+                    monday_to_thursday_fee=cells[0].amount,
+                    friday_fee=cells[1].amount,
+                    saturday_fee=cells[2].amount,
+                    sunday_bank_holiday_fee=cells[3].amount,
                     registrar_fee=_registrar_attendance_fee_amount(fees),
                     address=_format_room_address(room),
-                    first_availability=_first_availability_display(fees),
-                    available_days=_available_days(room, fees),
+                    building_name=room.building_name,
+                    open=days,
+                    options=options,
+                    cells=cells,
+                    postcode=located.postcode if located else None,
+                    lat=point.lat if point else None,
+                    lng=point.lng if point else None,
+                    location_basis=located.basis if located else None,
+                    location_source_url=located.source_url if located else None,
+                    room_type=types.get(room.id),
+                    booking_url=_booking_url(page.authority),
                 )
             )
     return rows
@@ -220,7 +484,15 @@ def _assert_verified(authority_id: str, records: list[Any]) -> None:
             )
 
 
-def load_site_data(verified_dir: Path, registry: Registry) -> SiteData:
+def load_site_data(
+    verified_dir: Path,
+    registry: Registry,
+    *,
+    locations: list[LocationEntry] | None = None,
+    geocode: GeocodeCache | None = None,
+    room_types: list[RoomTypeEntry] | None = None,
+    today: date | None = None,
+) -> SiteData:
     """Read every ``data/verified/<authority>.json`` file into render-ready pages."""
     paths = sorted(verified_dir.glob("*.json"))
     if not paths:
@@ -247,26 +519,59 @@ def load_site_data(verified_dir: Path, registry: Registry) -> SiteData:
         for notice in records.notice_guidance:
             notices_by_room[notice.room_id].append(notice)
 
+        facts_by_room: dict[str, list[RoomFact]] = defaultdict(list)
+        for room_fact in records.room_facts:
+            for room_id in room_fact.room_ids:
+                facts_by_room[room_id].append(room_fact)
+
         room_pages = [
             RoomPage(
                 room=room,
                 fees=sorted(fees_by_room.get(room.id, []), key=lambda f: f.day_type or ""),
                 notices=notices_by_room.get(room.id, []),
+                facts=_room_facts(room, facts_by_room.get(room.id, [])),
             )
             for room in sorted(records.rooms, key=lambda r: r.room_name.casefold())
         ]
         booking_terms = records.booking_terms[0] if records.booking_terms else None
 
         authorities.append(
-            AuthorityPage(authority=authority, rooms=room_pages, booking_terms=booking_terms)
+            AuthorityPage(
+                authority=authority,
+                rooms=room_pages,
+                booking_terms=booking_terms,
+                approved_venue_fees=list(records.approved_venue_fees),  # council's own order
+                council_facts=list(records.council_facts),
+            )
         )
 
     authorities.sort(key=lambda page: page.authority.name.casefold())
+    covered = {page.authority_id for page in authorities}
     return SiteData(
         authorities=authorities,
-        index_rows=_build_index_rows(authorities),
+        index_rows=_build_index_rows(
+            authorities,
+            locations or [],
+            geocode or GeocodeCache(),
+            room_types or [],
+            (today or datetime.now(UTC).date()),
+        ),
         generated_at=datetime.now(UTC),
+        uncovered=sorted(
+            a.name
+            for a in registry.authorities
+            if a.id not in covered and a.name not in _served_elsewhere(registry, covered)
+        ),
+        served_elsewhere=sorted(_served_elsewhere(registry, covered).items()),
+        areas=_council_areas(registry, covered),
     )
+
+
+def _gbp(value: Decimal | None) -> Markup:
+    """A pound amount, or nothing at all when the council does not state one (never a 0)."""
+    if value is None:
+        return Markup("")
+    return Markup("£{}").format(format(value, ",.2f"))
 
 
 def _environment() -> Environment:
@@ -276,22 +581,168 @@ def _environment() -> Environment:
         trim_blocks=True,
         lstrip_blocks=True,
     )
-    env.filters["yesno"] = lambda value: (
-        "Not stated" if value is None else ("Yes" if value else "No")
-    )
-    env.filters["money"] = lambda value: "not stated" if value is None else format(value, ",.2f")
+    env.filters["yesno"] = lambda value: "" if value is None else ("Yes" if value else "No")
+    env.filters["gbp"] = _gbp
+    env.filters["money"] = lambda value: "" if value is None else format(value, ",.2f")
+    env.filters["price"] = lambda value: "" if value is None else money(value)
+    env.filters["short_council"] = short_council
+    env.filters["nicedate"] = _nice_date
+    env.filters["validity"] = _validity_text
+    env.filters["fee_order"] = _fee_order
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
         how_to_use_note=HOW_TO_USE_NOTE,
+        room_type_descriptions={t.value: d for t, d in ROOM_TYPE_DESCRIPTIONS.items()},
+        room_type_labels={t.value: t.label for t in RoomType},
         gov_uk_marriage_venues_url=GOV_UK_MARRIAGE_VENUES_URL,
         gov_uk_give_notice_url=GOV_UK_GIVE_NOTICE_URL,
+        gov_uk_plan_ceremony_url=GOV_UK_PLAN_CEREMONY_URL,
+        gov_uk_notice_documents_url=GOV_UK_NOTICE_DOCUMENTS_URL,
+        gov_uk_from_abroad_url=GOV_UK_FROM_ABROAD_URL,
+        guide_checked_on=GUIDE_CHECKED_ON,
     )
     return env
+
+
+def _nice_date(value: date | datetime | None) -> str:
+    """1 April 2026."""
+    return "" if value is None else value.strftime("%-d %B %Y")
+
+
+def _validity_text(fee: Any, others: list[Any] | None = None) -> str:
+    """Plain validity for couples: "1 Apr 2026 to 31 Mar 2027", "From 1 Apr 2027",
+    or "Current price (checked 15 November 2026)" when the council gives no date.
+
+    With ``others`` (the room's other fees), an open-ended fee that a later fee
+    for the same days replaces says so: "From 1 April 2026 until 31 March 2027".
+    """
+    if fee.valid_from is None:
+        return ""
+    if fee.valid_to is None and others:
+        later = [
+            o.valid_from
+            for o in others
+            if o is not fee
+            and o.valid_from is not None
+            and o.valid_from > fee.valid_from
+            and getattr(o, "day_type_normalised", None) == getattr(fee, "day_type_normalised", None)
+        ]
+        if later:
+            end = min(later) - timedelta(days=1)
+            return f"{_nice_date(fee.valid_from)} to {_nice_date(end)}"
+    if (
+        getattr(fee, "validity_basis", None) is not None
+        and fee.validity_basis.value == "as_verified"
+    ):
+        return f"Current price (checked {_nice_date(fee.valid_from)})"
+    if fee.valid_to is not None:
+        return f"{_nice_date(fee.valid_from)} to {_nice_date(fee.valid_to)}"
+    return f"From {_nice_date(fee.valid_from)}"
+
+
+def _fee_order(fees: list[Any]) -> list[Any]:
+    """Fees in week order (Monday first, bank holidays last), then by start date."""
+
+    def key(fee: Any) -> tuple[int, str, str]:
+        days = fee.day_type_normalised or []
+        first = min((ALL_DAYS.index(d) for d in days), default=len(ALL_DAYS))
+        start = fee.valid_from.isoformat() if fee.valid_from else ""
+        return (first, start, getattr(fee, "time_band", None) or "")
+
+    return sorted(fees, key=key)
 
 
 def _render(env: Environment, template_name: str, out_path: Path, **context: Any) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(env.get_template(template_name).render(**context), encoding="utf-8")
+
+
+@dataclass(frozen=True)
+class ContactForm:
+    """Where the contact form posts. The owner's address is held by the form
+    service and never reaches the site."""
+
+    url: str
+    access_key: str | None = None
+
+    def __post_init__(self) -> None:
+        if not self.url.startswith("https://"):
+            raise SiteError(f"contact form URL must use https: {self.url}")
+        if "@" in self.url or (self.access_key and "@" in self.access_key):
+            raise SiteError("contact form settings must not contain an email address")
+
+
+CONTACT_TOPICS = {
+    "wrong-fee": "A fee is wrong or out of date",
+    "room-details": "Room details are wrong (capacity, days, address)",
+    "missing": "A room or council is missing",
+    "removal": "A photo or text should be removed",
+    "other": "Something else",
+}
+
+
+#: Outside hosts the site's own scripts fetch from (privacy page lists them).
+_CONNECT_HOSTS = ("https://api.postcodes.io",)
+_INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
+
+
+def write_headers_file(out_dir: Path, contact: ContactForm | None) -> Path:
+    """Write ``_headers`` for Cloudflare Pages: security headers, and long
+    caching only for files whose names change when they do (fonts, Leaflet).
+
+    The content security policy allows scripts from this site plus each
+    inline script the built pages contain, by SHA-256 fingerprint, so an
+    injected script cannot run.
+    """
+    hashes = sorted(
+        {
+            "'sha256-"
+            + base64.b64encode(hashlib.sha256(body.encode("utf-8")).digest()).decode()
+            + "'"
+            for html in out_dir.rglob("*.html")
+            for body in _INLINE_SCRIPT_RE.findall(html.read_text(encoding="utf-8"))
+        }
+    )
+    form_origin = ""
+    if contact is not None:
+        parts = urlsplit(contact.url)
+        form_origin = f"{parts.scheme}://{parts.netloc}"
+    policy = "; ".join(
+        [
+            "default-src 'self'",
+            "script-src " + " ".join(["'self'", *hashes]),
+            # Leaflet positions the map with style attributes.
+            "style-src 'self' 'unsafe-inline'",
+            # Map tiles, and a council's own photo when no copy is saved.
+            "img-src 'self' data: https:",
+            "font-src 'self'",
+            "connect-src " + " ".join(["'self'", *_CONNECT_HOSTS, *filter(None, [form_origin])]),
+            "form-action " + " ".join(["'self'", *filter(None, [form_origin])]),
+            "frame-ancestors 'none'",
+            "base-uri 'self'",
+            "object-src 'none'",
+        ]
+    )
+    lines = [
+        "/*",
+        f"  Content-Security-Policy: {policy}",
+        "  X-Content-Type-Options: nosniff",
+        "  Referrer-Policy: strict-origin-when-cross-origin",
+        "  Permissions-Policy: geolocation=(), camera=(), microphone=(), interest-cohort=()",
+        "",
+        "/static/fonts/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "",
+        "/static/vendor/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "",
+        "/photos/*",
+        "  Cache-Control: public, max-age=604800",
+        "",
+    ]
+    path = out_dir / "_headers"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path
 
 
 @dataclass
@@ -300,15 +751,189 @@ class SiteBuildResult:
     authorities: int
     rooms: int
     fees: int
+    pinned_rooms: int = 0
+    map_sites: int = 0
 
 
-def build_site(verified_dir: Path, registry: Registry, out_dir: Path) -> SiteBuildResult:
+def _money_text(value: Decimal | None) -> str | None:
+    if value is None:
+        return None
+    text = format(value, ",.2f")
+    return text[:-3] if text.endswith(".00") else text
+
+
+def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dict[str, Any]:
+    """One room for the pages' scripts (map pop-ups, shortlist): stated values only."""
+    money = _money_text
+    return {
+        "room_id": row.room_id,
+        "room_name": row.room_name,
+        "authority_id": row.authority_id,
+        "authority_name": row.authority_name,
+        "area": row.area,
+        # Map pages live in map/, so local photos are one level up.
+        "image_url": (
+            f"../photos/thumbs/{local_photos[row.room_id]}"
+            if local_photos and row.room_id in local_photos
+            else row.image_url
+        ),
+        "capacity": row.capacity_total,
+        # Current fee per table column, with "Thu only" / "from" notes.
+        "day_fees": [
+            {
+                "label": label,
+                "amount": money(cell.amount),
+                "note": cell.note,
+                "several": cell.several,
+                "lines": list(cell.lines),
+                "changes_on": (cell.changes_on.strftime("%-d %b %Y") if cell.changes_on else None),
+            }
+            for (label, _), cell in zip(TABLE_COLUMNS, row.cells, strict=True)
+        ],
+        # Numbers for the map's search: fee per column
+        # (Mon–Thu, Fri, Sat, Sun/bank holiday) and the
+        # weekday tokens the room holds ceremonies on.
+        "options": row.options_json,
+        "available_days": row.available_days,
+        "unclear_days": row.open.unclear,
+        "building": row.building_name,
+        "registrar_fee": money(row.registrar_fee),
+        "room_type": row.room_type.value if row.room_type else None,
+        "room_type_label": row.room_type.label if row.room_type else None,
+        "booking_url": row.booking_url,
+        "address": row.address,
+        "postcode": row.postcode,
+        "location_basis": row.location_basis,
+        "location_source_url": row.location_source_url,
+    }
+
+
+def _map_sites(
+    rows: list[IndexRow], local_photos: dict[str, str] | None = None
+) -> list[dict[str, Any]]:
+    """Group pinned rooms by point: one map marker per site, with its lowest day fee."""
+    sites: dict[tuple[float, float], list[IndexRow]] = defaultdict(list)
+    for row in rows:
+        if row.lat is not None and row.lng is not None:
+            sites[(round(row.lat, 5), round(row.lng, 5))].append(row)
+
+    def money(value: Decimal | None) -> str | None:
+        if value is None:
+            return None
+        text = format(value, ",.2f")
+        return text[:-3] if text.endswith(".00") else text
+
+    result: list[dict[str, Any]] = []
+    for (lat, lng), site_rows in sites.items():
+        # A venue's pin shows its cheapest non-statutory fee: a £62 statutory
+        # slot would make a whole venue look cheaper than a real ceremony there.
+        priced = [row for row in site_rows if row.lowest_day_fee is not None]
+        non_statutory = [row for row in priced if row.room_type is not RoomType.STATUTORY]
+        fees = [row.lowest_day_fee for row in (non_statutory or priced) if row.lowest_day_fee]
+        only_statutory = bool(priced) and not non_statutory
+        result.append(
+            {
+                "lat": lat,
+                "lng": lng,
+                "lowest_fee": money(min(fees)) if fees else None,
+                "lowest_fee_value": float(min(fees)) if fees else None,
+                "only_statutory": only_statutory,
+                "rooms": [
+                    _room_json(row, local_photos)
+                    for row in sorted(site_rows, key=lambda r: r.room_name.casefold())
+                ],
+            }
+        )
+    result.sort(key=lambda site: (site["lat"], site["lng"]))
+    return result
+
+
+def build_site(
+    verified_dir: Path,
+    registry: Registry,
+    out_dir: Path,
+    *,
+    locations: list[LocationEntry] | None = None,
+    geocode: GeocodeCache | None = None,
+    room_types: list[RoomTypeEntry] | None = None,
+    photos: PhotoStore | None = None,
+    today: date | None = None,
+    contact: ContactForm | None = None,
+) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
-    data = load_site_data(verified_dir, registry)
+    data = load_site_data(
+        verified_dir,
+        registry,
+        locations=locations,
+        geocode=geocode,
+        room_types=room_types,
+        today=today,
+    )
     env = _environment()
 
     out_dir.mkdir(parents=True, exist_ok=True)
+    # Generated page folders are rebuilt from scratch, so a room or authority
+    # that is no longer verified never lingers as a stale page.
+    for generated in ("authorities", "rooms", "map", "guide", "about", "contact", "privacy"):
+        if (out_dir / generated).exists():
+            shutil.rmtree(out_dir / generated)
+    # Local web copies of room photos; anything not saved stays on its original URL.
+    photos_out = out_dir / "photos"
+    if photos is not None:
+        rooms = [room_page.room for page in data.authorities for room_page in page.rooms]
+        local_photos = write_web_photos(photos, photos.local_files(rooms), photos_out)
+    else:
+        local_photos = {}
+        if photos_out.exists():
+            shutil.rmtree(photos_out)
+
+    def photo_src(room_id: str, original: object, prefix: str, small: bool = False) -> str | None:
+        """The room's photo: the site's own copy (a small one for tables,
+        cards and lists), else the original URL."""
+        if room_id in local_photos:
+            folder = "photos/thumbs" if small else "photos"
+            return f"{prefix}/{folder}/{local_photos[room_id]}"
+        return None if original is None else str(original)
+
+    env.globals["photo_src"] = photo_src
+    env.globals["contact_form"] = contact
+    env.globals["contact_topics"] = CONTACT_TOPICS
+    env.globals["room_facts"] = ROOM_FACTS
     _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")
+    map_sites = _map_sites(data.index_rows, local_photos)
+    _render(
+        env,
+        "map.html.jinja",
+        out_dir / "map" / "index.html",
+        site=data,
+        map_sites=map_sites,
+        unmapped_rows=[row for row in data.index_rows if row.lat is None],
+        unmapped_json=[_room_json(row, local_photos) for row in data.index_rows if row.lat is None],
+        static_prefix="..",
+    )
+
+    _render(
+        env, "guide.html.jinja", out_dir / "guide" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "about.html.jinja", out_dir / "about" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "contact.html.jinja", out_dir / "contact" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
+    )
+    # Served by the host for any missing address, at any depth: root-absolute links.
+    _render(env, "404.html.jinja", out_dir / "404.html", site=data, static_prefix="")
+    _render(
+        env,
+        "shortlist.html.jinja",
+        out_dir / "shortlist" / "index.html",
+        site=data,
+        rooms_json=[_room_json(row, local_photos) for row in data.index_rows],
+        static_prefix="..",
+    )
 
     for page in data.authorities:
         authority_dir = out_dir / "authorities" / page.authority_id
@@ -336,10 +961,15 @@ def build_site(verified_dir: Path, registry: Registry, out_dir: Path) -> SiteBui
     if static_out.exists():
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
+    write_headers_file(out_dir, contact)
+    # Files the host must never serve (Finder's folder notes, editor leftovers).
+    (out_dir / ".assetsignore").write_text(".DS_Store\n._*\n*.swp\n", encoding="utf-8")
 
     return SiteBuildResult(
         out_dir=out_dir,
         authorities=len(data.authorities),
         rooms=sum(len(page.rooms) for page in data.authorities),
         fees=sum(len(room.fees) for page in data.authorities for room in page.rooms),
+        pinned_rooms=sum(len(site["rooms"]) for site in map_sites),
+        map_sites=len(map_sites),
     )

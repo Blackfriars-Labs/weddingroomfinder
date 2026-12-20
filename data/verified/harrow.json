@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:30:47.233797Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:49.223341Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,6 +22,7 @@
       "capacity_total": 50,
       "capacity_source_snippet": "The Pavillion is an ideal setting if your ceremony is for 50 guests or fewer.",
       "capacity_includes": null,
+      "image_url": "https://www.harrow.gov.uk/images/Pavilion_Altar_1.JPG",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -42,7 +43,7 @@
       "fetched_at": "2026-11-07T12:30:47.233797Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:49.223341Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -57,6 +58,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "You're allowed only 2 guests, and they will also act as your witnesses.",
       "capacity_includes": "2 guests, who also act as witnesses",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Harrow_Civic_Centre.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -69,7 +71,91 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "Ceremony in The Pavillion. (50 person capacity) Monday -Thursday: £277 Friday-Saturday: £361 Sunday & bank holidays: £711",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-the-pavilion-monday-thursday-abb43d3b",
+      "room_id": "harrow-room-the-pavilion",
+      "day_type": "Monday -Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "277.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "Ceremony in The Pavillion. (50 person capacity) Monday -Thursday: £277 Friday-Saturday: £361 Sunday & bank holidays: £711",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-the-pavilion-friday-saturday-8e0e824b",
+      "room_id": "harrow-room-the-pavilion",
+      "day_type": "Friday-Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "361.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "Ceremony in The Pavillion. (50 person capacity) Monday -Thursday: £277 Friday-Saturday: £361 Sunday & bank holidays: £711",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "harrow-room-the-pavilion-sunday-bank-holidays-91a08304",
+      "room_id": "harrow-room-the-pavilion",
+      "day_type": "Sunday & bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "711.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
@@ -77,7 +163,7 @@
       "fetched_at": "2026-11-07T12:30:45.261334Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:49.223341Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -95,5 +181,81 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/arranging-wedding-civil-partnership-ceremony",
+      "source_snippet": "The Pavilion Perceval Square College Road Harrow HA1 1GX Telephone: 020 8901 2665",
+      "fetched_at": "2026-12-18T23:23:28.728578Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:20.771842Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "harrow-phone-01c0314314",
+      "authority_id": "harrow",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "020 8901 2665",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships",
+      "source_snippet": "Telephone: 020 8901 2665 Email: register.office@harrow.gov.uk",
+      "fetched_at": "2026-11-07T12:30:47.233797Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:20.771842Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "harrow-email-3a9de72730",
+      "authority_id": "harrow",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@harrow.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees",
+      "source_snippet": "Notice of marriage / civil partnership per person £46.50",
+      "fetched_at": "2026-12-18T23:23:24.733755Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:20.771842Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "harrow-notice-fee-572cc0ece5",
+      "authority_id": "harrow",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": []
 }

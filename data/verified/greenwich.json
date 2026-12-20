@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -19,9 +19,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 36,
+      "capacity_source_snippet": "The room holds 36 guests in total. This includes witnesses, bridesmaids, groomsmen and best men.",
       "capacity_includes": null,
+      "image_url": "https://www.guymilnes.com/wp-content/smush-webp/28-10935-page/bride-entering-edwardian-room-woolwich-wedding.jpg.webp",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -39,7 +40,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -51,9 +52,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 130,
+      "capacity_source_snippet": "The Victoria Hall is a stunning venue for your special day, and can hold up to 130 guests.",
       "capacity_includes": null,
+      "image_url": "https://www.guymilnes.com/wp-content/smush-webp/28-10935-page/victoria-hall-wedding-photography-woolwich.jpg.webp",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -73,7 +75,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -100,7 +102,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -127,7 +129,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -154,7 +156,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -180,7 +182,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -209,7 +211,7 @@
       "fetched_at": "2026-11-07T12:30:13.121348Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:41.553591Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -227,5 +229,177 @@
       "validity_basis": "stated_date"
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/give-notice-your",
+      "source_snippet": "Registrars team Email: registrars@royalgreenwich.gov.uk Phone: 020 8921 5015",
+      "fetched_at": "2026-12-18T23:22:59.823425Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-phone-1c65d41cda",
+      "authority_id": "greenwich",
+      "fact": "phone",
+      "label": "Registrars team",
+      "value": "020 8921 5015",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/give-notice-your",
+      "source_snippet": "Registrars team Email: registrars@royalgreenwich.gov.uk Phone: 020 8921 5015",
+      "fetched_at": "2026-12-18T23:22:59.823425Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-email-5c3fa99f98",
+      "authority_id": "greenwich",
+      "fact": "email",
+      "label": "Registrars team",
+      "value": "registrars@royalgreenwich.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "To enquire about any of our ceremony rooms, email registrar@royalgreenwich.gov.uk .",
+      "fetched_at": "2026-12-18T23:23:03.923444Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-email-54622f35b1",
+      "authority_id": "greenwich",
+      "fact": "email",
+      "label": "Ceremony room enquiries",
+      "value": "registrar@royalgreenwich.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Notice charge per person (not subject to immigration) £46.50",
+      "fetched_at": "2026-12-18T23:23:03.923444Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-notice-fee-e78a1a8f1e",
+      "authority_id": "greenwich",
+      "fact": "notice_fee",
+      "label": "per person (not subject to immigration)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Notice charge per couple (subject to immigration) £126",
+      "fetched_at": "2026-12-18T23:23:03.923444Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-notice-fee-82827bdd52",
+      "authority_id": "greenwich",
+      "fact": "notice_fee",
+      "label": "per couple (subject to immigration)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "126",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Service Charge / 1 April 2026 to 31 March 2027 Notice appointment for 1 person on a Saturday £20.50",
+      "fetched_at": "2026-12-18T23:23:03.923444Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-notice-fee-1ed6684bbd",
+      "authority_id": "greenwich",
+      "fact": "notice_fee",
+      "label": "extra for 1 person on a Saturday",
+      "value": null,
+      "day_type": "Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "20.50",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges",
+      "source_snippet": "Notice appointment for a couple on a Saturday £36",
+      "fetched_at": "2026-12-18T23:23:03.923444Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:12.521164Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "greenwich-notice-fee-19d0c443b7",
+      "authority_id": "greenwich",
+      "fact": "notice_fee",
+      "label": "extra for a couple on a Saturday",
+      "value": null,
+      "day_type": "Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "36",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "room_facts": []
 }

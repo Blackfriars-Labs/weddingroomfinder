@@ -1,0 +1,33 @@
+{# "Where" search: a part of London or one council, and an optional postcode
+   for distances. Shared by the home page and the map. #}
+{% macro where_fields(select_id, postcode_id, extra_class="") %}
+<div class="field {{ extra_class }}">
+  <label class="field-label" for="{{ select_id }}">Where</label>
+  <select id="{{ select_id }}">
+    <option value="">All of London</option>
+    {% for area in site.areas %}
+    <optgroup label="{{ area.name }} London">
+      <option value="area:{{ area.name }}">All of {{ area.name }} London</option>
+      {% for council in area.councils %}
+      {% if council.covered %}
+      <option value="{{ council.name }}">{{ council.name | short_council }}</option>
+      {% elif council.served_by %}
+      <option value="{{ council.served_by }}">{{ council.name | short_council }} (see {{ council.served_by | short_council }})</option>
+      {% else %}
+      <option value="" disabled>{{ council.name | short_council }} (not on this site yet)</option>
+      {% endif %}
+      {% endfor %}
+    </optgroup>
+    {% endfor %}
+  </select>
+</div>
+<div class="field near-field">
+  <label class="field-label" for="{{ postcode_id }}">Near postcode</label>
+  <div class="near-input">
+    <input type="text" id="{{ postcode_id }}" autocomplete="postal-code" autocapitalize="characters" spellcheck="false"
+           maxlength="8" placeholder="e.g. SW11 1JA" aria-describedby="{{ postcode_id }}-status">
+    <button type="button" class="near-go" data-near-for="{{ postcode_id }}">Go</button>
+  </div>
+  <span class="field-status" id="{{ postcode_id }}-status" aria-live="polite"></span>
+</div>
+{% endmacro %}

@@ -32,7 +32,7 @@ import httpx
 
 from londonrooms.config import Settings, get_settings
 from londonrooms.extraction import ExtractionError, document_from_snapshot
-from londonrooms.provenance import apply_snippet_check
+from londonrooms.provenance import apply_snippet_check, check_snippet
 from londonrooms.registry import Registry, RegistryError, UrlKind
 from londonrooms.review import (
     RECORD_KINDS,
@@ -157,6 +157,24 @@ def refresh_registry(
     )
 
     report = RefreshReport(checked=len(outcomes))
+    council_texts: dict[str, list[str]] = {}
+
+    def texts_of(authority_id: str) -> list[str]:
+        """Text of the latest snapshot of every registry page of one council."""
+        if authority_id not in council_texts:
+            council_texts[authority_id] = []
+            name = registry.get(authority_id).name
+            for _, url_kind, page_url in select_urls(registry, None, [authority_id]):
+                meta = snapshot_store.latest(authority_id, page_url, url_kind)
+                if meta is None:
+                    continue
+                try:
+                    page = document_from_snapshot(snapshot_store, meta, authority_name=name)
+                except ExtractionError:
+                    continue
+                council_texts[authority_id].append(page.text)
+        return council_texts[authority_id]
+
     for (authority_id, url_kind, url), outcome in zip(selected, outcomes, strict=True):
         before = previous[(authority_id, url_kind, url)]
         after = outcome.meta
@@ -187,7 +205,17 @@ def refresh_registry(
         for record_kind, record in _records_sourced_from(verified_root, authority_id, url):
             if text is not None:
                 results = apply_snippet_check(record, text)
-                if not any(result.is_low_confidence for result in results):
+                if not results[0].is_low_confidence and all(
+                    # A room's capacity is often stated on its own page, not on
+                    # the fees page the record comes from: any of the council's
+                    # current pages may support it.
+                    not result.is_low_confidence
+                    or any(
+                        check_snippet(result.snippet, other).found
+                        for other in texts_of(authority_id)
+                    )
+                    for result in results[1:]
+                ):
                     continue
                 reason = f"source page changed; snippet no longer found on {url}"
             else:

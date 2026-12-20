@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,6 +22,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hackney_town_hall_1.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -39,7 +40,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -51,9 +52,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "the Lanchester Suite at Hackney Town Hall holds up to 30 people",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/9f2d2fef-8d88-4dc0-8069-88c6a048a913/lanchestersuite-28.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -71,7 +73,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -83,9 +85,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Theatre 100 ... Boardroom 28",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/8fa74791-4cca-4d82-8693-1cd3dd114085/Committe+Room+2.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -103,7 +106,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -115,9 +118,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 500,
+      "capacity_source_snippet": "Standing 500 ... Banquet/Dance 250 ... Theatre Style 420",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/9132a31b-043c-4643-9111-3f16e0cef435/HTH_Assembly+room.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -135,7 +139,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -147,9 +151,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Chamber 100 ... Viewing Gallery 49",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/4258b50a-fe0c-4e71-82a5-c42e124a0cf5/07+17+Hackney+TH__H4A8442.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -167,7 +172,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -179,9 +184,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 200,
+      "capacity_source_snippet": "Standing 200 ... Theatre style 200 ... Banquet 100",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/1bfa0f2d-e914-4df7-b4ed-835d8d9395e0/Hackney+Town+Hall+North+Atrium.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -199,7 +205,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -211,9 +217,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "Theatre - 60 ... Banquet - 60 ... Standing - 80",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/b697fc86-d23a-4448-9e61-4a4acd2e42ef/CH+Drawing+1.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -231,7 +238,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -243,9 +250,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "70 people - 50 seated on the ground floor, plus a further 20 seated on the mezzanine level.",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/5e61750e-e582-40e9-b65d-f009d80b6a90/STOKE-%C2%A9Edmund+Sumner+-028.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -263,7 +271,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -275,9 +283,10 @@
       "address": null,
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 150,
+      "capacity_source_snippet": "Standing 150 ... Banquet 150 ... Theatre Style 150",
       "capacity_includes": null,
+      "image_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/4170ff64-648e-4d6e-b3fa-db5fb08295be/Glasshouse_header.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -297,7 +306,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -325,7 +334,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -351,7 +360,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -379,7 +388,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -405,7 +414,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -435,7 +444,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -461,7 +470,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -488,7 +497,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -518,7 +527,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -544,7 +553,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -571,7 +580,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -601,7 +610,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -627,7 +636,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -654,7 +663,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -684,7 +693,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -710,7 +719,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -737,7 +746,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -767,7 +776,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -793,7 +802,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -820,7 +829,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -850,7 +859,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -876,7 +885,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -903,7 +912,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -933,7 +942,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -959,7 +968,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -988,7 +997,7 @@
       "fetched_at": "2026-11-07T12:30:21.418536Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:43.432661Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -1006,5 +1015,81 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/giving-notice-marry-or-form-civil-partnership",
+      "source_snippet": "Ceremonies ceremonies@hackney.gov.uk 020 8356 3355 Opening times Monday to Friday 9am to 4.30pm",
+      "fetched_at": "2026-12-18T23:23:05.873986Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:14.600034Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hackney-phone-37158c4e31",
+      "authority_id": "hackney",
+      "fact": "phone",
+      "label": "Ceremonies",
+      "value": "020 8356 3355",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/giving-notice-marry-or-form-civil-partnership",
+      "source_snippet": "Ceremonies ceremonies@hackney.gov.uk 020 8356 3355 Opening times Monday to Friday 9am to 4.30pm",
+      "fetched_at": "2026-12-18T23:23:05.873986Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:14.600034Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hackney-email-61904bdbd9",
+      "authority_id": "hackney",
+      "fact": "email",
+      "label": "Ceremonies",
+      "value": "ceremonies@hackney.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees",
+      "source_snippet": "Weekday notice (£93 booking fee payable at time of booking, offset against notice fees) £46.50 each",
+      "fetched_at": "2026-11-07T12:30:21.418536Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:14.600034Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "hackney-notice-fee-cf227ed1be",
+      "authority_id": "hackney",
+      "fact": "notice_fee",
+      "label": "each, weekday notice (£93 booking fee at the time of booking, offset against notice fees)",
+      "value": null,
+      "day_type": "Weekday",
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-11-07",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": []
 }

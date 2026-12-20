@@ -1,0 +1,27 @@
+# Council and room facts for wandsworth, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 020 8871 6120
+  label: Register office (weekdays, 9am to 4.30pm)
+  url: https://www.wandsworth.gov.uk/registration-services/register-office-location-and-accessibility/
+  snippet: By phone 020 8871 6120
+- fact: email
+  value: registeroffice@wandsworth.gov.uk
+  label: Register office
+  url: https://www.wandsworth.gov.uk/registration-services/register-office-location-and-accessibility/
+  snippet: By email registeroffice@wandsworth.gov.uk (general)
+- fact: music
+  value: true
+  condition: The council offers classical and contemporary music, or will play music you bring
+  rooms:
+  - wandsworth-room-the-elizabeth-room
+  - wandsworth-room-the-alexandra-room
+  - wandsworth-room-the-grand-chamber
+  - wandsworth-room-the-mayor-s-parlour
+  url: https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/
+  snippet: In the Town Hall we offer a wide selection of classical and contemporary music but if there
+    is any special music that you would like us to play please bring it along before the ceremony. Music
+    systems with multi-functional output are available in each room.

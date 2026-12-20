@@ -1,38 +1,584 @@
 {
   "authority_id": "bexley",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-20T11:02:26.372852+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 2,
+  "pages_extracted": 5,
   "snapshots": [
     {
       "kind": "registration_service",
       "url": "https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage",
       "final_url": "https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage",
-      "fetched_at": "2026-11-07T12:29:15.090700+00:00",
-      "relative_path": "bexley/2026-11-07/registration_service-services-births-deaths-marriages-and-civil-partnerships-marr-99eb552f.html",
+      "fetched_at": "2026-12-20T10:57:44.178045+00:00",
+      "relative_path": "bexley/2026-12-20/registration_service-services-births-deaths-marriages-and-civil-partnerships-marr-99eb552f.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "d20ea28591e3fa4cd1b28f96a94e58e591743f3a3fcf585dcf0f75c6755bd98a"
+      "sha256": "8582fe651f2614a5ebe37a911a3b4cec61a5803728bf62cd6398b4287d5906be"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://akentishceremony.com/weddings/fees-and-conditions/",
+      "final_url": "https://www.akentishceremony.com/weddings/fees-and-conditions/",
+      "fetched_at": "2026-12-20T10:59:47.048455+00:00",
+      "relative_path": "bexley/2026-12-20/fees_page-weddings-fees-and-conditions-1ed5c222.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a7430bd62b0ee9bf867bd3dc12942b5b17b53d8e3fc9249f7706583e98975c02"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "final_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "fetched_at": "2026-12-20T11:00:00.493465+00:00",
+      "relative_path": "bexley/2026-12-20/fees_page-assets-fees-2026-29-from-12th-oct-pdf-a5bf09dd.pdf",
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "sha256": "cf65629104357a1f2c5f8c0297a77881ecf01977e5e8e50fa2c694516c37c403"
     },
     {
       "kind": "booking_page",
       "url": "https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess",
       "final_url": "https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess",
-      "fetched_at": "2026-11-07T12:29:17.273699+00:00",
-      "relative_path": "bexley/2026-11-07/booking_page-ceremonyplanner-kent-live-searchbookingprocess-774451ea.html",
+      "fetched_at": "2026-12-20T10:57:46.329656+00:00",
+      "relative_path": "bexley/2026-12-20/booking_page-ceremonyplanner-kent-live-searchbookingprocess-774451ea.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "24823bb6200dccef820c28c9ab727cea7067579a88f256956bbd2161ffed57b8"
+      "sha256": "085891391086d75e62cc9f9952b799020a2bbc2d0719e5acc04aafad353d9cb9"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://akentishceremony.com/register-offices/danson-house",
+      "final_url": "https://www.akentishceremony.com/register-offices/danson-house/",
+      "fetched_at": "2026-12-20T10:58:20.100483+00:00",
+      "relative_path": "bexley/2026-12-20/booking_page-register-offices-danson-house-c4c8b81e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a4f7d8ce6e9dc3cc76c5e64cb0295e7f9045b19b26a1d9fd4bb25a9268097a2b"
     }
   ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
-  "booking_terms": [],
+  "rooms": [
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Johnston Room – 12 guests",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-johnston-room",
+      "authority_id": "bexley",
+      "room_name": "The Johnston Room",
+      "building_name": "Danson House",
+      "address": "Danson Road, Danson Park, Bexleyheath",
+      "postcode": "DA6 8HL",
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "The Johnston Room – 12 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)",
+      "capacity_includes": "all attendees, not including the couple and registration staff",
+      "image_url": "https://www.akentishceremony.com/assets/Gallery-Items/Johnston-Room__FocusFillWyIwLjAwIiwiMC4wMCIsMjYyLDE3MF0.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Sir John Boyd’s Room – 25 guests",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-sir-john-boyd-s-room",
+      "authority_id": "bexley",
+      "room_name": "Sir John Boyd's Room",
+      "building_name": "Danson House",
+      "address": "Danson Road, Danson Park, Bexleyheath",
+      "postcode": "DA6 8HL",
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "Sir John Boyd’s Room – 25 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)",
+      "capacity_includes": "all attendees, not including the couple and registration staff",
+      "image_url": "https://www.akentishceremony.com/assets/Gallery-Items/Sir-John-Boyds__FocusFillWyIwLjAwIiwiMC4wMCIsMjYyLDE3MF0.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Salon – 45 guests",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-salon",
+      "authority_id": "bexley",
+      "room_name": "The Salon",
+      "building_name": "Danson House",
+      "address": "Danson Road, Danson Park, Bexleyheath",
+      "postcode": "DA6 8HL",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "The Salon – 45 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)",
+      "capacity_includes": "all attendees, not including the couple and registration staff",
+      "image_url": "https://www.akentishceremony.com/assets/Gallery-Items/The-Salon__FocusFillWyIwLjAwIiwiMC4wMCIsMjYyLDE3MF0.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Dining Room – 65 guests",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-dining-room",
+      "authority_id": "bexley",
+      "room_name": "The Dining Room",
+      "building_name": "Danson House",
+      "address": "Danson Road, Danson Park, Bexleyheath",
+      "postcode": "DA6 8HL",
+      "nearest_station": null,
+      "capacity_total": 65,
+      "capacity_source_snippet": "Dining Room – 65 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)",
+      "capacity_includes": "all attendees, not including the couple and registration staff",
+      "image_url": "https://www.akentishceremony.com/assets/Gallery-Items/danson-dining-Room-wide__FocusFillWyIwLjAwIiwiMC4wMCIsMjYyLDE3MF0.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "If you are having just a Basic Registration of marriage or civil partnership in a Register Office, this will not include a Kentish Ceremony and only 4 guests will be allowed",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-basic-registration",
+      "authority_id": "bexley",
+      "room_name": "Basic registration",
+      "building_name": "Danson House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "this will not include a Kentish Ceremony and only 4 guests will be allowed",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "A basic registration in a Register Office, without a Kentish Ceremony."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Johnston Room – 12 guests ... Monday to Friday £330",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-johnston-room-monday-to-friday-f33ac6b0",
+      "room_id": "bexley-room-the-johnston-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Johnston Room – 12 guests ... Saturday/Sunday/Bank Holidays ... £490",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-johnston-room-saturday-sunday-bank-holidays-b2e9cd01",
+      "room_id": "bexley-room-the-johnston-room",
+      "day_type": "Saturday/Sunday/Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Sir John Boyd’s Room – 25 guests ... Monday to Friday ... £490",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-sir-john-boyd-s-room-monday-to-friday-cd01f292",
+      "room_id": "bexley-room-sir-john-boyd-s-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Sir John Boyd’s Room – 25 guests ... Saturday/Sunday/Bank Holidays ... £650",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-sir-john-boyd-s-room-saturday-sunday-bank-holidays-cb3e7c81",
+      "room_id": "bexley-room-sir-john-boyd-s-room",
+      "day_type": "Saturday/Sunday/Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Salon – 45 guests ... Monday to Friday ... £645",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-salon-monday-to-friday-efed3714",
+      "room_id": "bexley-room-the-salon",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... The Salon – 45 guests ... Saturday/Sunday/Bank Holidays ... £790",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-salon-saturday-sunday-bank-holidays-943d122a",
+      "room_id": "bexley-room-the-salon",
+      "day_type": "Saturday/Sunday/Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Dining Room – 65 guests ... Monday to Friday ... £790",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-dining-room-monday-to-friday-b4c600ee",
+      "room_id": "bexley-room-the-dining-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Bexley Office – Danson House ... Dining Room – 65 guests ... Saturday/Sunday/Bank Holidays ... £950",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-the-dining-room-saturday-sunday-bank-holidays-cf38164b",
+      "room_id": "bexley-room-the-dining-room",
+      "day_type": "Saturday/Sunday/Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "950",
+      "time_band": null,
+      "includes": "ceremony and room hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029; fees valid for bookings made between 12th October 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "BASIC REGISTRATION OF MARRIAGE OR CIVIL PARTNERSHIP (for up to 4 guests) ... 12/10/2026 to 31/03/2027 ... Basic Registration of marriage or civil partnership (subject to availability) Non-refundable on cancellation ... £62.00*",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-room-basic-registration-basic-registration-of-marriage-or-civil-partnership-b4d0463c",
+      "room_id": "bexley-room-basic-registration",
+      "day_type": "Basic Registration of marriage or civil partnership",
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-10-12",
+      "valid_to": "2027-03-31",
+      "validity_text": "12/10/2026 to 31/03/2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "Booking confirmation fee (non-refundable) £85 ... Booking cancellation fee  £70 ... Ceremony amendment fee £45",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-booking-terms",
+      "authority_id": "bexley",
+      "deposit_gbp_or_pct": "£85 booking confirmation fee (non-refundable)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": "Booking cancellation fee £70",
+      "discount_schemes": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2027-03-31",
+      "validity_text": "12/10/2026 to 31/03/2027",
+      "validity_basis": "stated_date"
+    }
+  ],
   "notice_guidance": [],
-  "warnings": []
+  "approved_venue_fees": [
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "A Kentish Ceremony Fee ... (in addition to above booking fee) ... For ceremonies taking place ... 12/10/2026 to 31/03/2029 ... Monday to Friday ... £640",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-approved-venue-monday-to-friday-bdf50646",
+      "authority_id": "bexley",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "640",
+      "time_band": null,
+      "includes": "A Kentish Ceremony Fee, in addition to the £85 booking fee; does not include venue hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf",
+      "source_snippet": "A Kentish Ceremony Fee ... 12/10/2026 to 31/03/2029 ... Saturday/Sunday/ Bank Holidays £840",
+      "fetched_at": "2026-12-20T11:00:00.493465Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bexley-approved-venue-saturday-sunday-bank-holidays-42c92761",
+      "authority_id": "bexley",
+      "day_type": "Saturday/Sunday/ Bank Holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "840",
+      "time_band": null,
+      "includes": "A Kentish Ceremony Fee, in addition to the £85 booking fee; does not include venue hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-12",
+      "valid_to": "2029-03-31",
+      "validity_text": "For ceremonies taking place 12/10/2026 to 31/03/2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'The Dining Room': 'capacity_source_snippet' differs between https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf ('Dining Room – 65 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)') and https://www.akentishceremony.com/register-offices/danson-house/ ('The Dining Room\\nCapacity: 65 guests'); kept the first value",
+    "room 'The Dining Room' enriched with fields from https://www.akentishceremony.com/register-offices/danson-house/",
+    "room 'Sir John Boyd's Room': 'capacity_source_snippet' differs between https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf ('Sir John Boyd’s Room – 25 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)') and https://www.akentishceremony.com/register-offices/danson-house/ ('Sir John Boyds Room\\nCapacity: 25 guests'); kept the first value",
+    "room 'Sir John Boyd's Room' enriched with fields from https://www.akentishceremony.com/register-offices/danson-house/",
+    "room 'The Salon': 'capacity_source_snippet' differs between https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf ('The Salon – 45 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)') and https://www.akentishceremony.com/register-offices/danson-house/ ('The Salon\\nCapacity: 45 guests'); kept the first value",
+    "room 'The Salon' enriched with fields from https://www.akentishceremony.com/register-offices/danson-house/",
+    "room 'The Johnston Room': 'capacity_source_snippet' differs between https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf ('The Johnston Room – 12 guests ... Please note, room capacity is all attendees (not including the couple and Registration staff)') and https://www.akentishceremony.com/register-offices/danson-house/ ('The Johnston Room\\nCapacity: 12 guests'); kept the first value",
+    "room 'The Johnston Room' enriched with fields from https://www.akentishceremony.com/register-offices/danson-house/"
+  ]
 }

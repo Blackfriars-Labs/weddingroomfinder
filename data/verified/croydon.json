@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:29:54.571339Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:20.112465Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -40,7 +40,7 @@
       "fetched_at": "2026-11-07T12:29:54.571339Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-14T11:09:20.112465Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -73,7 +73,7 @@
       "fetched_at": "2026-11-07T12:29:54.571339Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:35.198239Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -88,7 +88,7 @@
       "capacity_total": null,
       "capacity_source_snippet": null,
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/CroydonTownHall.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": false,
@@ -103,7 +103,273 @@
       "notes": "We prioritise Croydon residents and the room is usually fully booked at least six months in advance. If you live outside the borough there may be no availability for a year or more."
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "source_snippet": "Monday to Thursday - £340",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-clocktower-room-monday-to-thursday-153c9f69",
+      "room_id": "croydon-room-clocktower-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "340.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "source_snippet": "Fridays - £399",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-clocktower-room-fridays-6371b262",
+      "room_id": "croydon-room-clocktower-room",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "399.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "source_snippet": "Saturdays - £448",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-clocktower-room-saturdays-17c46ea6",
+      "room_id": "croydon-room-clocktower-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "448.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "source_snippet": "Sundays and Bank holidays - £528",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-clocktower-room-sundays-and-bank-holidays-4e0a19af",
+      "room_id": "croydon-room-clocktower-room",
+      "day_type": "Sundays and Bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "528.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Monday to Thursday - £297",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room-monday-to-thursday-2a4e2a2f",
+      "room_id": "croydon-room-arnhem-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "297.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Friday - £375",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room-friday-75542e6b",
+      "room_id": "croydon-room-arnhem-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Saturday - £415",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room-saturday-de411afb",
+      "room_id": "croydon-room-arnhem-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "415.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Sunday - £454",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room-sunday-d30b51dc",
+      "room_id": "croydon-room-arnhem-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "454.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
+      "source_snippet": "Bank holidays - £454",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-arnhem-room-bank-holidays-38e8dbdd",
+      "room_id": "croydon-room-arnhem-room",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "454.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/register-office",
+      "source_snippet": "The ceremony costs £62.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "croydon-room-register-office-fee-37ba6849",
+      "room_id": "croydon-room-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/arnhem-room",
@@ -111,7 +377,7 @@
       "fetched_at": "2026-11-07T12:29:50.255215Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:57:35.198239Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -129,5 +395,54 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues",
+      "source_snippet": "Please contact MarriageEnquiries@croydon.gov.uk if you are interested in booking a wedding in this room.",
+      "fetched_at": "2026-11-07T12:29:54.571339Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:08.431148Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "croydon-email-053ad37eec",
+      "authority_id": "croydon",
+      "fact": "email",
+      "label": "Marriage enquiries",
+      "value": "MarriageEnquiries@croydon.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [
+    {
+      "source_url": "https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/clocktower-room",
+      "source_snippet": "It is equipped with a media player for background music whilst you sign the register.",
+      "fetched_at": "2026-11-07T12:29:48.282561Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:08.431148Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "croydon-music-bd3d3ab5d3",
+      "authority_id": "croydon",
+      "room_ids": [
+        "croydon-room-clocktower-room"
+      ],
+      "fact": "music",
+      "value": true,
+      "condition": "Background music while you sign the register"
+    }
+  ]
 }

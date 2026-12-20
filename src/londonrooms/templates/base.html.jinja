@@ -3,21 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}London ceremony room comparison{% endblock %}</title>
+  <title>{% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}</title>
+  <meta name="description" content="{{ site_disclaimer }}">
+  {% block head %}{% endblock %}
+  <link rel="icon" href="{{ static_prefix }}/static/favicon.svg" type="image/svg+xml">
+  {# The two fonts used above the fold, fetched early so text does not reflow when they arrive. #}
+  <link rel="preload" href="{{ static_prefix }}/static/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ static_prefix }}/static/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ static_prefix }}/static/style.css">
+  <script src="{{ static_prefix }}/static/images.js"></script>
 </head>
 <body>
-  <main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a class="brand" href="{{ static_prefix }}/index.html">
+        {# The arch from static/weddingroomfinder-logo.svg, drawn inline so
+           its colour can follow the light or dark theme. #}
+        <svg class="brand-mark" viewBox="8 4 98 96" fill="none" aria-hidden="true" focusable="false">
+          <g stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 96V42C18 18 34 8 57 8s39 10 39 34v54"/>
+            <path d="M34 96V46c0-15 9-24 23-24s23 9 23 24v50"/>
+            <path d="M12 96h90"/>
+          </g>
+          <circle class="brand-dot" cx="70" cy="64" r="2.5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">WeddingRoomFinder</span>
+          <span class="brand-tagline">London register office rooms, compared</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="{{ static_prefix }}/index.html" data-keeps-search>Compare rooms</a>
+        <a href="{{ static_prefix }}/map/index.html" data-keeps-search>Map</a>
+        <a href="{{ static_prefix }}/guide/index.html" data-keeps-search>How it works</a>
+        <a href="{{ static_prefix }}/about/index.html" data-keeps-search>About the data</a>
+        <a href="{{ static_prefix }}/shortlist/index.html" data-keeps-search class="nav-shortlist">Shortlist<span class="nav-count" id="nav-shortlist-count" hidden></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main" tabindex="-1">
     {% block content %}{% endblock %}
   </main>
+
   <footer class="site-footer">
-    <p>{{ how_to_use_note }}</p>
-    <p>
-      Giving notice: <a href="{{ gov_uk_give_notice_url }}">GOV.UK guidance</a>.
-      Marriages and civil partnerships: <a href="{{ gov_uk_marriage_venues_url }}">GOV.UK guidance</a>.
-    </p>
-    <p>Generated {{ site.generated_at.strftime("%Y-%m-%d %H:%M UTC") }}.</p>
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">About this data</p>
+        <p>{{ site_disclaimer }}</p>
+        <p>{{ how_to_use_note }}</p>
+        <p><a href="{{ static_prefix }}/about/index.html">Where the data comes from and how it is checked</a></p>
+        {% if contact_form %}<p><a href="{{ static_prefix }}/contact/index.html">Contact us or report a mistake</a></p>{% endif %}
+        <p><a href="{{ static_prefix }}/privacy/index.html">Privacy: no cookies, no tracking</a></p>
+      </div>
+      <div>
+        <p class="footer-title">Official guidance</p>
+        <ul class="footer-links">
+          <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
+          <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>
+        </ul>
+        <p class="footer-meta">Generated {{ site.generated_at.strftime("%-d %B %Y, %H:%M UTC") }}</p>
+      </div>
+    </div>
   </footer>
+  <script src="{{ static_prefix }}/static/links.js"></script>
+  <script src="{{ static_prefix }}/static/shortlist.js"></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

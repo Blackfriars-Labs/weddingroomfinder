@@ -19,6 +19,10 @@
 # (Barnet, Camden and Enfield block automated fetches; Brent, Hounslow and
 # Islington use JavaScript booking systems). See each authority's notes.
 #
+# `info_page_urls` (added 2026-12-19): council pages on giving notice, contact
+# details and access, each fetched with a 200 response that day; read for
+# data/facts/<authority>.yaml.
+#
 # Authorities are listed in id order.
 
 - id: barking-and-dagenham
@@ -30,6 +34,11 @@
     - https://thevenueatwoodlands.com/contact-us/
   booking_page_urls:
     - https://www.lbbd.gov.uk/form/registrars-enquiry
+  info_page_urls:
+    - https://thevenueatwoodlands.com/marriage-notice-fees/
+    - https://thevenueatwoodlands.com/ceremony-information/
+    - https://thevenueatwoodlands.com/when-and-where/
+    - https://www.lbbd.gov.uk/notice-of-marriagecivil-partnership
   notes: >-
     The council's own marriages page covers notice only and does not link to any
     fees page. The register office's ceremony venue, The Venue at Woodlands
@@ -48,14 +57,20 @@
   notes: >-
     Room and registrar fees are stated on the marriage and civil partnership
     page. Barnet returns an anti-bot interstitial page to automated clients
-    (HTTP 200 with challenge content), so snapshots need manual handling.
+    (HTTP 200 with challenge content), so snapshots need manual handling:
+    pages saved by hand from a browser are imported with
+    `londonrooms fetch-import` (the Hendon Town Hall page was, on
+    2026-12-20).
 
 - id: bexley
   name: London Borough of Bexley
   registration_service_url: https://www.bexley.gov.uk/services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/marriage
-  fees_page_urls: []
+  fees_page_urls:
+    - https://akentishceremony.com/weddings/fees-and-conditions/
+    - https://akentishceremony.com/assets/Fees-2026-29-from-12th-Oct.pdf
   booking_page_urls:
     - https://kent.zipporah.co.uk/CeremonyPlanner.Kent.Live/SearchBookingProcess
+    - https://akentishceremony.com/register-offices/danson-house
   notes: >-
     FEES PAGE NOT FOUND. Bexley's registration service is delivered by Kent
     County Council; the register office is Danson House, run by KCC on behalf
@@ -72,6 +87,10 @@
   booking_page_urls:
     - https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/ceremony-venues
     - https://brent.sishost.co.uk/Agenda/Live/NewOnlineBookings/appointment.html
+  info_page_urls:
+    - https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/give-notice-of-marriage-or-civil-partnership
+    - https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/a-guide-to-planning-your-special-day
+    - https://www.brent.gov.uk/wedding
   notes: Room and registrar fees are on a dedicated ceremony fees and charges page. Online booking runs on the council's sishost system.
 
 - id: bromley
@@ -82,6 +101,10 @@
     - https://www.bromley.gov.uk/marriages-civil-partnerships/approved-marriage-civil-partnership-venues-bromley-area/2
   booking_page_urls:
     - https://www.bromley.gov.uk/xfp/form/206
+  info_page_urls:
+    - https://www.bromley.gov.uk/marriages-civil-partnerships/civil-marriage-ceremonies/2
+    - https://www.bromley.gov.uk/CeremoniesFAQs
+    - https://www.bromley.gov.uk/homepage/210/booking-a-ceremony
   notes: >-
     There is no single fees page; ceremony room fees are stated on the booking
     page and registrar-attendance fees for approved venues on the approved
@@ -94,17 +117,22 @@
     - https://tietheknot.camden.gov.uk/fees
   booking_page_urls:
     - https://tietheknot.camden.gov.uk/book-your-ceremony
+    - https://tietheknot.camden.gov.uk/camden-town-hall
   notes: >-
     The registration service publishes its ceremonies content on a dedicated
     council site, Tie the Knot Camden (tietheknot.camden.gov.uk), with a
-    dedicated fees page. Camden returns HTTP 403 to automated clients, so
-    snapshots need manual handling.
+    dedicated fees page; the Camden Town Hall page lists the ceremony rooms
+    and their capacities. Camden returns HTTP 403 to automated clients, so
+    snapshots need manual handling: pages saved by hand from a browser are
+    imported with `londonrooms fetch-import` (the fees and Camden Town Hall
+    pages were, as Safari web archives, on 2026-12-20).
 
 - id: city-of-london
   name: City of London Corporation
   registration_service_url: https://www.cityoflondon.gov.uk/services/births-deaths-citizenship-and-marriages
   fees_page_urls: []
   booking_page_urls: []
+  served_by: islington
   notes: >-
     FEES PAGE NOT FOUND. The Corporation's own site states that the Islington
     Register Office registers births, deaths, marriages and civil partnerships
@@ -120,6 +148,9 @@
     - https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/register-office
   booking_page_urls:
     - https://www.croydon.gov.uk/wedding-and-civil-partnership-venues
+  info_page_urls:
+    - https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/plan-your-wedding-or-civil-partnership-ceremony
+    - https://www.croydon.gov.uk/wedding-and-civil-partnership-venues/register-office
   notes: >-
     Fees are published per ceremony room on the individual venue pages rather
     than on one fees page. Booking is by email to the council's marriage
@@ -133,6 +164,10 @@
     - https://www.ealing.gov.uk/downloads/download/3478/fees_and_charges
   booking_page_urls:
     - https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2180/ealing_register_office
+  info_page_urls:
+    - https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2036/give_notice_of_a_marriage_or_civil_partnership
+    - https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/746/ceremonies/2
+    - https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2180/ealing_register_office
   notes: >-
     Ceremony fees are on the births, deaths and marriages fees and charges
     page, with the annual fees and charges PDF (containing the fee year) on the
@@ -145,10 +180,14 @@
     - https://www.enfield.gov.uk/services/births-deaths-and-marriages/enfield-register-office-fees
   booking_page_urls:
     - https://www.enfield.gov.uk/services/births-deaths-and-marriages/the-admirals-suite
+  info_page_urls:
+    - https://www.enfield.gov.uk/services/births-deaths-and-marriages/marriages
   notes: >-
     Ceremony fees have a dedicated page; ceremonies take place in the Admiral's
     Suite at Enfield Register Office. Enfield returns HTTP 403 to automated
-    clients, so snapshots need manual handling.
+    clients, so snapshots need manual handling: pages saved by hand from a
+    browser are imported with `londonrooms fetch-import` (the fees and
+    marriages pages were, on 2026-12-20).
 
 - id: greenwich
   name: Royal Borough of Greenwich
@@ -156,8 +195,13 @@
   fees_page_urls:
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/register-office-charges
   booking_page_urls:
+    - https://www.royalgreenwich.gov.uk/download/downloads/id/3923/wedding_brochure.pdf
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships
     - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/get-married-or
+  info_page_urls:
+    - https://www.royalgreenwich.gov.uk/births-deaths-marriages-and-british-citizenship/marriages-and-civil-partnerships/give-notice-your
+    - https://www.royalgreenwich.gov.uk/info/200160/contact_us/2008/contact_registrar_services
+    - https://www.royalgreenwich.gov.uk/info/200142/births_deaths_marriages_and_citizenship/1183/register_office_charges
   notes: >-
     Register office charges page lists room and registrar fees, including
     approved-venue attendance rates.
@@ -169,6 +213,9 @@
     - https://hackney.gov.uk/births-deaths-marriages-and-citizenship/registrars-fees
   booking_page_urls:
     - https://hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies
+  info_page_urls:
+    - https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/giving-notice-marry-or-form-civil-partnership
+    - https://www.hackney.gov.uk/births-deaths-marriages-and-citizenship/marriage-civil-partnership-and-other-ceremonies/wedding-and-civil-partnership-ceremonies-hackney-town-hall
   notes: >-
     Registrars fees page lists booking fees and Town Hall suite fees. Some Town
     Hall rooms are hired through the council's separate venues operation.
@@ -181,6 +228,10 @@
     - https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/venues-ceremonies-and-celebrations
   booking_page_urls:
     - https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies
+  info_page_urls:
+    - https://www.lbhf.gov.uk/births-deaths-and-marriages/marriage/giving-notice-marriage
+    - https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office
+    - https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies
   notes: >-
     Room fees are on the Civic Campus weddings page; registrar-attendance and
     venue fees are on the venues, ceremonies and celebrations page.
@@ -192,6 +243,10 @@
     - https://www.haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/register-office-fees-charges
   booking_page_urls:
     - https://www.haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/request-a-ceremony-venue-pay-registrar
+  info_page_urls:
+    - https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/give-notice
+    - https://haringey.gov.uk/births-deaths-marriages-citizenship/haringey-register-office-fees/contact-haringey-register-office
+    - https://haringey.gov.uk/births-deaths-marriages-citizenship/marriages-civil-partnerships/step-by-step/get-married-form-a-civil-partnership-step-by-step/your-ceremony
   notes: >-
     Register office fees and charges page lists per-room, per-day ceremony
     fees. The main ceremony venue is The Earlham Suite at George Meehan House.
@@ -204,6 +259,11 @@
   booking_page_urls:
     - https://www.harrow.gov.uk/births-deaths-marriages/venues-marriages-civil-partnerships
     - https://www.harrow.gov.uk/births-deaths-marriages/arranging-wedding-civil-partnership-ceremony
+  info_page_urls:
+    - https://www.harrow.gov.uk/births-deaths-marriages/notice-marriage
+    - https://www.harrow.gov.uk/births-deaths-marriages/register-office-fees
+    - https://www.harrow.gov.uk/council/customer-service-sites/2
+    - https://www.harrow.gov.uk/births-deaths-marriages/arranging-wedding-civil-partnership-ceremony
   notes: >-
     Register office fees page lists room fees for The Pavilion and
     registrar-attendance fees for approved venues.
@@ -214,8 +274,12 @@
   fees_page_urls:
     - https://www.havering.gov.uk/downloads/download/600/general-register-office-statutory-fees
     - https://www.langtons-house.co.uk/weddings-celebrations/fees-charges/
+    - https://www.langtons-house.co.uk/wp-content/uploads/Ceremony-Fees-Charges-2026_2027-for-Website.pdf
   booking_page_urls:
     - https://www.langtons-house.co.uk/contact/
+    - https://www.langtons-house.co.uk/weddings-celebrations/marriages-civil-partnerships/
+    - https://www.langtons-house.co.uk/house-gardens/east-west-rooms/
+    - https://www.langtons-house.co.uk/house-gardens/langtons-hall/
   notes: >-
     Statutory register office fees are published as a PDF on the council's
     downloads page. Ceremony room fees for Langtons House, the council's own
@@ -230,6 +294,10 @@
     - https://www.hillingdon.gov.uk/statutory-ceremony
   booking_page_urls:
     - https://www.hillingdon.gov.uk/ceremony-venues
+  info_page_urls:
+    - https://www.hillingdon.gov.uk/giving-notice
+    - https://www.hillingdon.gov.uk/statutory-ceremony
+    - https://www.hillingdon.gov.uk/ceremony-venues
   notes: >-
     No single fees page: approved-venue ceremony fees are on the approved
     ceremony venues page and the statutory ceremony fee on the statutory
@@ -243,6 +311,9 @@
     - https://www.hounslow.gov.uk/births-deaths-citizenship-ceremonies/fees-births-deaths-marriage-civil-partnerships-certificates
   booking_page_urls:
     - https://hounslow.sishost.co.uk/Agenda/OnlineBookings/Appointment.html
+  info_page_urls:
+    - https://www.hounslow.gov.uk/marriages-civil-partnerships/give-notice-marriage-civil-partnership
+    - https://www.hounslow.gov.uk/marriages-civil-partnerships/ceremonies-feltham-lodge/2
   notes: >-
     Feltham Lodge ceremony fees are on the Feltham Lodge page; general fees are
     on the fees page. The online booking system is a JavaScript application and
@@ -257,6 +328,8 @@
     - https://www.sayidoislington.com/town-hall/statutory-room/
   booking_page_urls:
     - https://islington.sishost.co.uk/Agenda/TelephoneRegistration/appointment.html
+  info_page_urls:
+    - https://www.sayidoislington.com/ceremonies/marriages/
   notes: >-
     Ceremonies are published on the council's dedicated site, Say I Do
     Islington, with fees on the licensed venues and per-room pages. The
@@ -273,6 +346,10 @@
     - https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room
   booking_page_urls:
     - https://rbkc.registrars.bookinglab.co.uk/registrar-bookings/ceremonies/start
+  info_page_urls:
+    - https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/advice/giving-notice-intent
+    - https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/planning-ceremony/marriage-and-civil-partnership
+    - https://www.rbkc.gov.uk/marry-me-in-kensington-and-chelsea/choosing-venue/brydon-room
   notes: >-
     The registrars service fees page lists statutory and registrar fees;
     room-specific prices are on the Marry Me in Kensington and Chelsea venue
@@ -286,6 +363,9 @@
     - https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/fees-and-cancellation-terms
   booking_page_urls:
     - https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/wedding-and-civil-partnership-venues
+  info_page_urls:
+    - https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/give-notice-marriage-or-civil-partnership
+    - https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships
   notes: >-
     The fees and cancellation terms page states booking and amendment fees and
     the statutory ceremony fee. No room-by-room ceremony price table was found
@@ -301,7 +381,15 @@
     - https://loveat.lambeth.gov.uk/our-town-hall/mayors-heritage-suites
     - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms
   booking_page_urls:
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/bowie-room
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/council-chamber
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms/ante-chamber
     - https://www.lambeth.gov.uk/choose-love/book-registrar
+  info_page_urls:
+    - https://www.lambeth.gov.uk/love-lambeth/marriages/give-notice-marriage
+    - https://www.lambeth.gov.uk/choose-love/marriages/booking-policy/ceremonies
+    - https://www.lambeth.gov.uk/choose-love/civil-partnerships/booking-policy/register-office-olive-morris-suite
+    - https://www.lambeth.gov.uk/choose-love/venues/lambeth-town-hall-rooms
   notes: >-
     Ceremonies are branded Love at Lambeth / Choose Love. Per-room prices are
     on the council's ceremonies site (loveat.lambeth.gov.uk, linked from
@@ -315,6 +403,8 @@
     - https://www.lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/book-your-wedding-or-civil-partnership-ceremony-with-us
   booking_page_urls:
     - https://www.lewisham.gov.uk/myservices/births-deaths-marriages-civil-partnerships-and-citizenship/lewisham-register-office
+  info_page_urls:
+    - https://www.lewisham.gov.uk//sitecore/content/global/organizations/register-office
   notes: >-
     Room and register office ceremony fees are listed on the book your wedding
     or civil partnership ceremony page, together with the fee year.
@@ -326,8 +416,14 @@
     - https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony
     - https://www.mordenparkhouse.com/rooms-and-fees
   booking_page_urls:
+    - https://www.mordenparkhouse.com/sheridan
+    - https://www.mordenparkhouse.com/lord-nelson
+    - https://www.mordenparkhouse.com/ewart
     - https://www.merton.gov.uk/births-marriages-and-deaths/book-a-ceremony
     - https://www.merton.gov.uk/births-marriages-and-deaths/approved-venues
+  info_page_urls:
+    - https://www.mordenparkhouse.com/ceremonies-types
+    - https://www.mordenparkhouse.com/accessibility-statement
   notes: >-
     Registrar attendance and booking fees are on the council's book a ceremony
     page; per-room hire fees are on the register office's own site, Morden Park
@@ -341,6 +437,9 @@
   booking_page_urls:
     - https://www.newham.gov.uk/births-deaths-marriages/civil-weddings-civil-partnerships/3
     - https://www.newham.gov.uk/births-deaths-marriages/newham-register-office/1
+  info_page_urls:
+    - https://www.newham.gov.uk/births-deaths-marriages/newham-register-office
+    - https://www.newham.gov.uk/births-deaths-marriages/give-notice-intention-marry-enter-civil-partnership/4
   notes: >-
     A fee table covering the register office, the Old Court Room and approved
     venues is published on the civil weddings and civil partnerships page.
@@ -352,6 +451,10 @@
     - https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/registrars-fees/
   booking_page_urls:
     - https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/book-a-registrar/
+  info_page_urls:
+    - https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/give-notice-of-your-marriage-or-civil-partnership/
+    - https://www.redbridge.gov.uk/births-deaths-marriages-civil-partnerships-and-citizenship/ceremonies/ceremonies-at-redbridge-town-hall/
+    - https://www.redbridge.gov.uk/discover/weddings-and-ceremonies/library-suite/
   notes: Registrars fees page lists ceremony fees including the Elizabeth Suite; booking is through the council's book a registrar form.
 
 - id: richmond-upon-thames
@@ -360,8 +463,15 @@
   fees_page_urls:
     - https://www.richmond.gov.uk/services/registration_services/registration_service_fees
   booking_page_urls:
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues/the_loggia_room/about_the_loggia_room
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues/york_house_licensed_venue
     - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/make_a_ceremony_booking
     - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/marriage_venues
+  info_page_urls:
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/notice_of_intention_to_marry_or_enter_into_a_civil_partnership
+    - https://www.richmond.gov.uk/services/registration_services/registration_services_accessibility
+    - https://www.richmond.gov.uk/services/registration_services/contact_registration_services
+    - https://www.richmond.gov.uk/services/registration_services/marriage_and_civil_partnerships/ceremony_enhancements
   notes: >-
     Registration service fees page carries a dated fee list from 1 January
     2026. Its ceremony venues are York House and Orleans House Gallery, plus
@@ -373,7 +483,12 @@
   fees_page_urls:
     - https://www.perfectdaysouthwark.co.uk/book-ceremony
   booking_page_urls:
+    - https://www.perfectdaysouthwark.co.uk/garden-room
+    - https://www.perfectdaysouthwark.co.uk/venues
     - https://www.perfectdaysouthwark.co.uk/welcome
+  info_page_urls:
+    - https://www.southwark.gov.uk/life-events/marriage-and-civil-partnership/give-notice-your-marriage-or-civil-partnership
+    - https://www.perfectdaysouthwark.co.uk/camberwell-house
   notes: >-
     Ceremonies are published under the council's Perfect Day Southwark brand,
     which is on a non-.gov.uk domain linked from southwark.gov.uk. Fees and
@@ -385,7 +500,15 @@
   fees_page_urls:
     - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/book-your-ceremony
   booking_page_urls:
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oaks-room
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/lavender-room
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/oru-sutton
+    - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues/grange-0
     - https://www.sutton.gov.uk/births-deaths-marriages-and-citizenship/marriage-and-civil-partnership/ceremony-rooms-and-venues
+  info_page_urls:
+    - https://www.sutton.gov.uk/w/book-an-appointment-to-give-notice
+    - https://www.sutton.gov.uk/w/giving-notice-of-marriage-or-civil-partnership
+    - https://www.sutton.gov.uk/w/ceremony-planning-checklist
   notes: >-
     No standalone fees page was found; the statutory ceremony fee and
     administration fees are stated on the book your ceremony page, which is
@@ -400,6 +523,10 @@
   booking_page_urls:
     - https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx
     - https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/St-Georges-Town-Hall.aspx
+  info_page_urls:
+    - https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Opening_hours_and_access.aspx
+    - https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Register_office_fees.aspx
+    - https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Notice-of-Marriage-and-Civil-Partnerships.aspx
   notes: >-
     Register office fees page lists ceremony room fees. St George's Town Hall
     is the council's own ceremony venue.
@@ -410,8 +537,15 @@
   fees_page_urls:
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/fees-marriage-and-civil-partnership
   booking_page_urls:
+    - https://walthamforestceremonies.co.uk/ceremony-venues
+    - https://walthamforestceremonies.co.uk/fellowship-square
+    - https://walthamforestceremonies.co.uk/our-venues
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/book-wedding-or-ceremony
     - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/ceremony-venues
+  info_page_urls:
+    - https://www.walthamforest.gov.uk/content/give-notice-marriage-or-civil-partnership
+    - https://www.walthamforest.gov.uk/content/register-office
+    - https://www.walthamforest.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/plan-your-ceremony
   notes: Ceremony fees have a dedicated page, including the register office simple ceremony fee.
 
 - id: wandsworth
@@ -423,6 +557,11 @@
     - https://www.wandsworth.gov.uk/registration-services/marriage-and-civil-partnership/ceremony-enhancements/
   booking_page_urls:
     - https://www.wandsworth.gov.uk/registration-services/ceremony-venues/
+    - https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/
+  info_page_urls:
+    - https://www.wandsworth.gov.uk/registration-services/marriage-and-civil-partnership/give-notice-to-marry-or-form-a-civil-partnership/
+    - https://www.wandsworth.gov.uk/registration-services/register-office-location-and-accessibility/
+    - https://www.wandsworth.gov.uk/registration-services/marriage-and-civil-partnership/ceremony-enhancements/
     - https://www.wandsworth.gov.uk/registration-services/ceremony-venues/town-hall-ceremony-rooms/
   notes: >-
     Fees are published inline on the book a ceremony page with a dated fee
@@ -438,6 +577,12 @@
   booking_page_urls:
     - https://www.adaytoremember.london/venues
     - https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/book-registrars
+  info_page_urls:
+    - https://www.westminster.gov.uk/registrars/giving-notice-marry-or-form-civil-partnership
+    - https://www.westminster.gov.uk/registrars/contact-westminster-register-office
+    - https://www.westminster.gov.uk/registrars/planning-your-wedding-ceremony/civil-ceremonies
+    - https://www.westminster.gov.uk/registrars/day-your-ceremony
+    - https://www.adaytoremember.london/venues/mayfair-library
   notes: >-
     Ceremonies are published under the council's A Day to Remember brand on a
     non-.gov.uk domain, with room hire prices per room; statutory ceremony fees

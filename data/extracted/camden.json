@@ -1,21 +1,1400 @@
 {
   "authority_id": "camden",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-20T00:03:37.154677+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 0,
-  "snapshots": [],
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://tietheknot.camden.gov.uk/fees",
+      "final_url": "https://tietheknot.camden.gov.uk/fees",
+      "fetched_at": "2026-12-20T00:00:13.686525+00:00",
+      "relative_path": "camden/2026-12-20/fees_page-fees-227221de.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "52125a3579885c8134f12af0545857891c63c4c966a1f6f675bb225a6e90d77f"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://tietheknot.camden.gov.uk/camden-town-hall",
+      "final_url": "https://tietheknot.camden.gov.uk/camden-town-hall",
+      "fetched_at": "2026-12-20T00:00:36.362650+00:00",
+      "relative_path": "camden/2026-12-20/booking_page-camden-town-hall-a8111bc8.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "298fb2a3783fa02b67f759b029b2aca4dc59b8c4a0a4455dffdb2b06893a6542"
+    }
+  ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
-  "booking_terms": [],
+  "rooms": [
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Register Office (Statutory Ceremony)\nTuesday mornings only:",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-register-office-statutory-ceremony",
+      "authority_id": "camden",
+      "room_name": "Register Office (Statutory Ceremony)",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Tuesday mornings only."
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday-Thursday (9am-before 4pm):\n£305",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest",
+      "authority_id": "camden",
+      "room_name": "Primrose Room - Nearest & Dearest",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "UP TO 4 GUESTS\nPrimrose Room - Nearest & Dearest",
+      "capacity_includes": null,
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/549459412/Primrose+Room+-+Nearest+and+Dearest+MAIN+IMAGE+large.jpg/a4951f0b-dbe1-02a1-b6ca-e0682d1d63ef?t=1674828847405",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday-Thursday (9am-before 4pm):\n£305",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room",
+      "authority_id": "camden",
+      "room_name": "Regent's Room",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "UP TO 20 GUESTS\nRegent's Room",
+      "capacity_includes": null,
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/598770932/Regent%27s+Room+Main+NEW.png/1fb059a2-c3cc-ad8a-4f65-3d7185321b5a?t=1730305471452",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(30 guests)\n£425",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite",
+      "authority_id": "camden",
+      "room_name": "Heath Suite",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "UP TO 60 GUESTS\nHeath Suite",
+      "capacity_includes": null,
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/570831743/Heath+Suite+Main+Image+%281%29.jpg/abf71d28-9a34-20e0-da55-cabfa0f19ddf?t=1689593907220",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday – Thursday (9am-before 5pm):\n£710",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber",
+      "authority_id": "camden",
+      "room_name": "Council Chamber",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": 160,
+      "capacity_source_snippet": "80 TO 160 GUESTS\nCouncil Chamber",
+      "capacity_includes": "80 to 160 guests",
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/615917744/Council+Chamber+1.png/1f7c2cd6-f5e2-44c2-8592-815b2dee88da?t=1718977533641",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Heath Suite Combined (maximum 100 guests)\nMonday – Sunday (9am-before 8pm):\n£1850",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-combined",
+      "authority_id": "camden",
+      "room_name": "Heath Suite Combined",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "this flexible space welcomes up to 100 guests.",
+      "capacity_includes": null,
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/598620456/Heath+Room+Combined.jpg/c2ccf70f-0b71-5a04-a481-9844619c26a5?t=1707388638701",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday – Friday (4pm)\n£425",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-marble-staircase",
+      "authority_id": "camden",
+      "room_name": "Marble Staircase",
+      "building_name": "Camden Town Hall",
+      "address": "Camden Town Hall, Judd Street, London WC1H 9JE",
+      "postcode": "WC1H 9JE",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": "https://tietheknot.camden.gov.uk/documents/349037822/549699790/Marble+Staircase+MAIN+IMAGE+large.jpg/8e212929-abf3-92ae-c369-1564f4388ccb?t=1674829151952",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "For the couple and their witnesses ('YOU & YOUR WITNESSES'); no number of guests is stated."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Register Office (Statutory Ceremony)\nTuesday mornings only:\n£74.50 (£62 for the ceremony, £12.50 for the marriage certificate)",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-register-office-statutory-ceremony-tuesday-mornings-only-7e9015d1",
+      "room_id": "camden-room-register-office-statutory-ceremony",
+      "day_type": "Tuesday mornings only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.50",
+      "time_band": null,
+      "includes": "£62 for the ceremony, £12.50 for the marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday-Thursday (9am-before 4pm):\n£305",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest-monday-thursday-efc84541",
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "305.00",
+      "time_band": "9am-before 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Friday (9am-before 4pm):\n£365",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest-friday-50193373",
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "365.00",
+      "time_band": "9am-before 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Saturday (9am-4pm):\n£430",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest-saturday-6fa579c9",
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "430.00",
+      "time_band": "9am-4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (9am-4pm):\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest-sunday-0bf0ba28",
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "9am-4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday-Thursday (9am-before 4pm):\n£305",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room-monday-thursday-6a1d649e",
+      "room_id": "camden-room-regent-s-room",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "305.00",
+      "time_band": "9am-before 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Friday (9am-before 4pm):\n£365",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room-friday-8b7ebad3",
+      "room_id": "camden-room-regent-s-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "365.00",
+      "time_band": "9am-before 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Saturday (9am-4pm):\n£430",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room-saturday-79300d20",
+      "room_id": "camden-room-regent-s-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "430.00",
+      "time_band": "9am-4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (9am-4pm):\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room-sunday-4d1d2ec2",
+      "room_id": "camden-room-regent-s-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "9am-4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(30 guests)\n£425",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-monday-thursday-b5de26e4",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "425.00",
+      "time_band": "9am-before 4pm",
+      "includes": "30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(40 guests)\n£475",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-monday-thursday-16ab283c",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "475.00",
+      "time_band": "9am-before 4pm",
+      "includes": "40 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(50 guests)\n£525",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-monday-thursday-62216224",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "525.00",
+      "time_band": "9am-before 4pm",
+      "includes": "50 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(60 guests)\n£575",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-monday-thursday-efe96792",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Monday-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "575.00",
+      "time_band": "9am-before 4pm",
+      "includes": "60 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(30 guests)\n£480",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-friday-17995595",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "480.00",
+      "time_band": "9am-before 4pm",
+      "includes": "30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(40 guests)\n£530",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-friday-d485498e",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "530.00",
+      "time_band": "9am-before 4pm",
+      "includes": "40 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(50 guests)\n£580",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-friday-1e1607fe",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580.00",
+      "time_band": "9am-before 4pm",
+      "includes": "50 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(60 guests)\n£630",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-friday-1584a7bb",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "630.00",
+      "time_band": "9am-before 4pm",
+      "includes": "60 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(30 guests)\n£545",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-saturday-b0f7b9cf",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "545.00",
+      "time_band": "9am-4pm",
+      "includes": "30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(40 guests)\n£595",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-saturday-52d0b8b9",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595.00",
+      "time_band": "9am-4pm",
+      "includes": "40 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(50 guests)\n£645",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-saturday-0fd1d2fc",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "645.00",
+      "time_band": "9am-4pm",
+      "includes": "50 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "(60 guests)\n£695",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-saturday-57b87537",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "695.00",
+      "time_band": "9am-4pm",
+      "includes": "60 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (9am-4pm):\n(Any guest number)\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-sunday-055db9cc",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "9am-4pm",
+      "includes": "Any guest number",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday – Thursday (9am-before 5pm):\n£710",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber-monday-thursday-41cb7100",
+      "room_id": "camden-room-council-chamber",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "710.00",
+      "time_band": "9am-before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Friday (9am – before 5pm):\n£720",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber-friday-b015ed33",
+      "room_id": "camden-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "720.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Saturday (9am – before 5pm):\n£795",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber-saturday-cd24e97c",
+      "room_id": "camden-room-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "795.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (9am – before 5pm):\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber-sunday-00ddaadb",
+      "room_id": "camden-room-council-chamber",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Heath Suite Combined (maximum 100 guests)\nMonday – Sunday (9am-before 8pm):\n£1850",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-combined-monday-sunday-079176c2",
+      "room_id": "camden-room-heath-suite-combined",
+      "day_type": "Monday – Sunday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "1850.00",
+      "time_band": "9am-before 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday – Friday (4pm)\n£425",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-marble-staircase-monday-friday-f68797d1",
+      "room_id": "camden-room-marble-staircase",
+      "day_type": "Monday – Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "425.00",
+      "time_band": "4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Saturday (4pm)\n£455",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-marble-staircase-saturday-95afbf5f",
+      "room_id": "camden-room-marble-staircase",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "455.00",
+      "time_band": "4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (4pm)\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-marble-staircase-sunday-9774fe4c",
+      "room_id": "camden-room-marble-staircase",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday:\nAll ceremony venues including Camden Town Hall (excluding Heath Suite Combined)\n: £920",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-primrose-room-nearest-dearest-bank-holidays-excluding-christmas-day-new-years-d-1ac74523-f7685d8e",
+      "room_id": "camden-room-primrose-room-nearest-dearest",
+      "day_type": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "920.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday:\nAll ceremony venues including Camden Town Hall (excluding Heath Suite Combined)\n: £920",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-regent-s-room-bank-holidays-excluding-christmas-day-new-years-day-and-good-friday-5ecaa415",
+      "room_id": "camden-room-regent-s-room",
+      "day_type": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "920.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday:\nAll ceremony venues including Camden Town Hall (excluding Heath Suite Combined)\n: £920",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-heath-suite-bank-holidays-excluding-christmas-day-new-years-day-and-good-friday-67a78ceb",
+      "room_id": "camden-room-heath-suite",
+      "day_type": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "920.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday:\nAll ceremony venues including Camden Town Hall (excluding Heath Suite Combined)\n: £920",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-council-chamber-bank-holidays-excluding-christmas-day-new-years-day-and-good-friday-cf608836",
+      "room_id": "camden-room-council-chamber",
+      "day_type": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "920.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday:\nAll ceremony venues including Camden Town Hall (excluding Heath Suite Combined)\n: £920",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-room-marble-staircase-bank-holidays-excluding-christmas-day-new-years-day-and-good-friday-54fda986",
+      "room_id": "camden-room-marble-staircase",
+      "day_type": "Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "920.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Non –refundable deposit to secure ceremony booking\n£100\nCeremony amendment fee (payable for each change)\n£40",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-booking-terms",
+      "authority_id": "camden",
+      "deposit_gbp_or_pct": "100.00",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "40.00",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
   "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Monday – Thursday (9am-before 5pm):\n£710",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-approved-venue-monday-thursday-10338401",
+      "authority_id": "camden",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "710.00",
+      "time_band": "9am-before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Friday (9am – before 5pm):\n£720",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-approved-venue-friday-5b7faa53",
+      "authority_id": "camden",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "720.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Saturday (9am – before 5pm):\n£795",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-approved-venue-saturday-5ab934c5",
+      "authority_id": "camden",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "795.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://tietheknot.camden.gov.uk/fees",
+      "source_snippet": "Sunday (9am – before 5pm):\n£875",
+      "fetched_at": "2026-12-20T00:00:13.686525Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "camden-approved-venue-sunday-dc30485d",
+      "authority_id": "camden",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "875.00",
+      "time_band": "9am – before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-20",
+      "valid_to": null,
+      "validity_text": "April 2026 to April 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
   "warnings": [
     "skipped https://tietheknot.camden.gov.uk/: bot protection",
-    "skipped https://tietheknot.camden.gov.uk/fees: bot protection",
-    "skipped https://tietheknot.camden.gov.uk/book-your-ceremony: bot protection"
+    "room 'Primrose Room - Nearest & Dearest' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Regent's Room' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Heath Suite' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Council Chamber' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Heath Suite Combined' was only referenced by a fee/notice; created a minimal room record",
+    "room 'Marble Staircase' was only referenced by a fee/notice; created a minimal room record",
+    "fee 'Tuesday mornings only' for 'Register Office (Statutory Ceremony)': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Primrose Room - Nearest & Dearest': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Primrose Room - Nearest & Dearest': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Primrose Room - Nearest & Dearest': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Primrose Room - Nearest & Dearest': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Regent's Room': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Regent's Room': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Regent's Room': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Regent's Room': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday-Thursday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday – Thursday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Friday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday – Sunday' for 'Heath Suite Combined': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Monday – Friday' for 'Marble Staircase': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Saturday' for 'Marble Staircase': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Sunday' for 'Marble Staircase': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday' for 'Primrose Room - Nearest & Dearest': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday' for 'Regent's Room': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday' for 'Heath Suite': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday' for 'Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "fee 'Bank Holidays, excluding Christmas Day, New Years Day, and Good Friday' for 'Marble Staircase': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Monday – Thursday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "approved-venue registrar fee 'Sunday': page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-20)",
+    "skipped https://tietheknot.camden.gov.uk/book-your-ceremony: bot protection",
+    "room 'Primrose Room - Nearest & Dearest' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall",
+    "room 'Regent's Room' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall",
+    "room 'Heath Suite' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall",
+    "room 'Heath Suite Combined' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall",
+    "room 'Council Chamber' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall",
+    "room 'Marble Staircase' enriched with fields from https://tietheknot.camden.gov.uk/camden-town-hall"
   ]
 }

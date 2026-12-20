@@ -59,10 +59,10 @@
       "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 35,
+      "capacity_source_snippet": "Up to 35 guests.",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.perfectdaysouthwark.co.uk/sites/default/files/styles/large_3_2_768x512/public/2853218/2024-09/Southwark%20Register%20Office-95_carmen%20gowie%20photography.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -92,10 +92,10 @@
       "address": "34 Peckham Road, Camberwell, London, SE5 8QA",
       "postcode": null,
       "nearest_station": null,
-      "capacity_total": null,
-      "capacity_source_snippet": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "2 guests (acting as witnesses, which includes a translator if required)",
       "capacity_includes": null,
-      "image_url": null,
+      "image_url": "https://www.perfectdaysouthwark.co.uk/sites/default/files/styles/large_3_2_768x512/public/2853218/2024-09/Southwark%20Register%20Office-85_carmen%20gowie%20photography.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -108,7 +108,88 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/garden-room",
+      "source_snippet": "Wednesday: £217.00",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-camberwell-house-wednesday-e9295fe1",
+      "room_id": "southwark-room-camberwell-house",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "217.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/garden-room",
+      "source_snippet": "Thursday to Saturday: £441.00",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-camberwell-house-thursday-to-saturday-eb2d7510",
+      "room_id": "southwark-room-camberwell-house",
+      "day_type": "Thursday to Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "441.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/statutory-ceremony-0",
+      "source_snippet": "Pricing: £68.50.",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southwark-room-southwark-register-office-monday-413b0d44",
+      "room_id": "southwark-room-southwark-register-office",
+      "day_type": "Monday",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "68.50",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.perfectdaysouthwark.co.uk/book-ceremony",
@@ -139,5 +220,33 @@
     "fee 'Wednesday' for 'Camberwell House' omitted: no explicit valid_from",
     "fee 'Thursday to Saturday' for 'Camberwell House' omitted: no explicit valid_from",
     "fee 'Monday' for 'Southwark Register Office' omitted: no explicit valid_from"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.perfectdaysouthwark.co.uk/welcome",
+      "source_snippet": "Southwark Council Registry Office Ceremonies 34 Peckham Road Camberwell London SE5 8QA registrars@southwark.gov.uk",
+      "fetched_at": "2026-11-07T12:33:14.176881Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "southwark-email-4216404ed6",
+      "authority_id": "southwark",
+      "fact": "email",
+      "label": "Registrars",
+      "value": "registrars@southwark.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
 }

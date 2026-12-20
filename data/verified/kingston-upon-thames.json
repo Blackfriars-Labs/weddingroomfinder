@@ -7,7 +7,7 @@
       "fetched_at": "2026-11-07T12:31:58.280338Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:01.807814Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -22,6 +22,7 @@
       "capacity_total": 8,
       "capacity_source_snippet": "The Acorn Room at The Old Court House offers a full ceremony, with the option for personal touches and seating for up to 8 guests.",
       "capacity_includes": null,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Guildhall%2C_Kingston_Upon_Thames_-_geograph.org.uk_-_2591266.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -39,7 +40,7 @@
       "fetched_at": "2026-11-07T12:31:58.280338Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:01.807814Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -54,6 +55,7 @@
       "capacity_total": 2,
       "capacity_source_snippet": "Only two guests may attend and they must act as your witnesses.",
       "capacity_includes": null,
+      "image_url": "https://live.staticflickr.com/2471/33033262435_88189ed7e1_b.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
@@ -66,7 +68,62 @@
       "notes": null
     }
   ],
-  "fees": [],
+  "fees": [
+    {
+      "source_url": "https://www.kingston.gov.uk/sites/default/files/2026-01/Jan.2026.LOVESTORY.Brochure.pdf",
+      "source_snippet": "The Acorn Room 8 Guests / Tuesday - Thursday £165 / Friday £195 / Saturday Not available",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kingston-upon-thames-room-the-acorn-room-tuesday-thursday-c03e2e63",
+      "room_id": "kingston-upon-thames-room-the-acorn-room",
+      "day_type": "Tuesday - Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "165.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kingston.gov.uk/sites/default/files/2026-01/Jan.2026.LOVESTORY.Brochure.pdf",
+      "source_snippet": "The Acorn Room 8 Guests / Tuesday - Thursday £165 / Friday £195 / Saturday Not available",
+      "fetched_at": "2026-11-15T11:00:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-11-15T11:00:00Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kingston-upon-thames-room-the-acorn-room-friday-8d77210d",
+      "room_id": "kingston-upon-thames-room-the-acorn-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "195.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-15",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "booking_terms": [
     {
       "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/fees-and-cancellation-terms",
@@ -74,7 +131,7 @@
       "fetched_at": "2026-11-07T12:31:55.821685Z",
       "meta": {
         "status": "verified",
-        "verified_by": "Blackfriars Labs (preview)",
+        "verified_by": "Project owner",
         "verified_at": "2026-11-08T12:58:01.807814Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
@@ -92,5 +149,81 @@
       "validity_basis": null
     }
   ],
-  "notice_guidance": []
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies",
+      "source_snippet": "Births, Notices, Ceremonies and Citizenship Services Email: registrars@kingston.gov.uk Phone: 020 8547 6196",
+      "fetched_at": "2026-11-07T12:31:50.908356Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:31.760543Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "kingston-upon-thames-phone-9d4c5b0547",
+      "authority_id": "kingston-upon-thames",
+      "fact": "phone",
+      "label": "Births, notices, ceremonies and citizenship",
+      "value": "020 8547 6196",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies",
+      "source_snippet": "Births, Notices, Ceremonies and Citizenship Services Email: registrars@kingston.gov.uk Phone: 020 8547 6196",
+      "fetched_at": "2026-11-07T12:31:50.908356Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:31.760543Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "kingston-upon-thames-email-6ac1b15c6a",
+      "authority_id": "kingston-upon-thames",
+      "fact": "email",
+      "label": "Births, notices, ceremonies and citizenship",
+      "value": "registrars@kingston.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.kingston.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/give-notice-marriage-or-civil-partnership",
+      "source_snippet": "Completing a notice of marriage or civil partnership costs £46.50 each.",
+      "fetched_at": "2026-12-18T23:23:30.729981Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-19T10:22:31.760543Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "kingston-upon-thames-notice-fee-810e35c30d",
+      "authority_id": "kingston-upon-thames",
+      "fact": "notice_fee",
+      "label": "each",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-18",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": []
 }
