@@ -681,6 +681,11 @@ CONTACT_TOPICS = {
 }
 
 
+#: The home page's "Help me choose: 4 quick questions" guided start. Hidden
+#: for now; set to True to bring it back (template, script and privacy line
+#: are all kept).
+GUIDED_START = False
+
 #: Outside hosts the site's own scripts fetch from (privacy page lists them).
 _CONNECT_HOSTS = ("https://api.postcodes.io",)
 _INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
@@ -859,6 +864,7 @@ def build_site(
     photos: PhotoStore | None = None,
     today: date | None = None,
     contact: ContactForm | None = None,
+    guided_start: bool = GUIDED_START,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -897,6 +903,7 @@ def build_site(
 
     env.globals["photo_src"] = photo_src
     env.globals["contact_form"] = contact
+    env.globals["guided_start"] = guided_start
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")

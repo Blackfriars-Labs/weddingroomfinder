@@ -17,7 +17,9 @@
   <ul class="guide-list">
     <li><strong>Your shortlist</strong>: the rooms you save, until you remove them.</li>
     <li><strong>Table or cards</strong>: how you last chose to see the rooms.</li>
+    {% if guided_start %}
     <li><strong>The guided start</strong>: a note that you have already seen it, so it does not open again.</li>
+    {% endif %}
     <li><strong>Your postcode's location</strong>: kept only while this browser tab is open, to show distances.</li>
   </ul>
   <p>Your search (date, guests, budget, council) is written into the page address, so you can bookmark or share it.

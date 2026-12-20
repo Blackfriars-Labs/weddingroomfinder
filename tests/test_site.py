@@ -512,11 +512,24 @@ def test_shortlist_page_and_estimate_are_built(
     assert 'id="estimate"' in room_page and "static/estimate.js" in room_page
 
 
-def test_home_page_has_a_guided_start_hidden_until_scripts_run(
+def test_guided_start_is_off_by_default(
     verified_dir: Path, registry: Registry, tmp_path: Path
 ) -> None:
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir)
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'id="guided"' not in index and 'id="guided-open"' not in index
+    assert "guided.js" not in index and "guided-first" not in index
+    privacy = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "guided start" not in privacy
+    assert "checked by hand" not in index
+
+
+def test_home_page_has_a_guided_start_hidden_until_scripts_run(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, guided_start=True)
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert '<section class="panel guided" id="guided"' in index
     assert 'id="guided" aria-labelledby="guided-title" hidden' in index
