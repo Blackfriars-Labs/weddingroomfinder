@@ -117,6 +117,8 @@ class RoomPage:
     #: Step-free access, music, personal vows: the room record's own value when
     #: it has one, else a verified RoomFact. Absent when nothing is stated.
     facts: dict[str, FactView] = field(default_factory=dict)
+    #: Every verified record shown on the room page, for its dates.
+    records: list[Any] = field(default_factory=list)
 
 
 @dataclass
@@ -130,6 +132,8 @@ class AuthorityPage:
     approved_venue_fees: list[ApprovedVenueFee] = field(default_factory=list)
     #: Verified phone numbers, email addresses and notice fees.
     council_facts: list[CouncilFact] = field(default_factory=list)
+    #: Every verified record in the council's file, for the page's dates.
+    records: list[Any] = field(default_factory=list)
 
     @property
     def phones(self) -> list[CouncilFact]:
@@ -414,6 +418,63 @@ def authority_description(authority_name: str, room_count: int) -> str:
     return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
 
 
+@dataclass(frozen=True)
+class PageDates:
+    """When a page's facts last changed, and when they were last checked."""
+
+    #: The latest approval of any record the page shows.
+    modified: date
+    #: The later of that and the last monthly check that found one of its
+    #: records unchanged on the council's page.
+    reviewed: date
+
+
+def page_dates(records: list[Any], confirmed: dict[str, date]) -> PageDates | None:
+    """The dates of a page built from ``records``; None if none is approved.
+    Never the build date: a rebuild alone changes nothing."""
+    approved = [r.meta.verified_at.date() for r in records if r.meta.verified_at]
+    if not approved:
+        return None
+    modified = max(approved)
+    checks = [confirmed[r.id] for r in records if r.id in confirmed]
+    return PageDates(modified=modified, reviewed=max([modified, *checks]))
+
+
+def webpage_structured_data(site_url: str, page_path: str, dates: PageDates) -> dict[str, Any]:
+    """schema.org data saying when the page's facts last changed and were checked."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "url": site_url + page_path,
+        "inLanguage": "en-GB",
+        "isPartOf": {"@type": "WebSite", "name": "WeddingRoomFinder", "url": site_url + "/"},
+        "dateModified": dates.modified.isoformat(),
+        "lastReviewed": dates.reviewed.isoformat(),
+    }
+
+
+def all_page_dates(data: SiteData, confirmed: dict[str, date]) -> dict[str, PageDates]:
+    """Dates for every page built from the data, by clean address. Pages of
+    fixed text (about, privacy, contact) have none."""
+    from londonrooms.guides import GUIDES
+
+    dates: dict[str, PageDates] = {}
+    everything = [record for page in data.authorities for record in page.records]
+    whole = page_dates(everything, confirmed)
+    if whole is not None:
+        for path in ("/", "/map/", "/guides/", *(f"/guides/{g.slug}/" for g in GUIDES)):
+            dates[path] = whole
+    for page in data.authorities:
+        council = page_dates(page.records, confirmed)
+        if council is not None:
+            dates[f"/authorities/{page.authority_id}/"] = council
+        for room_page in page.rooms:
+            room = page_dates(room_page.records, confirmed)
+            if room is not None:
+                dates[f"/rooms/{room_page.room.id}/"] = room
+    return dates
+
+
 def _breadcrumbs(site_url: str, trail: list[tuple[str, str]]) -> dict[str, Any]:
     return {
         "@context": "https://schema.org",
@@ -663,6 +724,12 @@ def load_site_data(
                 fees=sorted(fees_by_room.get(room.id, []), key=lambda f: f.day_type or ""),
                 notices=notices_by_room.get(room.id, []),
                 facts=_room_facts(room, facts_by_room.get(room.id, [])),
+                records=[
+                    room,
+                    *fees_by_room.get(room.id, []),
+                    *notices_by_room.get(room.id, []),
+                    *facts_by_room.get(room.id, []),
+                ],
             )
             for room in sorted(records.rooms, key=lambda r: r.room_name.casefold())
         ]
@@ -675,6 +742,7 @@ def load_site_data(
                 booking_terms=booking_terms,
                 approved_venue_fees=list(records.approved_venue_fees),  # council's own order
                 council_facts=list(records.council_facts),
+                records=[record for kind in RECORD_KINDS for record in records.records(kind)],
             )
         )
 
@@ -929,14 +997,92 @@ def robots_lines() -> list[str]:
     ]
 
 
-def write_sitemap_and_robots(out_dir: Path, site_url: str | None) -> None:
+def llms_txt(site_url: str, data: SiteData) -> str:
+    """``llms.txt`` (llmstxt.org): a plain summary of the site for AI
+    assistants, with links to the pages that answer most questions."""
+    from londonrooms.guides import GUIDES
+
+    rooms = sum(len(page.rooms) for page in data.authorities)
+    lines = [
+        "# WeddingRoomFinder",
+        "",
+        "> An independent, free website comparing the ceremony rooms of London's register "
+        f"offices: {rooms} rooms across {len(data.authorities)} councils, with each room's "
+        "fees, the dates those fees are valid, capacity, and the days it holds ceremonies.",
+        "",
+        "How to read the data:",
+        "",
+        "- Every fact comes from the council's own published pages. Each page links to the "
+        "council page it came from, and every fact was checked by a person before it was "
+        "published.",
+        "- Fees are shown with the dates they are valid for. Councils usually change their "
+        "fees each April, so always give a fee with its dates.",
+        "- When a council does not state something, the site leaves it out. It never "
+        "estimates a fee or a capacity.",
+        "- Fees are checked against the councils' pages every month.",
+        "- The site is not run by, or connected to, any council, the General Register Office "
+        "or GOV.UK. Couples should confirm fees, rooms and dates with the council before "
+        "booking. It is not legal advice.",
+        "",
+        "## Guides",
+        "",
+        *(f"- [{g.title}]({site_url}/guides/{g.slug}/): {g.description}" for g in GUIDES),
+        "",
+        "## Councils",
+        "",
+        "Each council page lists its ceremony rooms and fees, the notice fee and booking "
+        "terms where published, and answers common questions.",
+        "",
+        *(
+            f"- [{page.authority.name}]({site_url}/authorities/{page.authority_id}/): "
+            + (f"{len(page.rooms)} ceremony room" + ("" if len(page.rooms) == 1 else "s"))
+            for page in data.authorities
+        ),
+    ]
+    if data.served_elsewhere:
+        lines += [
+            "",
+            "Councils whose ceremonies are held by another council's register office:",
+            "",
+            *(f"- {name}: served by {host}" for name, host in data.served_elsewhere),
+        ]
+    lines += [
+        "",
+        "## Optional",
+        "",
+        f"- [All rooms]({site_url}/): every room in one table, with a search by date, "
+        "budget and guests",
+        f"- [Map]({site_url}/map/): the rooms on a map of London",
+        f"- [About]({site_url}/about/): what the site is, and where the room photos come from",
+        f"- [Sitemap]({site_url}/sitemap.xml): every page",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def write_llms_txt(out_dir: Path, site_url: str, data: SiteData) -> Path:
+    path = out_dir / "llms.txt"
+    path.write_text(llms_txt(site_url, data), encoding="utf-8")
+    return path
+
+
+def write_sitemap_and_robots(
+    out_dir: Path, site_url: str | None, lastmod: dict[str, PageDates] | None = None
+) -> None:
     """Write ``robots.txt`` (crawlers welcome) and, with a site address,
-    ``sitemap.xml`` listing every page by its clean address."""
+    ``sitemap.xml`` listing every page by its clean address, with the day
+    its facts last changed where known."""
     robots = robots_lines()
     if site_url:
         base = site_url.rstrip("/")
+        changed = lastmod or {}
         entries = "".join(
-            f"  <url><loc>{xml_escape(base + path)}</loc></url>\n"
+            f"  <url><loc>{xml_escape(base + path)}</loc>"
+            + (
+                f"<lastmod>{changed[path].modified.isoformat()}</lastmod>"
+                if path in changed
+                else ""
+            )
+            + "</url>\n"
             for path in public_paths(out_dir, _PRIVATE_PAGES)
         )
         (out_dir / "sitemap.xml").write_text(
@@ -1049,6 +1195,9 @@ def write_headers_file(
         "",
         "/photos/*",
         "  Cache-Control: public, max-age=604800",
+        "",
+        "/llms.txt",
+        "  Content-Type: text/plain; charset=utf-8",
         "",
     ]
     path = out_dir / "_headers"
@@ -1230,6 +1379,9 @@ def build_site(
     env.globals["analytics_token"] = analytics_token
     env.globals["analytics_script"] = ANALYTICS_SCRIPT
     confirmed = checked or {}
+    dates = all_page_dates(data, confirmed)
+    env.globals["page_dates"] = dates
+    env.globals["webpage_structured_data"] = webpage_structured_data
     env.globals["fees_checked_line"] = lambda fees: fees_checked_line(fees, confirmed)
     env.globals["guided_start"] = guided_start
     env.globals["site_url"] = site_url.rstrip("/") if site_url else None
@@ -1312,7 +1464,9 @@ def build_site(
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
     write_headers_file(out_dir, contact, analytics=bool(analytics_token))
-    write_sitemap_and_robots(out_dir, site_url)
+    write_sitemap_and_robots(out_dir, site_url, dates)
+    if site_url:
+        write_llms_txt(out_dir, site_url.rstrip("/"), data)
     if site_url and indexnow_key:
         write_indexnow_files(out_dir, indexnow_key, _PRIVATE_PAGES)
     # Files the host must never serve (Finder's folder notes, editor leftovers).

@@ -820,20 +820,23 @@ def test_pages_carry_schema_org_data_built_from_published_details(
     def blocks(page: Path) -> list[dict]:
         html = page.read_text(encoding="utf-8")
         found = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
-        return [item for blob in found for item in json.loads(blob)]
+        items = [json.loads(blob) for blob in found]
+        return [i for item in items for i in (item if isinstance(item, list) else [item])]
 
     home = blocks(out_dir / "index.html")
     assert home[0]["@type"] == "WebSite" and home[0]["url"] == "https://example.org/"
 
     room_dir = next(p for p in (out_dir / "rooms").iterdir() if p.is_dir())
-    venue, crumbs = blocks(room_dir / "index.html")
+    venue, crumbs, webpage = blocks(room_dir / "index.html")
+    assert webpage["@type"] == "WebPage"
     assert venue["@type"] == "EventVenue"
     assert venue["url"] == f"https://example.org/rooms/{room_dir.name}/"
     assert "offers" not in venue and "priceRange" not in venue
     assert [i["position"] for i in crumbs["itemListElement"]] == [1, 2, 3]
 
     council_dir = next(p for p in (out_dir / "authorities").iterdir() if p.is_dir())
-    room_list, _, *_faq = blocks(council_dir / "index.html")
+    room_list, _, faq, _ = blocks(council_dir / "index.html")
+    assert faq["@type"] == "FAQPage"
     assert room_list["@type"] == "ItemList" and room_list["itemListElement"]
 
 
@@ -1118,3 +1121,91 @@ def test_council_page_answers_only_the_questions_its_data_answers(
     assert [q["acceptedAnswer"]["text"] for q in faq["mainEntity"]] == [
         answers[q] for q in questions
     ]
+
+
+def test_page_dates_come_from_approvals_and_checks_never_the_build(fee: FeeEntry) -> None:
+    from datetime import date
+
+    from londonrooms.models import RecordMeta, RecordStatus
+    from londonrooms.site import PageDates, page_dates
+
+    def approved(fee_id: str, day: int) -> FeeEntry:
+        meta = RecordMeta(
+            status=RecordStatus.VERIFIED,
+            verified_by="Project owner",
+            verified_at=datetime(2026, 12, day, tzinfo=UTC),
+        )
+        return fee.model_copy(update={"id": fee_id, "meta": meta})
+
+    a, b = approved("a", 10), approved("b", 20)
+    assert page_dates([a, b], {}) == PageDates(date(2026, 12, 20), date(2026, 12, 20))
+    assert page_dates([a, b], {"a": date(2027, 1, 1)}) == PageDates(
+        date(2026, 12, 20), date(2027, 1, 1)
+    )
+    assert page_dates([], {}) is None
+
+
+def test_data_pages_tell_machines_when_their_facts_changed(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    out_dir = tmp_path / "site"
+    data = load_site_data(verified_dir, registry)
+    room_page = data.authorities[0].rooms[0]
+    newest = max(r.meta.verified_at for r in room_page.records).date()
+    fee_id = room_page.fees[0].id
+    build_site(
+        verified_dir,
+        registry,
+        out_dir,
+        site_url="https://example.org",
+        checked={fee_id: date(2030, 1, 1)},
+    )
+
+    def webpage(path: str) -> dict[str, object] | None:
+        html = (out_dir / path).read_text(encoding="utf-8")
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html):
+            found = json.loads(block)
+            if isinstance(found, dict) and found.get("@type") == "WebPage":
+                return found
+        return None
+
+    room = webpage(f"rooms/{room_page.room.id}/index.html")
+    assert room is not None
+    assert room["dateModified"] == newest.isoformat()
+    assert room["lastReviewed"] == "2030-01-01"
+    assert room["url"] == f"https://example.org/rooms/{room_page.room.id}/"
+    assert webpage(f"authorities/{AUTHORITY_ID}/index.html") is not None
+    assert webpage("index.html") is not None
+    assert webpage("about/index.html") is None, "fixed text has no data dates"
+    assert (
+        "lastReviewed"
+        not in (out_dir / "rooms" / room_page.room.id / "index.html")
+        .read_text(encoding="utf-8")
+        .split("<body")[1]
+    ), "no date is shown on the page"
+
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert (
+        f"<loc>https://example.org/rooms/{room_page.room.id}/</loc>"
+        f"<lastmod>{newest.isoformat()}</lastmod>"
+    ) in sitemap
+    assert "<loc>https://example.org/about/</loc></url>" in sitemap
+
+
+def test_llms_txt_summarises_the_site_and_links_every_council(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, site_url="https://example.org/")
+    text = (out_dir / "llms.txt").read_text(encoding="utf-8")
+    assert text.startswith("# WeddingRoomFinder\n\n> ")
+    assert f"(https://example.org/authorities/{AUTHORITY_ID}/)" in text
+    assert "(https://example.org/guides/cheapest-register-office-wedding-london/)" in text
+    assert "always give a fee with its dates" in text
+    assert "charset=utf-8" in (out_dir / "_headers").read_text(encoding="utf-8")
+
+    plain = tmp_path / "plain"
+    build_site(verified_dir, registry, plain)
+    assert not (plain / "llms.txt").exists()
