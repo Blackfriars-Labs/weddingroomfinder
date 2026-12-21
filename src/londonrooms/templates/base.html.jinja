@@ -88,6 +88,7 @@
   </footer>
   <script src="{{ static_prefix }}/static/links.js"></script>
   <script src="{{ static_prefix }}/static/shortlist.js"></script>
+  {% if analytics_token %}<script defer src="{{ analytics_script }}" data-cf-beacon='{{ {"token": analytics_token} | tojson }}'></script>{% endif %}
   {% block scripts %}{% endblock %}
 </body>
 </html>

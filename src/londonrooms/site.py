@@ -915,10 +915,15 @@ GUIDED_START = False
 
 #: Outside hosts the site's own scripts fetch from (privacy page lists them).
 _CONNECT_HOSTS = ("https://api.postcodes.io",)
+#: Cloudflare Web Analytics: the counting script, and where it reports.
+ANALYTICS_SCRIPT = "https://static.cloudflareinsights.com/beacon.min.js"
+_ANALYTICS_REPORT_HOST = "https://cloudflareinsights.com"
 _INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
 
 
-def write_headers_file(out_dir: Path, contact: ContactForm | None) -> Path:
+def write_headers_file(
+    out_dir: Path, contact: ContactForm | None, *, analytics: bool = False
+) -> Path:
     """Write ``_headers`` for Cloudflare Pages: security headers, and long
     caching only for files whose names change when they do (fonts, Leaflet).
 
@@ -942,13 +947,22 @@ def write_headers_file(out_dir: Path, contact: ContactForm | None) -> Path:
     policy = "; ".join(
         [
             "default-src 'self'",
-            "script-src " + " ".join(["'self'", *hashes]),
+            "script-src "
+            + " ".join(["'self'", *([ANALYTICS_SCRIPT] if analytics else []), *hashes]),
             # Leaflet positions the map with style attributes.
             "style-src 'self' 'unsafe-inline'",
             # Map tiles, and a council's own photo when no copy is saved.
             "img-src 'self' data: https:",
             "font-src 'self'",
-            "connect-src " + " ".join(["'self'", *_CONNECT_HOSTS, *filter(None, [form_origin])]),
+            "connect-src "
+            + " ".join(
+                [
+                    "'self'",
+                    *_CONNECT_HOSTS,
+                    *([_ANALYTICS_REPORT_HOST] if analytics else []),
+                    *filter(None, [form_origin]),
+                ]
+            ),
             "form-action " + " ".join(["'self'", *filter(None, [form_origin])]),
             "frame-ancestors 'none'",
             "base-uri 'self'",
@@ -1094,6 +1108,7 @@ def build_site(
     guided_start: bool = GUIDED_START,
     site_url: str | None = None,
     checked: dict[str, date] | None = None,
+    analytics_token: str | None = None,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -1145,6 +1160,8 @@ def build_site(
     env.globals["room_structured_data"] = room_structured_data
     env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
+    env.globals["analytics_token"] = analytics_token
+    env.globals["analytics_script"] = ANALYTICS_SCRIPT
     confirmed = checked or {}
     env.globals["fees_checked_line"] = lambda fees: fees_checked_line(fees, confirmed)
     env.globals["guided_start"] = guided_start
@@ -1216,7 +1233,7 @@ def build_site(
     if static_out.exists():
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
-    write_headers_file(out_dir, contact)
+    write_headers_file(out_dir, contact, analytics=bool(analytics_token))
     write_sitemap_and_robots(out_dir, site_url)
     # Files the host must never serve (Finder's folder notes, editor leftovers).
     (out_dir / ".assetsignore").write_text(".DS_Store\n._*\n*.swp\n", encoding="utf-8")

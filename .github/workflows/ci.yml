@@ -69,6 +69,8 @@ jobs:
         env:
           LONDONROOMS_CONTACT_FORM_URL: https://api.web3forms.com/submit
           LONDONROOMS_CONTACT_FORM_ACCESS_KEY: ${{ secrets.CONTACT_FORM_ACCESS_KEY }}
+          # Public Cloudflare Web Analytics token; unset means no analytics.
+          LONDONROOMS_ANALYTICS_TOKEN: ${{ vars.ANALYTICS_TOKEN }}
         run: |
           test -n "$LONDONROOMS_CONTACT_FORM_ACCESS_KEY" || { echo "CONTACT_FORM_ACCESS_KEY secret is missing"; exit 1; }
           londonrooms site build

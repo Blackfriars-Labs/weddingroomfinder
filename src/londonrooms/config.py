@@ -38,6 +38,10 @@ class Settings(BaseSettings):
     #: The form service's public access key (Web3Forms puts it in the page by
     #: design; it can only send to the inbox it was issued for).
     contact_form_access_key: str | None = None
+    #: Cloudflare Web Analytics site token (public: it is in every page). Set
+    #: only for the published build, so local previews are never counted.
+    #: Unset: no analytics.
+    analytics_token: str | None = None
     #: Public address of the site: canonical links, sitemap.xml, robots.txt.
     site_url: str = "https://weddingroomfinder.co.uk"
 

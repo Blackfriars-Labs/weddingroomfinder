@@ -962,3 +962,30 @@ def test_fees_checked_on_is_the_earliest_and_unknown_when_any_is_unknown(
     assert fees_checked_line([], {}) is None
     two_pages = b.model_copy(update={"source_url": "https://www.example.gov.uk/other"})
     assert "council's pages" in (fees_checked_line([a, two_pages], {}) or "")
+
+
+def test_analytics_only_when_a_token_is_set_and_the_privacy_page_says_so(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    plain = tmp_path / "plain"
+    build_site(verified_dir, registry, plain)
+    assert "cloudflareinsights" not in (plain / "index.html").read_text(encoding="utf-8")
+    assert "cloudflareinsights" not in (plain / "_headers").read_text(encoding="utf-8")
+    privacy = (plain / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "keeps no visit logs" in privacy
+    assert "Web Analytics" not in privacy
+
+    counted = tmp_path / "counted"
+    build_site(verified_dir, registry, counted, analytics_token="abc123")
+    for page in ("index.html", f"rooms/{room.id}/index.html", "privacy/index.html"):
+        html = (counted / page).read_text(encoding="utf-8")
+        assert 'src="https://static.cloudflareinsights.com/beacon.min.js"' in html
+        assert 'data-cf-beacon=\'{"token": "abc123"}\'' in html
+    headers = (counted / "_headers").read_text(encoding="utf-8")
+    csp = next(line for line in headers.splitlines() if "Content-Security-Policy" in line)
+    assert "script-src 'self' https://static.cloudflareinsights.com" in csp
+    assert "https://cloudflareinsights.com" in csp.split("connect-src")[1].split(";")[0]
+    privacy = (counted / "privacy" / "index.html").read_text(encoding="utf-8")
+    assert "Cloudflare Web Analytics" in privacy
+    assert "sets no cookies" in privacy
+    assert "keeps no visit logs" not in privacy

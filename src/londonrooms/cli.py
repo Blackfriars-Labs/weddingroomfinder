@@ -1001,6 +1001,7 @@ def site_build(
             ),
             site_url=settings.site_url,
             checked=WatchBaseline.load(settings.data_dir / "watch_baseline.json").confirmed_dates(),
+            analytics_token=settings.analytics_token,
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")
