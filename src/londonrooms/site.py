@@ -51,6 +51,7 @@ from londonrooms.fee_view import (
     open_days,
     table_cell,
 )
+from londonrooms.indexnow import public_paths, write_indexnow_files
 from londonrooms.locations import (
     GeocodeCache,
     LocationEntry,
@@ -902,14 +903,9 @@ def write_sitemap_and_robots(out_dir: Path, site_url: str | None) -> None:
     robots = robots_lines()
     if site_url:
         base = site_url.rstrip("/")
-        paths = sorted(
-            "/" if html.parent == out_dir else f"/{html.parent.relative_to(out_dir).as_posix()}/"
-            for html in out_dir.rglob("index.html")
-        )
         entries = "".join(
             f"  <url><loc>{xml_escape(base + path)}</loc></url>\n"
-            for path in paths
-            if path not in _PRIVATE_PAGES and not path.startswith("/static/")
+            for path in public_paths(out_dir, _PRIVATE_PAGES)
         )
         (out_dir / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1146,6 +1142,7 @@ def build_site(
     site_url: str | None = None,
     checked: dict[str, date] | None = None,
     analytics_token: str | None = None,
+    indexnow_key: str | None = None,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -1272,6 +1269,8 @@ def build_site(
     shutil.copytree(_STATIC_DIR, static_out)
     write_headers_file(out_dir, contact, analytics=bool(analytics_token))
     write_sitemap_and_robots(out_dir, site_url)
+    if site_url and indexnow_key:
+        write_indexnow_files(out_dir, indexnow_key, _PRIVATE_PAGES)
     # Files the host must never serve (Finder's folder notes, editor leftovers).
     (out_dir / ".assetsignore").write_text(".DS_Store\n._*\n*.swp\n", encoding="utf-8")
 
