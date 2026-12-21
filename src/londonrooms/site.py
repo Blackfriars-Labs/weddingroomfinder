@@ -737,6 +737,30 @@ def _environment() -> Environment:
     return env
 
 
+def fees_checked_on(fees: list[Any], confirmed: dict[str, date]) -> date | None:
+    """The day every one of ``fees`` was last checked against its source page:
+    for each fee, the later of its approval and the last monthly check that
+    found it unchanged; across the fees, the earliest. None if unknown."""
+    days = []
+    for fee in fees:
+        approved = fee.meta.verified_at.date() if fee.meta.verified_at else None
+        candidates = [d for d in (approved, confirmed.get(fee.id)) if d is not None]
+        if not candidates:
+            return None
+        days.append(max(candidates))
+    return min(days) if days else None
+
+
+def fees_checked_line(fees: list[Any], confirmed: dict[str, date]) -> str | None:
+    """ "Fees checked against the council's page on 1 January 2027." or None."""
+    checked = fees_checked_on(fees, confirmed)
+    if checked is None:
+        return None
+    sources = {str(fee.source_url) for fee in fees}
+    page = "page" if len(sources) == 1 else "pages"
+    return f"Fees checked against the council's {page} on {_nice_date(checked)}."
+
+
 def _nice_date(value: date | datetime | None) -> str:
     """1 April 2026."""
     return "" if value is None else value.strftime("%-d %B %Y")
@@ -1069,6 +1093,7 @@ def build_site(
     contact: ContactForm | None = None,
     guided_start: bool = GUIDED_START,
     site_url: str | None = None,
+    checked: dict[str, date] | None = None,
 ) -> SiteBuildResult:
     """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
     data = load_site_data(
@@ -1120,6 +1145,8 @@ def build_site(
     env.globals["room_structured_data"] = room_structured_data
     env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
+    confirmed = checked or {}
+    env.globals["fees_checked_line"] = lambda fees: fees_checked_line(fees, confirmed)
     env.globals["guided_start"] = guided_start
     env.globals["site_url"] = site_url.rstrip("/") if site_url else None
     env.globals["private_pages"] = _PRIVATE_PAGES

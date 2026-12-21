@@ -920,3 +920,45 @@ def test_guides_leave_out_fees_of_councils_listed_as_unconfirmed(
     build_site(verified_dir, registry, out_dir, today=date(2025, 6, 1))
     page = (out_dir / "guides" / guides.GUIDES[0].slug / "index.html").read_text(encoding="utf-8")
     assert "council page" not in page
+
+
+def test_room_page_says_when_its_fees_were_checked(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room, fee: FeeEntry
+) -> None:
+    from datetime import date
+
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    # Approved on 7 November 2026: that is when the fee was checked.
+    assert "Fees checked against the council&#39;s page on 7 November 2026." in page
+
+    # A later monthly check that found the fee unchanged moves the date on.
+    build_site(verified_dir, registry, out_dir, checked={fee.id: date(2027, 1, 1)})
+    page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert "on 1 January 2027." in page
+
+
+def test_fees_checked_on_is_the_earliest_and_unknown_when_any_is_unknown(
+    fee: FeeEntry,
+) -> None:
+    from datetime import date
+
+    from londonrooms.models import RecordMeta, RecordStatus
+    from londonrooms.site import fees_checked_line, fees_checked_on
+
+    def approved(fee_id: str, day: int) -> FeeEntry:
+        meta = RecordMeta(
+            status=RecordStatus.VERIFIED,
+            verified_by="Project owner",
+            verified_at=datetime(2026, 12, day, tzinfo=UTC),
+        )
+        return fee.model_copy(update={"id": fee_id, "meta": meta})
+
+    a, b = approved("a", 10), approved("b", 20)
+    assert fees_checked_on([a, b], {}) == date(2026, 12, 10)
+    assert fees_checked_on([a, b], {"a": date(2027, 1, 1)}) == date(2026, 12, 20)
+    assert fees_checked_on([a, fee.model_copy(update={"id": "c"})], {}) is None
+    assert fees_checked_line([], {}) is None
+    two_pages = b.model_copy(update={"source_url": "https://www.example.gov.uk/other"})
+    assert "council's pages" in (fees_checked_line([a, two_pages], {}) or "")

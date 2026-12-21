@@ -575,6 +575,25 @@ verified authority files found", by design.
 
 ## Refresh (Phase 6)
 
+### The monthly check
+
+`.github/workflows/monthly-check.yml` runs `londonrooms watch` on the 1st of
+each month and opens a GitHub issue with what it found. The watch is
+**read-only**: it changes no data and never republishes the site. It re-reads
+every registry page and every other page a published record cites, and
+compares each against `data/watch_baseline.json`:
+
+* **Fee figures**: a £ amount that appeared or disappeared on a page.
+* **Sources**: a published record whose snippet matched at the baseline and
+  no longer does.
+* **Pages to check by hand**: pages that could not be fetched or read (often
+  bot protection, which it never tries to get round).
+
+When the issue lists changes, run `londonrooms refresh` for those councils,
+review the queue, and then save a new baseline with
+`londonrooms watch --update-baseline`. Run it by hand at any time with
+`londonrooms watch`, or from the Actions tab ("Run workflow").
+
 Councils change their pages without telling anyone, so `londonrooms refresh`
 is how a verified record earns the right to stay published. It is a two-stage
 diff, built entirely from evidence the earlier phases already produce — no new
@@ -625,12 +644,12 @@ failing.
 `londonrooms.fetching.PoliteClient` is the shared polite layer:
 
 * **User agent** — `Mozilla/5.0 (compatible; LondonCeremonyRoomCompare/0.1;
-  +https://example.org/ceremony-room-data)`. Browser-*compatible* but explicitly
-  self-identifying and carrying a contact URL. This is deliberate: several
+  +https://weddingroomfinder.co.uk/about/)`. Browser-*compatible* but explicitly
+  self-identifying and carrying a contact URL (the site's About page, which links
+  to its contact form; no personal address). This is deliberate: several
   council WAFs (Hammersmith & Fulham among them) answer **404 to unknown user
-  agents** while serving the page normally to a browser-shaped agent. Set the
-  contact email or URL in `LONDONROOMS_USER_AGENT` (local `.env`) before any real
-  crawl.
+  agents** while serving the page normally to a browser-shaped agent.
+  `LONDONROOMS_USER_AGENT` overrides it.
 * **Rate limiting** — at least `request_delay_seconds` (default 2, enforced
   `ge=2.0` by the settings model) between requests to the *same host*.
   `robots.txt` counts as a request to that host and is fetched once per host.

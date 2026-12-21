@@ -7,6 +7,7 @@ Phase 0 exposes only the schema tooling. Later phases add ``fetch``,
 from __future__ import annotations
 
 import json
+import tempfile
 from dataclasses import asdict
 from datetime import UTC, datetime
 from pathlib import Path
@@ -82,13 +83,26 @@ from londonrooms.schema_export import export_schemas, schemas_are_current
 from londonrooms.site import ContactForm, SiteError, build_site, load_site_data
 from londonrooms.snapshots import (
     SavedPageError,
+    SnapshotMeta,
     SnapshotStore,
     canonical_url,
     import_saved_page,
     read_saved_page,
     select_urls,
     snapshot_registry,
+    snapshot_url,
 )
+from londonrooms.watch import Baseline as WatchBaseline
+from londonrooms.watch import (
+    WatchedPage,
+    ending_fees,
+    fetch_pages,
+    watched_pages,
+    watched_records,
+)
+from londonrooms.watch import compare as compare_watch
+from londonrooms.watch import render_markdown as render_watch_markdown
+from londonrooms.watch import report_json as watch_report_json
 
 app = typer.Typer(
     name="londonrooms",
@@ -986,6 +1000,7 @@ def site_build(
                 else None
             ),
             site_url=settings.site_url,
+            checked=WatchBaseline.load(settings.data_dir / "watch_baseline.json").confirmed_dates(),
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")
@@ -1355,6 +1370,79 @@ def facts_record(
         )
     if failed:
         raise typer.Exit(code=1)
+
+
+# --------------------------------------------------------------------------- #
+# watch (monthly, read-only)
+# --------------------------------------------------------------------------- #
+
+
+@app.command("watch")
+def watch(
+    path: Annotated[
+        Path, typer.Option("--path", help="Registry file to read.")
+    ] = DEFAULT_REGISTRY_PATH,
+    markdown: Annotated[
+        Path | None, typer.Option("--markdown", help="Write the report as Markdown here.")
+    ] = None,
+    json_out: Annotated[
+        Path | None, typer.Option("--json", help="Write the report as JSON here.")
+    ] = None,
+    update_baseline: Annotated[
+        bool,
+        typer.Option(
+            "--update-baseline", help="After a review: save what this run saw as the baseline."
+        ),
+    ] = False,
+    limit: Annotated[
+        int | None, typer.Option("--limit", help="Check only the first N pages (for a trial).")
+    ] = None,
+) -> None:
+    """Check every source page for fee changes. Read-only: changes no data."""
+    settings = get_settings()
+    try:
+        registry = load_registry(path)
+    except RegistryError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+
+    baseline_path = settings.data_dir / "watch_baseline.json"
+    baseline = WatchBaseline.load(baseline_path)
+    pages = watched_pages(registry, settings.verified_dir)[:limit]
+    records = watched_records(registry, settings.verified_dir)
+    names = {a.id: a.name for a in registry.authorities}
+    console.print(f"checking {len(pages)} pages politely; this takes a few minutes")
+
+    with tempfile.TemporaryDirectory() as tmp, PoliteClient(settings) as client:
+        store = SnapshotStore(tmp)
+
+        def fetch_one(page: WatchedPage) -> SnapshotMeta:
+            return snapshot_url(
+                client,
+                store,
+                authority_id=page.authority_id,
+                kind=page.kind or UrlKind.INFO_PAGE,
+                url=page.url,
+                force=True,
+            ).meta
+
+        results = fetch_pages(pages, store, fetch_one, lambda a: names[a])
+    today = datetime.now(UTC).date()
+    report = compare_watch(results, records, baseline, today)
+    report.ending = ending_fees(registry, settings.verified_dir, today)
+
+    text = render_watch_markdown(report, names)
+    if markdown:
+        markdown.write_text(text, encoding="utf-8")
+    if json_out:
+        json_out.write_text(json.dumps(watch_report_json(report), indent=2) + "\n", "utf-8")
+    console.print(text, highlight=False, markup=False)
+    if update_baseline:
+        if limit is not None:
+            console.print("[red]--update-baseline needs every page: drop --limit[/red]")
+            raise typer.Exit(code=1)
+        report.observed.save(baseline_path)
+        console.print(f"[green]baseline saved[/green]: {baseline_path}")
 
 
 # --------------------------------------------------------------------------- #
