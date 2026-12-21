@@ -37,21 +37,21 @@ chapters:
       - {step: 19, title: "Monthly refresh on a schedule", done: null}
       - {step: 20, title: "Show when fees were checked", done: null}
       - {step: 21, title: "Privacy-friendly analytics", done: null}
-  - name: Gather the Crowd
-    quests:
-      - {step: 22, title: "Launch posts in wedding communities", done: null}
-      - {step: 23, title: "Tell the register offices", done: null}
-      - {step: 24, title: "Pitch the press", done: null}
-      - {step: 25, title: "Pinterest and Instagram", done: null}
-      - {step: 26, title: "Links from planners and blogs", done: null}
-      - {step: 27, title: "First monthly review", done: null}
   - name: Speak to the Machines
     quests:
-      - {step: 28, title: "Let AI search crawlers in (Cloudflare)", done: null}
-      - {step: 29, title: "Bing Webmaster Tools and IndexNow", done: null}
-      - {step: 30, title: "Answer-first pages", done: null}
-      - {step: 31, title: "Questions and answers on council pages", done: null}
-      - {step: 32, title: "llms.txt and dateModified", done: null}
-      - {step: 33, title: "Open data download", done: null}
-      - {step: 34, title: "Mentioned where AI models read", done: null}
-      - {step: 35, title: "Monthly AI visibility check", done: null}
+      - {step: 22, title: "Let AI search crawlers in (Cloudflare)", done: null}
+      - {step: 23, title: "Bing Webmaster Tools and IndexNow", done: null}
+      - {step: 24, title: "Answer-first pages", done: null}
+      - {step: 25, title: "Questions and answers on council pages", done: null}
+      - {step: 26, title: "llms.txt and dateModified", done: null}
+      - {step: 27, title: "Open data download", done: null}
+      - {step: 28, title: "Mentioned where AI models read", done: null}
+      - {step: 29, title: "Monthly AI visibility check", done: null}
+  - name: Gather the Crowd
+    quests:
+      - {step: 30, title: "Launch posts in wedding communities", done: null}
+      - {step: 31, title: "Tell the register offices", done: null}
+      - {step: 32, title: "Pitch the press", done: null}
+      - {step: 33, title: "Pinterest and Instagram", done: null}
+      - {step: 34, title: "Links from planners and blogs", done: null}
+      - {step: 35, title: "First monthly review", done: null}
