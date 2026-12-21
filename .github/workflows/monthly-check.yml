@@ -36,6 +36,9 @@ jobs:
       - name: Check every source page
         run: londonrooms watch --markdown report.md --json report.json
 
+      - name: Add the AI check steps
+        run: londonrooms quest ai-check --checklist >> report.md
+
       - name: Open an issue with the report
         env:
           GH_TOKEN: ${{ github.token }}
