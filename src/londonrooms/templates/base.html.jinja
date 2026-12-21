@@ -25,6 +25,7 @@
   <meta name="twitter:card" content="summary_large_image">
   {% endif %}
   {% if site_url %}{% block structured_data %}{% endblock %}{% endif %}
+  {% if site_url and page_path in page_dates %}<script type="application/ld+json">{{ webpage_structured_data(site_url, page_path, page_dates[page_path]) | tojson }}</script>{% endif %}
   {% block head %}{% endblock %}
   <link rel="icon" href="{{ static_prefix }}/static/favicon.svg" type="image/svg+xml">
   {# The two fonts used above the fold, fetched early so text does not reflow when they arrive. #}
