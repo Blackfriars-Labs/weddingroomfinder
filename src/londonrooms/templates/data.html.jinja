@@ -1,0 +1,46 @@
+{% extends "base.html.jinja" %}
+{% block title %}Download the data — WeddingRoomFinder{% endblock %}
+{% block description %}London register office ceremony rooms and fees as CSV and JSON files: {{ downloads.rooms | length }} rooms and {{ downloads.fees | length }} fees, each with its dates and the council page it comes from.{% endblock %}
+{% block structured_data %}
+<script type="application/ld+json">{{ dataset_structured_data(downloads, site_url) | tojson }}</script>
+{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Data</p>
+  <h1>Download the data</h1>
+  <p class="lede">
+    Every room and ceremony fee on this site, as files: {{ downloads.rooms | length }} rooms and
+    {{ downloads.fees | length }} fees. They hold the same checked facts as the pages, each with the council page it
+    comes from. A fact the council does not state is left empty.
+  </p>
+</section>
+
+<section class="section guide">
+  <h2>Files</h2>
+  <ul class="guide-list">
+    <li><a href="{{ static_prefix }}/data/{{ files.rooms }}" download>{{ files.rooms }}</a>: one row per room (CSV)</li>
+    <li><a href="{{ static_prefix }}/data/{{ files.fees }}" download>{{ files.fees }}</a>: one row per ceremony fee, with the dates it is valid for (CSV)</li>
+    <li><a href="{{ static_prefix }}/data/{{ files.all }}">{{ files.all }}</a>: both, with a description of every column (JSON)</li>
+  </ul>
+  {% for council, reason in downloads.fees_left_out.items() %}
+  <p>{{ council }}'s fees are left out of the fee file: {{ reason }}. Its rooms are included.</p>
+  {% endfor %}
+
+  <h2>Rights</h2>
+  <p>{{ rights }}</p>
+
+  <h2>Rooms file</h2>
+  <dl class="data-columns">
+    {% for name, meaning in room_columns %}<dt><code>{{ name }}</code></dt><dd>{{ meaning }}</dd>
+    {% endfor %}
+  </dl>
+
+  <h2>Fees file</h2>
+  <p>A fee always comes with its period. Councils usually change their fees each April, so check
+    <code>valid_from</code> and <code>valid_to</code> before using a fee.</p>
+  <dl class="data-columns">
+    {% for name, meaning in fee_columns %}<dt><code>{{ name }}</code></dt><dd>{{ meaning }}</dd>
+    {% endfor %}
+  </dl>
+</section>
+{% endblock %}

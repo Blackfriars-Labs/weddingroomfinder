@@ -462,7 +462,7 @@ def all_page_dates(data: SiteData, confirmed: dict[str, date]) -> dict[str, Page
     everything = [record for page in data.authorities for record in page.records]
     whole = page_dates(everything, confirmed)
     if whole is not None:
-        for path in ("/", "/map/", "/guides/", *(f"/guides/{g.slug}/" for g in GUIDES)):
+        for path in ("/", "/map/", "/guides/", "/data/", *(f"/guides/{g.slug}/" for g in GUIDES)):
             dates[path] = whole
     for page in data.authorities:
         council = page_dates(page.records, confirmed)
@@ -1053,6 +1053,8 @@ def llms_txt(site_url: str, data: SiteData) -> str:
         f"- [All rooms]({site_url}/): every room in one table, with a search by date, "
         "budget and guests",
         f"- [Map]({site_url}/map/): the rooms on a map of London",
+        f"- [Download the data]({site_url}/data/): every room and fee as CSV and JSON, "
+        "each with its source page (all rights reserved: cite with a link)",
         f"- [About]({site_url}/about/): what the site is, and where the room photos come from",
         f"- [Sitemap]({site_url}/sitemap.xml): every page",
     ]
@@ -1198,6 +1200,9 @@ def write_headers_file(
         "",
         "/llms.txt",
         "  Content-Type: text/plain; charset=utf-8",
+        "",
+        "/data/*.csv",
+        "  Content-Type: text/csv; charset=utf-8",
         "",
     ]
     path = out_dir / "_headers"
@@ -1415,6 +1420,31 @@ def build_site(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
     _render_guides(env, data, out_dir)
+    from londonrooms import opendata
+
+    # Only the files the build writes are removed: never a whole "data" folder.
+    opendata.remove_downloads(out_dir)
+    if site_url:
+        base = site_url.rstrip("/")
+        downloads = opendata.collect(data, base, confirmed)
+        opendata.write_downloads(out_dir, downloads, base)
+        env.globals["dataset_structured_data"] = opendata.dataset_structured_data
+        _render(
+            env,
+            "data.html.jinja",
+            out_dir / "data" / "index.html",
+            site=data,
+            downloads=downloads,
+            files={
+                "rooms": opendata.ROOMS_CSV,
+                "fees": opendata.FEES_CSV,
+                "all": opendata.ALL_JSON,
+            },
+            rights=opendata.RIGHTS,
+            room_columns=opendata.ROOM_COLUMNS,
+            fee_columns=opendata.FEE_COLUMNS,
+            static_prefix="..",
+        )
     # Served by the host for any missing address, at any depth: root-absolute links.
     _render(env, "404.html.jinja", out_dir / "404.html", site=data, static_prefix="")
     _render(
