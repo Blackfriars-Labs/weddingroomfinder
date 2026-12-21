@@ -79,9 +79,19 @@ jobs:
         with:
           node-version: "22"
 
+      # Saved before publishing, so the step after it can tell what changed.
+      - name: Save the live page fingerprints
+        run: curl -sf "https://weddingroomfinder.co.uk/indexnow-pages.json?run=${{ github.run_id }}" -o previous-pages.json || echo '{}' > previous-pages.json
+
       - name: Publish to Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: "false"
         run: npx --yes wrangler@4.176.0 deploy
+
+      # Tell Bing and the other IndexNow engines which pages changed. A
+      # failure here never undoes the publish.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: londonrooms indexnow --previous previous-pages.json

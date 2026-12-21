@@ -26,6 +26,10 @@ from londonrooms.extraction import (
 )
 from londonrooms.fetching import PoliteClient
 from londonrooms.inbox import InboxPageExtractor, pending_requests, prepare_registry
+from londonrooms.indexnow import MANIFEST as INDEXNOW_MANIFEST
+from londonrooms.indexnow import changed_paths as indexnow_changed
+from londonrooms.indexnow import load_manifest as load_indexnow_manifest
+from londonrooms.indexnow import submit as indexnow_submit
 from londonrooms.locations import (
     GeocodeCache,
     LocationError,
@@ -1002,6 +1006,7 @@ def site_build(
             site_url=settings.site_url,
             checked=WatchBaseline.load(settings.data_dir / "watch_baseline.json").confirmed_dates(),
             analytics_token=settings.analytics_token,
+            indexnow_key=settings.indexnow_key,
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")
@@ -1371,6 +1376,53 @@ def facts_record(
         )
     if failed:
         raise typer.Exit(code=1)
+
+
+# --------------------------------------------------------------------------- #
+# IndexNow (after each deploy)
+# --------------------------------------------------------------------------- #
+
+
+@app.command("indexnow")
+def indexnow(
+    previous: Annotated[
+        Path,
+        typer.Option("--previous", help="The live indexnow-pages.json saved before the deploy."),
+    ],
+    out: Annotated[Path | None, typer.Option("--out", help="The built site directory.")] = None,
+    dry_run: Annotated[
+        bool, typer.Option("--dry-run", help="List the pages without sending them.")
+    ] = False,
+) -> None:
+    """Tell Bing and the other IndexNow engines which pages changed."""
+    settings = get_settings()
+    out_dir = out or settings.site_out_dir
+    key = settings.indexnow_key
+    if not key:
+        console.print("[yellow]no IndexNow key set: nothing to do[/yellow]")
+        return
+    after = load_indexnow_manifest(out_dir / INDEXNOW_MANIFEST)
+    if not after:
+        console.print(f"[red]{out_dir / INDEXNOW_MANIFEST} is missing: build the site first[/red]")
+        raise typer.Exit(code=1)
+    before = load_indexnow_manifest(previous)
+    paths = indexnow_changed(before, after)
+    label = "first submission" if not before else "changed since the last deploy"
+    console.print(f"{len(paths)} of {len(after)} pages {label}")
+    for path in paths[:20]:
+        console.print(f"  {path}")
+    if len(paths) > 20:
+        console.print(f"  … and {len(paths) - 20} more")
+    if dry_run or not paths:
+        return
+    for result in indexnow_submit(settings.site_url, key, paths):
+        accepted = result.status in (200, 202)
+        style = "green" if accepted else "red"
+        console.print(
+            f"[{style}]IndexNow answered {result.status}[/{style}] for {result.urls} pages"
+        )
+        if not accepted:
+            raise typer.Exit(code=1)
 
 
 # --------------------------------------------------------------------------- #

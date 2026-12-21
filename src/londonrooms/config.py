@@ -42,6 +42,9 @@ class Settings(BaseSettings):
     #: only for the published build, so local previews are never counted.
     #: Unset: no analytics.
     analytics_token: str | None = None
+    #: IndexNow key (public by design: the site publishes it as /<key>.txt to
+    #: prove it owns the key). Lets each deploy tell Bing what changed.
+    indexnow_key: str | None = "34d2a5ae2db61796a96d6fb33b7bdff1"
     #: Public address of the site: canonical links, sitemap.xml, robots.txt.
     site_url: str = "https://weddingroomfinder.co.uk"
 
