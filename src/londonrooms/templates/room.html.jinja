@@ -181,6 +181,7 @@
       </table>
     </div>
   </div>
+  {% set checked_line = fees_checked_line(room.fees) %}{% if checked_line %}<p class="fees-checked">{{ checked_line }}</p>{% endif %}
 </section>
 {% endif %}
 

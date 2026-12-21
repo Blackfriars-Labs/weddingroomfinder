@@ -57,7 +57,7 @@ class Settings(BaseSettings):
     user_agent: str = Field(
         default=(
             "Mozilla/5.0 (compatible; LondonCeremonyRoomCompare/0.1; "
-            "+https://example.org/ceremony-room-data)"
+            "+https://weddingroomfinder.co.uk/about/)"
         ),
         min_length=10,
     )

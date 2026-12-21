@@ -1,0 +1,53 @@
+name: Monthly fee check
+
+# On the 1st of each month, re-read every council page the site relies on and
+# open an issue saying what changed. Read-only: it never edits the data or
+# republishes the site. The owner reviews the issue, then refreshes and
+# re-approves with Claude locally.
+
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monthly-check
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Check every source page
+        run: londonrooms watch --markdown report.md --json report.json
+
+      - name: Open an issue with the report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create monthly-check --color C5A880 --description "Monthly fee check" --force
+          title="Monthly fee check $(date -u +%Y-%m)"
+          if python -c "import json,sys; sys.exit(0 if json.load(open('report.json'))['needs_review'] else 1)"; then
+            title="$title: changes to review"
+          fi
+          gh issue create --title "$title" --body-file report.md --label monthly-check
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monthly-check
+          path: report.*

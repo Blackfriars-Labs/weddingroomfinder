@@ -152,6 +152,7 @@ main.container {
 }
 
 .muted, .na { color: var(--faint); }
+.fees-checked { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--muted); }
 .na { font-style: italic; }
 .strong { font-weight: 600; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
