@@ -85,6 +85,15 @@ GUIDES = [
         kind="saturday",
     ),
     Guide(
+        slug="sunday-register-office-wedding-london",
+        title="Register office weddings on a Sunday in London",
+        description=(
+            "London register office rooms that publish a Sunday ceremony fee, "
+            "with each room's lowest Sunday fee and its dates."
+        ),
+        kind="sunday",
+    ),
+    Guide(
         slug="register-office-wedding-larger-groups-london",
         title="London register office rooms for larger weddings",
         description=(
@@ -102,7 +111,19 @@ GUIDES = [
         ),
         kind="cost",
     ),
+    Guide(
+        slug="cheapest-register-office-wedding-by-area-london",
+        title="The lowest register office fees in each part of London",
+        description=(
+            "The London register office rooms with the lowest published ceremony fee in "
+            "Central, East, North, South and West London, with their dates."
+        ),
+        kind="area",
+    ),
 ]
+
+#: Rooms listed per part of London in the area guide.
+AREA_ROWS = 5
 
 
 def _valid_on(fee: FeeEntry, on: date) -> bool:
@@ -152,6 +173,23 @@ def cheapest_rows(site: SiteData, on: date) -> list[GuideRow]:
 def saturday_rows(site: SiteData, on: date) -> list[GuideRow]:
     """The TOP_ROWS rooms with the lowest qualifying Saturday fee, cheapest first."""
     return _lowest_rows(site, on, "saturday")[:TOP_ROWS]
+
+
+def sunday_rows(site: SiteData, on: date) -> list[GuideRow]:
+    """Every room with a qualifying Sunday fee, cheapest first."""
+    return _lowest_rows(site, on, "sunday")
+
+
+def area_rows(site: SiteData, on: date) -> list[tuple[str, list[GuideRow]]]:
+    """For each part of London, its AREA_ROWS cheapest rooms."""
+    from londonrooms.site import LONDON_AREAS, area_of
+
+    rows = _lowest_rows(site, on, None)
+    return [
+        (area, [r for r in rows if area_of(r.authority_id) == area][:AREA_ROWS])
+        for area in LONDON_AREAS
+        if any(area_of(r.authority_id) == area for r in rows)
+    ]
 
 
 def large_rows(site: SiteData, on: date) -> list[GuideRow]:

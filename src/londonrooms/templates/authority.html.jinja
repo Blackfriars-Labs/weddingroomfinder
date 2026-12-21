@@ -14,6 +14,7 @@
 <header class="page-header">
   <p class="eyebrow">Council</p>
   <h1>{{ authority.authority.name }}</h1>
+  {% if answer %}<p class="answer">{{ answer }}</p>{% endif %}
   {% if authority.authority.registration_service_url %}
   <p class="page-actions">
     <a class="button" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page<span class="external-icon" aria-hidden="true"></span></a>

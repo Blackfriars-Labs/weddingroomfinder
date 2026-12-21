@@ -824,11 +824,16 @@ def _render_guides(env: Environment, data: SiteData, out_dir: Path) -> None:
         static_prefix="..",
     )
     for guide in guides.GUIDES:
-        rows = {
+        rows_for = {
             "cheapest": guides.cheapest_rows,
             "saturday": guides.saturday_rows,
+            "sunday": guides.sunday_rows,
             "large": guides.large_rows,
         }.get(guide.kind)
+        rows = rows_for(data, on) if rows_for else []
+        costs = guides.council_costs(data, on) if guide.kind == "cost" else []
+        areas = guides.area_rows(data, on) if guide.kind == "area" else []
+        answer = _guide_answer(guide.kind, rows, costs, areas)
         _render(
             env,
             "guide_list.html.jinja",
@@ -836,11 +841,37 @@ def _render_guides(env: Environment, data: SiteData, out_dir: Path) -> None:
             site=data,
             guide=guide,
             guides=guides.GUIDES,
-            rows=rows(data, on) if rows else [],
-            costs=guides.council_costs(data, on) if guide.kind == "cost" else [],
+            rows=rows,
+            costs=costs,
+            areas=areas,
+            answer=answer,
             large_min=guides.LARGE_ROOM_MIN,
             static_prefix="../..",
         )
+
+
+def _guide_answer(kind: str, rows: Any, costs: Any, areas: Any) -> str | None:
+    """The sentence that opens a guide (see londonrooms.answers)."""
+    from londonrooms import answers
+    from londonrooms.guides import LARGE_ROOM_MIN
+
+    if kind == "cheapest":
+        return answers.lowest_fee_answer(rows, "register office ceremony fee")
+    if kind == "saturday":
+        return answers.lowest_fee_answer(rows, "Saturday register office ceremony fee")
+    if kind == "sunday":
+        parts = [
+            answers.lowest_fee_answer(rows, "Sunday register office ceremony fee"),
+            answers.count_answer(rows, "a Sunday ceremony fee"),
+        ]
+        return " ".join(p for p in parts if p) or None
+    if kind == "large":
+        return answers.largest_room_answer(rows, LARGE_ROOM_MIN)
+    if kind == "cost":
+        return answers.cost_range_answer(costs)
+    if kind == "area":
+        return answers.area_answer(areas)
+    return None
 
 
 def _render(env: Environment, template_name: str, out_path: Path, **context: Any) -> None:
@@ -1241,14 +1272,24 @@ def build_site(
         static_prefix="..",
     )
 
+    from londonrooms.answers import council_answer
+    from londonrooms.guides import GuideRow, qualifying_fees
+
+    on = data.built_on or data.generated_at.date()
     for page in data.authorities:
         authority_dir = out_dir / "authorities" / page.authority_id
+        fee_rows = [
+            GuideRow(rp.room, page.authority_id, page.authority.name, fee, rp.fees)
+            for rp in page.rooms
+            for fee in qualifying_fees(rp.fees, on)
+        ]
         _render(
             env,
             "authority.html.jinja",
             authority_dir / "index.html",
             site=data,
             authority=page,
+            answer=council_answer(page, fee_rows),
             static_prefix="../..",
         )
         for room_page in page.rooms:
