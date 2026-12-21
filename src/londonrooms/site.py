@@ -31,6 +31,7 @@ from xml.sax.saxutils import escape as xml_escape
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
+from londonrooms.answers import faq_structured_data
 from londonrooms.constants import (
     GOV_UK_FROM_ABROAD_URL,
     GOV_UK_GIVE_NOTICE_URL,
@@ -1223,6 +1224,7 @@ def build_site(
     env.globals["photo_file"] = local_photos.get
     env.globals["home_structured_data"] = home_structured_data
     env.globals["room_structured_data"] = room_structured_data
+    env.globals["faq_structured_data"] = faq_structured_data
     env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
     env.globals["analytics_token"] = analytics_token
@@ -1272,7 +1274,7 @@ def build_site(
         static_prefix="..",
     )
 
-    from londonrooms.answers import council_answer
+    from londonrooms.answers import council_answer, council_faq
     from londonrooms.guides import GuideRow, qualifying_fees
 
     on = data.built_on or data.generated_at.date()
@@ -1290,6 +1292,7 @@ def build_site(
             site=data,
             authority=page,
             answer=council_answer(page, fee_rows),
+            faq=council_faq(page, on),
             static_prefix="../..",
         )
         for room_page in page.rooms:

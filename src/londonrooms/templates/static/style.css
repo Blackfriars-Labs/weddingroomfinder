@@ -152,6 +152,8 @@ main.container {
 }
 
 .muted, .na { color: var(--faint); }
+.faq h3 { font-size: 1.05rem; margin: 1.25rem 0 0.35rem; }
+.faq p { margin: 0; max-width: 48rem; }
 .answer { font-size: 1.05rem; line-height: 1.55; max-width: 48rem; }
 .fees-checked { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--muted); }
 .na { font-style: italic; }
