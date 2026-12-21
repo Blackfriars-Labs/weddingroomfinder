@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 from datetime import UTC, datetime
+from html import unescape as html_unescape
 from pathlib import Path
 
 import pytest
@@ -832,7 +833,7 @@ def test_pages_carry_schema_org_data_built_from_published_details(
     assert [i["position"] for i in crumbs["itemListElement"]] == [1, 2, 3]
 
     council_dir = next(p for p in (out_dir / "authorities").iterdir() if p.is_dir())
-    room_list, _ = blocks(council_dir / "index.html")
+    room_list, _, *_faq = blocks(council_dir / "index.html")
     assert room_list["@type"] == "ItemList" and room_list["itemListElement"]
 
 
@@ -1075,3 +1076,45 @@ def test_area_answer_names_each_part_of_london() -> None:
         "Central London £62 (Oak Room, Islington)."
     )
     assert area_answer([("North", [])]) is None
+
+
+def test_council_page_answers_only_the_questions_its_data_answers(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, today=date(2025, 6, 1), site_url="https://example.org"
+    )
+    page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    visible = re.findall(r"<h3>([^<]*)</h3>\s*<p>([^<]*)</p>", page)
+    questions = [html_unescape(q) for q, _ in visible]
+    answers = {html_unescape(q): html_unescape(a) for q, a in visible}
+
+    assert questions == [
+        "How much does a register office wedding cost in Example?",
+        "How many guests can come to a register office wedding in Example?",
+        "Is there a deposit to book a ceremony in Example?",
+        "Which Example ceremony rooms have step-free access?",
+    ]
+    cost = answers["How much does a register office wedding cost in Example?"]
+    assert cost.startswith("The ceremony fee is £180 for The Oak Room, for “Monday to Thursday”")
+    assert "valid 1 April 2025 to 31 March 2026" in cost
+    assert answers["Is there a deposit to book a ceremony in Example?"] == (
+        "The council's booking terms give a deposit of £50."
+    )
+    assert answers["Which Example ceremony rooms have step-free access?"] == (
+        "The council says The Oak Room has step-free access."
+    )
+    # No Saturday or Sunday fee is published, so neither question is asked.
+    assert "Saturday" not in " ".join(questions) and "Sunday" not in " ".join(questions)
+
+    # The same questions, word for word, as schema.org FAQPage data.
+    found = re.search(r'<script type="application/ld\+json">(\{[^<]*"FAQPage"[^<]*)</script>', page)
+    assert found
+    faq = json.loads(found.group(1))
+    assert [q["name"] for q in faq["mainEntity"]] == questions
+    assert [q["acceptedAnswer"]["text"] for q in faq["mainEntity"]] == [
+        answers[q] for q in questions
+    ]

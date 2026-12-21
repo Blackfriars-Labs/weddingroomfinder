@@ -3,6 +3,7 @@
 {% block description %}{{ authority_description(authority.authority.name, authority.rooms | length) }}{% endblock %}
 {% block structured_data %}
 <script type="application/ld+json">{{ authority_structured_data(site_url, authority.authority_id, authority.authority.name, authority.rooms | map(attribute="room") | list) | tojson }}</script>
+{% if faq %}<script type="application/ld+json">{{ faq_structured_data(faq) | tojson }}</script>{% endif %}
 {% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -147,6 +148,19 @@
       last verified {{ authority.booking_terms.meta.verified_at.strftime("%-d %B %Y") }}
       {% if contact_form %}· <a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;page=authorities/{{ authority.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
+  </div>
+</section>
+{% endif %}
+
+{% if faq %}
+<section class="section guide" id="questions">
+  <h2>Questions and answers</h2>
+  <p class="section-lede">Answered from the council's own pages, as shown above. Always confirm with the council before booking.</p>
+  <div class="faq">
+    {% for question, answer in faq %}
+    <h3>{{ question }}</h3>
+    <p>{{ answer }}</p>
+    {% endfor %}
   </div>
 </section>
 {% endif %}

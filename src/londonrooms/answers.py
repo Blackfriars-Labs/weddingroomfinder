@@ -11,7 +11,10 @@ function returns None and the page says nothing.
 
 from __future__ import annotations
 
+import re
 from collections.abc import Sequence
+from datetime import date
+from decimal import Decimal
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
@@ -50,7 +53,7 @@ def fee_phrase(fee: FeeEntry, others: Sequence[FeeEntry], room: Room, council: s
 def _short(name: str) -> str:
     from londonrooms.site import short_council
 
-    return short_council(name)
+    return short_council(name).removesuffix(" City Council")
 
 
 def lowest_fee_answer(rows: Sequence[GuideRow], what: str) -> str | None:
@@ -156,3 +159,179 @@ def council_answer(page: AuthorityPage, rows: Sequence[GuideRow]) -> str | None:
                 f"{biggest.capacity_total}."
             )
     return " ".join(sentences)
+
+
+# --------------------------------------------------------------------------- #
+# Council questions and answers
+# --------------------------------------------------------------------------- #
+
+#: Yes/no room facts asked about on council pages:
+#: (key, question, phrase when allowed, phrase when not).
+_FACT_QUESTIONS = (
+    (
+        "music",
+        "Can we have music at our ceremony in {council}?",
+        "music is allowed in {rooms}",
+        "music is not allowed in {rooms}",
+    ),
+    (
+        "personal_vows",
+        "Can we say our own vows in {council}?",
+        "personal vows are allowed in {rooms}",
+        "personal vows are not allowed in {rooms}",
+    ),
+    (
+        "step_free_access",
+        "Which {council} ceremony rooms have step-free access?",
+        "{rooms} {has} step-free access",
+        "{rooms} {does_not} have step-free access",
+    ),
+)
+
+
+def _join(names: Sequence[str]) -> str:
+    return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+
+
+def _day_answer(rows: Sequence[GuideRow], day_name: str) -> str | None:
+    priced = sorted(
+        (r for r in rows if r.fee is not None),
+        key=lambda r: (r.fee.amount_gbp, r.fee.id),  # type: ignore[union-attr]
+    )
+    if not priced:
+        return None
+    rooms = len({r.room.id for r in priced})
+    low = priced[0]
+    assert low.fee is not None
+    room_word = "room publishes" if rooms == 1 else "rooms publish"
+    which = "The lowest is" if len(priced) > 1 else "It is"
+    return (
+        f"Yes: {rooms} {room_word} a {day_name} fee. {which} "
+        f"{fee_phrase(low.fee, low.others, low.room, None)}."
+    )
+
+
+def council_faq(page: AuthorityPage, on: date) -> list[tuple[str, str]]:
+    """Questions a couple asks about one council, each answered only from
+    its verified data. A question the data cannot answer is left out."""
+    from londonrooms.fee_view import money
+    from londonrooms.guides import GuideRow, qualifying_fees
+
+    council = _short(page.authority.name)
+    faq: list[tuple[str, str]] = []
+
+    def rows(day: str | None) -> list[GuideRow]:
+        return [
+            GuideRow(rp.room, page.authority_id, page.authority.name, fee, rp.fees)
+            for rp in page.rooms
+            for fee in qualifying_fees(rp.fees, on, day)
+        ]
+
+    opening = council_answer(page, rows(None))
+    all_rows = rows(None)
+    if opening and all_rows:
+        fees = [s for s in opening.split(". ") if s.startswith("Its ceremony fee")]
+        if fees:
+            faq.append(
+                (
+                    f"How much does a register office wedding cost in {council}?",
+                    fees[0]
+                    .replace("Its ceremony fee is", "The ceremony fee is", 1)
+                    .replace("Its ceremony fees", "Ceremony fees", 1)
+                    .rstrip(".")
+                    + ".",
+                )
+            )
+    for day in ("Saturday", "Sunday"):
+        answer = _day_answer(rows(day.lower()), day)
+        if answer:
+            faq.append((f"Can we get married on a {day} in {council}?", answer))
+
+    sized = sorted(
+        (rp.room for rp in page.rooms if rp.room.capacity_total is not None),
+        key=lambda room: (-(room.capacity_total or 0), room.room_name),
+    )
+    if sized:
+        listed = "; ".join(f"{room.room_name}, {room.capacity_total}" for room in sized)
+        faq.append(
+            (
+                f"How many guests can come to a register office wedding in {council}?",
+                f"The council states these capacities: {listed}.",
+            )
+        )
+
+    notice = [
+        f
+        for f in page.notice_fees
+        if f.amount_gbp is not None
+        and (f.valid_from is None or f.valid_from <= on)
+        and (f.valid_to is None or on <= f.valid_to)
+    ]
+    if notice:
+        parts = []
+        for f in sorted(notice, key=lambda f: (f.amount_gbp, f.id)):
+            label = f" {f.label}" if f.label else ""
+            repeats = f.day_type and f.label and f.day_type.lower() in f.label.lower()
+            day = f" ({f.day_type})" if f.day_type and not repeats else ""
+            validity = _validity(f, notice)  # type: ignore[arg-type]
+            when = f", {validity}" if validity else ""
+            parts.append(f"{money(f.amount_gbp)}{label}{day}{when}")  # type: ignore[arg-type]
+        faq.append(
+            (
+                f"How much does it cost to give notice in {council}?",
+                f"If you live in {council}: " + "; ".join(parts) + ".",
+            )
+        )
+
+    terms = page.booking_terms
+    if terms is not None and terms.deposit_gbp_or_pct:
+        deposit = terms.deposit_gbp_or_pct.strip().rstrip(".")
+        if re.fullmatch(r"£?\d+(\.\d{1,2})?", deposit):
+            said = f"a deposit of {money(Decimal(deposit.lstrip('£')))}"
+        else:
+            said = f"this about the deposit: {deposit}"
+        faq.append(
+            (
+                f"Is there a deposit to book a ceremony in {council}?",
+                f"The council's booking terms give {said}.",
+            )
+        )
+
+    for key, question, yes, no in _FACT_QUESTIONS:
+        # Rooms grouped by answer and by the council's condition, so a shared
+        # condition is said once, after the phrase it qualifies.
+        groups: dict[tuple[bool, str], list[str]] = {}
+        for rp in page.rooms:
+            fact = rp.facts.get(key)
+            if fact is not None:
+                groups.setdefault((fact.value, fact.condition or ""), []).append(rp.room.room_name)
+        if not groups:
+            continue
+        parts = []
+        for (value, condition), names in sorted(groups.items(), key=lambda g: not g[0][0]):
+            phrase = (yes if value else no).format(
+                rooms=_join(names),
+                has="has" if len(names) == 1 else "have",
+                does_not="does not" if len(names) == 1 else "do not",
+            )
+            parts.append(phrase + (f" ({condition})" if condition else ""))
+        parts[0] = "the council says " + parts[0]
+        answer = "; ".join(parts)
+        faq.append((question.format(council=council), answer[0].upper() + answer[1:] + "."))
+    return faq
+
+
+def faq_structured_data(faq: Sequence[tuple[str, str]]) -> dict[str, object]:
+    """schema.org FAQPage for the questions shown on the page."""
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {"@type": "Answer", "text": answer},
+            }
+            for question, answer in faq
+        ],
+    }
