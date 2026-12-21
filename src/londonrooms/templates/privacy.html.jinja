@@ -1,13 +1,13 @@
 {% extends "base.html.jinja" %}
 {% block title %}Privacy — WeddingRoomFinder{% endblock %}
-{% block description %}WeddingRoomFinder uses no cookies, advertising or tracking. What the site keeps in your browser, and the outside services it uses.{% endblock %}
+{% block description %}WeddingRoomFinder uses no cookies, advertising or tracking{% if analytics_token %}, and counts visits without knowing who you are{% endif %}. What the site keeps in your browser, and the outside services it uses.{% endblock %}
 {% block content %}
 <section class="hero hero-compact">
   <p class="eyebrow">Privacy</p>
   <h1>Your privacy</h1>
   <p class="lede">
-    WeddingRoomFinder uses no cookies, no advertising and no tracking. You do not need an account, and the site
-    does not know who you are.
+    WeddingRoomFinder uses no cookies, no advertising and no tracking{% if analytics_token %} that follows you
+    from site to site{% endif %}. You do not need an account, and the site does not know who you are.
   </p>
 </section>
 
@@ -29,7 +29,14 @@
   <h2>Other services the site uses</h2>
   <ul class="guide-list">
     <li><strong>Cloudflare</strong> hosts the site and delivers its pages. Like any web host it receives your IP
-      address and the address of the page you ask for. The site keeps no visit logs or statistics of its own.</li>
+      address and the address of the page you ask for.{% if not analytics_token %} The site keeps no visit logs
+      or statistics of its own.{% endif %}</li>
+    {% if analytics_token %}
+    <li><strong>Cloudflare Web Analytics</strong> counts visits, so we can see which pages help people. It
+      records which pages are viewed, the site that linked to them, the type of browser and device, the
+      country and how quickly pages load. It sets no cookies, stores nothing in your browser and does not
+      follow you to other sites. We see only totals, never individual visitors.</li>
+    {% endif %}
     <li><strong>postcodes.io</strong> finds where a postcode is when you type one into "Near postcode". Only the
       postcode is sent, with no cookies and without the address of the page you are on.</li>
     <li><strong>OpenStreetMap</strong> supplies the map pictures on the map page. Your browser fetches them from
