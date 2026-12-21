@@ -859,10 +859,47 @@ def _render(env: Environment, template_name: str, out_path: Path, **context: Any
 _PRIVATE_PAGES = ("/shortlist/",)
 
 
+#: AI assistants that search the web to answer a question and link to their
+#: sources: welcome everywhere.
+AI_SEARCH_CRAWLERS = (
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "Claude-SearchBot",
+    "Claude-User",
+    "PerplexityBot",
+    "Perplexity-User",
+)
+#: Crawlers (and Google's and Apple's opt-out tokens) that gather pages to
+#: train AI models: welcome to the text, kept out of the paths below.
+AI_TRAINING_CRAWLERS = ("GPTBot", "ClaudeBot", "CCBot", "Google-Extended", "Applebot-Extended")
+#: The room photos are copies of council and venue pictures, not the site's
+#: own to offer for AI training.
+AI_TRAINING_DISALLOWED = ("/photos/",)
+
+
+def robots_lines() -> list[str]:
+    """robots.txt: everyone welcome; AI training kept away from the photos."""
+    return [
+        "# WeddingRoomFinder welcomes search engines and AI assistants.",
+        "User-agent: *",
+        "Allow: /",
+        "",
+        "# AI assistants that search the web to answer questions and link to their sources.",
+        *(f"User-agent: {name}" for name in AI_SEARCH_CRAWLERS),
+        "Allow: /",
+        "",
+        "# AI training: the text is welcome. The room photos are copies of council and",
+        "# venue pictures, which are not ours to offer for training.",
+        *(f"User-agent: {name}" for name in AI_TRAINING_CRAWLERS),
+        *(f"Disallow: {path}" for path in AI_TRAINING_DISALLOWED),
+        "Allow: /",
+    ]
+
+
 def write_sitemap_and_robots(out_dir: Path, site_url: str | None) -> None:
     """Write ``robots.txt`` (crawlers welcome) and, with a site address,
     ``sitemap.xml`` listing every page by its clean address."""
-    robots = ["User-agent: *", "Allow: /"]
+    robots = robots_lines()
     if site_url:
         base = site_url.rstrip("/")
         paths = sorted(
