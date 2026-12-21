@@ -754,7 +754,7 @@ def test_sitemap_lists_every_public_page_by_its_clean_address(
     assert "<loc>https://example.org/map/</loc>" in sitemap
     assert "index.html" not in sitemap and "shortlist" not in sitemap and "404" not in sitemap
     robots = (out_dir / "robots.txt").read_text(encoding="utf-8")
-    assert "Sitemap: https://example.org/sitemap.xml" in robots and "Disallow" not in robots
+    assert "Sitemap: https://example.org/sitemap.xml" in robots
 
     room_page = (out_dir / "rooms" / room_id / "index.html").read_text(encoding="utf-8")
     assert f'<link rel="canonical" href="https://example.org/rooms/{room_id}/">' in room_page
@@ -989,3 +989,21 @@ def test_analytics_only_when_a_token_is_set_and_the_privacy_page_says_so(
     assert "Cloudflare Web Analytics" in privacy
     assert "sets no cookies" in privacy
     assert "keeps no visit logs" not in privacy
+
+
+def test_robots_welcomes_ai_crawlers_and_keeps_training_out_of_the_photos() -> None:
+    from urllib.robotparser import RobotFileParser
+
+    from londonrooms.site import AI_SEARCH_CRAWLERS, AI_TRAINING_CRAWLERS, robots_lines
+
+    parser = RobotFileParser()
+    parser.parse(robots_lines())
+    base = "https://weddingroomfinder.co.uk"
+    for agent in ("Googlebot", "Bingbot", *AI_SEARCH_CRAWLERS):
+        assert parser.can_fetch(agent, f"{base}/rooms/x/"), agent
+        assert parser.can_fetch(agent, f"{base}/photos/x.jpg"), agent
+    for agent in AI_TRAINING_CRAWLERS:
+        assert parser.can_fetch(agent, f"{base}/rooms/x/"), agent
+        assert parser.can_fetch(agent, f"{base}/guides/"), agent
+        assert not parser.can_fetch(agent, f"{base}/photos/x.jpg"), agent
+        assert not parser.can_fetch(agent, f"{base}/photos/share/x.jpg"), agent
