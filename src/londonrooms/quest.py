@@ -578,7 +578,7 @@ def render(report: Report) -> list[str]:
         done = sum(1 for q in chapter.quests if q.done and q.step not in stats.broken)
         mark = "[green]✔[/green]" if done == len(chapter.quests) else " "
         lines.append(
-            f"  {mark} {number}. {chapter.name:17} {_bar(done, len(chapter.quests), 10)} "
+            f"  {mark} {number}. {chapter.name:21} {_bar(done, len(chapter.quests), 10)} "
             f"{done}/{len(chapter.quests)}"
         )
     for step, reason in sorted(stats.broken.items()):

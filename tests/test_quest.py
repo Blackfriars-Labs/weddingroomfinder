@@ -190,4 +190,4 @@ def test_next_fee_year() -> None:
 def test_the_real_quest_file_loads() -> None:
     chapters = load_quests(Path(__file__).resolve().parents[1] / "quest" / "quests.yaml")
     steps = [q.step for c in chapters for q in c.quests]
-    assert steps == list(range(1, 28))
+    assert steps == list(range(1, 36))
