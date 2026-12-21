@@ -1007,3 +1007,71 @@ def test_robots_welcomes_ai_crawlers_and_keeps_training_out_of_the_photos() -> N
         assert parser.can_fetch(agent, f"{base}/guides/"), agent
         assert not parser.can_fetch(agent, f"{base}/photos/x.jpg"), agent
         assert not parser.can_fetch(agent, f"{base}/photos/share/x.jpg"), agent
+
+
+def test_guides_and_council_pages_open_with_an_answer_from_the_data(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, today=date(2025, 6, 1))
+
+    def answer(path: str) -> str:
+        page = (out_dir / path / "index.html").read_text(encoding="utf-8")
+        found = re.search(r'<p class="answer">([^<]*)</p>', page)
+        assert found, path
+        return found.group(1).replace("&#34;", '"').replace("&#39;", "'")
+
+    cheapest = answer("guides/cheapest-register-office-wedding-london")
+    assert cheapest.startswith("The lowest register office ceremony fee in London is £180")
+    assert "The Oak Room (Example)" in cheapest
+    assert "Monday to Thursday" in cheapest
+    assert "valid 1 April 2025 to 31 March 2026" in cheapest
+
+    assert "stated capacity of 60" in answer("guides/register-office-wedding-larger-groups-london")
+    # The example council is in no part of London, so the area guide says nothing.
+    by_area = out_dir / "guides/cheapest-register-office-wedding-by-area-london/index.html"
+    assert 'class="answer"' not in by_area.read_text(encoding="utf-8")
+
+    council = answer(f"authorities/{AUTHORITY_ID}")
+    assert council.startswith("WeddingRoomFinder lists one ceremony room for Example.")
+    assert "Its ceremony fee is £180 for The Oak Room" in council
+    assert "The room has a stated capacity of 60." in council
+
+    # The example room publishes no Saturday or Sunday fee: no answer is invented.
+    for guide in ("saturday", "sunday"):
+        page = (out_dir / f"guides/{guide}-register-office-wedding-london/index.html").read_text(
+            encoding="utf-8"
+        )
+        assert 'class="answer"' not in page
+
+
+def test_no_fee_sentence_when_no_fee_is_valid(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, today=date(2027, 6, 1))  # the fee has ended
+    page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
+    assert "lists one ceremony room for Example." in page
+    assert "Its ceremony fee" not in page
+
+
+def test_area_answer_names_each_part_of_london() -> None:
+    from datetime import date
+    from decimal import Decimal
+
+    from londonrooms.answers import area_answer
+    from londonrooms.guides import GuideRow
+    from londonrooms.models import FeeEntry, Room
+
+    room = Room.model_construct(id="r", room_name="Oak Room", capacity_total=None)
+    fee = FeeEntry.model_construct(id="f", amount_gbp=Decimal("62"), valid_from=date(2026, 4, 1))
+    row = GuideRow(room, "islington", "London Borough of Islington", fee, [fee])
+    assert area_answer([("Central", [row]), ("North", [])]) == (
+        "The lowest register office ceremony fee in each part of London: "
+        "Central London £62 (Oak Room, Islington)."
+    )
+    assert area_answer([("North", [])]) is None
