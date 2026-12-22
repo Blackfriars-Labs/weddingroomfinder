@@ -1,0 +1,268 @@
+{
+  "authority_id": "walsall",
+  "rooms": [
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Register Office Booking fee for ceremony in the RO statutory room £49.00 N Ceremony fee (statutory) £62.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-statutory-ceremony-room",
+      "authority_id": "walsall",
+      "room_name": "Statutory ceremony room",
+      "building_name": "Walsall Register Office",
+      "address": "Civic Centre, Hatherton Road, Walsall",
+      "postcode": "WS1 1TN",
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "Statutory ceremony room (for the couple and two witnesses on the first Wednesday of every month, 10am to 4pm)",
+      "capacity_includes": "2 guests, who also act as witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "wednesday"
+      ],
+      "booking_method": null,
+      "notes": "First Wednesday of every month, 10am to 4pm."
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Hatherton Suite Save the date (up to 2 years before date) £73.00 N Booking fee (Monday to Saturday) £49.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-hatherton-suite",
+      "authority_id": "walsall",
+      "room_name": "Hatherton Suite",
+      "building_name": "Walsall Register Office",
+      "address": "Civic Centre, Hatherton Road, Walsall",
+      "postcode": "WS1 1TN",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "The Hatherton Suite (for up to 40 people, including the couple and two witnesses)",
+      "capacity_includes": "including the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Booking fee for ceremony in the RO statutory room £49.00 N Ceremony fee (statutory) £62.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-statutory-ceremony-room-fee-53ac1bb2",
+      "room_id": "walsall-room-statutory-ceremony-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.00",
+      "time_band": null,
+      "includes": "Ceremony fee only; a £49 booking fee is also payable",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fees from 6 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Booking fee (Monday to Saturday) £49.00 N Ceremony fee (Monday) £155.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-hatherton-suite-monday-d18566f9",
+      "room_id": "walsall-room-hatherton-suite",
+      "day_type": "Monday",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "155.00",
+      "time_band": null,
+      "includes": "Ceremony fee only; a £49 booking fee is also payable",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fees from 6 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Ceremony fee (Monday) £155.00 N Ceremony fee (Tuesday to Thursday) £206.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-hatherton-suite-tuesday-to-thursday-1894081f",
+      "room_id": "walsall-room-hatherton-suite",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "206.00",
+      "time_band": null,
+      "includes": "Ceremony fee only; a £49 booking fee is also payable",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fees from 6 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Ceremony fee (Tuesday to Thursday) £206.00 N Ceremony fee (Friday and Saturday) £240.00 N Approved premise",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-room-hatherton-suite-friday-and-saturday-87c6ed8a",
+      "room_id": "walsall-room-hatherton-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "240.00",
+      "time_band": null,
+      "includes": "Ceremony fee only; a £49 booking fee is also payable",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fees from 6 April 2026.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Any Amendment to any booking £43.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-booking-terms",
+      "authority_id": "walsall",
+      "deposit_gbp_or_pct": "Booking fee £49 (Register Office statutory room and Hatherton Suite); £83 or £107 at approved premises. Save the date (up to 2 years before): £73.",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "43.00",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fees from 6 April 2026.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Booking fee (Friday to Sunday, and bank holidays) £107.00 N Ceremony fee (Monday to Thursday) £374.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-approved-venue-monday-to-thursday-d628332f",
+      "authority_id": "walsall",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "374.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Ceremony fee (Friday to Sunday, and bank holidays) £588.00 N Any Amendment to any booking £43.00",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:43.874579Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "walsall-approved-venue-friday-to-sunday-and-bank-holidays-8051e4de",
+      "authority_id": "walsall",
+      "day_type": "Friday to Sunday, and bank holidays",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "588.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

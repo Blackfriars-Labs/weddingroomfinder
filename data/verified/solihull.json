@@ -1,0 +1,623 @@
+{
+  "authority_id": "solihull",
+  "rooms": [
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office",
+      "source_snippet": "Statutory Room Available Thursday and Friday Couple plus two witnesses only Lasts up to 10 minutes with no music or readings Fee £62",
+      "fetched_at": "2026-12-22T20:28:21.479358Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-statutory-room",
+      "authority_id": "solihull",
+      "room_name": "Statutory Room",
+      "building_name": "Solihull Register Office",
+      "address": "Homer Road, Solihull",
+      "postcode": "B91 3QZ",
+      "nearest_station": null,
+      "capacity_total": 2,
+      "capacity_source_snippet": "Couple plus two witnesses only",
+      "capacity_includes": "2 guests, who also act as witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 10,
+      "bookable_days": [
+        "thursday",
+        "friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office",
+      "source_snippet": "Jubilee Room Available Thursday to Saturday Couple plus up to 8 guests Lasts up to 20 minutes , includes music and one reading",
+      "fetched_at": "2026-12-22T20:28:21.479358Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-jubilee-room",
+      "authority_id": "solihull",
+      "room_name": "Jubilee Room",
+      "building_name": "Solihull Register Office",
+      "address": "Homer Road, Solihull",
+      "postcode": "B91 3QZ",
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "Couple plus up to 8 guests",
+      "capacity_includes": "guests, not including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 20,
+      "bookable_days": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "booking_method": null,
+      "notes": "Includes music and one reading."
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office",
+      "source_snippet": "Lasts up to 30 minutes , includes music, up to three readings, and personal vows",
+      "fetched_at": "2026-12-22T20:28:21.479358Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite",
+      "authority_id": "solihull",
+      "room_name": "Ceremony Suite",
+      "building_name": "Solihull Register Office",
+      "address": "Homer Road, Solihull",
+      "postcode": "B91 3QZ",
+      "nearest_station": null,
+      "capacity_total": 58,
+      "capacity_source_snippet": "Couple plus up to 58 guests",
+      "capacity_includes": "guests, not including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": 30,
+      "bookable_days": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "booking_method": null,
+      "notes": "Includes music, up to three readings and personal vows. Other dates may be possible on request."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Monday – £373 £392 £412 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-monday-thursday-64d044d7",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "373",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Friday £383 £403 £423 30 Min £100 £12.50",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-friday-bece57a3",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "383",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Saturday £507 £533 £562 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-saturday-f39b19ef",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "507",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Bank Holiday £593 £625 £656 30 min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-bank-holiday-c1e597c5",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "593",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Jubilee Room (Seating up to 8 guests) £130 £132 £135 20 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-jubilee-room-fee-b843ad05",
+      "room_id": "solihull-room-jubilee-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "130",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "The Statutory Room (Seating 2 guests/witnesses) £62 £62 £62 10 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-statutory-room-fee-3304b739",
+      "room_id": "solihull-room-statutory-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Monday – £373 £392 £412 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-monday-thursday-6e2227ac",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "392",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Friday £383 £403 £423 30 Min £100 £12.50",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-friday-ea5665cf",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "403",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Saturday £507 £533 £562 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-saturday-0e54282c",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "533",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Bank Holiday £593 £625 £656 30 min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-ceremony-suite-bank-holiday-3c9c7e74",
+      "room_id": "solihull-room-ceremony-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Jubilee Room (Seating up to 8 guests) £130 £132 £135 20 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-jubilee-room-fee-36a608ec",
+      "room_id": "solihull-room-jubilee-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "132",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "The Statutory Room (Seating 2 guests/witnesses) £62 £62 £62 10 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-room-statutory-room-fee-bc7563b3",
+      "room_id": "solihull-room-statutory-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "Certificate £12.50 extra",
+      "certificate_fee_gbp": "12.50",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office",
+      "source_snippet": "A non-refundable deposit is due at booking; full balance payable 12 weeks before your ceremony",
+      "fetched_at": "2026-12-22T20:28:21.479358Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-booking-terms",
+      "authority_id": "solihull",
+      "deposit_gbp_or_pct": "Ceremony Suite: non-refundable deposit at booking. Statutory Room and Jubilee Room: full payment at booking.",
+      "balance_due_rule": "Ceremony Suite: full balance payable 12 weeks before the ceremony.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Approved Licensed Venues Monday - Thursday £590 £620 £650 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-monday-thursday-3908f139",
+      "authority_id": "solihull",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "590",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Friday £695 £730 £765 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-friday-3d39589f",
+      "authority_id": "solihull",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Saturday, Sunday and Bank Holiday £800 £840 £880 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-saturday-sunday-and-bank-holiday-f5db6a41",
+      "authority_id": "solihull",
+      "day_type": "Saturday, Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Approved Licensed Venues Monday - Thursday £590 £620 £650 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-monday-thursday-a67842aa",
+      "authority_id": "solihull",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "620",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Friday £695 £730 £765 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-friday-de332dab",
+      "authority_id": "solihull",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "730",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf",
+      "source_snippet": "Saturday, Sunday and Bank Holiday £800 £840 £880 30 Min",
+      "fetched_at": "2026-12-22T20:28:42.761816Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:41.835321Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "solihull-approved-venue-saturday-sunday-and-bank-holiday-f81ecb14",
+      "authority_id": "solihull",
+      "day_type": "Saturday, Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "840",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,6 +1,6 @@
 {
   "authority_id": "wolverhampton",
-  "extracted_at": "2026-12-22T20:12:34.171532+00:00",
+  "extracted_at": "2026-12-22T22:36:39.577273+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -131,7 +131,7 @@
       "nearest_station": null,
       "capacity_total": 12,
       "capacity_source_snippet": "Capacity = Up to 12 guests including the couple",
-      "capacity_includes": "the couple",
+      "capacity_includes": "including the couple",
       "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2025-12/15524.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
@@ -168,7 +168,7 @@
       "nearest_station": null,
       "capacity_total": 47,
       "capacity_source_snippet": "Capacity = Up to 47 guests including the couple",
-      "capacity_includes": "the couple",
+      "capacity_includes": "including the couple",
       "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2026-09/rococco3.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
@@ -205,7 +205,7 @@
       "nearest_station": null,
       "capacity_total": 62,
       "capacity_source_snippet": "Capacity = Up to 62 guests including the couple",
-      "capacity_includes": "the couple",
+      "capacity_includes": "including the couple",
       "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2024-06/City-Suite-wedding.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
@@ -476,7 +476,7 @@
       "source_snippet": "Rococo Room at City Archives Thursdays-Saturdays: £605",
       "fetched_at": "2026-12-22T20:07:26.731052Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -615,7 +615,7 @@
       "source_snippet": "Registrars’ attendance at other licenced venues Monday to Friday: £535",
       "fetched_at": "2026-12-22T20:07:26.731052Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -645,7 +645,7 @@
       "source_snippet": "Monday to Friday: £535 / Saturday: £615",
       "fetched_at": "2026-12-22T20:07:26.731052Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -671,7 +671,7 @@
       "source_snippet": "Saturday: £615 / Sunday and bank holidays: £685",
       "fetched_at": "2026-12-22T20:07:26.731052Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -750,6 +750,10 @@
     "fee 'Wednesday mornings only' for 'The Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)",
     "duplicate fee wolverhampton-room-the-register-office-wednesday-mornings-only-41eb5fa4 skipped",
     "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-22)",
-    "replaced booking terms with a more complete record from https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions"
+    "replaced booking terms with a more complete record from https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions",
+    "review: 'wolverhampton-room-the-rococo-room-thursdays-saturdays-2d7c2004' (fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page",
+    "review: 'wolverhampton-approved-venue-monday-to-friday-9bb6e489' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page",
+    "review: 'wolverhampton-approved-venue-saturday-a19e3201' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page",
+    "review: 'wolverhampton-approved-venue-sunday-and-bank-holidays-ac4569d6' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page"
   ]
 }
