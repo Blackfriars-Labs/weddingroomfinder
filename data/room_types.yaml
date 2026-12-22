@@ -1049,3 +1049,11 @@ rooms:
   reason: Not marked statutory and no venue-hire wording in its fees.
   approved_by: Project owner
   approved_at: '2026-12-20'
+- room_id: hackney-room-statutory-ceremony
+  authority_id: hackney
+  room_name: Statutory ceremony
+  type: statutory
+  basis: room_name
+  reason: The council names it 'Statutory ceremony'.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
