@@ -1,4 +1,10 @@
-# London register office ceremony room comparison
+# WeddingRoomFinder: London register office ceremony room comparison
+
+**Live site: [weddingroomfinder.co.uk](https://weddingroomfinder.co.uk)**, a free,
+independent comparison of every London register office ceremony room, with each
+fee and the dates it's valid, capacity and ceremony days, taken from the
+councils' own pages. Looking for fees or rooms? Use the site: this repository is
+the code that builds it.
 
 Side-by-side, dated data on ceremony rooms at London's register offices — all
 33 local authorities (the 32 boroughs plus the City of London): room capacity,
