@@ -71,6 +71,7 @@ from londonrooms.models import (
     RoomFact,
 )
 from londonrooms.photos import PhotoStore, write_web_photos
+from londonrooms.regions import LONDON, OTHER_AREA, region_of_authority
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
 from londonrooms.room_types import (
@@ -245,33 +246,14 @@ class PriceFrom:
     stale: bool
 
 
-#: Parts of London, as the London Plan's five sub-regions draw them. Used only
-#: to group councils in the search; a council missing here goes under "Other".
-LONDON_AREAS: dict[str, tuple[str, ...]] = {
-    "Central": (
-        "camden", "city-of-london", "islington", "kensington-and-chelsea",
-        "lambeth", "southwark", "westminster",
-    ),
-    "East": (
-        "barking-and-dagenham", "bexley", "greenwich", "hackney", "havering",
-        "lewisham", "newham", "redbridge", "tower-hamlets", "waltham-forest",
-    ),
-    "North": ("barnet", "enfield", "haringey"),
-    "South": (
-        "bromley", "croydon", "kingston-upon-thames", "merton",
-        "richmond-upon-thames", "sutton", "wandsworth",
-    ),
-    "West": (
-        "brent", "ealing", "hammersmith-and-fulham", "harrow", "hillingdon", "hounslow",
-    ),
-}  # fmt: skip
+#: London's areas: kept for callers that only know London.
+LONDON_AREAS: dict[str, tuple[str, ...]] = LONDON.areas
 
 
 def area_of(authority_id: str) -> str:
-    for area, ids in LONDON_AREAS.items():
-        if authority_id in ids:
-            return area
-    return "Other"
+    """The area a council is grouped under in its region's search."""
+    region = region_of_authority(authority_id) or LONDON
+    return region.area_of(authority_id)
 
 
 @dataclass(frozen=True)
@@ -300,7 +282,7 @@ def _council_areas(registry: Registry, covered_ids: set[str]) -> list[CouncilAre
                 served_by=served.get(authority.name),
             )
         )
-    order = [*LONDON_AREAS, "Other"]
+    order = [*LONDON_AREAS, OTHER_AREA]
     return [
         CouncilArea(
             name=area,
