@@ -1,13 +1,13 @@
 {% extends "base.html.jinja" %}
 {% block title %}How civil weddings work — WeddingRoomFinder{% endblock %}
-{% block description %}How civil weddings and civil partnerships work in London, step by step: giving notice, kinds of ceremony and your dates, in plain words with links to GOV.UK.{% endblock %}
+{% block description %}How civil weddings and civil partnerships work in {{ region.name }}, step by step: giving notice, kinds of ceremony and your dates, in plain words with links to GOV.UK.{% endblock %}
 {% block content %}
 {% set types = site.index_rows | selectattr("room_type") | map(attribute="room_type") | map(attribute="value") | list %}
 <section class="hero hero-compact">
   <p class="eyebrow">Beginner's guide</p>
   <h1>How civil weddings work</h1>
   <p class="lede">
-    The basics of getting married or forming a civil partnership at a London register office,
+    The basics of getting married or forming a civil partnership at a {{ region.adjective }} register office,
     in plain words. This page is general information, not legal advice: GOV.UK and your council
     have the final word, and every point below links to the GOV.UK page it comes from.
   </p>

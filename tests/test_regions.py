@@ -89,3 +89,60 @@ def test_london_must_stay_complete_even_when_another_region_is_present() -> None
     london = [a for a in _london() if a.id != "camden"]
     west = [_council(i, "west-midlands") for i in sorted(WEST_MIDLANDS.authority_ids)]
     assert Registry([*london, *west]).coverage_problems() == ["missing authorities: camden"]
+
+
+# --------------------------------------------------------------------------- #
+# Wording drawn from the region
+# --------------------------------------------------------------------------- #
+
+
+def test_region_wording() -> None:
+    assert LONDON.area_label("Central") == "Central London"
+    assert LONDON.areas_phrase() == "Central, East, North, South and West London"
+    assert LONDON.spatial_name == "London, United Kingdom"
+    assert WEST_MIDLANDS.name == "the West Midlands"
+    assert WEST_MIDLANDS.adjective == "West Midlands"
+    assert WEST_MIDLANDS.possessive == "the West Midlands'"
+    assert WEST_MIDLANDS.spatial_name == "West Midlands, United Kingdom"
+    assert WEST_MIDLANDS.areas_phrase() == ""
+
+
+def test_london_guides_keep_their_addresses_and_titles() -> None:
+    from londonrooms.guides import GUIDES, guides_for
+
+    assert guides_for(LONDON) == GUIDES
+    assert [g.slug for g in GUIDES] == [
+        "cheapest-register-office-wedding-london",
+        "saturday-register-office-wedding-london",
+        "sunday-register-office-wedding-london",
+        "register-office-wedding-larger-groups-london",
+        "register-office-wedding-cost-london",
+        "cheapest-register-office-wedding-by-area-london",
+    ]
+    assert GUIDES[0].title == "The lowest register office ceremony fees in London"
+
+
+def test_west_midlands_guides_read_well_and_skip_the_area_guide() -> None:
+    from londonrooms.guides import guides_for
+
+    guides = guides_for(WEST_MIDLANDS)
+    assert [g.kind for g in guides] == ["cheapest", "saturday", "sunday", "large", "cost"]
+    assert guides[0].slug == "cheapest-register-office-wedding-west-midlands"
+    assert guides[1].title == "Register office weddings on a Saturday in the West Midlands"
+    assert guides[3].title == "West Midlands register office rooms for larger weddings"
+    for guide in guides:
+        assert "London" not in guide.title + guide.description
+        assert "in West Midlands" not in guide.title + guide.description
+
+
+def test_answers_use_the_region() -> None:
+    from londonrooms.answers import count_answer
+
+    rows = [object()] * 3
+    assert (
+        count_answer(rows, "a Sunday fee") == "3 London register office rooms publish a Sunday fee."
+    )  # type: ignore[arg-type]
+    assert (
+        count_answer(rows, "a Sunday fee", WEST_MIDLANDS)  # type: ignore[arg-type]
+        == "3 West Midlands register office rooms publish a Sunday fee."
+    )

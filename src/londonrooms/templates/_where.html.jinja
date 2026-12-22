@@ -4,10 +4,10 @@
 <div class="field {{ extra_class }}">
   <label class="field-label" for="{{ select_id }}">Where</label>
   <select id="{{ select_id }}">
-    <option value="">All of London</option>
+    <option value="">All of {{ region.name }}</option>
     {% for area in site.areas %}
-    <optgroup label="{{ area.name }} London">
-      <option value="area:{{ area.name }}">All of {{ area.name }} London</option>
+    <optgroup label="{{ region.area_label(area.name) }}">
+      <option value="area:{{ area.name }}">All of {{ region.area_label(area.name) }}</option>
       {% for council in area.councils %}
       {% if council.covered %}
       <option value="{{ council.name }}">{{ council.name | short_council }}</option>

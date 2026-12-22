@@ -14,17 +14,17 @@
   {% if answer %}<p class="answer">{{ answer }}</p>{% endif %}
   <p class="lede">
     {% if guide.kind == "cheapest" %}
-    The {{ rows | length }} London register office rooms with the lowest published ceremony fee, cheapest first.
+    The {{ rows | length }} {{ region.adjective }} register office rooms with the lowest published ceremony fee, cheapest first.
     The lowest fee is often for a particular day or time: the &ldquo;Covers&rdquo; column gives each council's own words.
     {% elif guide.kind == "saturday" %}
-    The {{ rows | length }} London register office rooms with the lowest published Saturday ceremony fee, cheapest
+    The {{ rows | length }} {{ region.adjective }} register office rooms with the lowest published Saturday ceremony fee, cheapest
     first. Some councils charge differently by time of day: the &ldquo;Covers&rdquo; column gives each council's own words.
     {% elif guide.kind == "sunday" %}
-    London register office rooms that publish a Sunday ceremony fee, cheapest first. Many councils hold
+    {{ region.adjective }} register office rooms that publish a Sunday ceremony fee, cheapest first. Many councils hold
     ceremonies on Sundays only in some rooms or at some times: the &ldquo;Covers&rdquo; column gives each council's own words.
     {% elif guide.kind == "area" %}
-    The {{ areas[0][1] | length if areas else 0 }} London register office rooms with the lowest published ceremony fee
-    in each part of London, cheapest first. The lowest fee is often for a small room on a weekday: the
+    The {{ areas[0][1] | length if areas else 0 }} {{ region.adjective }} register office rooms with the lowest published ceremony fee
+    in each part of {{ region.name }}, cheapest first. The lowest fee is often for a small room on a weekday: the
     &ldquo;Covers&rdquo; column gives each council's own words.
     {% elif guide.kind == "large" %}
     Rooms whose council says they hold {{ large_min }} people or more, largest first. Councils count differently:
@@ -62,7 +62,7 @@
   </div>
   {% elif guide.kind == "area" %}
   {% for area, area_rows in areas %}
-  <h2 id="{{ area | lower }}">{{ area }} London</h2>
+  <h2 id="{{ area | lower }}">{{ region.area_label(area) }}</h2>
   <div class="card card-flush">
     <div class="table-wrap">
       <table class="data fees">

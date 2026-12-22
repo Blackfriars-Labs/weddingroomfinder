@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}
-{% block description %}Compare {{ site.index_rows | length }} register office ceremony rooms across {{ site.index_rows | map(attribute="authority_id") | unique | list | length }} London councils: capacity, fees by day and the days each room holds ceremonies, side by side.{% endblock %}
+{% block description %}Compare {{ site.index_rows | length }} register office ceremony rooms across {{ site.index_rows | map(attribute="authority_id") | unique | list | length }} {{ region.adjective }} councils: capacity, fees by day and the days each room holds ceremonies, side by side.{% endblock %}
 {% block structured_data %}
 <script type="application/ld+json">{{ home_structured_data(site_url, self.description()) | tojson }}</script>
 {% endblock %}
@@ -26,8 +26,8 @@
 {% set has_types = site.index_rows | selectattr("room_type") | list | length > 0 %}
 {% set authority_count = site.index_rows | map(attribute="authority_id") | unique | list | length %}
 <section class="hero">
-  <p class="eyebrow">London register offices</p>
-  <h1>Compare ceremony rooms across London</h1>
+  <p class="eyebrow">{{ region.adjective }} register offices</p>
+  <h1>Compare ceremony rooms across {{ region.name }}</h1>
   <p class="lede">
     Capacity, fees by day and the days each room holds ceremonies, side by side.
     New to this? Read <a href="guide/">how civil weddings work</a>.
@@ -73,12 +73,12 @@
   </div>
 
   <div class="guided-step" data-step="where" hidden>
-    <h3 class="guided-q" tabindex="-1">Where in London?</h3>
-    <p class="guided-help">Pick a part of London, or give a postcode to see the nearest rooms first.</p>
+    <h3 class="guided-q" tabindex="-1">Where in {{ region.name }}?</h3>
+    <p class="guided-help">Pick a part of {{ region.name }}, or give a postcode to see the nearest rooms first.</p>
     <div class="guided-answer guided-choices">
-      <button type="button" class="guided-choice" data-value="">Anywhere in London</button>
+      <button type="button" class="guided-choice" data-value="">Anywhere in {{ region.name }}</button>
       {% for area in site.areas %}{% if area.councils | selectattr("covered") | list %}
-      <button type="button" class="guided-choice" data-value="area:{{ area.name }}">{{ area.name }} London</button>
+      <button type="button" class="guided-choice" data-value="area:{{ area.name }}">{{ region.area_label(area.name) }}</button>
       {% endif %}{% endfor %}
     </div>
     <div class="guided-answer guided-near">
