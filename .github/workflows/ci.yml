@@ -2,11 +2,19 @@ name: CI
 
 # Every push and pull request runs the checks. A push to main that passes
 # them also rebuilds the site and publishes it to weddingroomfinder.co.uk.
+#
+# The site is also rebuilt every night, because which fees it shows depends on
+# the date: a fee whose validity ends must drop off the guides the next day.
+# The nightly run publishes only when a page actually changed.
 
 on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    # 00:15 UTC: just after midnight in the UK (01:15 in summer time).
+    - cron: "15 0 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -45,7 +53,9 @@ jobs:
 
   deploy:
     needs: check
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     # One publish at a time; a newer push waits for the one before it.
     concurrency:
@@ -83,7 +93,20 @@ jobs:
       - name: Save the live page fingerprints
         run: curl -sf "https://weddingroomfinder.co.uk/indexnow-pages.json?run=${{ github.run_id }}" -o previous-pages.json || echo '{}' > previous-pages.json
 
+      # A push always publishes. The nightly run publishes only when the
+      # date moved a fee on or off a page; otherwise the build is identical.
+      - name: Did any page change?
+        id: changed
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && cmp -s site/indexnow-pages.json previous-pages.json; then
+            echo "No page changed since the last publish: nothing to do."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Publish to Cloudflare
+        if: steps.changed.outputs.publish == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -93,5 +116,6 @@ jobs:
       # Tell Bing and the other IndexNow engines which pages changed. A
       # failure here never undoes the publish.
       - name: Notify search engines (IndexNow)
+        if: steps.changed.outputs.publish == 'true'
         continue-on-error: true
         run: londonrooms indexnow --previous previous-pages.json
