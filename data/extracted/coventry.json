@@ -1,0 +1,670 @@
+{
+  "authority_id": "coventry",
+  "extracted_at": "2026-12-22T20:13:26.182067+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 6,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.coventry.gov.uk/registeroffice",
+      "final_url": "https://www.coventry.gov.uk/registeroffice",
+      "fetched_at": "2026-12-22T20:06:42.991689+00:00",
+      "relative_path": "coventry/2026-12-22/registration_service-registeroffice-952feb65.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "126d809f0de912959e0cb1452a5c1082cfcf650c419ec39bf11b47db5dc7525c"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "final_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "fetched_at": "2026-12-22T20:06:45.621134+00:00",
+      "relative_path": "coventry/2026-12-22/fees_page-fees-f3558c03.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9e2fb9c34211ebea02d912cbc94f8320f5d04cca924f30e589b3ad1f835b4a1e"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.ceremoniesinsidecoventry.co.uk/booking",
+      "final_url": "https://www.ceremoniesinsidecoventry.co.uk/booking",
+      "fetched_at": "2026-12-22T20:06:48.061067+00:00",
+      "relative_path": "coventry/2026-12-22/booking_page-booking-1e869738.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "3cbc2c6018f8fa8611fe79082d797758a2053e45910884558a138b8555707572"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
+      "final_url": "https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
+      "fetched_at": "2026-12-22T20:06:50.027650+00:00",
+      "relative_path": "coventry/2026-12-22/info_page-cheylesmoremanorceremonysuite-32150c8e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "86b8d9b716d81a94d53afa8966db55ae19e921f13f2186e231bf1f23a48aa98b"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.coventry.gov.uk/ceremonies-1/marriages/3",
+      "final_url": "https://www.coventry.gov.uk/ceremonies-1/marriages/3",
+      "fetched_at": "2026-12-22T20:06:51.932105+00:00",
+      "relative_path": "coventry/2026-12-22/info_page-ceremonies-1-marriages-3-bb0a290e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e69e4893012283ee6203ece68978f5609f3254cc04138b6226c88fb6a3bdddd2"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.coventry.gov.uk/ceremonies-1/marriages/5",
+      "final_url": "https://www.coventry.gov.uk/ceremonies-1/marriages/5",
+      "fetched_at": "2026-12-22T20:06:52.632077+00:00",
+      "relative_path": "coventry/2026-12-22/info_page-ceremonies-1-marriages-5-5a42d7eb.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "777275a2a652d053b24dcc9fa96acdd26f6970c771f37807a3cbf137389534d4"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.coventry.gov.uk/registeroffice",
+      "source_snippet": "A room is provided to fulfil the requirement to complete marriage and civil partnership ceremonies for a statutory fee.",
+      "fetched_at": "2026-12-22T20:06:42.991689Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-register-office",
+      "authority_id": "coventry",
+      "room_name": "Register Office",
+      "building_name": "Cheylesmore Manor House",
+      "address": "Manor House Drive, Coventry",
+      "postcode": "CV1 2ND",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Black Prince Room Majestic package Tuesday to Friday £610.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room",
+      "authority_id": "coventry",
+      "room_name": "Black Prince Room",
+      "building_name": "Cheylesmore Manor House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Ideal for gatherings of up to 50 guests",
+      "capacity_includes": null,
+      "image_url": "https://www.ceremoniesinsidecoventry.co.uk/images/Black_Prince_Room_cropped.png",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Hosts the Royal Experience and the Majestic Experience."
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Queen Isabella Room Majestic package Tuesday to Friday £490.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-queen-isabella-room",
+      "authority_id": "coventry",
+      "room_name": "Queen Isabella Room",
+      "building_name": "Cheylesmore Manor House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 18,
+      "capacity_source_snippet": "Perfect for ceremonies of up to 18 guests.",
+      "capacity_includes": null,
+      "image_url": "https://www.ceremoniesinsidecoventry.co.uk/images/The_queen_isabella_room.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Hosts the Royal Experience and the Majestic Experience."
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Manor experience - Library room only Monday to Thursday £337.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-library-room",
+      "authority_id": "coventry",
+      "room_name": "Library Room",
+      "building_name": "Cheylesmore Manor House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "a charming and cosy space for more intimate ceremonies of up to 8 guests",
+      "capacity_includes": null,
+      "image_url": "https://www.ceremoniesinsidecoventry.co.uk/images/The_library_room.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Statutory Register Office ceremony Monday afternoon £62.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-register-office-monday-afternoon-07a795eb",
+      "room_id": "coventry-room-register-office",
+      "day_type": "Monday afternoon",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62.00",
+      "time_band": "afternoon",
+      "includes": "Statutory Register Office ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Black Prince Room Majestic package Tuesday to Friday £610.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-tuesday-to-friday-76099da7",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "610.00",
+      "time_band": null,
+      "includes": "Majestic package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Majestic package Tuesday to Friday £610.00 Saturday £700.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-saturday-48126c8d",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": "Majestic package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Saturday £700.00 Sunday & Public Holiday £800.00 Royal package",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-sunday-public-holiday-d73d19aa",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Sunday & Public Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800.00",
+      "time_band": null,
+      "includes": "Majestic package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Royal package Tuesday to Friday £550.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-tuesday-to-friday-9d9baeab",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "550.00",
+      "time_band": null,
+      "includes": "Royal package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Royal package Tuesday to Friday £550.00 Saturday £600.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-saturday-1bbc311b",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600.00",
+      "time_band": null,
+      "includes": "Royal package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Saturday £600.00 Sunday & Public Holiday £700.00 Queen Isabella Room",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-black-prince-room-sunday-public-holiday-51edada7",
+      "room_id": "coventry-room-black-prince-room",
+      "day_type": "Sunday & Public Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": "Royal package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Queen Isabella Room Majestic package Tuesday to Friday £490.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-queen-isabella-room-tuesday-to-friday-173cf604",
+      "room_id": "coventry-room-queen-isabella-room",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "490.00",
+      "time_band": null,
+      "includes": "Majestic package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Majestic package Tuesday to Friday £490.00 Saturday £550.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-queen-isabella-room-saturday-6249af05",
+      "room_id": "coventry-room-queen-isabella-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550.00",
+      "time_band": null,
+      "includes": "Majestic package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Royal package Tuesday to Friday £438.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-queen-isabella-room-tuesday-to-friday-ca1913d3",
+      "room_id": "coventry-room-queen-isabella-room",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "438.00",
+      "time_band": null,
+      "includes": "Royal package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Royal package Tuesday to Friday £438.00 Saturday £482.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-queen-isabella-room-saturday-188f1d0d",
+      "room_id": "coventry-room-queen-isabella-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "482.00",
+      "time_band": null,
+      "includes": "Royal package",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Manor experience - Library room only Monday to Thursday £337.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-room-library-room-monday-to-thursday-df2321ab",
+      "room_id": "coventry-room-library-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "337.00",
+      "time_band": null,
+      "includes": "Manor experience",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "No refund will be issued if you cancel less than three months before your ceremony date",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-booking-terms",
+      "authority_id": "coventry",
+      "deposit_gbp_or_pct": "Deposit: Manor Experience (Library Room) £100.00; Royal Experience £150.00; Majestic Experience £200.00; signature venue £250.00. Save the Date fee (non-refundable, not deducted from the balance): £50.00 / £75.00 / £100.00 / £100.00",
+      "balance_due_rule": "If the ceremony is more than 4 months away a deposit may be paid with the balance due later; within 4 months the full balance is due at booking.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "Total fee refunded minus an administration fee: Register Office £25; Royal Experience £150; Majestic Experience £200; Library Room £100; approved venue £250. No refund if cancelled less than three months before the ceremony, if the Register Office is not notified, or if you do not attend.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Signature venue Monday to Friday £700.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-approved-venue-monday-to-friday-7f2a6325",
+      "authority_id": "coventry",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "700.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Signature venue Monday to Friday £700.00 Saturday £780.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-approved-venue-saturday-2773fee9",
+      "authority_id": "coventry",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "780.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceremoniesinsidecoventry.co.uk/fees",
+      "source_snippet": "Saturday £780.00 Sunday & Public Holiday £850.00",
+      "fetched_at": "2026-12-22T20:06:45.621134Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "coventry-approved-venue-sunday-public-holiday-a2716a65",
+      "authority_id": "coventry",
+      "day_type": "Sunday & Public Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "850.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday afternoon' for 'Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Tuesday to Friday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Sunday & Public Holiday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Tuesday to Friday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Sunday & Public Holiday' for 'Black Prince Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Tuesday to Friday' for 'Queen Isabella Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturday' for 'Queen Isabella Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Tuesday to Friday' for 'Queen Isabella Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturday' for 'Queen Isabella Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Monday to Thursday' for 'Library Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Sunday & Public Holiday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate booking terms from https://www.ceremoniesinsidecoventry.co.uk/booking; kept the existing record",
+    "room 'Black Prince Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
+    "room 'Queen Isabella Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
+    "room 'Library Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite"
+  ]
+}
