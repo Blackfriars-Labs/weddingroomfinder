@@ -18,6 +18,8 @@ from decimal import Decimal
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from londonrooms.regions import LONDON
+
 if TYPE_CHECKING:
     from londonrooms.site import SiteData
 
@@ -203,7 +205,9 @@ def to_json(downloads: Downloads, site_url: str) -> str:
     return (
         json.dumps(
             {
-                "name": "WeddingRoomFinder: London register office ceremony rooms and fees",
+                "name": (
+                    f"WeddingRoomFinder: {LONDON.adjective} register office ceremony rooms and fees"
+                ),
                 "url": f"{site_url}/{FOLDER}/",
                 "rights": RIGHTS,
                 "modified": downloads.modified.isoformat() if downloads.modified else None,
@@ -238,10 +242,11 @@ def dataset_structured_data(downloads: Downloads, site_url: str) -> dict[str, An
     found: dict[str, Any] = {
         "@context": "https://schema.org",
         "@type": "Dataset",
-        "name": "London register office ceremony rooms and fees",
+        "name": f"{LONDON.adjective} register office ceremony rooms and fees",
         "description": (
-            "The ceremony rooms of London's register offices, with each room's capacity and "
-            "access, and each ceremony fee with the dates it is valid for, taken from the "
+            f"The ceremony rooms of {LONDON.possessive} register offices, "
+            "with each room's capacity and access, and each ceremony fee with the dates it "
+            "is valid for, taken from the "
             "councils' own published pages."
         ),
         "url": f"{site_url}/{FOLDER}/",
@@ -249,7 +254,7 @@ def dataset_structured_data(downloads: Downloads, site_url: str) -> dict[str, An
         "copyrightNotice": RIGHTS,
         "isAccessibleForFree": True,
         "inLanguage": "en-GB",
-        "spatialCoverage": {"@type": "Place", "name": "London, United Kingdom"},
+        "spatialCoverage": {"@type": "Place", "name": LONDON.spatial_name},
         "distribution": [
             {
                 "@type": "DataDownload",

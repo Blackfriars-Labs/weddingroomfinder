@@ -16,6 +16,7 @@ from datetime import date
 from typing import TYPE_CHECKING
 
 from londonrooms.fee_view import excludes_hire
+from londonrooms.regions import LONDON, Region
 
 if TYPE_CHECKING:
     from londonrooms.models import FeeEntry, Room
@@ -65,62 +66,74 @@ class Guide:
     kind: str
 
 
-GUIDES = [
-    Guide(
-        slug="cheapest-register-office-wedding-london",
-        title="The lowest register office ceremony fees in London",
-        description=(
-            "London register office ceremony rooms by their lowest published fee, "
-            "cheapest first, each with its dates and the council's own wording."
+def guides_for(region: Region) -> list[Guide]:
+    """The guides of one region, their wording and addresses taken from it."""
+    adj, place, slug = region.adjective, region.name, region.id
+    return [
+        Guide(
+            slug=f"cheapest-register-office-wedding-{slug}",
+            title=f"The lowest register office ceremony fees in {place}",
+            description=(
+                f"{adj} register office ceremony rooms by their lowest published fee, "
+                "cheapest first, each with its dates and the council's own wording."
+            ),
+            kind="cheapest",
         ),
-        kind="cheapest",
-    ),
-    Guide(
-        slug="saturday-register-office-wedding-london",
-        title="Register office weddings on a Saturday in London",
-        description=(
-            "London register office rooms that hold ceremonies on Saturdays, "
-            "with each room's lowest published Saturday fee and its dates."
+        Guide(
+            slug=f"saturday-register-office-wedding-{slug}",
+            title=f"Register office weddings on a Saturday in {place}",
+            description=(
+                f"{adj} register office rooms that hold ceremonies on Saturdays, "
+                "with each room's lowest published Saturday fee and its dates."
+            ),
+            kind="saturday",
         ),
-        kind="saturday",
-    ),
-    Guide(
-        slug="sunday-register-office-wedding-london",
-        title="Register office weddings on a Sunday in London",
-        description=(
-            "London register office rooms that publish a Sunday ceremony fee, "
-            "with each room's lowest Sunday fee and its dates."
+        Guide(
+            slug=f"sunday-register-office-wedding-{slug}",
+            title=f"Register office weddings on a Sunday in {place}",
+            description=(
+                f"{adj} register office rooms that publish a Sunday ceremony fee, "
+                "with each room's lowest Sunday fee and its dates."
+            ),
+            kind="sunday",
         ),
-        kind="sunday",
-    ),
-    Guide(
-        slug="register-office-wedding-larger-groups-london",
-        title="London register office rooms for larger weddings",
-        description=(
-            f"London register office ceremony rooms that hold {LARGE_ROOM_MIN} people or more, "
-            "largest first, as each council states it."
+        Guide(
+            slug=f"register-office-wedding-larger-groups-{slug}",
+            title=f"{adj} register office rooms for larger weddings",
+            description=(
+                f"{adj} register office ceremony rooms that hold {LARGE_ROOM_MIN} people or more, "
+                "largest first, as each council states it."
+            ),
+            kind="large",
         ),
-        kind="large",
-    ),
-    Guide(
-        slug="register-office-wedding-cost-london",
-        title="How much a register office wedding costs in London",
-        description=(
-            "The lowest and highest ceremony fee each London council publishes for its "
-            "register office rooms, with the dates each fee applies."
+        Guide(
+            slug=f"register-office-wedding-cost-{slug}",
+            title=f"How much a register office wedding costs in {place}",
+            description=(
+                f"The lowest and highest ceremony fee each {adj} council publishes for its "
+                "register office rooms, with the dates each fee applies."
+            ),
+            kind="cost",
         ),
-        kind="cost",
-    ),
-    Guide(
-        slug="cheapest-register-office-wedding-by-area-london",
-        title="The lowest register office fees in each part of London",
-        description=(
-            "The London register office rooms with the lowest published ceremony fee in "
-            "Central, East, North, South and West London, with their dates."
+        *(
+            [
+                Guide(
+                    slug=f"cheapest-register-office-wedding-by-area-{slug}",
+                    title=f"The lowest register office fees in each part of {place}",
+                    description=(
+                        f"The {adj} register office rooms with the lowest published "
+                        f"ceremony fee in {region.areas_phrase()}, with their dates."
+                    ),
+                    kind="area",
+                )
+            ]
+            if region.areas
+            else []
         ),
-        kind="area",
-    ),
-]
+    ]
+
+
+GUIDES = guides_for(LONDON)
 
 #: Rooms listed per part of London in the area guide.
 AREA_ROWS = 5
@@ -180,15 +193,15 @@ def sunday_rows(site: SiteData, on: date) -> list[GuideRow]:
     return _lowest_rows(site, on, "sunday")
 
 
-def area_rows(site: SiteData, on: date) -> list[tuple[str, list[GuideRow]]]:
-    """For each part of London, its AREA_ROWS cheapest rooms."""
-    from londonrooms.site import LONDON_AREAS, area_of
-
+def area_rows(
+    site: SiteData, on: date, region: Region = LONDON
+) -> list[tuple[str, list[GuideRow]]]:
+    """For each part of the region, its AREA_ROWS cheapest rooms."""
     rows = _lowest_rows(site, on, None)
     return [
-        (area, [r for r in rows if area_of(r.authority_id) == area][:AREA_ROWS])
-        for area in LONDON_AREAS
-        if any(area_of(r.authority_id) == area for r in rows)
+        (area, [r for r in rows if region.area_of(r.authority_id) == area][:AREA_ROWS])
+        for area in region.areas
+        if any(region.area_of(r.authority_id) == area for r in rows)
     ]
 
 

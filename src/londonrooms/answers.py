@@ -17,6 +17,8 @@ from datetime import date
 from decimal import Decimal
 from typing import TYPE_CHECKING
 
+from londonrooms.regions import LONDON, Region
+
 if TYPE_CHECKING:
     from londonrooms.guides import CouncilCost, GuideRow
     from londonrooms.models import FeeEntry, Room
@@ -56,39 +58,41 @@ def _short(name: str) -> str:
     return short_council(name).removesuffix(" City Council")
 
 
-def lowest_fee_answer(rows: Sequence[GuideRow], what: str) -> str | None:
+def lowest_fee_answer(rows: Sequence[GuideRow], what: str, region: Region = LONDON) -> str | None:
     """ "The lowest {what} in London is £61 for ...". ``rows`` cheapest first."""
     if not rows or rows[0].fee is None:
         return None
     top = rows[0]
     assert top.fee is not None
     return (
-        f"The lowest {what} in London is "
+        f"The lowest {what} in {region.name} is "
         f"{fee_phrase(top.fee, top.others, top.room, _short(top.authority_name))}."
     )
 
 
-def count_answer(rows: Sequence[GuideRow], what: str) -> str | None:
+def count_answer(rows: Sequence[GuideRow], what: str, region: Region = LONDON) -> str | None:
     if not rows:
         return None
     noun = "room publishes" if len(rows) == 1 else "rooms publish"
-    return f"{len(rows)} London register office {noun} {what}."
+    return f"{len(rows)} {region.adjective} register office {noun} {what}."
 
 
-def largest_room_answer(rows: Sequence[GuideRow], minimum: int) -> str | None:
+def largest_room_answer(
+    rows: Sequence[GuideRow], minimum: int, region: Region = LONDON
+) -> str | None:
     """rows: largest first."""
     if not rows or rows[0].room.capacity_total is None:
         return None
     top = rows[0]
     rooms = "room has" if len(rows) == 1 else "rooms have"
     return (
-        f"The largest London register office ceremony room is {top.room.room_name} "
+        f"The largest {region.adjective} register office ceremony room is {top.room.room_name} "
         f"({_short(top.authority_name)}), with a stated capacity of {top.room.capacity_total}. "
         f"{len(rows)} {rooms} a stated capacity of {minimum} or more."
     )
 
 
-def cost_range_answer(costs: Sequence[CouncilCost]) -> str | None:
+def cost_range_answer(costs: Sequence[CouncilCost], region: Region = LONDON) -> str | None:
     """costs: lowest first, as the cost guide lists them."""
     priced = [c for c in costs if c.lowest.fee is not None and c.highest.fee is not None]
     if not priced:
@@ -101,12 +105,14 @@ def cost_range_answer(costs: Sequence[CouncilCost]) -> str | None:
         high.highest.fee, high.highest.others, high.highest.room, _short(high.authority_name)
     )
     return (
-        f"Across {len(priced)} London councils, register office ceremony fees run from {lo}, "
-        f"to {hi}."
+        f"Across {len(priced)} {region.adjective} councils, "
+        f"register office ceremony fees run from {lo}, to {hi}."
     )
 
 
-def area_answer(areas: Sequence[tuple[str, Sequence[GuideRow]]]) -> str | None:
+def area_answer(
+    areas: Sequence[tuple[str, Sequence[GuideRow]]], region: Region = LONDON
+) -> str | None:
     """ "The lowest ceremony fee in Central London is £62 for ...; in East London ..."."""
     from londonrooms.fee_view import money
 
@@ -116,13 +122,15 @@ def area_answer(areas: Sequence[tuple[str, Sequence[GuideRow]]]) -> str | None:
         if fee is not None and fee.amount_gbp is not None:
             top = rows[0]
             parts.append(
-                f"{area} London {money(fee.amount_gbp)} "
+                f"{region.area_label(area)} {money(fee.amount_gbp)} "
                 f"({top.room.room_name}, {_short(top.authority_name)})"
             )
     if not parts:
         return None
     return (
-        "The lowest register office ceremony fee in each part of London: " + "; ".join(parts) + "."
+        f"The lowest register office ceremony fee in each part of {region.name}: "
+        + "; ".join(parts)
+        + "."
     )
 
 

@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}Map — WeddingRoomFinder{% endblock %}
-{% block description %}Map of London register office ceremony rooms. Find the rooms nearest a postcode and compare their capacity and fees by day.{% endblock %}
+{% block description %}Map of {{ region.adjective }} register office ceremony rooms. Find the rooms nearest a postcode and compare their capacity and fees by day.{% endblock %}
 {% block head %}
 {# Leaflet 1.9.4 (BSD-2-Clause, see vendor/leaflet-1.9.4/LICENSE), served from this site. #}
 <link rel="stylesheet" href="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.css"

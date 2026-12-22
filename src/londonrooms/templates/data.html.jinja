@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}Download the data — WeddingRoomFinder{% endblock %}
-{% block description %}London register office ceremony rooms and fees as CSV and JSON files: {{ downloads.rooms | length }} rooms and {{ downloads.fees | length }} fees, each with its dates and the council page it comes from.{% endblock %}
+{% block description %}{{ region.adjective }} register office ceremony rooms and fees as CSV and JSON files: {{ downloads.rooms | length }} rooms and {{ downloads.fees | length }} fees, each with its dates and the council page it comes from.{% endblock %}
 {% block structured_data %}
 <script type="application/ld+json">{{ dataset_structured_data(downloads, site_url) | tojson }}</script>
 {% endblock %}

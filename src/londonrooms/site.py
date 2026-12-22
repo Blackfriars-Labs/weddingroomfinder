@@ -71,7 +71,7 @@ from londonrooms.models import (
     RoomFact,
 )
 from londonrooms.photos import PhotoStore, write_web_photos
-from londonrooms.regions import LONDON, OTHER_AREA, region_of_authority
+from londonrooms.regions import LONDON, OTHER_AREA, Region, region_of_authority
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
 from londonrooms.room_types import (
@@ -359,7 +359,7 @@ def short_council(name: str) -> str:
 DESCRIPTION_MAX = 160
 
 
-def room_description(room: Room, authority_name: str) -> str:
+def room_description(room: Room, authority_name: str, region: Region = LONDON) -> str:
     """Search-result summary of a room page, from published details only:
     where it is and its capacity when the council states one. No fee amounts:
     a search engine may keep showing a description after a fee changes."""
@@ -367,7 +367,7 @@ def room_description(room: Room, authority_name: str) -> str:
     place = f"{room.room_name} at {room.building_name}" if room.building_name else room.room_name
     if council.lower() not in place.lower():
         place += f", {council}"
-    parts = [f"{place}: a London register office ceremony room."]
+    parts = [f"{place}: a {region.adjective} register office ceremony room."]
     if room.capacity_total is not None:
         parts.append(f"Capacity {room.capacity_total}.")
     for tail in (
@@ -785,6 +785,7 @@ def _environment() -> Environment:
         gov_uk_notice_documents_url=GOV_UK_NOTICE_DOCUMENTS_URL,
         gov_uk_from_abroad_url=GOV_UK_FROM_ABROAD_URL,
         guide_checked_on=GUIDE_CHECKED_ON,
+        region=LONDON,
     )
     return env
 
@@ -988,7 +989,8 @@ def llms_txt(site_url: str, data: SiteData) -> str:
     lines = [
         "# WeddingRoomFinder",
         "",
-        "> An independent, free website comparing the ceremony rooms of London's register "
+        "> An independent, free website comparing the ceremony rooms of "
+        f"{LONDON.possessive} register "
         f"offices: {rooms} rooms across {len(data.authorities)} councils, with each room's "
         "fees, the dates those fees are valid, capacity, and the days it holds ceremonies.",
         "",
@@ -1034,7 +1036,7 @@ def llms_txt(site_url: str, data: SiteData) -> str:
         "",
         f"- [All rooms]({site_url}/): every room in one table, with a search by date, "
         "budget and guests",
-        f"- [Map]({site_url}/map/): the rooms on a map of London",
+        f"- [Map]({site_url}/map/): the rooms on a map of {LONDON.name}",
         f"- [Download the data]({site_url}/data/): every room and fee as CSV and JSON, "
         "each with its source page (all rights reserved: cite with a link)",
         f"- [About]({site_url}/about/): what the site is, and where the room photos come from",

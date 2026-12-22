@@ -31,11 +31,34 @@ class Region:
     #: Where the map opens: latitude, longitude, zoom.
     map_centre: tuple[float, float, int] = (51.5072, -0.1276, 10)
 
+    #: The region before a noun: "London register office", "West Midlands councils".
+    adjective: str = "London"
+    #: The region owning something: "London's register offices".
+    possessive: str = "London's"
+    #: Words added after an area's name to say it in full ("Central" + " London").
+    area_suffix: str = ""
+
     def area_of(self, authority_id: str) -> str:
         for area, ids in self.areas.items():
             if authority_id in ids:
                 return area
         return OTHER_AREA
+
+    def area_label(self, area: str) -> str:
+        """ "Central" -> "Central London"."""
+        return f"{area}{self.area_suffix}"
+
+    def areas_phrase(self) -> str:
+        """ "Central, East, North, South and West London"."""
+        names = list(self.areas)
+        if len(names) < 2:
+            return self.area_label(names[0]) if names else ""
+        return f"{', '.join(names[:-1])} and {names[-1]}{self.area_suffix}"
+
+    @property
+    def spatial_name(self) -> str:
+        """The region as schema.org's spatialCoverage names it."""
+        return f"{self.adjective}, United Kingdom"
 
 
 LONDON = Region(
@@ -74,6 +97,9 @@ LONDON = Region(
         ),
     },
     map_centre=(51.5072, -0.1276, 10),
+    adjective="London",
+    possessive="London's",
+    area_suffix=" London",
 )  # fmt: skip
 
 WEST_MIDLANDS = Region(
@@ -84,6 +110,8 @@ WEST_MIDLANDS = Region(
         {"birmingham", "coventry", "dudley", "sandwell", "solihull", "walsall", "wolverhampton"}
     ),
     map_centre=(52.4862, -1.8904, 10),
+    adjective="West Midlands",
+    possessive="the West Midlands'",
 )
 
 REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, WEST_MIDLANDS)}
