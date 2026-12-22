@@ -1,0 +1,930 @@
+{
+  "authority_id": "dudley",
+  "rooms": [
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "The Priory Suite, Priory Hall, Dudley is a high quality approved premise that can accommodate up to 68 guests.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite",
+      "authority_id": "dudley",
+      "room_name": "Priory Suite",
+      "building_name": "Priory Hall",
+      "address": "Priory Park, Dudley",
+      "postcode": "DY1 4EU",
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "Priory Suite, Priory Hall, Priory Park, Dudley DY1 4EU 70 Classic From £420 ... *Room capacities above include the couple and all their guests",
+      "capacity_includes": "the couple and all their guests",
+      "image_url": "https://www.dudley.gov.uk/media/8709/priory-suite-priory-hall.jpg?width=768&height=600&quality=80&v=1d5460a218af5f0",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Elsewhere the page says the Priory Suite 'can accommodate up to 68 guests'. Classic ceremony included; tailor-made upgrade available at extra cost."
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "The Castle Suite can accommodate up to 28 guests. This room is half oak panelled, with original windows",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite",
+      "authority_id": "dudley",
+      "room_name": "Castle Suite",
+      "building_name": "Priory Hall",
+      "address": "Priory Park, Dudley",
+      "postcode": "DY1 4EU",
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "Castle Suite, Priory Hall, Priory Park, Dudley DY1 4EU 30 Standard From £230** ... *Room capacities above include the couple and all their guests",
+      "capacity_includes": "the couple and all their guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "Opportunities for photographs after the ceremony in the Castle Suite and the surrounding parkland.",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Elsewhere the page says it 'seats a maximum 28 guests'. Standard ceremony only; other enhancements are not available. The page gives two different prices for Dudley residents on Tuesday mornings (£56 in the room description, £62 in the table footnote)."
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "This is the statutory room offering a basic statutory ceremony for £62 on Tuesday mornings only.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-dudley-register-office",
+      "authority_id": "dudley",
+      "room_name": "Dudley Register Office",
+      "building_name": "Priory Hall",
+      "address": "Priory Park, Dudley",
+      "postcode": "DY1 4EU",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Dudley Register Office (The Superintendent's office) – seats a maximum 4; the couple and 2 witnesses",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "The ceremony takes place in a working office where there are no music or photographic opportunities.",
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "tuesday"
+      ],
+      "booking_method": null,
+      "notes": "Statutory ceremony on Tuesday mornings only."
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Please note that ceremonies are only available at this venue Friday - Sunday and Bank Holidays.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite",
+      "authority_id": "dudley",
+      "room_name": "Wollescote Suite",
+      "building_name": "Thomas Robinson Building",
+      "address": "Cemetery Road, Lye, Stourbridge",
+      "postcode": "DY9 8AN",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Wollescote Suite, Thomas Robinson Building, Cemetery Road, Stourbridge DY9 8AN 60 Classic From £520 ... *Room capacities above include the couple and all their guests",
+      "capacity_includes": "the couple and all their guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "booking_method": null,
+      "notes": "Elsewhere the page says it 'seats a maximum 58 guests'. Ceremonies only Friday - Sunday and Bank Holidays."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2026 to 31 March 2027 Monday to Thursday - £450",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-monday-to-thursday-e8fce3a6",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Monday to Thursday - £450 Friday & Saturday - £550",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-friday-saturday-78655aec",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £550 Sunday - £890",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-sunday-5d369174",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "890",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £890 Bank Holiday - £1035",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-bank-holiday-9ebf3a60",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1035",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2027 to 31 March 2028 Monday to Thursday - £475",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-monday-to-thursday-d7cb83fa",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Monday to Thursday - £475 Friday & Saturday - £575",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-friday-saturday-90f89313",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £575 Sunday - £930",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-sunday-f480b275",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "930",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £930 Bank Holiday - £1060",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-priory-suite-bank-holiday-d8274df8",
+      "room_id": "dudley-room-priory-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1060",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2026 to 31 March 2027 Friday & Saturday - £550",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-friday-saturday-935ea4c3",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £550 Sunday - £890",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-sunday-20a3dfb7",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "890",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £890 Bank Holiday - £1035",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-bank-holiday-13f5ec22",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1035",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2027 to 31 March 2028 Friday & Saturday - £575",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-friday-saturday-ceaabbaf",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £575 Sunday - £930",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-sunday-26685f00",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "930",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £930 Bank Holiday - £1060",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-wollescote-suite-bank-holiday-def2ea2f",
+      "room_id": "dudley-room-wollescote-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1060",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "If neither the bride or groom reside in the Dudley Borough at the time notice is given, the ceremony fee for the Castle Suite is £230 Monday to Thursday (£250 from 1 April 2026).",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite-monday-to-thursday-12f3e762",
+      "room_id": "dudley-room-castle-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": "Standard ceremony; when neither party lives in Dudley Borough",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "A Friday or Saturday ceremony in the Castle Suite is £305 (£330 from 1 April 2026).",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite-friday-or-saturday-4a609ec9",
+      "room_id": "dudley-room-castle-suite",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "**Castle Suite ceremonies available on Tuesday mornings for Dudley Borough residents at £62.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite-tuesday-mornings-c5eea51d",
+      "room_id": "dudley-room-castle-suite",
+      "day_type": "Tuesday mornings",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "For Dudley Borough residents",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "£330 for ceremonies taking place within the next three months.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite-mondays-tuesdays-and-thursdays-3c4abf6d",
+      "room_id": "dudley-room-castle-suite",
+      "day_type": "Mondays, Tuesdays and Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "thursday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "'Everything you need to say I do' package: informal ceremony for the couple and two witnesses, up to 28 guests, two marriage certificates and a scroll box; for ceremonies within the next three months",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "£280 for ceremonies booked more than three months in advance.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-castle-suite-mondays-tuesdays-and-thursdays-c6f663f5",
+      "room_id": "dudley-room-castle-suite",
+      "day_type": "Mondays, Tuesdays and Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "thursday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "'Everything you need to say I do' package: informal ceremony for the couple and two witnesses, up to 28 guests, two marriage certificates and a scroll box; for ceremonies booked more than three months in advance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "This is the statutory room offering a basic statutory ceremony for £62 on Tuesday mornings only.",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-room-dudley-register-office-tuesday-mornings-only-2199b0e5",
+      "room_id": "dudley-room-dudley-register-office",
+      "day_type": "Tuesday mornings only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "Basic statutory ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/terms-and-conditions/",
+      "source_snippet": "Less than 3 months in advance of the date of the ceremony a booking fee and full payment of the ceremony fee is due at the time of booking.",
+      "fetched_at": "2026-12-22T20:07:05.977930Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-booking-terms",
+      "authority_id": "dudley",
+      "deposit_gbp_or_pct": "Non-refundable booking fee at the time of booking, plus a save-the-date fee for bookings more than a year ahead; neither is deducted from the ceremony fee.",
+      "balance_due_rule": "Less than 3 months before the ceremony: booking fee and full ceremony fee at booking.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "Refund of 50% or 30% of ceremony fees paid, or no refund, depending on how close to the ceremony it is cancelled; booking, tailor-made and save-the-date fees are non-refundable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2026 to 31 March 2027 Monday to Thursday - £520",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-monday-to-thursday-d4743383",
+      "authority_id": "dudley",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Monday to Thursday - £520 Friday & Saturday - £610",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-friday-saturday-566346f6",
+      "authority_id": "dudley",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £610 Sunday - £770",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-sunday-4b174932",
+      "authority_id": "dudley",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "770",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £770 Bank Holiday - £970",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-bank-holiday-76d1e3b8",
+      "authority_id": "dudley",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "970",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Fees for 1 April 2027 to 31 March 2028 Monday to Thursday - £545",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-monday-to-thursday-7ccee643",
+      "authority_id": "dudley",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Monday to Thursday - £545 Friday & Saturday - £640",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-friday-saturday-9ab6a12e",
+      "authority_id": "dudley",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "640",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Friday & Saturday - £640 Sunday - £805",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-sunday-380c4b46",
+      "authority_id": "dudley",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "805",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/",
+      "source_snippet": "Sunday - £805 Bank Holiday - £1005",
+      "fetched_at": "2026-12-22T20:06:54.371016Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-22T22:47:39.792648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dudley-approved-venue-bank-holiday-cd1e2f54",
+      "authority_id": "dudley",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1005",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

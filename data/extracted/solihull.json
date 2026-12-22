@@ -158,7 +158,7 @@
       "source_snippet": "Statutory Room Available Thursday and Friday Couple plus two witnesses only Lasts up to 10 minutes with no music or readings Fee £62",
       "fetched_at": "2026-12-22T20:28:21.479358Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -689,6 +689,7 @@
     "room 'Jubilee Room': 'capacity_source_snippet' differs between https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office ('Couple plus up to 8 guests') and https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf ('Jubilee Room (Seating up to 8 guests)'); kept the first value",
     "room 'Jubilee Room': 'capacity_includes' differs between https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office ('guests, not including the couple') and https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf ('seated guests'); kept the first value",
     "duplicate booking terms from https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf; kept the existing record",
-    "no snapshot for https://solihull.ceremonies.registrars.bookinglab.co.uk/services"
+    "no snapshot for https://solihull.ceremonies.registrars.bookinglab.co.uk/services",
+    "review: 'solihull-room-statutory-room-fee-83079226' (fee) marked needs_recheck by Project owner: Duplicate: the same £62 fee is recorded with its validity dates from the council's fee list"
   ]
 }
