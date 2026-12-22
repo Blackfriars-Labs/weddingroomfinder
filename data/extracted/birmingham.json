@@ -1,0 +1,197 @@
+{
+  "authority_id": "birmingham",
+  "extracted_at": "2026-12-22T20:14:04.610727+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 6,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships",
+      "final_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships",
+      "fetched_at": "2026-12-22T20:06:30.420857+00:00",
+      "relative_path": "birmingham/2026-12-22/registration_service-info-20212-marriages-and-civil-partnerships-cf75dcc1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "65ee16d7a2656bca40bcef3de27262f67374f5fd7081a88283d3d2c8b03e277e"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "final_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "fetched_at": "2026-12-22T20:06:33.061895+00:00",
+      "relative_path": "birmingham/2026-12-22/fees_page-info-20212-marriages-and-civil-partnerships-735-book-a-marri-35366985.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c29a4323031a37063d8e0472e939933c70876f1750de3d3774868ab19414ffa5"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.birmingham.gov.uk/ceremonyenquiry",
+      "final_url": "https://www.birmingham.gov.uk/ceremonyenquiry",
+      "fetched_at": "2026-12-22T20:06:35.249372+00:00",
+      "relative_path": "birmingham/2026-12-22/booking_page-ceremonyenquiry-d1ad26d2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6656e96656c8ed7ecaadfad497eb9cc22890b3421352284220abafea0af7926a"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/2",
+      "final_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/2",
+      "fetched_at": "2026-12-22T20:06:37.024472+00:00",
+      "relative_path": "birmingham/2026-12-22/info_page-info-20212-marriages-and-civil-partnerships-735-book-a-marri-66443993.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "bee0023b518d130d1aa3a6b770debc564169d069ed137b1c70acce678f0cc2fc"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/3",
+      "final_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/3",
+      "fetched_at": "2026-12-22T20:06:39.159462+00:00",
+      "relative_path": "birmingham/2026-12-22/info_page-info-20212-marriages-and-civil-partnerships-735-book-a-marri-7e3cdf96.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "19b9a90d85d02968c3b3e3517c1fd45012dae0c86245c710acebba11286ad2d5"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/734/give_notice_of_your_marriage_or_civil_partnership",
+      "final_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/734/give_notice_of_your_marriage_or_civil_partnership",
+      "fetched_at": "2026-12-22T20:06:41.101438+00:00",
+      "relative_path": "birmingham/2026-12-22/info_page-info-20212-marriages-and-civil-partnerships-734-give-notice--b35c0a0c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "26f2b0bc6e456d89ee25b61cc77cbd6231cde3199ab9a2ad9d86e3070a5e5a9a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Statutory ceremony £62 (certificate and postage not included)",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "birmingham-room-statutory-ceremony",
+      "authority_id": "birmingham",
+      "room_name": "Statutory ceremony",
+      "building_name": "Birmingham Register Office",
+      "address": "Holliday Street, Birmingham",
+      "postcode": "B1 1TJ",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "There is no provision for music or photography in this room.",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Takes place in a working office. Only two guests can attend, who act as the couple's witnesses and must both speak and understand English. Ceremonies usually take place on a Wednesday; other days may occasionally be available."
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Ceremony in ceremony suite from £150 to £487.50",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "birmingham-room-ceremony-suite",
+      "authority_id": "birmingham",
+      "room_name": "Ceremony suite",
+      "building_name": "Birmingham Register Office",
+      "address": "Holliday Street, Birmingham",
+      "postcode": "B1 1TJ",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The fees table gives one price range for a ceremony in the ceremony suite and does not name its rooms or say which days or rooms each price applies to."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Ceremony fees at Birmingham Register Office, 1 April 2026 to 31 March 2027 ... Statutory ceremony £62 (certificate and postage not included)",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "birmingham-room-statutory-ceremony-fee-3886510c",
+      "room_id": "birmingham-room-statutory-ceremony",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "Certificate and postage not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Ceremony fees at Birmingham Register Office, 1 April 2026 to 31 March 2027 ... Ceremony in ceremony suite from £150 to £487.50",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "birmingham-room-ceremony-suite-from-150-to-487-50-c3a0f077",
+      "room_id": "birmingham-room-ceremony-suite",
+      "day_type": "from £150 to £487.50",
+      "day_type_normalised": null,
+      "amount_gbp": "150",
+      "time_band": null,
+      "includes": "Lowest price of the published range for a ceremony in the ceremony suite; the page does not say which room or day it applies to",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "room 'Statutory ceremony' enriched with fields from https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/2"
+  ]
+}

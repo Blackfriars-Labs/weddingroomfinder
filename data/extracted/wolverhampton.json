@@ -1,0 +1,755 @@
+{
+  "authority_id": "wolverhampton",
+  "extracted_at": "2026-12-22T20:12:34.171532+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 10,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings",
+      "fetched_at": "2026-12-22T20:07:22.560341+00:00",
+      "relative_path": "wolverhampton/2026-12-22/registration_service-births-marriages-and-deaths-weddings-c4c1b1a6.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "228036941254bf452b12f40909009359140c4cc5483549836188d18dd4cd606a"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "fetched_at": "2026-12-22T20:07:24.686443+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-venues-29946cfe.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "51b70041211788c13b286740ed82ae41d22f1739ee1579dd8a135e5cd5c68d97"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "fetched_at": "2026-12-22T20:07:26.731052+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-fees-dfdcada2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f9bcdada8df0b14092b4fa66d665262583ca3c06a84b9c9c4dbf0ad28526a899"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/oak-room",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/oak-room",
+      "fetched_at": "2026-12-22T20:07:28.737846+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-venues-oak-room-9d8e0a3f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "77c94a47ed8bc5f12b1412debf2e9d46757d75ad75d1945b8d81b9093f2801a6"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room",
+      "fetched_at": "2026-12-22T20:07:30.730808+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-venues-rococo-room-5e81f1bf.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4466c2cc34ac654ff7caba6975d654ea4fcaafdba8a76a12dea023f4d8d73d72"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/city-suite",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/city-suite",
+      "fetched_at": "2026-12-22T20:07:32.727953+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-venues-city-suite-bc615d4e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "79cb8ce715f2cb800e0c34c9857b2ccf618555279e334a283ffe37563c324d5f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/register-office",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/register-office",
+      "fetched_at": "2026-12-22T20:07:34.749781+00:00",
+      "relative_path": "wolverhampton/2026-12-22/fees_page-births-marriages-and-deaths-weddings-venues-register-office-ed37900b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ab41826f170330175c8b4dca6a228cfc0ece728325732c161522be511cc4ec77"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/marriage-and-civil-partnership-enquiry-form",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/marriage-and-civil-partnership-enquiry-form",
+      "fetched_at": "2026-12-22T20:07:36.725147+00:00",
+      "relative_path": "wolverhampton/2026-12-22/booking_page-births-marriages-and-deaths-weddings-marriage-and-civil-part-45f96bb8.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "40a0125b851ec8157d1ec13175ad8fac76ffe10c02334556b29fed70a4ca94c1"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/essential-first-steps",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/essential-first-steps",
+      "fetched_at": "2026-12-22T20:07:38.732537+00:00",
+      "relative_path": "wolverhampton/2026-12-22/info_page-births-marriages-and-deaths-weddings-essential-first-steps-af2c6b13.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "fd69f381407526451ba2e1bae46115f355b94d08da2bf97a32a5a12ad49a15c7"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions",
+      "final_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions",
+      "fetched_at": "2026-12-22T20:07:40.779114+00:00",
+      "relative_path": "wolverhampton/2026-12-22/info_page-births-marriages-and-deaths-weddings-booking-registrar-terms-53495185.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "3344e802b9b37adffe2b3b8a6abfb18b9f72150e2eb6d79e5b1c2e489bb2f082"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "The Oak Room An intimate Georgian room with character, offering a warm, historic setting within the Grade II listed City Archives",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-oak-room",
+      "authority_id": "wolverhampton",
+      "room_name": "The Oak Room",
+      "building_name": "City Archives",
+      "address": "Molineux Hotel Building, Whitmore Hill, Wolverhampton",
+      "postcode": "WV1 1SF",
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "Capacity = Up to 12 guests including the couple",
+      "capacity_includes": "the couple",
+      "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2025-12/15524.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "booking_method": null,
+      "notes": "Availability: Thursdays, Fridays and Saturdays only."
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "The Rococo Room A beautiful, elegant and ornate Georgian space",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-rococo-room",
+      "authority_id": "wolverhampton",
+      "room_name": "The Rococo Room",
+      "building_name": "City Archives",
+      "address": "Molineux Hotel Building, Whitmore Hill, Wolverhampton",
+      "postcode": "WV1 1SF",
+      "nearest_station": null,
+      "capacity_total": 47,
+      "capacity_source_snippet": "Capacity = Up to 47 guests including the couple",
+      "capacity_includes": "the couple",
+      "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2026-09/rococco3.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "booking_method": null,
+      "notes": "Availability: Thursdays, Fridays and Saturdays only."
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "The City Suite A striking ceremony space offering panoramic views of the city skyline",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-city-suite",
+      "authority_id": "wolverhampton",
+      "room_name": "The City Suite",
+      "building_name": "Civic Centre",
+      "address": "St. Peter's Square, Wolverhampton",
+      "postcode": "WV1 1SH",
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "Capacity = Up to 62 guests including the couple",
+      "capacity_includes": "the couple",
+      "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2024-06/City-Suite-wedding.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "friday",
+        "saturday"
+      ],
+      "booking_method": null,
+      "notes": "Availability: Fridays and Saturdays only."
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "The Register Office A simple setting ideal for completing the legal formalities of marriage or civil partnership",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-register-office",
+      "authority_id": "wolverhampton",
+      "room_name": "The Register Office",
+      "building_name": "Civic Centre",
+      "address": "St. Peter's Square, Wolverhampton",
+      "postcode": "WV1 1SH",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": "https://www.wolverhampton.gov.uk/sites/default/files/2024-06/Register-Office-wedding.jpg",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "Music and photography are not permitted during the ceremony.",
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "wednesday"
+      ],
+      "booking_method": null,
+      "notes": "Availability: Wednesday mornings only. Capacity stated as 'Couple and 2 witnesses only'."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Thursdays/Fridays: £230",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-oak-room-thursdays-fridays-b3d3ca42",
+      "room_id": "wolverhampton-room-the-oak-room",
+      "day_type": "Thursdays/Fridays",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Thursdays/Fridays: £230 Saturdays: £300",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-oak-room-saturdays-bf891baa",
+      "room_id": "wolverhampton-room-the-oak-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Saturdays: £300 Sundays/Bank Holidays: £735",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-oak-room-sundays-bank-holidays-0e731769",
+      "room_id": "wolverhampton-room-the-oak-room",
+      "day_type": "Sundays/Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "735",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Thursdays - Saturdays: £605",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-rococo-room-thursdays-saturdays-f4ee0b54",
+      "room_id": "wolverhampton-room-the-rococo-room",
+      "day_type": "Thursdays - Saturdays",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "605",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Thursdays - Saturdays: £605 Sundays/Bank Holidays: £735",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-rococo-room-sundays-bank-holidays-03aeedb9",
+      "room_id": "wolverhampton-room-the-rococo-room",
+      "day_type": "Sundays/Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "735",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "£440 on Fridays",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-city-suite-fridays-6496f1fe",
+      "room_id": "wolverhampton-room-the-city-suite",
+      "day_type": "Fridays",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "£490 on Saturdays",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-city-suite-saturdays-16867d93",
+      "room_id": "wolverhampton-room-the-city-suite",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Fees = £74.50",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-register-office-wednesday-mornings-only-41eb5fa4",
+      "room_id": "wolverhampton-room-the-register-office",
+      "day_type": "Wednesday mornings only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.50",
+      "time_band": "morning",
+      "includes": "The legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Rococo Room at City Archives Thursdays-Saturdays: £605",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-room-the-rococo-room-thursdays-saturdays-2d7c2004",
+      "room_id": "wolverhampton-room-the-rococo-room",
+      "day_type": "Thursdays-Saturdays",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "605",
+      "time_band": null,
+      "includes": "Venue hire, the legal ceremony, one marriage certificate and attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions",
+      "source_snippet": "A non-refundable booking fee of £100.00 is payable at the time of reserving the date and time of your ceremony and is included in the total fee. Booking fee is not required for Oak room and Register Office reservation.",
+      "fetched_at": "2026-12-22T20:07:40.779114Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-booking-terms",
+      "authority_id": "wolverhampton",
+      "deposit_gbp_or_pct": "£100.00 non-refundable booking fee at the time of reserving, included in the total fee (not required for the Oak Room or the Register Office)",
+      "balance_due_rule": "Register Office: full fee of £74.50 at booking. Other approved premises: balance no later than six weeks before the ceremony, or at booking if within six weeks. Full payment at booking if the ceremony is less than six weeks away.",
+      "amendment_fee_gbp": "50.00",
+      "cancellation_rules": "The cost of cancellation is the fee paid at the time of booking. Where the full ceremony fee has been paid and the ceremony is cancelled within six weeks of the ceremony date, no refunds will be issued.",
+      "discount_schemes": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Monday to Friday: £535",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-monday-to-friday-55bf702e",
+      "authority_id": "wolverhampton",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "The legal ceremony, one marriage certificate, attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Saturday: £615",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-saturday-4c57d848",
+      "authority_id": "wolverhampton",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "615",
+      "time_band": null,
+      "includes": "The legal ceremony, one marriage certificate, attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues",
+      "source_snippet": "Sunday and bank holidays: £685",
+      "fetched_at": "2026-12-22T20:07:24.686443Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-sunday-and-bank-holidays-cd3faba0",
+      "authority_id": "wolverhampton",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "The legal ceremony, one marriage certificate, attendance of two registrars",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Registrars’ attendance at other licenced venues Monday to Friday: £535",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-monday-to-friday-9bb6e489",
+      "authority_id": "wolverhampton",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "One certificate; venue hire fee is not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Monday to Friday: £535 / Saturday: £615",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-saturday-a19e3201",
+      "authority_id": "wolverhampton",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "615",
+      "time_band": null,
+      "includes": "One certificate; venue hire fee is not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Saturday: £615 / Sunday and bank holidays: £685",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wolverhampton-approved-venue-sunday-and-bank-holidays-ac4569d6",
+      "authority_id": "wolverhampton",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": "One certificate; venue hire fee is not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Thursdays/Fridays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturdays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Sundays/Bank Holidays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Thursdays - Saturdays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Sundays/Bank Holidays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Fridays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Saturdays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Wednesday mornings only' for 'The Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Sunday and bank holidays': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Thursdays/Fridays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-thursdays-fridays-b3d3ca42 skipped",
+    "fee 'Saturdays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-saturdays-bf891baa skipped",
+    "fee 'Sundays/Bank Holidays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-sundays-bank-holidays-0e731769 skipped",
+    "fee 'Thursdays-Saturdays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "fee 'Sundays/Bank Holidays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-rococo-room-sundays-bank-holidays-03aeedb9 skipped",
+    "fee 'Fridays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-city-suite-fridays-6496f1fe skipped",
+    "fee 'Saturdays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-city-suite-saturdays-16867d93 skipped",
+    "fee 'Wednesday mornings only' for 'The Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-register-office-wednesday-mornings-only-41eb5fa4 skipped",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "approved-venue registrar fee 'Sunday and bank holidays': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "room 'The Oak Room': 'capacity_source_snippet' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Capacity = Up to 12 guests including the couple') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/oak-room ('The capacity is for the ceremony at this venue is up to 12 guests including couple.'); kept the first value",
+    "room 'The Oak Room': 'notes' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Availability: Thursdays, Fridays and Saturdays only.') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/oak-room ('Availability: Thursdays, Fridays and Saturdays only (subject to giving notice). No booking fee. Limited free parking, subject to availability. Access to formal gardens.'); kept the first value",
+    "fee 'Thursdays/Fridays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-thursdays-fridays-b3d3ca42 skipped",
+    "fee 'Saturdays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-saturdays-bf891baa skipped",
+    "fee 'Sundays/Bank Holidays' for 'The Oak Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-oak-room-sundays-bank-holidays-0e731769 skipped",
+    "room 'The Rococo Room': 'capacity_source_snippet' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Capacity = Up to 47 guests including the couple') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room ('The capacity is for the ceremony at this venue is up to 47 guests including couple'); kept the first value",
+    "room 'The Rococo Room': 'notes' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Availability: Thursdays, Fridays and Saturdays only.') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room ('Availability: Thursdays, Fridays and Saturdays only (subject to giving notice). Limited free parking, subject to availability. Access to formal gardens.'); kept the first value",
+    "room 'The Rococo Room' enriched with fields from https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room",
+    "fee 'Thursdays - Saturdays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-rococo-room-thursdays-saturdays-f4ee0b54 skipped",
+    "fee 'Sundays/Bank Holidays' for 'The Rococo Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-rococo-room-sundays-bank-holidays-03aeedb9 skipped",
+    "room 'The City Suite': 'capacity_source_snippet' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Capacity = Up to 62 guests including the couple') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/city-suite ('The capacity is for the ceremony at this venue is up to 62 guests including the couple.'); kept the first value",
+    "room 'The City Suite': 'notes' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues ('Availability: Fridays and Saturdays only.') and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/city-suite ('Availability: Fridays and Saturdays only (subject to giving notice). Paid parking is available at the premises.'); kept the first value",
+    "fee 'Fridays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-city-suite-fridays-6496f1fe skipped",
+    "fee 'Saturdays' for 'The City Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-city-suite-saturdays-16867d93 skipped",
+    "room 'The Register Office': 'notes' differs between https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues (\"Availability: Wednesday mornings only. Capacity stated as 'Couple and 2 witnesses only'.\") and https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/register-office (\"Availability: Wednesday mornings only (subject to giving notice). Capacity stated as 'Couple and 2 witnesses only'. Located within the Customer Service Area on the ground floor. No booking fee.\"); kept the first value",
+    "room 'The Register Office' enriched with fields from https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/register-office",
+    "fee 'Wednesday mornings only' for 'The Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "duplicate fee wolverhampton-room-the-register-office-wednesday-mornings-only-41eb5fa4 skipped",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-22)",
+    "replaced booking terms with a more complete record from https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions"
+  ]
+}
