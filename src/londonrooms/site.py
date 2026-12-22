@@ -668,8 +668,10 @@ def load_site_data(
     geocode: GeocodeCache | None = None,
     room_types: list[RoomTypeEntry] | None = None,
     today: date | None = None,
+    region: Region = LONDON,
 ) -> SiteData:
-    """Read every ``data/verified/<authority>.json`` file into render-ready pages."""
+    """Read every ``data/verified/<authority>.json`` file of one region into
+    render-ready pages. Files of councils in another region are skipped."""
     paths = sorted(verified_dir.glob("*.json"))
     if not paths:
         raise SiteError(f"no verified authority files found in {verified_dir}")
@@ -677,6 +679,9 @@ def load_site_data(
     authorities: list[AuthorityPage] = []
     for path in paths:
         authority_id = path.stem
+        other = region_of_authority(authority_id)
+        if other is not None and other is not region:
+            continue
         records = load_verified(verified_dir, authority_id)
         for kind in RECORD_KINDS:
             _assert_verified(authority_id, records.records(kind))
@@ -1313,8 +1318,13 @@ def build_site(
     checked: dict[str, date] | None = None,
     analytics_token: str | None = None,
     indexnow_key: str | None = None,
+    region: Region = LONDON,
 ) -> SiteBuildResult:
-    """Render the full static site into ``out_dir``. Raises :class:`SiteError`."""
+    """Render one region's static site into ``out_dir``. Raises :class:`SiteError`.
+
+    Councils of other regions in the registry, and their verified files, are
+    left out, so adding a region changes nothing on another region's pages."""
+    registry = Registry(a for a in registry.authorities if a.region == region.id)
     data = load_site_data(
         verified_dir,
         registry,
@@ -1322,6 +1332,7 @@ def build_site(
         geocode=geocode,
         room_types=room_types,
         today=today,
+        region=region,
     )
     env = _environment()
 
