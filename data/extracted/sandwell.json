@@ -462,5 +462,57 @@
     "fee 'Fridays and Saturdays' for 'The Garden Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
     "fee 'Sundays and Bank Holidays' for 'The Garden Room': page states no validity date; recorded as valid from today's date (2026-12-22)",
     "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-22)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.sandwell.gov.uk/weddings-civil-partnerships/book-ceremony-highfields-house",
+      "source_snippet": "Call us on 0121 569 7474 Sandwell Register Office",
+      "fetched_at": "2026-12-22T20:07:10.619422Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sandwell-phone-79753e545f",
+      "authority_id": "sandwell",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "0121 569 7474",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.sandwell.gov.uk/weddings-civil-partnerships/giving-notice-marriage",
+      "source_snippet": "When you book your appointment, we will take the £46.50 fee per person.",
+      "fetched_at": "2026-12-22T20:07:12.698014Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "sandwell-notice-fee-5540875ba3",
+      "authority_id": "sandwell",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

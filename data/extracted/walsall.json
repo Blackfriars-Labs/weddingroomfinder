@@ -316,5 +316,105 @@
   "warnings": [
     "room 'Statutory ceremony room' enriched with fields from https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships/ceremonies-register-office-or-licensed",
     "room 'Hatherton Suite' enriched with fields from https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships/ceremonies-register-office-or-licensed"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships",
+      "source_snippet": "Phone: 0300 555 2847",
+      "fetched_at": "2026-12-22T20:27:53.844364Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "walsall-phone-3d8e925368",
+      "authority_id": "walsall",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "0300 555 2847",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships",
+      "source_snippet": "Email: WalsallRegisterOffice@walsall.gov.uk",
+      "fetched_at": "2026-12-22T20:27:53.844364Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "walsall-email-78442d3ed1",
+      "authority_id": "walsall",
+      "fact": "email",
+      "label": "Register office",
+      "value": "WalsallRegisterOffice@walsall.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "British citizen £46.50 N",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "walsall-notice-fee-73a22235bb",
+      "authority_id": "walsall",
+      "fact": "notice_fee",
+      "label": "per applicant (British citizen)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges",
+      "source_snippet": "Foreign national £63.00 N",
+      "fetched_at": "2026-12-22T20:34:10.915532Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "walsall-notice-fee-ff46782037",
+      "authority_id": "walsall",
+      "fact": "notice_fee",
+      "label": "per applicant (foreign national)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63.00",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

@@ -1000,5 +1000,105 @@
     "fee 'Mondays, Tuesdays and Thursdays' for 'Castle Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
     "fee 'Mondays, Tuesdays and Thursdays' for 'Castle Suite': page states no validity date; recorded as valid from today's date (2026-12-22)",
     "fee 'Tuesday mornings only' for 'Dudley Register Office': page states no validity date; recorded as valid from today's date (2026-12-22)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/",
+      "source_snippet": "Telephone: 01384 815373",
+      "fetched_at": "2026-12-22T20:07:05.616085Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "dudley-phone-f5df63a3a3",
+      "authority_id": "dudley",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "01384 815373",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/",
+      "source_snippet": "please email register.office@dudley.gov.uk giving us a day time phone number",
+      "fetched_at": "2026-12-22T20:07:05.616085Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "dudley-email-8e0c158fd3",
+      "authority_id": "dudley",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@dudley.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/",
+      "source_snippet": "The statutory fee for a standard notice is £46.50 each, £93 per couple.",
+      "fetched_at": "2026-12-22T20:07:05.616085Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "dudley-notice-fee-e2e9634f0b",
+      "authority_id": "dudley",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/",
+      "source_snippet": "If you are a foreign national without EU settled status, indefinite leave to remain or a valid marriage visa, the notice fee is £63 each.",
+      "fetched_at": "2026-12-22T20:07:05.616085Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "dudley-notice-fee-059b712d9b",
+      "authority_id": "dudley",
+      "fact": "notice_fee",
+      "label": "per person, for foreign nationals without settled status or a marriage visa",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

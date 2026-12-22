@@ -1,0 +1,21 @@
+# Council and room facts for coventry, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 024 7683 3141
+  label: Register office
+  url: https://www.coventry.gov.uk/registeroffice
+  snippet: 'Telephone: 024 7683 3141'
+- fact: email
+  value: registeroffice@coventry.gov.uk
+  label: Register office
+  url: https://www.coventry.gov.uk/registeroffice
+  snippet: 'Email: registeroffice@coventry.gov.uk'
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.coventry.gov.uk/ceremonies-1/marriages/3
+  snippet: There is a charge of £46.50 per person to give a Notice of Marriage/Civil Partnership.
+  validity_basis: as_verified

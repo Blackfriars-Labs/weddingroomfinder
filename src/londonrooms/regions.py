@@ -12,6 +12,7 @@ but nothing is checked or built for it.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
+from pathlib import Path
 
 DEFAULT_REGION_ID = "london"
 
@@ -123,3 +124,17 @@ def region_of_authority(authority_id: str) -> Region | None:
         if authority_id in region.authority_ids:
             return region
     return None
+
+
+def regions_with_files(directory: Path) -> list[Region]:
+    """The regions that have at least one ``<authority>.json`` file in ``directory``.
+
+    Tools that work on every council (not just the one region the site builds)
+    use this to visit each region in turn, in a stable order.
+    """
+    found = {
+        region.id: region
+        for path in directory.glob("*.json")
+        if (region := region_of_authority(path.stem)) is not None
+    }
+    return [found[region_id] for region_id in sorted(found)]

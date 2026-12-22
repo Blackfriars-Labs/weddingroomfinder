@@ -1,0 +1,27 @@
+# Council and room facts for birmingham, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 0121 675 9354
+  label: Register office
+  url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  snippet: 'Alternatively, you can phone us: 0121 675 9354.'
+- fact: email
+  value: ROCeremonies@birmingham.gov.uk
+  label: Register office
+  url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  snippet: 'Email: ROCeremonies@birmingham.gov.uk'
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  snippet: Notice of marriage or civil partnership £46.50
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person subject to Home Office referral
+  url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  snippet: Notice for persons subject to Home Office Referral £63
+  validity_basis: as_verified

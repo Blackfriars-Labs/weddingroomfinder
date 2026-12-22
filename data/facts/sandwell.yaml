@@ -1,0 +1,16 @@
+# Council and room facts for sandwell, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 0121 569 7474
+  label: Register office
+  url: https://www.sandwell.gov.uk/weddings-civil-partnerships/book-ceremony-highfields-house
+  snippet: Call us on 0121 569 7474 Sandwell Register Office
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.sandwell.gov.uk/weddings-civil-partnerships/giving-notice-marriage
+  snippet: When you book your appointment, we will take the £46.50 fee per person.
+  validity_basis: as_verified

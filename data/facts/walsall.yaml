@@ -1,0 +1,27 @@
+# Council and room facts for walsall, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 0300 555 2847
+  label: Register office
+  url: https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships
+  snippet: 'Phone: 0300 555 2847'
+- fact: email
+  value: WalsallRegisterOffice@walsall.gov.uk
+  label: Register office
+  url: https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships
+  snippet: 'Email: WalsallRegisterOffice@walsall.gov.uk'
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per applicant (British citizen)
+  url: https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges
+  snippet: British citizen £46.50 N
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63.00'
+  label: per applicant (foreign national)
+  url: https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges
+  snippet: Foreign national £63.00 N
+  validity_basis: as_verified

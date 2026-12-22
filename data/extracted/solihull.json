@@ -691,5 +691,57 @@
     "duplicate booking terms from https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf; kept the existing record",
     "no snapshot for https://solihull.ceremonies.registrars.bookinglab.co.uk/services",
     "review: 'solihull-room-statutory-room-fee-83079226' (fee) marked needs_recheck by Project owner: Duplicate: the same £62 fee is recorded with its validity dates from the council's fee list"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/marriage-and-civil-partnerships/giving-notice-marriage-or-civil-partnership",
+      "source_snippet": "The fee for giving notice is £46.50 per person (£63 per person for non-relevant nationals)",
+      "fetched_at": "2026-12-22T20:28:59.279716Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "solihull-notice-fee-8cf73ea6bf",
+      "authority_id": "solihull",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/marriage-and-civil-partnerships/giving-notice-marriage-or-civil-partnership",
+      "source_snippet": "The fee for giving notice is £46.50 per person (£63 per person for non-relevant nationals)",
+      "fetched_at": "2026-12-22T20:28:59.279716Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "solihull-notice-fee-18caa0afdd",
+      "authority_id": "solihull",
+      "fact": "notice_fee",
+      "label": "per person, for non-relevant nationals",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }
