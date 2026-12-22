@@ -85,7 +85,7 @@
   "$id": "https://londonrooms.local/schemas/authority.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One of the 33 London local authorities (32 boroughs + City of London).\n\nThis is registry data authored by hand during Phase 1, so it does not carry\npage provenance; ``meta.status`` still applies.",
+  "description": "A local authority (council) in one of the regions the site covers.\n\nThis is registry data authored by hand during Phase 1, so it does not carry\npage provenance; ``meta.status`` still applies.",
   "properties": {
     "booking_page_urls": {
       "items": {
@@ -145,6 +145,14 @@
       ],
       "default": null,
       "title": "Notes"
+    },
+    "region": {
+      "default": "london",
+      "maxLength": 120,
+      "minLength": 2,
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+      "title": "Region",
+      "type": "string"
     },
     "registration_service_url": {
       "anyOf": [

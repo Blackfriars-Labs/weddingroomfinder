@@ -187,7 +187,7 @@ class ExtractedRecord(MetaMixin, ProvenanceMixin):
 
 
 class Authority(MetaMixin):
-    """One of the 33 London local authorities (32 boroughs + City of London).
+    """A local authority (council) in one of the regions the site covers.
 
     This is registry data authored by hand during Phase 1, so it does not carry
     page provenance; ``meta.status`` still applies.
@@ -195,6 +195,8 @@ class Authority(MetaMixin):
 
     id: Slug
     name: NonEmpty
+    #: The region this council belongs to (see :mod:`londonrooms.regions`).
+    region: Slug = "london"
     registration_service_url: HttpUrl | None = None
     fees_page_urls: list[HttpUrl] = Field(default_factory=list)
     booking_page_urls: list[HttpUrl] = Field(default_factory=list)

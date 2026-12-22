@@ -1,4 +1,4 @@
-"""The authority registry (Phase 1): load, validate and check the 33 councils.
+"""The authority registry (Phase 1): load, validate and check every region's councils.
 
 The registry is ``data/authorities.yaml``: hand-authored, but every URL in it
 must have been fetched and confirmed. This module loads it into
@@ -21,48 +21,12 @@ from pydantic import ValidationError
 from londonrooms.config import Settings, get_settings
 from londonrooms.fetching import FetchResult, PoliteClient
 from londonrooms.models import Authority
+from londonrooms.regions import LONDON, REGIONS
 
 DEFAULT_REGISTRY_PATH = Path("data/authorities.yaml")
 
-#: London's 33 local authorities: the 32 boroughs plus the City of London.
-#: Coverage is asserted against this set so an omission fails loudly.
-EXPECTED_AUTHORITY_IDS: frozenset[str] = frozenset(
-    {
-        "barking-and-dagenham",
-        "barnet",
-        "bexley",
-        "brent",
-        "bromley",
-        "camden",
-        "city-of-london",
-        "croydon",
-        "ealing",
-        "enfield",
-        "greenwich",
-        "hackney",
-        "hammersmith-and-fulham",
-        "haringey",
-        "harrow",
-        "havering",
-        "hillingdon",
-        "hounslow",
-        "islington",
-        "kensington-and-chelsea",
-        "kingston-upon-thames",
-        "lambeth",
-        "lewisham",
-        "merton",
-        "newham",
-        "redbridge",
-        "richmond-upon-thames",
-        "southwark",
-        "sutton",
-        "tower-hamlets",
-        "waltham-forest",
-        "wandsworth",
-        "westminster",
-    }
-)
+#: London's 33 local authorities: kept for callers that only know London.
+EXPECTED_AUTHORITY_IDS: frozenset[str] = LONDON.authority_ids
 
 #: Words that should appear on a genuinely relevant registration page.
 RELEVANCE_KEYWORDS = (
@@ -155,12 +119,7 @@ class Registry:
         duplicates = sorted({authority_id for authority_id in ids if ids.count(authority_id) > 1})
         if duplicates:
             problems.append(f"duplicate authority ids: {', '.join(duplicates)}")
-        missing = sorted(EXPECTED_AUTHORITY_IDS - set(ids))
-        unexpected = sorted(set(ids) - EXPECTED_AUTHORITY_IDS)
-        if missing:
-            problems.append(f"missing authorities: {', '.join(missing)}")
-        if unexpected:
-            problems.append(f"unexpected authority ids: {', '.join(unexpected)}")
+        problems.extend(_region_problems(self.authorities))
         for authority in self.authorities:
             if authority.served_by is not None and (
                 authority.served_by == authority.id or authority.served_by not in ids
@@ -177,6 +136,30 @@ class Registry:
             ):
                 problems.append(f"{authority.id}: non-https registration URL")
         return problems
+
+
+def _region_problems(authorities: list[Authority]) -> list[str]:
+    """Each council sits in a known region that lists it, and London and every
+    region with councils in the registry is complete. A region with none yet is
+    planned and not checked."""
+    problems: list[str] = []
+    present: dict[str, set[str]] = {LONDON.id: set()}
+    unexpected: list[str] = []
+    for authority in authorities:
+        region = REGIONS.get(authority.region)
+        if region is None:
+            problems.append(f"{authority.id}: unknown region {authority.region}")
+            continue
+        present.setdefault(region.id, set()).add(authority.id)
+        if authority.id not in region.authority_ids:
+            unexpected.append(authority.id)
+    if unexpected:
+        problems.append(f"unexpected authority ids: {', '.join(sorted(unexpected))}")
+    for region_id, ids in present.items():
+        missing = sorted(REGIONS[region_id].authority_ids - ids)
+        if missing:
+            problems.append(f"missing authorities: {', '.join(missing)}")
+    return problems
 
 
 def load_authorities(path: Path | str = DEFAULT_REGISTRY_PATH) -> list[Authority]:
