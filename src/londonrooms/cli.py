@@ -1587,6 +1587,72 @@ def quest_set(
         console.print("[bold yellow]New personal best![/bold yellow]")
 
 
+@quest_app.command("ai-check")
+def quest_ai_check(
+    checklist: Annotated[
+        bool,
+        typer.Option("--checklist", help="Print the steps as Markdown, for the monthly issue."),
+    ] = False,
+) -> None:
+    """The monthly AI check: create this month's sheet, or score it once filled in."""
+    from londonrooms.aicheck import (
+        RESULTS,
+        AiCheckError,
+        checklist_markdown,
+        load_questions,
+        new_sheet,
+        sheet_path,
+        tally,
+    )
+
+    settings = get_settings()
+    try:
+        questions = load_questions(settings.quest_dir / "ai_questions.yaml")
+    except AiCheckError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    if checklist:
+        print(checklist_markdown(questions))
+        return
+
+    today = datetime.now(UTC).date()
+    path = sheet_path(settings.quest_dir / "ai-checks", today)
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(new_sheet(questions), encoding="utf-8")
+        console.print(f"created {path}", highlight=False)
+        console.print(
+            f"Ask each question in a new chat with each assistant "
+            f"({', '.join(questions.assistants)}), memory off or in a private window."
+        )
+        console.print("In the result column, write:")
+        for name, meaning in RESULTS.items():
+            console.print(f"  {name}: {meaning}", highlight=False)
+        console.print("Then run `londonrooms quest ai-check` again.")
+        return
+    try:
+        found = tally(path.read_text(encoding="utf-8"))
+    except AiCheckError as exc:
+        console.print(f"[red]{path}: {exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    if not found.complete:
+        console.print(f"{path}: {found.filled} of {found.rows} answers filled in so far.")
+        return
+    console.print(
+        f"AI check {today:%B %Y}: {found.citations} of {found.rows} answers cite the site "
+        f"({found.counts['link']} with a link, {found.counts['name']} by name)."
+    )
+    for assistant, count in found.by_assistant.items():
+        console.print(f"  {assistant}: {count} of {len(questions.questions)}", highlight=False)
+    state_path = settings.quest_dir / "state.json"
+    state = QuestState.load(state_path)
+    best = state.record("ai_citations", found.citations, today)
+    state.save(state_path)
+    console.print(f"recorded ai_citations = {found.citations}")
+    if best:
+        console.print("[bold yellow]New personal best![/bold yellow]")
+
+
 def main() -> None:
     """Console-script entry point."""
     app()

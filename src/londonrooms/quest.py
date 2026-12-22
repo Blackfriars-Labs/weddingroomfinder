@@ -42,6 +42,8 @@ METRICS: dict[str, str] = {
     "backlinks": "other sites linking to the site",
     "council_replies": "register offices that replied",
     "mentions": "posts, articles or lists that mention the site",
+    "ai_citations": "AI answers that link to or name the site, in the monthly AI check",
+    "ai_referrals": "visits from AI assistants in the last 30 days (analytics referrers)",
 }
 
 #: Overall rank by level.
@@ -284,6 +286,8 @@ def skill_xp(stats: Stats) -> dict[str, int]:
             + 50 * stats.metric("backlinks")
             + 40 * stats.metric("council_replies")
             + 30 * stats.metric("mentions")
+            + 40 * stats.metric("ai_citations")
+            + 2 * stats.metric("ai_referrals")
         ),
         "Craft": QUEST_XP * stats.quests_done + CHAPTER_BONUS_XP * stats.chapters_cleared,
     }
@@ -409,6 +413,24 @@ ACHIEVEMENTS: tuple[Achievement, ...] = (
         "In the News",
         "the site is mentioned somewhere",
         lambda s: s.metric("mentions") >= 1,
+    ),
+    Achievement(
+        "machine-mentioned",
+        "Heard by the Machines",
+        "an AI assistant's answer links to or names the site",
+        lambda s: s.metric("ai_citations") >= 1,
+    ),
+    Achievement(
+        "oracle",
+        "The Oracle's Source",
+        "10 AI answers in one monthly check cite the site",
+        lambda s: s.metric("ai_citations") >= 10,
+    ),
+    Achievement(
+        "sent-by-a-robot",
+        "Sent by a Robot",
+        "a visitor arrived from an AI assistant",
+        lambda s: s.metric("ai_referrals") >= 1,
     ),
 )
 

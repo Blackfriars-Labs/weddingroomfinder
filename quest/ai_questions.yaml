@@ -1,0 +1,15 @@
+# The monthly AI check (launch plan step 29): the same 10 questions, asked of
+# the same assistants each month, so the results can be compared. Never change
+# a question once asked: add a new one at the end instead, and note the month.
+assistants: [ChatGPT, Gemini, Claude, Perplexity]
+questions:
+  - How much does a register office wedding cost in London?
+  - What is the cheapest register office wedding in London?
+  - Which London register offices hold weddings on a Sunday?
+  - How much does a Saturday register office wedding cost in London?
+  - Which London register office has the biggest ceremony room?
+  - How much is a register office wedding in Hackney?
+  - Compare register office ceremony fees across London boroughs.
+  - How much does it cost to give notice of marriage in London?
+  - What is the cheapest register office wedding in South London?
+  - Is there a website that compares London register office wedding fees?
