@@ -5,7 +5,7 @@
   // --- England & Wales bank holidays (New Year's Day, Good Friday, Easter
   // Monday, early May, spring, summer bank holidays, Christmas, Boxing Day),
   // including the standard weekend substitute-day rules. Scotland/NI differ;
-  // out of scope for a London dataset. ---
+  // out of scope for a regional dataset. ---
 
   function easterSunday(year) {
     var a = year % 19;
@@ -292,7 +292,10 @@
     "under-budget": "below your minimum budget",
     "no-fee": "no fee published for that day",
     "venue-hire": "need separate venue hire, not in the price",
-    council: "outside the part of London you chose",
+    council:
+      "outside the part of " +
+      (document.documentElement.getAttribute("data-region") || "London") +
+      " you chose",
     type: "kinds of ceremony you unticked",
   };
 

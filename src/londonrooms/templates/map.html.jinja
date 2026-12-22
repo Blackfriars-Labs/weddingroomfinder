@@ -76,7 +76,7 @@
       </div>
     </details>
   </div>
-  <div id="room-map" class="room-map" role="region" aria-label="Map of ceremony rooms"></div>
+  <div id="room-map" class="room-map" role="region" aria-label="Map of ceremony rooms" data-centre="{{ region.map_centre | join(',') }}"></div>
 </section>
 
 {% if unmapped_rows %}

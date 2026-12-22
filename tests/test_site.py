@@ -1253,3 +1253,18 @@ def test_csv_cells_never_run_as_spreadsheet_formulas() -> None:
 
     text = to_csv([{"a": "=HYPERLINK(1)", "b": None}], (("a", ""), ("b", "")))
     assert text == "a,b\r\n'=HYPERLINK(1),\r\n"
+
+
+def test_pages_tell_the_scripts_their_region(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+
+    for page in out_dir.rglob("*.html"):
+        assert '<html lang="en" data-region="London">' in page.read_text(encoding="utf-8"), page
+    map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    assert 'data-centre="51.5072,-0.1276,10"' in map_page
+    dates = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
+    assert "part of London" not in dates
+    assert 'getAttribute("data-region")' in dates

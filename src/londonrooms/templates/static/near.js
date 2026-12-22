@@ -1,7 +1,7 @@
 /*
  * "Where" search, shared by the home page and the map.
  *
- * - matchesWhere: "" (all of London), "area:East" or one council's name.
+ * - matchesWhere: "" (the whole region), "area:East" or one council's name.
  * - lookup: a UK postcode (or just its first half, e.g. "SW11") to a point.
  *   Only what the visitor types is sent, to postcodes.io (free, open data,
  *   no key); nothing else. The point is kept for this browser tab only
