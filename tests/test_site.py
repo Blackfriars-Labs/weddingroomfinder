@@ -1268,3 +1268,22 @@ def test_pages_tell_the_scripts_their_region(
     dates = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
     assert "part of London" not in dates
     assert 'getAttribute("data-region")' in dates
+
+
+def test_another_regions_councils_stay_off_the_london_site(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    birmingham = Authority.model_validate(
+        {"id": "birmingham", "name": "Birmingham City Council", "region": "west-midlands"}
+    )
+    # A verified file for Birmingham, too: it must be skipped, not rejected.
+    source = next(verified_dir.glob("*.json"))
+    (verified_dir / "birmingham.json").write_text(
+        source.read_text(encoding="utf-8").replace(AUTHORITY_ID, "birmingham"), encoding="utf-8"
+    )
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, Registry([authority, birmingham]), out_dir)
+
+    for page in out_dir.rglob("*.html"):
+        assert "Birmingham" not in page.read_text(encoding="utf-8"), page
+    assert not (out_dir / "authorities" / "birmingham").exists()

@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from londonrooms.regions import WEST_MIDLANDS
 from londonrooms.registry import (
     EXPECTED_AUTHORITY_IDS,
     Registry,
@@ -38,13 +39,14 @@ def test_expected_ids_are_the_33_london_authorities() -> None:
 
 def test_committed_registry_loads_and_is_valid() -> None:
     registry = load_registry(REGISTRY_PATH)
-    assert len(registry.authorities) == 33
+    assert len(registry.authorities) == 40  # London's 33 and the West Midlands' 7
 
 
 def test_committed_registry_covers_all_33_with_no_structural_problems() -> None:
     registry = load_registry(REGISTRY_PATH)
     assert registry.coverage_problems() == []
-    assert registry.ids == EXPECTED_AUTHORITY_IDS
+    assert registry.ids == EXPECTED_AUTHORITY_IDS | WEST_MIDLANDS.authority_ids
+    assert {a.id for a in registry.authorities if a.region == "london"} == EXPECTED_AUTHORITY_IDS
 
 
 def test_committed_registry_ids_are_unique() -> None:

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import tempfile
+from collections import Counter
 from dataclasses import asdict
 from datetime import UTC, datetime
 from pathlib import Path
@@ -228,8 +229,14 @@ def registry_validate(
         for problem in problems:
             console.print(f"  - {problem}")
         raise typer.Exit(code=1)
+    from londonrooms.regions import REGIONS
+
+    counts = Counter(a.region for a in registry.authorities)
+    regions = ", ".join(
+        f"{REGIONS[region_id].adjective} {count}" for region_id, count in sorted(counts.items())
+    )
     console.print(
-        "[green]coverage complete: all 33 London authorities present, "
+        f"[green]coverage complete: every council present ({regions}), "
         "ids unique, all URLs https[/green]"
     )
 

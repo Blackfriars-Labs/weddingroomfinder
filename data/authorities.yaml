@@ -587,3 +587,131 @@
     Ceremonies are published under the council's A Day to Remember brand on a
     non-.gov.uk domain, with room hire prices per room; statutory ceremony fees
     and registrar booking are on westminster.gov.uk.
+
+# --------------------------------------------------------------------------- #
+# West Midlands (region: west-midlands): the seven metropolitan boroughs.
+# Every URL below was fetched on 2026-12-22 and returned real content, except
+# Solihull's, which answer automated clients with HTTP 503 (Retry-After) but
+# load in a browser; they were confirmed there on the same day.
+# --------------------------------------------------------------------------- #
+
+- id: birmingham
+  name: Birmingham City Council
+  region: west-midlands
+  registration_service_url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships
+  fees_page_urls:
+    - https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  booking_page_urls:
+    - https://www.birmingham.gov.uk/ceremonyenquiry
+  info_page_urls:
+    - https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/2
+    - https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/3
+    - https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/734/give_notice_of_your_marriage_or_civil_partnership
+  notes: >-
+    The fees table (1 April 2026 to 31 March 2027) gives the statutory ceremony
+    and a single price range for the ceremony suite without naming rooms or
+    days, so per-room fees may not be extractable from it.
+
+- id: coventry
+  name: Coventry City Council
+  region: west-midlands
+  registration_service_url: https://www.coventry.gov.uk/registeroffice
+  fees_page_urls:
+    - https://www.ceremoniesinsidecoventry.co.uk/fees
+  booking_page_urls:
+    - https://www.ceremoniesinsidecoventry.co.uk/booking
+  info_page_urls:
+    - https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite
+    - https://www.coventry.gov.uk/ceremonies-1/marriages/3
+    - https://www.coventry.gov.uk/ceremonies-1/marriages/5
+  notes: >-
+    Ceremonies are published under the council's "Ceremonies inside Coventry"
+    brand on a non-.gov.uk domain. The council's own link
+    coventry.gov.uk/cheylesmoremanorfees ("View the current charges") redirects
+    to its fees page, which confirms the council runs it. The register office
+    is at Cheylesmore Manor House.
+
+- id: dudley
+  name: Dudley Metropolitan Borough Council
+  region: west-midlands
+  registration_service_url: https://www.dudley.gov.uk/residents/register-office/marriages/
+  fees_page_urls:
+    - https://www.dudley.gov.uk/residents/register-office/marriages/
+    - https://www.dudley.gov.uk/residents/register-office/marriages/dudley-wedding-planner/tailor-made-celebrations/
+    - https://www.dudley.gov.uk/residents/register-office/marriages/dudley-wedding-planner/inclusive-ceremony-packages/
+  booking_page_urls:
+    - https://eregistrars.dudley.gov.uk/eRegistrar/MarriageCeremonyBookingProcess
+  info_page_urls:
+    - https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/
+    - https://www.dudley.gov.uk/residents/register-office/marriages/terms-and-conditions/
+  notes: >-
+    The marriages page holds the table of ceremony venues (Priory Suite and
+    others at Priory Hall) with capacity, ceremony type and fee. Web search
+    summaries showed conflicting figures between Dudley pages (booking and
+    notice fees), so review must follow each page's own wording.
+
+- id: sandwell
+  name: Sandwell Metropolitan Borough Council
+  region: west-midlands
+  registration_service_url: https://www.sandwell.gov.uk/weddings-civil-partnerships
+  fees_page_urls:
+    - https://www.sandwell.gov.uk/weddings-civil-partnerships/book-ceremony-highfields-house
+  info_page_urls:
+    - https://www.sandwell.gov.uk/weddings-civil-partnerships/giving-notice-marriage
+  notes: >-
+    Ceremony rooms are at Highfields House (the register office); the booking
+    page lists each room's fees by day. No separate online booking page was
+    found.
+
+- id: solihull
+  name: Solihull Metropolitan Borough Council
+  region: west-midlands
+  registration_service_url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
+  fees_page_urls:
+    - https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
+    - https://www.solihull.gov.uk/sites/default/files/2024-03/Ceremony-Approved-Premises-Fees.pdf
+  booking_page_urls:
+    - https://solihull.ceremonies.registrars.bookinglab.co.uk/services
+  info_page_urls:
+    - https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/marriage-and-civil-partnerships/giving-notice-marriage-or-civil-partnership
+  notes: >-
+    solihull.gov.uk answers automated clients with HTTP 503 and Retry-After,
+    but the pages load in a browser, so snapshots need manual handling
+    (`londonrooms fetch-import`). The booking page states the statutory room
+    fee and links its other rooms (Jubilee Room, Ceremony Suite) to a "Fee
+    list" PDF filed in March 2024, which may be out of date: confirm it is
+    current before its fees are approved.
+
+- id: walsall
+  name: Walsall Metropolitan Borough Council
+  region: west-midlands
+  registration_service_url: https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges
+    - https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships/ceremonies-register-office-or-licensed
+  booking_page_urls:
+    - https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships/organise-marriage-or-civil-partnership
+  notes: >-
+    The registration charges page lists the statutory room and the Hatherton
+    Suite fees, with a separate booking fee for each.
+
+- id: wolverhampton
+  name: City of Wolverhampton Council
+  region: west-midlands
+  registration_service_url: https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings
+  fees_page_urls:
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/oak-room
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/rococo-room
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/city-suite
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues/register-office
+  booking_page_urls:
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/marriage-and-civil-partnership-enquiry-form
+  info_page_urls:
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/essential-first-steps
+    - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/booking-registrar-terms-and-conditions
+  notes: >-
+    Rooms are at the Civic Centre (register office, City Suite) and City
+    Archives (Oak Room, Rococo Room). Web search summaries showed older figures
+    on draft pages; only the pages listed here are used.
