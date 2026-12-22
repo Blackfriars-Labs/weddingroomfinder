@@ -9,7 +9,7 @@
   // Pages under map/ link back up one level to rooms/ and authorities/.
   var ROOT = "..";
 
-  // Quarter-step zooms let the first view fit Greater London snugly instead
+  // Quarter-step zooms let the first view fit the region snugly instead
   // of jumping out to a whole zoom level (Oxford to Canterbury).
   var map = L.map(container, { scrollWheelZoom: true, zoomControl: true, zoomSnap: 0.25, zoomDelta: 0.5 });
   // Standard OpenStreetMap tiles (free, attribution required). Colours are
@@ -560,7 +560,10 @@
   if (bounds.length) {
     map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
   } else {
-    map.setView([51.5072, -0.1276], 10); // central London
+    // The region's centre, from the page (central London if it says nothing).
+    var centre = (container.getAttribute("data-centre") || "51.5072,-0.1276,10")
+      .split(",").map(Number);
+    map.setView([centre[0], centre[1]], centre[2]);
   }
   // Start from the search in the URL (shared with the comparison table).
   (function () {
