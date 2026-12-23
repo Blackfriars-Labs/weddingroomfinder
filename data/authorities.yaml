@@ -827,12 +827,13 @@
 - id: leicester
   name: Leicester City Council
   region: midlands
-  registration_service_url: https://leicester.gov.uk/your-community/births-marriages-and-deaths/marriages-and-civil-partnerships/
+  registration_service_url: https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/marriages-and-civil-partnerships-leicester
   fees_page_urls:
-    - https://leicester.gov.uk/your-community/births-marriages-and-deaths/marriages-and-civil-partnerships/what-will-our-ceremony-cost
+    - https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments
   notes: >-
     Answers automated clients with HTTP 403 (Cloudflare); pages are saved
-    from a browser and imported with fetch-import.
+    from a browser and imported with fetch-import. The council moved its
+    pages to new addresses (seen in a browser on 2026-12-23).
 
 - id: leicestershire
   name: Leicestershire County Council
