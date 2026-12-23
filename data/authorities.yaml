@@ -1195,11 +1195,14 @@
   name: Oldham Council
   region: north
   registration_service_url: https://www.oldham.gov.uk/marriages
+  fees_page_urls:
+    - https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married
   info_page_urls:
     - https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships
+    - https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/2424/getting_married_at_chadderton_town_hall
   notes: >-
-    The wedding fees list page found by search (/634/how_to_get_married/2)
-    returned 404 on 2026-12-23; a current fees page was not found.
+    The wedding fees are on the "How to get married" page (found 2026-12-23,
+    saved from a browser); the older /634/how_to_get_married/2 address is gone.
 
 - id: rochdale
   name: Rochdale Borough Council

@@ -1841,3 +1841,1244 @@ rooms:
   reason: Not marked statutory and no venue-hire wording in its fees.
   approved_by: Project owner
   approved_at: '2026-12-23'
+- room_id: barnsley-room-register-office
+  authority_id: barnsley
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: barnsley-room-town-hall-ceremony-suite
+  authority_id: barnsley
+  room_name: Town Hall Ceremony Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bolton-room-queen-elizabeth-ii-room
+  authority_id: bolton
+  room_name: Queen Elizabeth II Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bolton-room-register-office
+  authority_id: bolton
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bury-room-ceremony-suite
+  authority_id: bury
+  room_name: Ceremony Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bury-room-elizabethan-suite
+  authority_id: bury
+  room_name: Elizabethan Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: calderdale-room-ceremony-room
+  authority_id: calderdale
+  room_name: Ceremony Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: calderdale-room-register-office
+  authority_id: calderdale
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-council-chamber
+  authority_id: cheshire-east
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-macclesfield-room
+  authority_id: cheshire-east
+  room_name: Macclesfield Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-mayor-s-parlour
+  authority_id: cheshire-east
+  room_name: Mayor's Parlour
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-mayor-s-reception-room
+  authority_id: cheshire-east
+  room_name: Mayor's Reception Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-register-office-crewe
+  authority_id: cheshire-east
+  room_name: Register Office, Crewe
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-east-room-silk-room
+  authority_id: cheshire-east
+  room_name: Silk Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-west-and-chester-room-chester-register-office
+  authority_id: cheshire-west-and-chester
+  room_name: Chester Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-west-and-chester-room-merchants-suite
+  authority_id: cheshire-west-and-chester
+  room_name: Merchants Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cheshire-west-and-chester-room-wyvern-house
+  authority_id: cheshire-west-and-chester
+  room_name: Wyvern House
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bradford-room-ceremony-suite
+  authority_id: bradford
+  room_name: Ceremony Suite
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bradford-room-keighley-town-hall
+  authority_id: bradford
+  room_name: Keighley Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: bradford-room-priestley-suite
+  authority_id: bradford
+  room_name: Priestley Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: doncaster-room-civic-office-standard-ceremony-room
+  authority_id: doncaster
+  room_name: Civic Office standard ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: doncaster-room-grand-salon
+  authority_id: doncaster
+  room_name: Grand Salon
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: doncaster-room-great-kitchen
+  authority_id: doncaster
+  room_name: Great Kitchen
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: doncaster-room-priory-suite
+  authority_id: doncaster
+  room_name: Priory Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: doncaster-room-standard-plus-ceremony-room-cusworth-hall
+  authority_id: doncaster
+  room_name: Standard Plus ceremony room, Cusworth Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: york-room-bootham-suite
+  authority_id: york
+  room_name: Bootham Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: york-room-york-register-office
+  authority_id: york
+  room_name: York Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-carlisle-register-office
+  authority_id: cumberland
+  room_name: Carlisle Register Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-ceremony-room
+  authority_id: cumberland
+  room_name: Ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-cockermouth-town-hall
+  authority_id: cumberland
+  room_name: Cockermouth Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-garden-gazebo
+  authority_id: cumberland
+  room_name: Garden Gazebo
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-statutory-ceremony-room
+  authority_id: cumberland
+  room_name: Statutory ceremony room
+  type: statutory
+  basis: room_name
+  reason: The council names it 'Statutory ceremony room'.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-theodosia-room
+  authority_id: cumberland
+  room_name: Theodosia Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: cumberland-room-whitehaven-civic-hall
+  authority_id: cumberland
+  room_name: Whitehaven Civic Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: darlington-room-council-chamber-foyer
+  authority_id: darlington
+  room_name: Council Chamber Foyer
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: darlington-room-oak-room
+  authority_id: darlington
+  room_name: Oak Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: darlington-room-statutory-marriage-room
+  authority_id: darlington
+  room_name: Statutory Marriage Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-durham-room-the-story
+  authority_id: county-durham
+  room_name: Durham Room (The Story)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-galgate-barnard-castle
+  authority_id: county-durham
+  room_name: Galgate (Barnard Castle)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-grand-staircase-the-story
+  authority_id: county-durham
+  room_name: Grand Staircase (The Story)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-manor-room-the-story
+  authority_id: county-durham
+  room_name: Manor Room (The Story)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-oswald-room-the-story
+  authority_id: county-durham
+  room_name: Oswald Room (The Story)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: county-durham-room-register-office-the-story
+  authority_id: county-durham
+  room_name: Register Office (The Story)
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-beverley-register-office-statutory-ceremony
+  authority_id: east-riding-of-yorkshire
+  room_name: Beverley Register Office statutory ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room
+  authority_id: east-riding-of-yorkshire
+  room_name: Beverley Registration Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony
+  authority_id: east-riding-of-yorkshire
+  room_name: Bridlington register office style ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room
+  authority_id: east-riding-of-yorkshire
+  room_name: Bridlington Registration Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room
+  authority_id: east-riding-of-yorkshire
+  room_name: Cottingham Registration Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-goole-register-office-style-ceremony
+  authority_id: east-riding-of-yorkshire
+  room_name: Goole register office style ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-goole-registration-office-ceremony-room
+  authority_id: east-riding-of-yorkshire
+  room_name: Goole Registration Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: east-riding-of-yorkshire-room-the-old-library-champney-treasure-house
+  authority_id: east-riding-of-yorkshire
+  room_name: The Old Library, Champney Treasure House
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: gateshead-room-angel-room
+  authority_id: gateshead
+  room_name: Angel Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: gateshead-room-ravensworth-suite
+  authority_id: gateshead
+  room_name: Ravensworth Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: gateshead-room-register-office
+  authority_id: gateshead
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: gateshead-room-tyne-suite
+  authority_id: gateshead
+  room_name: Tyne Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: hartlepool-room-civic-suite
+  authority_id: hartlepool
+  room_name: Civic Suite
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: hartlepool-room-middlegate-room
+  authority_id: hartlepool
+  room_name: Middlegate Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: kirklees-room-ceremony-room-dewsbury-town-hall
+  authority_id: kirklees
+  room_name: Ceremony Room, Dewsbury Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: kirklees-room-ceremony-room-huddersfield-town-hall
+  authority_id: kirklees
+  room_name: Ceremony Room, Huddersfield Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: kirklees-room-register-office-express-ceremony
+  authority_id: kirklees
+  room_name: Register Office (express ceremony)
+  type: ceremony_room
+  basis: price_pattern
+  reason: Express ceremony format, but priced £240–£385, well above the statutory register office fee.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: knowsley-room-garden-gazebo
+  authority_id: knowsley
+  room_name: Garden Gazebo
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: knowsley-room-priestcote-room
+  authority_id: knowsley
+  room_name: Priestcote Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: knowsley-room-statutory-room
+  authority_id: knowsley
+  room_name: Statutory Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: knowsley-room-watch-room
+  authority_id: knowsley
+  room_name: Watch Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: lancashire-room-lancashire-register-office
+  authority_id: lancashire
+  room_name: Lancashire Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: lancashire-room-registration-office-ceremony-room
+  authority_id: lancashire
+  room_name: Registration office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: leeds-room-banquet-hall
+  authority_id: leeds
+  room_name: Banquet Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: leeds-room-conference-room
+  authority_id: leeds
+  room_name: Conference room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: leeds-room-west-room
+  authority_id: leeds
+  room_name: West Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: liverpool-room-concert-room
+  authority_id: liverpool
+  room_name: Concert Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: liverpool-room-grand-jury-room
+  authority_id: liverpool
+  room_name: Grand Jury Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: liverpool-room-rose-room
+  authority_id: liverpool
+  room_name: Rose Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: liverpool-room-sefton-room
+  authority_id: liverpool
+  room_name: Sefton Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: manchester-room-manchester-town-hall
+  authority_id: manchester
+  room_name: Manchester Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: manchester-room-pankhurst-suite
+  authority_id: manchester
+  room_name: Pankhurst Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: middlesbrough-room-erimus-room
+  authority_id: middlesbrough
+  room_name: Erimus Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: middlesbrough-room-victoria-room
+  authority_id: middlesbrough
+  room_name: Victoria Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: newcastle-upon-tyne-room-carliol-room
+  authority_id: newcastle-upon-tyne
+  room_name: Carliol Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: newcastle-upon-tyne-room-leazes-room
+  authority_id: newcastle-upon-tyne
+  room_name: Leazes Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: newcastle-upon-tyne-room-register-office
+  authority_id: newcastle-upon-tyne
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-east-lincolnshire-room-council-chamber
+  authority_id: north-east-lincolnshire
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-east-lincolnshire-room-croft-baker-ceremony-room
+  authority_id: north-east-lincolnshire
+  room_name: Croft Baker Ceremony Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-east-lincolnshire-room-statutory-ceremony-room
+  authority_id: north-east-lincolnshire
+  room_name: Statutory ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-tyneside-room-register-office
+  authority_id: north-tyneside
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-tyneside-room-river-suite
+  authority_id: north-tyneside
+  room_name: River Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-tyneside-room-tyne-view-room
+  authority_id: north-tyneside
+  room_name: Tyne View Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-yorkshire-room-registration-office-ceremony-room
+  authority_id: north-yorkshire
+  room_name: Registration office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-yorkshire-room-standard-ceremony-registration-office
+  authority_id: north-yorkshire
+  room_name: Standard ceremony (registration office)
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: northumberland-room-alnwick-register-office
+  authority_id: northumberland
+  room_name: Alnwick Register Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: northumberland-room-berwick-register-office
+  authority_id: northumberland
+  room_name: Berwick Register Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: northumberland-room-hexham-register-office
+  authority_id: northumberland
+  room_name: Hexham Register Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: northumberland-room-morpeth-register-office
+  authority_id: northumberland
+  room_name: Morpeth Register Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: rochdale-room-red-rose-suite
+  authority_id: rochdale
+  room_name: Red Rose Suite
+  type: ceremony_room
+  basis: price_pattern
+  reason: Rochdale's main ceremony room, £148.50–£223.50; only its Thursday-morning standard ceremony
+    is £74.50.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: rotherham-room-clifton-park-museum
+  authority_id: rotherham
+  room_name: Clifton Park Museum
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: rotherham-room-register-office-riverside-house
+  authority_id: rotherham
+  room_name: Register Office, Riverside House
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: salford-room-kingslea-suite
+  authority_id: salford
+  room_name: Kingslea Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: salford-room-salford-register-office-statutory-room
+  authority_id: salford
+  room_name: Salford Register Office statutory room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sefton-room-ante-room-southport
+  authority_id: sefton
+  room_name: Ante Room, Southport
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sefton-room-council-chamber-crosby
+  authority_id: sefton
+  room_name: Council Chamber, Crosby
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sefton-room-council-chamber-southport
+  authority_id: sefton
+  room_name: Council Chamber, Southport
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sefton-room-mayor-s-parlour-crosby
+  authority_id: sefton
+  room_name: Mayor's Parlour, Crosby
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sheffield-room-arundel-room
+  authority_id: sheffield
+  room_name: Arundel Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sheffield-room-hallam-room
+  authority_id: sheffield
+  room_name: Hallam Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sheffield-room-loxley-room
+  authority_id: sheffield
+  room_name: Loxley Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sheffield-room-norfolk-room
+  authority_id: sheffield
+  room_name: Norfolk Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sheffield-room-register-office-ceremony-room
+  authority_id: sheffield
+  room_name: Register Office Ceremony Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: south-tyneside-room-barrington-suite
+  authority_id: south-tyneside
+  room_name: Barrington Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: south-tyneside-room-barrington-suite-garden-room
+  authority_id: south-tyneside
+  room_name: Barrington Suite (Garden Room)
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: south-tyneside-room-register-office
+  authority_id: south-tyneside
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: st-helens-room-ceremony-room
+  authority_id: st-helens
+  room_name: Ceremony Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: st-helens-room-council-chamber
+  authority_id: st-helens
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: st-helens-room-legh-room
+  authority_id: st-helens
+  room_name: Legh Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: st-helens-room-main-hall
+  authority_id: st-helens
+  room_name: Main Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: st-helens-room-register-office
+  authority_id: st-helens
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: stockport-room-henry-bell-room
+  authority_id: stockport
+  room_name: Henry Bell Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: stockport-room-robert-hyde-room
+  authority_id: stockport
+  room_name: Robert Hyde Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: stockport-room-sir-a-brumwell-thomas-room
+  authority_id: stockport
+  room_name: Sir A Brumwell Thomas Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: stockton-on-tees-room-nightingale-suite
+  authority_id: stockton-on-tees
+  room_name: Nightingale Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: stockton-on-tees-room-statutory-room
+  authority_id: stockton-on-tees
+  room_name: Statutory Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sunderland-room-keel-room
+  authority_id: sunderland
+  room_name: Keel Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sunderland-room-mayor-s-parlour
+  authority_id: sunderland
+  room_name: Mayor's Parlour
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sunderland-room-register-office
+  authority_id: sunderland
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sunderland-room-riverside-room
+  authority_id: sunderland
+  room_name: Riverside Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: trafford-room-council-chambers
+  authority_id: trafford
+  room_name: Council Chambers
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: trafford-room-mayor-s-parlour
+  authority_id: trafford
+  room_name: Mayor's Parlour
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: trafford-room-sale-town-hall
+  authority_id: trafford
+  room_name: Sale Town Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: trafford-room-trafford-register-office
+  authority_id: trafford
+  room_name: Trafford Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: trafford-room-waterside-arts-centre
+  authority_id: trafford
+  room_name: Waterside Arts Centre
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-lofthouse-suite
+  authority_id: wakefield
+  room_name: Lofthouse Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-piano-room
+  authority_id: wakefield
+  room_name: Piano room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-register-office-wakefield-town-hall
+  authority_id: wakefield
+  room_name: Register office (Wakefield Town Hall)
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-registration-office-pontefract-town-hall
+  authority_id: wakefield
+  room_name: Registration Office (Pontefract Town Hall)
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-room-one
+  authority_id: wakefield
+  room_name: Room One
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-the-hartley-suite
+  authority_id: wakefield
+  room_name: The Hartley Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wakefield-room-the-nelson-room
+  authority_id: wakefield
+  room_name: The Nelson Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: warrington-room-ceremony-room
+  authority_id: warrington
+  room_name: Ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: warrington-room-register-office
+  authority_id: warrington
+  room_name: Register office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: westmorland-and-furness-room-dock-museum
+  authority_id: westmorland-and-furness
+  room_name: Dock Museum
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: westmorland-and-furness-room-kendal-register-office-ceremony-room
+  authority_id: westmorland-and-furness
+  room_name: Kendal Register Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: westmorland-and-furness-room-penrith-register-office-ceremony-room
+  authority_id: westmorland-and-furness
+  room_name: Penrith Register Office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: westmorland-and-furness-room-statutory-ceremony-room
+  authority_id: westmorland-and-furness
+  room_name: Statutory ceremony room
+  type: statutory
+  basis: room_name
+  reason: The council names it 'Statutory ceremony room'.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-colliery-suite
+  authority_id: wigan
+  room_name: Colliery Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-cotton-room
+  authority_id: wigan
+  room_name: Cotton Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-the-atrium
+  authority_id: wigan
+  room_name: The Atrium
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-the-council-chamber
+  authority_id: wigan
+  room_name: The Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-the-lodge
+  authority_id: wigan
+  room_name: The Lodge
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-the-mayors-parlour
+  authority_id: wigan
+  room_name: The Mayors Parlour
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wigan-room-wigan-life-centre
+  authority_id: wigan
+  room_name: Wigan Life Centre
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wirral-room-ceremony-room
+  authority_id: wirral
+  room_name: Ceremony Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: wirral-room-statutory-ceremony-room
+  authority_id: wirral
+  room_name: Statutory ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room
+  authority_id: north-lincolnshire
+  room_name: 20-21 Visual Arts Centre ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: north-lincolnshire-room-standard-register-office-ceremony-room
+  authority_id: north-lincolnshire
+  room_name: Standard register office ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-green-room
+  authority_id: oldham
+  room_name: Green Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-oak-room
+  authority_id: oldham
+  room_name: Oak Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-register-office
+  authority_id: oldham
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: null
+  approved_at: null

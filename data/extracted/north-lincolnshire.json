@@ -1,6 +1,6 @@
 {
   "authority_id": "north-lincolnshire",
-  "extracted_at": "2026-12-23T16:59:48.175761+00:00",
+  "extracted_at": "2026-12-23T18:32:43.020154+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -9,21 +9,288 @@
   "pages_extracted": 1,
   "snapshots": [
     {
-      "kind": "registration_service",
+      "kind": "fees_page",
       "url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
       "final_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
-      "fetched_at": "2026-12-23T16:32:47.167915+00:00",
-      "relative_path": "north-lincolnshire/2026-12-23/registration_service-community-advice-and-support-ceremonies-ec09d3c9.html",
+      "fetched_at": "2026-12-23T18:31:09.179435+00:00",
+      "relative_path": "north-lincolnshire/2026-12-23/fees_page-community-advice-and-support-ceremonies-ec09d3c9.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "da2ad4fed6e88769bba54750a5db81d7befe46d91ccd9f011e7700f813655d6a"
+      "sha256": "592fcaad4a2f52f9e7e1e8421267ca96dc4e0f8e5fdc41b8faad2e227896a534"
     }
   ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
-  "booking_terms": [],
+  "rooms": [
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Standard register office ceremony room (seats four – couple plus two witnesses only)",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-room-standard-register-office-ceremony-room",
+      "authority_id": "north-lincolnshire",
+      "room_name": "Standard register office ceremony room",
+      "building_name": "Register Office, Scunthorpe",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "seats four – couple plus two witnesses only",
+      "capacity_includes": "couple plus two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "first Monday of each month"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Ceremony room at 20-21 Visual Arts Centre (seats 40 guests plus couple)",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room",
+      "authority_id": "north-lincolnshire",
+      "room_name": "20-21 Visual Arts Centre ceremony room",
+      "building_name": "20-21 Visual Arts Centre, Scunthorpe",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 42,
+      "capacity_source_snippet": "seats 40 guests plus couple",
+      "capacity_includes": "40 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Friday afternoons",
+        "third Saturday of each month"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Ceremony times available on the first Monday of each month at a cost of £74.50.",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-room-standard-register-office-ceremony-room-first-monday-of-each-month-80ea9c00",
+      "room_id": "north-lincolnshire-room-standard-register-office-ceremony-room",
+      "day_type": "First Monday of each month",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "one £12.50 certified copy of the register entry",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Friday afternoons – £262.50",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room-friday-afternoons-c0870297",
+      "room_id": "north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room",
+      "day_type": "Friday afternoons",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "262.5",
+      "time_band": "afternoon",
+      "includes": "one £12.50 certified copy of the register entry",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Third Saturday of each month – £282.50",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room-third-saturday-of-each-month-756aad8d",
+      "room_id": "north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room",
+      "day_type": "Third Saturday of each month",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "282.5",
+      "time_band": null,
+      "includes": "one £12.50 certified copy of the register entry",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "If you are booking the Register Office or 20-21 Visual Arts Centre, please contact our office to check availability. You will need to pay a non-refundable booking fee of £45 to secure this date.",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-booking-terms",
+      "authority_id": "north-lincolnshire",
+      "deposit_gbp_or_pct": "£45 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "notice_guidance": [],
-  "approved_venue_fees": [],
-  "warnings": []
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Approved premises ceremony fees: Monday to Thursday (anytime) Friday 11.15am and 4.30pm – £387.50",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-approved-venue-monday-to-thursday-anytime-friday-11-15am-and-4-30pm-c1b61fae",
+      "authority_id": "north-lincolnshire",
+      "day_type": "Monday to Thursday (anytime); Friday 11.15am and 4.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "387.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Approved premises ceremony fees: Saturday (anytime) Friday 1pm and 2.45pm – £507.50",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-approved-venue-saturday-anytime-friday-1pm-and-2-45pm-9e1066e1",
+      "authority_id": "north-lincolnshire",
+      "day_type": "Saturday (anytime); Friday 1pm and 2.45pm",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "507.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "source_snippet": "Approved premises ceremony fees: Sunday and bank holidays – £607.50",
+      "fetched_at": "2026-12-23T18:31:09.179435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lincolnshire-approved-venue-sunday-and-bank-holidays-0386371c",
+      "authority_id": "north-lincolnshire",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "607.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'First Monday of each month' for 'Standard register office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday afternoons' for '20-21 Visual Arts Centre ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Third Saturday of each month' for '20-21 Visual Arts Centre ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday (anytime); Friday 11.15am and 4.30pm': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday (anytime); Friday 1pm and 2.45pm': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and bank holidays': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
 }

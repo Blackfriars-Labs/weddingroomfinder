@@ -125,6 +125,9 @@ class PhotoSource(BaseModel):
     image_url: HttpUrl
     page_url: HttpUrl
     note: str | None = None
+    # Shown beside the source link when the licence asks for attribution,
+    # e.g. "Richard Kelly, CC BY 4.0" for a Wikimedia Commons photo.
+    credit: str | None = None
     approved_by: str | None = None
     approved_at: date | None = None
 
@@ -145,7 +148,14 @@ def load_photo_sources(path: Path) -> list[PhotoSource]:
 
 
 def write_photo_sources(path: Path, sources: list[PhotoSource]) -> None:
-    payload = {"photos": [source.model_dump(mode="json") for source in sources]}
+    # A photo with no author credit (a council or directory photo) leaves the
+    # field out, so older entries keep their shape.
+    payload = {
+        "photos": [
+            source.model_dump(mode="json", exclude={"credit"} if source.credit is None else None)
+            for source in sources
+        ]
+    }
     path.write_text(
         "# Photos found outside the council pages, for rooms whose verified record has\n"
         "# none. Each names the page it appears on; only approved entries are used.\n"
