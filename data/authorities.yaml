@@ -589,7 +589,7 @@
     and registrar booking are on westminster.gov.uk.
 
 # --------------------------------------------------------------------------- #
-# West Midlands (region: west-midlands): the seven metropolitan boroughs.
+# Midlands (region: midlands). West Midlands: the seven metropolitan boroughs.
 # Every URL below was fetched on 2026-12-22 and returned real content, except
 # Solihull's, which answer automated clients with HTTP 503 (Retry-After) but
 # load in a browser; they were confirmed there on the same day.
@@ -597,7 +597,7 @@
 
 - id: birmingham
   name: Birmingham City Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships
   fees_page_urls:
     - https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
@@ -614,7 +614,7 @@
 
 - id: coventry
   name: Coventry City Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.coventry.gov.uk/registeroffice
   fees_page_urls:
     - https://www.ceremoniesinsidecoventry.co.uk/fees
@@ -633,7 +633,7 @@
 
 - id: dudley
   name: Dudley Metropolitan Borough Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.dudley.gov.uk/residents/register-office/marriages/
   fees_page_urls:
     - https://www.dudley.gov.uk/residents/register-office/marriages/
@@ -652,7 +652,7 @@
 
 - id: sandwell
   name: Sandwell Metropolitan Borough Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.sandwell.gov.uk/weddings-civil-partnerships
   fees_page_urls:
     - https://www.sandwell.gov.uk/weddings-civil-partnerships/book-ceremony-highfields-house
@@ -665,7 +665,7 @@
 
 - id: solihull
   name: Solihull Metropolitan Borough Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
   fees_page_urls:
     - https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
@@ -684,7 +684,7 @@
 
 - id: walsall
   name: Walsall Metropolitan Borough Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://go.walsall.gov.uk/births-marriages-and-deaths/marriages-and-civil-partnerships
   fees_page_urls:
     - https://go.walsall.gov.uk/births-marriages-and-deaths/registration-charges
@@ -697,7 +697,7 @@
 
 - id: wolverhampton
   name: City of Wolverhampton Council
-  region: west-midlands
+  region: midlands
   registration_service_url: https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings
   fees_page_urls:
     - https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/venues
@@ -715,3 +715,197 @@
     Rooms are at the Civic Centre (register office, City Suite) and City
     Archives (Oak Room, Rococo Room). Web search summaries showed older figures
     on draft pages; only the pages listed here are used.
+
+# West Midlands region, outside the metropolitan county. Every URL below
+# was fetched on 2026-12-23 and returned the page named.
+
+- id: herefordshire
+  name: Herefordshire Council
+  region: midlands
+  registration_service_url: https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/
+  fees_page_urls:
+    - https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/
+  notes: >-
+    The council's own pages say the register office moved to Gardner Hall,
+    Venns Lane, Hereford, in March 2026.
+
+- id: shropshire
+  name: Shropshire Council
+  region: midlands
+  registration_service_url: https://next.shropshire.gov.uk/births-deaths-and-ceremonies/
+  fees_page_urls:
+    - https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/
+  info_page_urls:
+    - https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/
+  notes: >-
+    The council's pages are on next.shropshire.gov.uk; the old
+    shropshire.gov.uk addresses redirect there.
+
+- id: staffordshire
+  name: Staffordshire County Council
+  region: midlands
+  registration_service_url: https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies
+  fees_page_urls:
+    - https://staffordshireceremonies.co.uk/fees-charges/
+  booking_page_urls:
+    - https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies/booking-ceremony
+  info_page_urls:
+    - https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices
+  notes: >-
+    Fees are published on the council's "Staffordshire Ceremonies" site, a
+    non-.gov.uk domain that the council's booking page links to.
+
+- id: stoke-on-trent
+  name: Stoke-on-Trent City Council
+  region: midlands
+  registration_service_url: https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent
+  fees_page_urls:
+    - https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2
+  booking_page_urls:
+    - https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/43/book_one_of_our_venues
+
+- id: telford-and-wrekin
+  name: Telford & Wrekin Council
+  region: midlands
+  registration_service_url: https://www.telford.gov.uk/registration-services-and-bereavement/marriage-and-civil-partnerships/
+  fees_page_urls:
+    - https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/
+  info_page_urls:
+    - https://www.telford.gov.uk/about-my-council/find-a-council-building/register-office/
+
+- id: warwickshire
+  name: Warwickshire County Council
+  region: midlands
+  registration_service_url: https://ceremonies.warwickshire.gov.uk/
+  fees_page_urls:
+    - https://ceremonies.warwickshire.gov.uk/fees/fees-1
+  info_page_urls:
+    - https://ceremonies.warwickshire.gov.uk/homepage/9/registration-office-ceremony-rooms
+  notes: >-
+    The council's "Ceremonies in Warwickshire" site; warwickshire.gov.uk
+    ceremony links redirect to it.
+
+- id: worcestershire
+  name: Worcestershire County Council
+  region: midlands
+  registration_service_url: https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites
+  fees_page_urls:
+    - https://www.worcestershire.gov.uk/ceremonies/ceremony-fees
+  notes: >-
+    Its booking portal (registrarsconnect.co.uk) disallows automated clients
+    in robots.txt, so it is not listed.
+
+# --------------------------------------------------------------------------- #
+# East Midlands. Every URL below was fetched on 2026-12-23 and returned the
+# page named, except Leicestershire's and Leicester's, which answer automated
+# clients with HTTP 403 (bot protection); they are saved by hand from a browser.
+# --------------------------------------------------------------------------- #
+
+- id: derby
+  name: Derby City Council
+  region: midlands
+  registration_service_url: https://www.derby.gov.uk/community-and-living/marriages/
+  fees_page_urls:
+    - https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/
+  info_page_urls:
+    - https://www.derby.gov.uk/community-and-living/marriages/marriage-arrangement-ceremonies/
+
+- id: derbyshire
+  name: Derbyshire County Council
+  region: midlands
+  registration_service_url: https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx
+  fees_page_urls:
+    - https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx
+  info_page_urls:
+    - https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/register-office-weddings/register-office-weddings.aspx
+    - https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx
+  notes: >-
+    The council publishes fees for approved venues only; for its register
+    office and registration office ceremony rooms it says to contact the
+    office for the fee.
+
+- id: leicester
+  name: Leicester City Council
+  region: midlands
+  registration_service_url: https://leicester.gov.uk/your-community/births-marriages-and-deaths/marriages-and-civil-partnerships/
+  fees_page_urls:
+    - https://leicester.gov.uk/your-community/births-marriages-and-deaths/marriages-and-civil-partnerships/what-will-our-ceremony-cost
+  notes: >-
+    Answers automated clients with HTTP 403 (Cloudflare); pages are saved
+    from a browser and imported with fetch-import.
+
+- id: leicestershire
+  name: Leicestershire County Council
+  region: midlands
+  registration_service_url: https://www.leicestershire.gov.uk/registrars/marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://www.leicestershire.gov.uk/registrars/marriages-and-civil-partnerships/fees
+  notes: >-
+    Answers automated clients with HTTP 403 (even robots.txt); pages are
+    saved from a browser and imported with fetch-import.
+
+- id: lincolnshire
+  name: Lincolnshire County Council
+  region: midlands
+  registration_service_url: https://www.lincolnshire.gov.uk/ceremonies
+  fees_page_urls:
+    - https://www.lincolnshire.gov.uk/homepage/191/ceremony-types
+    - https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office
+    - https://www.lincolnshire.gov.uk/directory-record/80656/gainsborough-registration-office-richmond-house
+    - https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house
+    - https://www.lincolnshire.gov.uk/directory-record/80658/holmeleigh-horncastle-registration-office
+    - https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house
+    - https://www.lincolnshire.gov.uk/directory-record/80660/long-sutton-registration-office-trafalgar-suite
+    - https://www.lincolnshire.gov.uk/directory-record/80661/the-william-wilson-suite-louth-register-office
+    - https://www.lincolnshire.gov.uk/directory-record/80662/the-handsley-room-skegness-registration-office
+    - https://www.lincolnshire.gov.uk/directory-record/80663/council-chamber-sleaford-registration-office
+    - https://www.lincolnshire.gov.uk/directory-record/80664/the-tulip-room-spalding-registration-office
+    - https://www.lincolnshire.gov.uk/directory-record/80665/the-new-welland-room-stamford-registration-office
+  booking_page_urls:
+    - https://lincolnshire.ceremonies.registrars.bookinglab.co.uk/start
+  notes: >-
+    Each registration office's room and fees are on its own venue-directory
+    page. The Usher Gallery is a council venue, not a registration office.
+
+- id: north-northamptonshire
+  name: North Northamptonshire Council
+  region: midlands
+  registration_service_url: https://www.northnorthants.gov.uk/marriage-and-civil-partnerships
+  fees_page_urls:
+    - https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees
+
+- id: nottingham
+  name: Nottingham City Council
+  region: midlands
+  registration_service_url: https://www.nottinghamcity.gov.uk/registrar
+  fees_page_urls:
+    - https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/
+  notes: >-
+    The register office holds ceremonies at the Council House. The full fee
+    list for 2026-28 is also a Word document linked from the registrar page.
+
+- id: nottinghamshire
+  name: Nottinghamshire County Council
+  region: midlands
+  registration_service_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees
+  fees_page_urls:
+    - https://weddings.nottinghamshire.gov.uk/planning/fees/
+    - https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/fees
+  notes: >-
+    Ceremony fees are on the council's "Nottinghamshire Weddings" site.
+
+- id: rutland
+  name: Rutland County Council
+  region: midlands
+  registration_service_url: https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies
+  fees_page_urls:
+    - https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees
+  info_page_urls:
+    - https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues
+
+- id: west-northamptonshire
+  name: West Northamptonshire Council
+  region: midlands
+  registration_service_url: https://www.westnorthants.gov.uk/weddings-and-civil-partnerships
+  fees_page_urls:
+    - https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees

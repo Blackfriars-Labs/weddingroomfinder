@@ -1,0 +1,300 @@
+{
+  "authority_id": "rutland",
+  "extracted_at": "2026-12-23T11:59:13.858648+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies",
+      "final_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies",
+      "fetched_at": "2026-12-23T11:49:30.039299+00:00",
+      "relative_path": "rutland/2026-12-23/registration_service-births-deaths-ceremonies-ceremonies-marriage-civil-partnersh-7bc9a624.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f2fd5ee9f39bebfa0deb566ee63d77cd25d8a4575f545eca7ee06ab24dad4c78"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "final_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "fetched_at": "2026-12-23T11:49:32.204241+00:00",
+      "relative_path": "rutland/2026-12-23/fees_page-births-deaths-ceremonies-ceremonies-marriage-civil-partnersh-99c132ce.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "843f069e63e294a8cb2ddbde3bfdd9a0b0ff1b4e9453456475894a1c19550a8a"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
+      "final_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
+      "fetched_at": "2026-12-23T11:49:34.364350+00:00",
+      "relative_path": "rutland/2026-12-23/info_page-births-deaths-ceremonies-ceremonies-marriage-civil-partnersh-4a1b0218.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c2ef098f35051d44dd6937842982c3d01e1d0c3d8f817e494a483a0936e5065c"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Register Office ceremony Monday to Wednesday: £74.50",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-room-register-office",
+      "authority_id": "rutland",
+      "room_name": "Register Office",
+      "building_name": "Registration Services Building, Oakham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "seats the couple and two witnesses",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": "https://www.rutland.gov.uk/sites/default/files/styles/wide/public/2025-03/rutland_register_office_01a.jpg?itok=cdL6X_gc",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Catmose Cottage ceremony Monday to Thursday: £345 Friday to Sunday & Bank Holidays: £520",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-room-catmose-cottage",
+      "authority_id": "rutland",
+      "room_name": "Catmose Cottage",
+      "building_name": "Catmose Cottage",
+      "address": "South Street, Oakham",
+      "postcode": "LE15 6HY",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "seats up to 40 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.rutland.gov.uk/sites/default/files/styles/wide/public/2025-03/catmose_cottage_ceremony_room_01a.jpg?itok=MknphEPH",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Sunday"
+      ],
+      "booking_method": null,
+      "notes": "An elegant Georgian drawing room; includes use of the walled garden for photographs. Ceremonies of up to ten guests can be held outside by the summer house."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Our fees, which include a copy of your marriage or civil partnership certificate: Register Office ceremony Monday to Wednesday: £74.50",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-room-register-office-monday-to-wednesday-0dd68742",
+      "room_id": "rutland-room-register-office",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "includes a copy of your marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Catmose Cottage ceremony Monday to Thursday: £345",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-room-catmose-cottage-monday-to-thursday-45a077f2",
+      "room_id": "rutland-room-catmose-cottage",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": "includes a copy of your marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Catmose Cottage ceremony ... Friday to Sunday & Bank Holidays: £520",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-room-catmose-cottage-friday-to-sunday-bank-holidays-e6456520",
+      "room_id": "rutland-room-catmose-cottage",
+      "day_type": "Friday to Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "includes a copy of your marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "To secure your Catmose Cottage booking, you'll need to pay a £115 non-refundable booking fee ... If you amend your ceremony after you've paid your booking fee, you'll need to pay a £65 ceremony amendment fee.",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-booking-terms",
+      "authority_id": "rutland",
+      "deposit_gbp_or_pct": "£115 non-refundable booking fee, deducted from the ceremony fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "65",
+      "cancellation_rules": "If you amend your ceremony within six weeks of the ceremony, you'll need to pay a £150 ceremony amendment fee. If you cancel your ceremony within six weeks of the ceremony, you will be charged the full rate.",
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Licensed venue ceremony Monday to Thursday: £575",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-approved-venue-monday-to-thursday-1a25f714",
+      "authority_id": "rutland",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees",
+      "source_snippet": "Licensed venue ceremony ... Friday to Sunday and Bank Holidays: £715",
+      "fetched_at": "2026-12-23T11:49:32.204241Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rutland-approved-venue-friday-to-sunday-and-bank-holidays-881b0272",
+      "authority_id": "rutland",
+      "day_type": "Friday to Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "715",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Wednesday' for 'Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'Catmose Cottage': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday to Sunday & Bank Holidays' for 'Catmose Cottage': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday to Sunday and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "room 'Register Office': 'bookable_days' differs between https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees (['Monday to Wednesday']) and https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues (['Monday to Wednesday between 10am to 2pm (excluding bank holidays)']); kept the first value",
+    "room 'Register Office' enriched with fields from https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
+    "room 'Catmose Cottage' enriched with fields from https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues"
+  ]
+}

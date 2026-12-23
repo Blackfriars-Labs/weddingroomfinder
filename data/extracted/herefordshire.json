@@ -1,0 +1,488 @@
+{
+  "authority_id": "herefordshire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/",
+      "final_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/",
+      "fetched_at": "2026-12-23T11:47:37.655024+00:00",
+      "relative_path": "herefordshire/2026-12-23/registration_service-community-births-deaths-and-marriages-marriage-and-civil-par-d35ea58d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2c7880a014775dce45f58a8eeb6da00786a1189ea11672c603ee76845b02f2f4"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "final_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "fetched_at": "2026-12-23T11:47:39.762977+00:00",
+      "relative_path": "herefordshire/2026-12-23/fees_page-community-births-deaths-and-marriages-marriage-and-civil-par-8a574888.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7de7b375940ae983483724d94ab5e2a4a88ad68dbcaa7c337f82a792b5b7d839"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Our statutory ceremonies take place at the Hereford Register Office. These ceremonies are very basic, with just the couple, the registrars and two witnesses and no additional guests. The ceremony itself takes around 15 minutes. There is no music, readings or poems.",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-hereford-register-office",
+      "authority_id": "herefordshire",
+      "room_name": "Hereford Register Office",
+      "building_name": "Gardner Hall",
+      "address": "Venns Lane, Hereford",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "These ceremonies are very basic, with just the couple, the registrars and two witnesses and no additional guests.",
+      "capacity_includes": "the couple and two witnesses (plus the registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 15,
+      "bookable_days": [
+        "Monday to Thursday, 9.30am"
+      ],
+      "booking_method": null,
+      "notes": "The Register Office moved in March 2026 and is now at Gardner Hall, Venns Lane, Hereford. Bookings are taken up to six months in advance."
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Gardner Hall consists of two licensed ceremony rooms. The main ceremony room is the Woollard Room, which sits at the heart of the building, and can accommodate up to 70 guests.",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-woollard-room",
+      "authority_id": "herefordshire",
+      "room_name": "The Woollard Room",
+      "building_name": "Gardner Hall",
+      "address": "Venns Lane, Hereford",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "The main ceremony room is the Woollard Room, which sits at the heart of the building, and can accommodate up to 70 guests.",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "A Herefordshire Council venue: the fee covers the venue and the registrars. Only two ceremonies are bookable on Sundays and bank holidays, at 1pm and 2.30pm."
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Directly adjacent is the bright and airy Orangery, which is ideal for a more intimate ceremony with up to 30 guests.",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-orangery",
+      "authority_id": "herefordshire",
+      "room_name": "The Orangery",
+      "building_name": "Gardner Hall",
+      "address": "Venns Lane, Hereford",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "the bright and airy Orangery, which is ideal for a more intimate ceremony with up to 30 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "A Herefordshire Council venue: the fee covers the venue and the registrars, and depends on the number of guests (up to 10, or 11 to 30)."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Hereford Register Office Monday 9.30am, Tuesday 9.30am, Wednesday 9.30am and Thursday 9.30am. £62* This fee is set by central government and is subject to change.",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-hereford-register-office-monday-9-30am-tuesday-9-30am-wednesday-9-30am-a-f133cee8-1b6dfdef",
+      "room_id": "herefordshire-room-hereford-register-office",
+      "day_type": "Monday 9.30am, Tuesday 9.30am, Wednesday 9.30am and Thursday 9.30am.",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "9.30am",
+      "includes": "Statutory ceremony; certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Woollard Room Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday and bank holidays* £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-woollard-room-weekday-monday-to-thursday-cbc6bcbf",
+      "room_id": "herefordshire-room-the-woollard-room",
+      "day_type": "Weekday (Monday to Thursday)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Woollard Room Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday and bank holidays* £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-woollard-room-friday-and-saturday-dbee73c7",
+      "room_id": "herefordshire-room-the-woollard-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "615",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Woollard Room Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday and bank holidays* £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-woollard-room-sunday-and-bank-holidays-012a524d",
+      "room_id": "herefordshire-room-the-woollard-room",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Orangery - up to 10 guests Registrar attendance and venue fee 2026 2027 2028 Monday to Friday 10am to 4pm £250 £265 £280",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-orangery-monday-to-friday-10am-to-4pm-b8201011",
+      "room_id": "herefordshire-room-the-orangery",
+      "day_type": "Monday to Friday 10am to 4pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "250",
+      "time_band": "10am to 4pm",
+      "includes": "Registrar attendance and venue fee; certificates extra; up to 10 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Orangery - from 11 to 30 guests Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £350 £370 £390 Friday and Saturday £380 £400 £420 Sunday and bank holidays* £400 £420 £440",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-orangery-weekday-monday-to-thursday-35bb075c",
+      "room_id": "herefordshire-room-the-orangery",
+      "day_type": "Weekday (Monday to Thursday)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra; from 11 to 30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Orangery - from 11 to 30 guests Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £350 £370 £390 Friday and Saturday £380 £400 £420 Sunday and bank holidays* £400 £420 £440",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-orangery-friday-and-saturday-0c8f7a58",
+      "room_id": "herefordshire-room-the-orangery",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra; from 11 to 30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "The Orangery - from 11 to 30 guests Registrar attendance and venue fee 2026 2027 2028 Weekday (Monday to Thursday) £350 £370 £390 Friday and Saturday £380 £400 £420 Sunday and bank holidays* £400 £420 £440",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-room-the-orangery-sunday-and-bank-holidays-a0cddb6a",
+      "room_id": "herefordshire-room-the-orangery",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "Registrar attendance and venue fee; certificates extra; from 11 to 30 guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "It is your responsibility to ensure that you pay the full correct fee at least three months before your ceremony. ... Booking fee (non-refundable and non-transferable) ... £75 Administration fee / To change the date, time or venue of your ceremony, process of any refunds. £55",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-booking-terms",
+      "authority_id": "herefordshire",
+      "deposit_gbp_or_pct": "£75 booking fee (non-refundable and non-transferable), payable within 72 hours of the booking being confirmed",
+      "balance_due_rule": "Pay the full correct fee at least three months before your ceremony; for ceremonies booked less than three months in advance, pay the full amount at the time of booking.",
+      "amendment_fee_gbp": "55",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Approved venue attendance fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday or bank holiday £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-approved-venue-weekday-monday-to-thursday-5a279155",
+      "authority_id": "herefordshire",
+      "day_type": "Weekday (Monday to Thursday)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Approved venue attendance fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday or bank holiday £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-approved-venue-friday-and-saturday-db1b002f",
+      "authority_id": "herefordshire",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "615",
+      "time_band": null,
+      "includes": "certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Approved venue attendance fee 2026 2027 2028 Weekday (Monday to Thursday) £565 £595 £625 Friday and Saturday £615 £645 £680 Sunday or bank holiday £645 £680 £715",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "herefordshire-approved-venue-sunday-or-bank-holiday-329f1484",
+      "authority_id": "herefordshire",
+      "day_type": "Sunday or bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "certificates extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2026",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday 9.30am, Tuesday 9.30am, Wednesday 9.30am and Thursday 9.30am.' for 'Hereford Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Weekday (Monday to Thursday)' for 'The Woollard Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'The Woollard Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and bank holidays' for 'The Woollard Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday 10am to 4pm' for 'The Orangery': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Weekday (Monday to Thursday)' for 'The Orangery': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'The Orangery': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and bank holidays' for 'The Orangery': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Weekday (Monday to Thursday)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday and Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday or bank holiday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

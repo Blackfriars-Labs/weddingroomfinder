@@ -1,0 +1,758 @@
+{
+  "authority_id": "worcestershire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "final_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "fetched_at": "2026-12-23T11:48:13.342739+00:00",
+      "relative_path": "worcestershire/2026-12-23/registration_service-ceremonies-registration-ceremony-suites-1eeb42cd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "db1e3374b8c3bf2ef3e156186339eabd25f987d16cff0ab84318842eac027449"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "final_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "fetched_at": "2026-12-23T11:48:15.393774+00:00",
+      "relative_path": "worcestershire/2026-12-23/fees_page-ceremonies-ceremony-fees-0c71adb5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2122afe97dc4bc94aa31cab582d71bcbe65c9eafdad4e15e23c93527f693eba6"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "Bromsgrove Registration Office ... The total number of people that can be accommodated in this room is 40.",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-bromsgrove-ceremony-room",
+      "authority_id": "worcestershire",
+      "room_name": "Bromsgrove ceremony room",
+      "building_name": "Bromsgrove Registration Office",
+      "address": "Parkside, Market Street, Bromsgrove, Worcestershire",
+      "postcode": "B61 8DA",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "The total number of people that can be accommodated in this room is 40. This includes the couple, the witnesses, photographers, registrar(s) etc.",
+      "capacity_includes": "the couple, the witnesses, photographers, registrar(s) etc.",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "In the refurbished Parkside School; exit to a landscaped garden for photographs."
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "Evesham Registration Office ... The total number of people that can be accommodated in this room is 60.",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-evesham-ceremony-room",
+      "authority_id": "worcestershire",
+      "room_name": "Evesham ceremony room",
+      "building_name": "Evesham Registration Office",
+      "address": "Oat Street, Evesham, Worcestershire",
+      "postcode": "WR11 4PJ",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "The total number of people that can be accommodated in this room is 60. This includes the couple, the witnesses, photographers, registrar(s) etc.",
+      "capacity_includes": "the couple, the witnesses, photographers, registrar(s) etc.",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "An octagonal, modern room; small courtyard for photographs."
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "Redditch Registration Office ... The total number of people that can be accommodated in this room is 40.",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-redditch-ceremony-room",
+      "authority_id": "worcestershire",
+      "room_name": "Redditch ceremony room",
+      "building_name": "Redditch Registration Office",
+      "address": "29 Easemore Road, Redditch, Worcestershire",
+      "postcode": "B98 8ER",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "The total number of people that can be accommodated in this room is 40. This includes the couple, the witnesses, photographers, registrar(s) etc.",
+      "capacity_includes": "the couple, the witnesses, photographers, registrar(s) etc.",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Purpose-built, with a ceiling window; sheltered courtyard for photographs."
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "The Hive ... The total number of people that can be accommodated in this room is 60.",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-the-glass-room",
+      "authority_id": "worcestershire",
+      "room_name": "The Glass Room",
+      "building_name": "The Hive (Worcester Register Office)",
+      "address": "The Hive, Sawmill Walk, The Butts, Worcester",
+      "postcode": "WR1 3PD",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "The total number of people that can be accommodated in this room is 60. This includes the couple, the witnesses, photographers, registrar(s) etc.",
+      "capacity_includes": "the couple, the witnesses, photographers, registrar(s) etc.",
+      "image_url": "https://www.worcestershire.gov.uk/sites/default/files/2024-12/glass_room_16_0.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "In The Hive (Worcester Library); paid parking nearby; covered walkway for photographs."
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "Statutory ceremonies are £62.00 and only available on Wednesday at the Register Office in Worcester.",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-statutory-ceremony-office-worcester",
+      "authority_id": "worcestershire",
+      "room_name": "Statutory ceremony office, Worcester",
+      "building_name": "Worcester Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-bromsgrove-ceremony-room-monday-to-friday-f1409942",
+      "room_id": "worcestershire-room-bromsgrove-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-bromsgrove-ceremony-room-saturday-fa72e547",
+      "room_id": "worcestershire-room-bromsgrove-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-bromsgrove-ceremony-room-saturday-6877113f",
+      "room_id": "worcestershire-room-bromsgrove-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-evesham-ceremony-room-monday-to-friday-9eaaa438",
+      "room_id": "worcestershire-room-evesham-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-evesham-ceremony-room-saturday-36bd0d87",
+      "room_id": "worcestershire-room-evesham-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-evesham-ceremony-room-saturday-78d3b1dc",
+      "room_id": "worcestershire-room-evesham-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-redditch-ceremony-room-monday-to-friday-4e2b166a",
+      "room_id": "worcestershire-room-redditch-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-redditch-ceremony-room-saturday-e4d6ae1c",
+      "room_id": "worcestershire-room-redditch-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-redditch-ceremony-room-saturday-9d174b3e",
+      "room_id": "worcestershire-room-redditch-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-the-glass-room-monday-to-friday-f93220e0",
+      "room_id": "worcestershire-room-the-glass-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-the-glass-room-saturday-7b5b2557",
+      "room_id": "worcestershire-room-the-glass-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 Wedding type Monday to Friday Saturday Sundays and Bank Holidays Classic - Registration Suites £270 £310 Not available Fully Enhanced - Registration Suites Not available £360 Not available",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-the-glass-room-saturday-c0c0f26f",
+      "room_id": "worcestershire-room-the-glass-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Statutory ceremonies are £62.00 and only available on Wednesday at the Register Office in Worcester.",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-room-statutory-ceremony-office-worcester-wednesday-c12e749e",
+      "room_id": "worcestershire-room-statutory-ceremony-office-worcester",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "A deposit is taken at the time of booking and if booking more than 12 months in advance, an advanced booking fee is also required. The remaining balance of your fee is due 3 months before the date of your ceremony.",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-booking-terms",
+      "authority_id": "worcestershire",
+      "deposit_gbp_or_pct": "A deposit is taken at the time of booking; an advanced booking fee applies if booking more than 12 months in advance",
+      "balance_due_rule": "The remaining balance of your fee is due 3 months before the date of your ceremony.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-monday-to-friday-9237e909",
+      "authority_id": "worcestershire",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-saturday-228c0d5a",
+      "authority_id": "worcestershire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-sundays-and-bank-holidays-d4f42565",
+      "authority_id": "worcestershire",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": "Classic ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-monday-to-friday-76dfd305",
+      "authority_id": "worcestershire",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-saturday-7a4851f1",
+      "authority_id": "worcestershire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/ceremony-fees",
+      "source_snippet": "2026 to 2027 ... Classic - Approved Venues £575 £635 £700 Fully Enhanced - Approved Venues £645 £675 £720",
+      "fetched_at": "2026-12-23T11:48:15.393774Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "worcestershire-approved-venue-sundays-and-bank-holidays-e657539f",
+      "authority_id": "worcestershire",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": "Fully Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Bromsgrove ceremony room': 'notes' differs between https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites ('In the refurbished Parkside School; exit to a landscaped garden for photographs.') and https://www.worcestershire.gov.uk/ceremonies/ceremony-fees (\"Registration Suites fees apply to each of the council's registration ceremony suites.\"); kept the first value",
+    "room 'Evesham ceremony room': 'notes' differs between https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites ('An octagonal, modern room; small courtyard for photographs.') and https://www.worcestershire.gov.uk/ceremonies/ceremony-fees (\"Registration Suites fees apply to each of the council's registration ceremony suites.\"); kept the first value",
+    "room 'Redditch ceremony room': 'notes' differs between https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites ('Purpose-built, with a ceiling window; sheltered courtyard for photographs.') and https://www.worcestershire.gov.uk/ceremonies/ceremony-fees (\"Registration Suites fees apply to each of the council's registration ceremony suites.\"); kept the first value",
+    "room 'The Glass Room': 'notes' differs between https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites ('In The Hive (Worcester Library); paid parking nearby; covered walkway for photographs.') and https://www.worcestershire.gov.uk/ceremonies/ceremony-fees (\"Registration Suites fees apply to each of the council's registration ceremony suites.\"); kept the first value"
+  ]
+}

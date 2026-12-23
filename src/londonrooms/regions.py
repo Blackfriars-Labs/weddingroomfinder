@@ -1,4 +1,4 @@
-"""The regions the site covers: London, and the West Midlands to come.
+"""The regions the site covers: London, and the Midlands to come.
 
 Each authority in ``data/authorities.yaml`` belongs to one region (London when
 it does not say). A region lists every council it must cover, so a council left
@@ -103,19 +103,47 @@ LONDON = Region(
     area_suffix=" London",
 )  # fmt: skip
 
-WEST_MIDLANDS = Region(
-    id="west-midlands",
-    name="the West Midlands",
-    # The seven metropolitan boroughs of the West Midlands county.
+#: The West Midlands and East Midlands regions (ONS), as one site region.
+MIDLANDS = Region(
+    id="midlands",
+    name="the Midlands",
     authority_ids=frozenset(
-        {"birmingham", "coventry", "dudley", "sandwell", "solihull", "walsall", "wolverhampton"}
+        {
+            # West Midlands: the metropolitan county's seven boroughs...
+            "birmingham",
+            "coventry",
+            "dudley",
+            "sandwell",
+            "solihull",
+            "walsall",
+            "wolverhampton",
+            # ...and the councils around it.
+            "herefordshire",
+            "shropshire",
+            "staffordshire",
+            "stoke-on-trent",
+            "telford-and-wrekin",
+            "warwickshire",
+            "worcestershire",
+            # East Midlands.
+            "derby",
+            "derbyshire",
+            "leicester",
+            "leicestershire",
+            "lincolnshire",
+            "north-northamptonshire",
+            "nottingham",
+            "nottinghamshire",
+            "rutland",
+            "west-northamptonshire",
+        }
     ),
-    map_centre=(52.4862, -1.8904, 10),
-    adjective="West Midlands",
-    possessive="the West Midlands'",
+    map_centre=(52.75, -1.55, 8),
+    adjective="Midlands",
+    possessive="the Midlands'",
 )
 
-REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, WEST_MIDLANDS)}
+REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS)}
 
 #: Regions the live site publishes beside London. A region is added here on
 #: launch day; until then `londonrooms site build --region <id>` previews it.

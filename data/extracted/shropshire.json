@@ -1,0 +1,278 @@
+{
+  "authority_id": "shropshire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/",
+      "final_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/",
+      "fetched_at": "2026-12-23T11:47:41.747434+00:00",
+      "relative_path": "shropshire/2026-12-23/registration_service-births-deaths-and-ceremonies-78ce7077.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "60e0ae72a8972847c40cc8ed660fc710c498ca5134809f5328f72393944ec376"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "final_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "fetched_at": "2026-12-23T11:47:43.853608+00:00",
+      "relative_path": "shropshire/2026-12-23/fees_page-births-deaths-and-ceremonies-registration-services-our-fees--7a5269a5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2f19ac9f744140098b633497ad807a761f00771fb63509d3644399c89e65a700"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/",
+      "final_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/",
+      "fetched_at": "2026-12-23T11:47:45.828209+00:00",
+      "relative_path": "shropshire/2026-12-23/info_page-births-deaths-and-ceremonies-our-ceremony-rooms-64ff9740.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9354ca346cb2549aac973f19de85b90224f3f1b58d0e03894b037904cd17e6fe"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "Basic statutory 2+2 (registrars office in Shrewsbury on a Wednesday) Total cost (to include two certificates) £87",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-registrars-office-shrewsbury",
+      "authority_id": "shropshire",
+      "room_name": "Registrars office, Shrewsbury",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "Traditional at Castle View or in The Ceremony Room at the Guildhall Total cost (to include two certificates) £500",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-castle-view",
+      "authority_id": "shropshire",
+      "room_name": "Castle View",
+      "building_name": "Castle View, Oswestry",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "Traditional at Castle View or in The Ceremony Room at the Guildhall Total cost (to include two certificates) £500",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-the-ceremony-room-at-the-guildhall",
+      "authority_id": "shropshire",
+      "room_name": "The Ceremony Room at the Guildhall",
+      "building_name": "Guildhall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "1 April 2026 - 31 March 2028 ... Basic statutory 2+2 (registrars office in Shrewsbury on a Wednesday) Total cost (to include two certificates) £87",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-registrars-office-shrewsbury-wednesday-98fb0831",
+      "room_id": "shropshire-room-registrars-office-shrewsbury",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "87",
+      "time_band": null,
+      "includes": "Basic statutory 2+2; two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "1 April 2026 - 31 March 2028 ... Traditional at Castle View or in The Ceremony Room at the Guildhall Total cost (to include two certificates) £500",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-castle-view-fee-c2144dea",
+      "room_id": "shropshire-room-castle-view",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "Traditional ceremony; two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "1 April 2026 - 31 March 2028 ... Traditional at Castle View or in The Ceremony Room at the Guildhall Total cost (to include two certificates) £500",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-room-the-ceremony-room-at-the-guildhall-fee-4336ceac",
+      "room_id": "shropshire-room-the-ceremony-room-at-the-guildhall",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "Traditional ceremony; two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "Traditional at Castle View or in The Ceremony Room at the Guildhall Total cost £500 Balance payable (deposit deducted) within three months of the date of your ceremony £250",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-booking-terms",
+      "authority_id": "shropshire",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": "Balance payable (deposit deducted) within three months of the date of your ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/",
+      "source_snippet": "Traditional at an approved venue Total cost (to include two certificates) £650",
+      "fetched_at": "2026-12-23T11:47:43.853608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shropshire-approved-venue-fee-5b126681",
+      "authority_id": "shropshire",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "Traditional; two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Castle View' enriched with fields from https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/",
+    "room 'The Ceremony Room at the Guildhall': 'building_name' differs between https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/our-fees/marriage-and-civil-ceremony-packages/ ('Guildhall') and https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/ ('Guildhall, Shrewsbury'); kept the first value"
+  ]
+}

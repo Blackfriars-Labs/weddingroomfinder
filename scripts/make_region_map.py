@@ -42,17 +42,6 @@ GROUPS: dict[str, tuple[str, str]] = {
     "Northern Ireland": ("northern-ireland", "Northern Ireland"),
 }
 
-#: The councils of the site's current "West Midlands" (the metropolitan county).
-WEST_MIDLANDS_COUNTY = {
-    "Birmingham",
-    "Coventry",
-    "Dudley",
-    "Sandwell",
-    "Solihull",
-    "Walsall",
-    "Wolverhampton",
-}
-
 TOLERANCE = 1800.0  # metres: about a pixel on a map 300 px tall
 MIN_AREA = 40e6  # square metres: islands smaller than this are left out
 SHETLAND = (1_110_000, (110_000, -140_000))  # rings north of this move by this
@@ -146,7 +135,6 @@ def main(lad_path: str, lookup_path: str) -> None:
         for f in json.loads(Path(lookup_path).read_text())["features"]
     }
     by_group: dict[str, list[Ring]] = defaultdict(list)
-    county: list[Ring] = []
     names: dict[str, str] = {}
     for feature in json.loads(Path(lad_path).read_text())["features"]:
         props = feature["properties"]
@@ -154,8 +142,6 @@ def main(lad_path: str, lookup_path: str) -> None:
         names[group_id] = name
         rings = rings_of(feature["geometry"])
         by_group[group_id] += rings
-        if props["LAD25NM"] in WEST_MIDLANDS_COUNTY:
-            county += rings
 
     def outline(rings: list[Ring]) -> list[Ring]:
         merged = [r for r in merge(rings) if area(r) >= MIN_AREA]
@@ -168,7 +154,6 @@ def main(lad_path: str, lookup_path: str) -> None:
         return [r for r in moved if len(r) > 3]
 
     shapes = {group_id: outline(rings) for group_id, rings in by_group.items()}
-    county_shape = outline(county)
     every = [p for rings in shapes.values() for ring in rings for p in ring]
     left, right = min(x for x, _ in every), max(x for x, _ in every)
     bottom, top = min(y for _, y in every), max(y for _, y in every)
@@ -196,19 +181,11 @@ def main(lad_path: str, lookup_path: str) -> None:
                 "london",
             )
         ],
-        "west_midlands_county": path(shifted(county_shape), top),
     }
     out = Path(__file__).resolve().parents[1] / "src" / "londonrooms" / "uk_regions.json"
     out.write_text(json.dumps(payload, indent=1) + "\n", encoding="utf-8")
     sizes = {r["id"]: r["d"].count("L") + r["d"].count("M") for r in payload["regions"]}
-    print(
-        out,
-        out.stat().st_size,
-        "bytes",
-        sizes,
-        "county",
-        payload["west_midlands_county"].count("L"),
-    )
+    print(out, out.stat().st_size, "bytes", sizes)
 
 
 if __name__ == "__main__":
