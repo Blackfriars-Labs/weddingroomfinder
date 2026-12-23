@@ -1,0 +1,484 @@
+{
+  "authority_id": "telford-and-wrekin",
+  "rooms": [
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Marriage, civil partnership, baby naming, and renewal of vows ceremony - The Atrium, and The Wrekin Suite ... The Atrium: up to 10 guests Monday to Thursday 10am - 12 noon £215",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-the-atrium",
+      "authority_id": "telford-and-wrekin",
+      "room_name": "The Atrium",
+      "building_name": "Telford & Wrekin Register Office",
+      "address": "Wellington Civic and Leisure Centre, Tan Bank, Wellington",
+      "postcode": "TF1 1LX",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "The Atrium: up to 10 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ceremonies at The Atrium do not have two certificates automatically added."
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Wrekin Suite: up to 60 guests Mondays to Thursdays 1pm - 4pm £415",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite",
+      "authority_id": "telford-and-wrekin",
+      "room_name": "Wrekin Suite",
+      "building_name": "Telford & Wrekin Register Office",
+      "address": "Wellington Civic and Leisure Centre, Tan Bank, Wellington",
+      "postcode": "TF1 1LX",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Wrekin Suite: up to 60 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "From 6 April 2026 two certificates are automatically added to the ceremony account."
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Statutory marriage/civil partnership (couple plus two witnesses only; price includes one certificate *subject to statutory change) £74.50 from 6 April 2026; Private citizenship ceremonies in the Statutory Room",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-statutory-room",
+      "authority_id": "telford-and-wrekin",
+      "room_name": "Statutory Room",
+      "building_name": "Telford & Wrekin Register Office",
+      "address": "Wellington Civic and Leisure Centre, Tan Bank, Wellington",
+      "postcode": "TF1 1LX",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Statutory marriage/civil partnership (couple plus two witnesses only",
+      "capacity_includes": "the couple plus two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... The Atrium: up to 10 guests Monday to Thursday 10am - 12 noon £215",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-the-atrium-monday-to-thursday-dd0871e6",
+      "room_id": "telford-and-wrekin-room-the-atrium",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "215",
+      "time_band": "10am - 12 noon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... The Atrium ... Friday and Saturday 10am - 12 noon £315",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-the-atrium-friday-and-saturday-62f8c01a",
+      "room_id": "telford-and-wrekin-room-the-atrium",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "315",
+      "time_band": "10am - 12 noon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... The Atrium: up to 10 guests Friday and Saturday 5pm and 6pm £485",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-the-atrium-friday-and-saturday-42cc2ace",
+      "room_id": "telford-and-wrekin-room-the-atrium",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "485",
+      "time_band": "5pm and 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... Wrekin Suite: up to 60 guests Mondays to Thursdays 1pm - 4pm £415",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite-mondays-to-thursdays-839d52c4",
+      "room_id": "telford-and-wrekin-room-wrekin-suite",
+      "day_type": "Mondays to Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "415",
+      "time_band": "1pm - 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... Wrekin Suite ... Friday and Saturday 1pm - 4pm £555",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite-friday-and-saturday-604bfa50",
+      "room_id": "telford-and-wrekin-room-wrekin-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "555",
+      "time_band": "1pm - 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... Wrekin Suite: up to 60 guests Sunday and bank holidays. Bank holiday fee also includes Christmas Eve, New Years' Eve, Good Friday, Easter Sunday and Easter Monday 10am to 4pm £665",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite-sunday-and-bank-holidays-f3d51e2f",
+      "room_id": "telford-and-wrekin-room-wrekin-suite",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "10am to 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... Wrekin Suite: up to 60 guests Friday and Saturday 5pm and 6pm £555",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite-friday-and-saturday-f1426d92",
+      "room_id": "telford-and-wrekin-room-wrekin-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "555",
+      "time_band": "5pm and 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "all fees run from 1 April until 31 March the following year: 2026/2027 - 1 April 2026 to 31 March 2027 ... Wrekin Suite: up to 60 guests Special Days Christmas Day, Boxing Day, New Year’s Day 10am to 4pm £1,000",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-wrekin-suite-special-days-christmas-day-boxing-day-new-year-s-day-5535f222",
+      "room_id": "telford-and-wrekin-room-wrekin-suite",
+      "day_type": "Special Days Christmas Day, Boxing Day, New Year’s Day",
+      "day_type_normalised": null,
+      "amount_gbp": "1000",
+      "time_band": "10am to 4pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Statutory marriage/civil partnership (couple plus two witnesses only; price includes one certificate *subject to statutory change) £74.50 from 6 April 2026",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-room-statutory-room-fee-f523ac54",
+      "room_id": "telford-and-wrekin-room-statutory-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "couple plus two witnesses only; price includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "from 6 April 2026",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "a 15% deposit will be required to secure all non-statutory ceremony bookings. An advanced booking fee of £75 will also apply to all ceremony bookings (excluding Statutory 2+2 ceremonies) made more than 12 months in the future. ... The full ceremony fee needs to be paid no later than 6 weeks prior to the ceremony date.",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-booking-terms",
+      "authority_id": "telford-and-wrekin",
+      "deposit_gbp_or_pct": "15% deposit for all non-statutory ceremony bookings",
+      "balance_due_rule": "The full ceremony fee needs to be paid no later than 6 weeks prior to the ceremony date.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "Deposit and advanced booking fee are non-refundable and non-transferable should you wish to cancel or amend the booking date or venue.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Marriage, civil partnership, baby naming, and renewal of vows ceremony – approved venues 2026/2027 ... Outside venue: Mondays to Thursdays £635",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-approved-venue-mondays-to-thursdays-4773da5f",
+      "authority_id": "telford-and-wrekin",
+      "day_type": "Mondays to Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Marriage, civil partnership, baby naming, and renewal of vows ceremony – approved venues 2026/2027 ... Outside venue: Friday and Saturday £720",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-approved-venue-friday-and-saturday-f716a03e",
+      "authority_id": "telford-and-wrekin",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Marriage, civil partnership, baby naming, and renewal of vows ceremony – approved venues 2026/2027 ... Outside venue: Sundays and bank holidays ... £775",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-approved-venue-sundays-and-bank-holidays-b972f498",
+      "authority_id": "telford-and-wrekin",
+      "day_type": "Sundays and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "775",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Marriage, civil partnership, baby naming, and renewal of vows ceremony – approved venues 2026/2027 ... Outside venue: Special Days Christmas Day, Boxing Day, New Year’s Day £1,200",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:19.626915Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "telford-and-wrekin-approved-venue-special-days-christmas-day-boxing-day-new-year-s-day-73d40645",
+      "authority_id": "telford-and-wrekin",
+      "day_type": "Special Days Christmas Day, Boxing Day, New Year’s Day",
+      "day_type_normalised": null,
+      "amount_gbp": "1200",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

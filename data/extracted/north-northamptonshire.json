@@ -1,0 +1,619 @@
+{
+  "authority_id": "north-northamptonshire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships",
+      "final_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships",
+      "fetched_at": "2026-12-23T11:49:16.835693+00:00",
+      "relative_path": "north-northamptonshire/2026-12-23/registration_service-marriage-and-civil-partnerships-c729d3b3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "219ccf1cf81ece4c00e9d542ad331f78a8f71569526dbc41ae29cd0c3e409611"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "final_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "fetched_at": "2026-12-23T11:49:19.231783+00:00",
+      "relative_path": "north-northamptonshire/2026-12-23/fees_page-marriage-and-civil-partnerships-ceremony-fees-d0b1d058.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c18bd4f40efa2f5678f13a26db772698d431504b8203e0325034d2426d0fd08c"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "authority_id": "north-northamptonshire",
+      "room_name": "Registration Service ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The council publishes one fee table for its Registration Service ceremony rooms and approved venues; ceremonies after 5pm cost extra."
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Intimate Ceremony - Fletton House, Oundle ( couple, 2 witnesses and 6 guests) Wednesdays £364",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-fletton-house-oundle",
+      "authority_id": "north-northamptonshire",
+      "room_name": "Fletton House, Oundle",
+      "building_name": "Fletton House, Oundle",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Intimate Ceremony - Fletton House, Oundle ( couple, 2 witnesses and 6 guests)",
+      "capacity_includes": "couple, 2 witnesses and 6 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesdays"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Tuesdays between 9am to 11am at Wellingborough Registration Office ( Library)",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-wellingborough-registration-office",
+      "authority_id": "north-northamptonshire",
+      "room_name": "Wellingborough Registration Office",
+      "building_name": "Wellingborough Registration Office (Library)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesdays between 9am to 11am"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Wednesdays between 9am to 11am at Kettering Registration office ( Bowling green road)",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-kettering-registration-office",
+      "authority_id": "north-northamptonshire",
+      "room_name": "Kettering Registration Office",
+      "building_name": "Kettering Registration Office",
+      "address": "Bowling Green Road, Kettering",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesdays between 9am to 11am"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-monday-to-thursday-57a33251",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "634",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-friday-summer-season-1-june-57b979c9-fb9c567f",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Friday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "717",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-friday-rest-of-the-year-52e9786d",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Friday - Rest of the year",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "686",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-saturday-summer-season-1-jun-0e7faf83-1805d9e1",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Saturday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "753",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-saturday-rest-of-the-year-5d065c94",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Saturday - Rest of the year",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "712",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-registration-service-ceremony-room-sunday-bank-holidays-and-spe-fe33902e-c9439644",
+      "room_id": "north-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "769",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Intimate Ceremony - Fletton House, Oundle ( couple, 2 witnesses and 6 guests) Fee (Outside the scope of VAT) 2026/27 ... Wednesdays £364",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-fletton-house-oundle-wednesdays-4520c700",
+      "room_id": "north-northamptonshire-room-fletton-house-oundle",
+      "day_type": "Wednesdays",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "364",
+      "time_band": null,
+      "includes": "Intimate Ceremony; includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage or Civil Partnership Registration ... Tuesdays between 9am to 11am at Wellingborough Registration Office ( Library) ... The fee includes the marriage / civil partnership certificate £74.50 full fee",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-wellingborough-registration-office-tuesdays-between-9am-to-11am-1b282ee4",
+      "room_id": "north-northamptonshire-room-wellingborough-registration-office",
+      "day_type": "Tuesdays between 9am to 11am",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9am to 11am",
+      "includes": "Marriage or Civil Partnership Registration; the fee includes the marriage / civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage or Civil Partnership Registration ... Wednesdays between 9am to 11am at Kettering Registration office ( Bowling green road) The fee includes the marriage / civil partnership certificate £74.50 full fee",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-room-kettering-registration-office-wednesdays-between-9am-to-11am-d5b01a41",
+      "room_id": "north-northamptonshire-room-kettering-registration-office",
+      "day_type": "Wednesdays between 9am to 11am",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9am to 11am",
+      "includes": "Marriage or Civil Partnership Registration; the fee includes the marriage / civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "The ceremony fee is payable in full at the time of booking. ... Cancellation, change of date, time and venue to an existing booking £47 ... Over 6 months before the date of the ceremony 100% Between 6 months and 3 months 75% Between 3 months and 30 days 50% Less than 30 days 0%",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-booking-terms",
+      "authority_id": "north-northamptonshire",
+      "deposit_gbp_or_pct": "The ceremony fee is payable in full at the time of booking",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "47",
+      "cancellation_rules": "Refund: over 6 months before the ceremony 100%; between 6 months and 3 months 75%; between 3 months and 30 days 50%; less than 30 days 0%.",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-monday-to-thursday-becb43d3",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "634",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-friday-summer-season-1-june-to-30-september-1f1b6c8d",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Friday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "717",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-friday-rest-of-the-year-771716ec",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Friday - Rest of the year",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "686",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-saturday-summer-season-1-june-to-30-september-b0f4913a",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Saturday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "753",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-saturday-rest-of-the-year-d656612b",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Saturday - Rest of the year",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "712",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or at an approved venue between 8am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:19.231783Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-northamptonshire-approved-venue-sunday-bank-holidays-and-special-dates-e-g-valentine-a444b374-bc5e2de5",
+      "authority_id": "north-northamptonshire",
+      "day_type": "Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "769",
+      "time_band": "between 8am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Thursday' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Friday Summer Season (1 June to 30 September)' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Friday - Rest of the year' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Saturday Summer Season (1 June to 30 September)' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Saturday - Rest of the year' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Wednesdays' for 'Fletton House, Oundle': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Tuesdays between 9am to 11am' for 'Wellingborough Registration Office': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Wednesdays between 9am to 11am' for 'Kettering Registration Office': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday Summer Season (1 June to 30 September)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday - Rest of the year': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday Summer Season (1 June to 30 September)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday - Rest of the year': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "booking terms amendment fee: validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)"
+  ]
+}

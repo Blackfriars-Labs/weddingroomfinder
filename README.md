@@ -175,7 +175,7 @@ londonrooms review reject --authority sutton --id <record-id> \
 
 londonrooms site build             # render site/ from data/verified/ only
 londonrooms site build --out dist
-londonrooms site build --region west-midlands   # also build a region not yet live, under /west-midlands/
+londonrooms site build --region midlands   # also build a region not yet live, under /midlands/
                                     # Contact form: set LONDONROOMS_CONTACT_FORM_URL
                                     # (e.g. https://api.web3forms.com/submit) and
                                     # LONDONROOMS_CONTACT_FORM_ACCESS_KEY in .env. The

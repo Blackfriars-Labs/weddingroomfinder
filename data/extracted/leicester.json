@@ -1,0 +1,771 @@
+{
+  "authority_id": "leicester",
+  "extracted_at": "2026-12-23T12:17:31.315427+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "final_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "fetched_at": "2026-12-23T12:10:01.679948+00:00",
+      "relative_path": "leicester/2026-12-23/fees_page-births-deaths-marriages-and-citizenship-ceremony-fees-and-pa-a3e472a2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "3a61455ab162aeb6567fd82b71aa33643415f81ecc45e60348c8029e10cd9edb"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Room (Town Hall) Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room",
+      "authority_id": "leicester",
+      "room_name": "Oak Room",
+      "building_name": "Town Hall, Leicester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Room (Town Hall) Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room",
+      "authority_id": "leicester",
+      "room_name": "Fountain Room",
+      "building_name": "Town Hall, Leicester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Room (Town Hall) Laurel Room Enhanced ceremony (60 mins) Thursday £380 / Friday £450 Standard ceremony (30 mins) Thursday £190 / Friday £225",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-laurel-room",
+      "authority_id": "leicester",
+      "room_name": "Laurel Room",
+      "building_name": "Town Hall, Leicester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Cherry Room (Register Office) from 6 April 2026 - Wednesday afternoon only £62",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-cherry-room",
+      "authority_id": "leicester",
+      "room_name": "Cherry Room",
+      "building_name": "Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 30,
+      "bookable_days": [
+        "Wednesday afternoon only"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-thursday-252b252f",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-friday-66570801",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-saturday-af590c9f",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-thursday-d170c5ad",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "560",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-friday-298506c3",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Oak Room Enhanced ceremony (60 mins) Thursday £560 / Friday £680 / Saturday £790 Standard ceremony (30 mins) Thursday £280 / Friday £340 / Saturday £395",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-oak-room-saturday-0a073ca5",
+      "room_id": "leicester-room-oak-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-thursday-5a724faf",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "235",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-friday-4626fb45",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-saturday-ac9fe8c1",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-thursday-2f5a102d",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "470",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-friday-963b85e0",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "570",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Fountain Room Enhanced ceremony (60 mins) Thursday £470 / Friday £570 / Saturday £700 Standard ceremony (30 mins) Thursday £235 / Friday £285 / Saturday £350",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-fountain-room-saturday-afdfad2c",
+      "room_id": "leicester-room-fountain-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Laurel Room Enhanced ceremony (60 mins) Thursday £380 / Friday £450 Standard ceremony (30 mins) Thursday £190 / Friday £225",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-laurel-room-thursday-73234d6e",
+      "room_id": "leicester-room-laurel-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Laurel Room Enhanced ceremony (60 mins) Thursday £380 / Friday £450 Standard ceremony (30 mins) Thursday £190 / Friday £225",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-laurel-room-friday-f35b6512",
+      "room_id": "leicester-room-laurel-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "225",
+      "time_band": null,
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Laurel Room Enhanced ceremony (60 mins) Thursday £380 / Friday £450 Standard ceremony (30 mins) Thursday £190 / Friday £225",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-laurel-room-thursday-2c9cda5b",
+      "room_id": "leicester-room-laurel-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "380",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Ceremony room fees ... Laurel Room Enhanced ceremony (60 mins) Thursday £380 / Friday £450 Standard ceremony (30 mins) Thursday £190 / Friday £225",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-laurel-room-friday-033ba096",
+      "room_id": "leicester-room-laurel-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "Enhanced ceremony (60 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Cherry Room (Register Office) from 6 April 2026 - Wednesday afternoon only £62",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-room-cherry-room-wednesday-afternoon-only-edad1313",
+      "room_id": "leicester-room-cherry-room",
+      "day_type": "Wednesday afternoon only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "afternoon",
+      "includes": "Standard ceremony (30 mins)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "A non-refundable deposit is required at the time of booking. The remaining balance must be paid at least 3 months before your ceremony. ... If you cancel within: 6 months or more of the date — you’ll receive a full refund minus your deposit 6 to 8 weeks - 50% refund 8 to 4 weeks - 25% refund less than 4 weeks - no refund",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-booking-terms",
+      "authority_id": "leicester",
+      "deposit_gbp_or_pct": "A non-refundable deposit is required at the time of booking",
+      "balance_due_rule": "The remaining balance must be paid at least 3 months before your ceremony.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "Cancel 6 months or more before: full refund minus your deposit; 6 to 8 weeks: 50% refund; 8 to 4 weeks: 25% refund; less than 4 weeks: no refund.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Registrar attendance at approved venues ... Wednesday or Thursday £520 Friday £685 Saturday £700 Sunday or bank holiday £720",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-approved-venue-wednesday-or-thursday-a29bdfba",
+      "authority_id": "leicester",
+      "day_type": "Wednesday or Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Registrar attendance at approved venues ... Wednesday or Thursday £520 Friday £685 Saturday £700 Sunday or bank holiday £720",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-approved-venue-friday-e35c0e83",
+      "authority_id": "leicester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Registrar attendance at approved venues ... Wednesday or Thursday £520 Friday £685 Saturday £700 Sunday or bank holiday £720",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-approved-venue-saturday-dfd8333f",
+      "authority_id": "leicester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "Registrar attendance at approved venues ... Wednesday or Thursday £520 Friday £685 Saturday £700 Sunday or bank holiday £720",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "leicester-approved-venue-sunday-or-bank-holiday-10d6c65d",
+      "authority_id": "leicester",
+      "day_type": "Sunday or bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "The fees listed below apply until 31 March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "no snapshot for https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/marriages-and-civil-partnerships-leicester",
+    "fee 'Thursday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Oak Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Fountain Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday' for 'Laurel Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Laurel Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday' for 'Laurel Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Laurel Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Wednesday or Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday or bank holiday': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "authority_id": "derbyshire",
+  "rooms": [
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx",
+      "source_snippet": "Small ceremony room Our small ceremony room holds 40 people. On weekdays and Sundays it's available for ceremonies only, but on Saturdays can be used with the Members' Room.",
+      "fetched_at": "2026-12-23T11:48:31.563178Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-room-small-ceremony-room",
+      "authority_id": "derbyshire",
+      "room_name": "Small ceremony room",
+      "building_name": "County Hall, Matlock",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Our small ceremony room holds 40 people.",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Rooms are only available on Saturdays or after 5pm on weekdays; exclusive use. Free parking, disabled access and toilets."
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx",
+      "source_snippet": "Large ceremony room Seating 100 people, our large oak-panelled ceremony room provides a grand yet welcoming space for marriages and partnership ceremonies. This room is available on Saturdays.",
+      "fetched_at": "2026-12-23T11:48:31.563178Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-room-large-ceremony-room",
+      "authority_id": "derbyshire",
+      "room_name": "Large ceremony room",
+      "building_name": "County Hall, Matlock",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Seating 100 people, our large oak-panelled ceremony room",
+      "capacity_includes": "people (seating)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturdays"
+      ],
+      "booking_method": null,
+      "notes": "Rooms are only available on Saturdays or after 5pm on weekdays; exclusive use. Free parking, disabled access and toilets."
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx",
+      "source_snippet": "Council Chamber Our council chamber is a grand and imposing room and is available for ceremonies. It offers tiered crescent seating for up to 250 people.",
+      "fetched_at": "2026-12-23T11:48:31.563178Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-room-council-chamber",
+      "authority_id": "derbyshire",
+      "room_name": "Council Chamber",
+      "building_name": "County Hall, Matlock",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 250,
+      "capacity_source_snippet": "It offers tiered crescent seating for up to 250 people.",
+      "capacity_includes": "people (tiered seating)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Rooms are only available on Saturdays or after 5pm on weekdays; exclusive use. Free parking, disabled access and toilets."
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx",
+      "source_snippet": "Ceremony fees 1 April 2026 to 31 March 2027 Day of ceremony Amount Monday to Thursday £510 Friday £535 Saturday £565 Sunday £626 Bank holiday £647",
+      "fetched_at": "2026-12-23T11:48:23.934448Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-approved-venue-monday-to-thursday-353d6774",
+      "authority_id": "derbyshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "510",
+      "time_band": null,
+      "includes": "These fees do not include certificate costs",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx",
+      "source_snippet": "Ceremony fees 1 April 2026 to 31 March 2027 Day of ceremony Amount Monday to Thursday £510 Friday £535 Saturday £565 Sunday £626 Bank holiday £647",
+      "fetched_at": "2026-12-23T11:48:23.934448Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-approved-venue-friday-5af05031",
+      "authority_id": "derbyshire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": "These fees do not include certificate costs",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx",
+      "source_snippet": "Ceremony fees 1 April 2026 to 31 March 2027 Day of ceremony Amount Monday to Thursday £510 Friday £535 Saturday £565 Sunday £626 Bank holiday £647",
+      "fetched_at": "2026-12-23T11:48:23.934448Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-approved-venue-saturday-3ad4aee6",
+      "authority_id": "derbyshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "These fees do not include certificate costs",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx",
+      "source_snippet": "Ceremony fees 1 April 2026 to 31 March 2027 Day of ceremony Amount Monday to Thursday £510 Friday £535 Saturday £565 Sunday £626 Bank holiday £647",
+      "fetched_at": "2026-12-23T11:48:23.934448Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-approved-venue-sunday-222d351c",
+      "authority_id": "derbyshire",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "626",
+      "time_band": null,
+      "includes": "These fees do not include certificate costs",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/marriage-civil-partnerships.aspx",
+      "source_snippet": "Ceremony fees 1 April 2026 to 31 March 2027 Day of ceremony Amount Monday to Thursday £510 Friday £535 Saturday £565 Sunday £626 Bank holiday £647",
+      "fetched_at": "2026-12-23T11:48:23.934448Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:28.060582Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derbyshire-approved-venue-bank-holiday-c988671d",
+      "authority_id": "derbyshire",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "647",
+      "time_band": null,
+      "includes": "These fees do not include certificate costs",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
