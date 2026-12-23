@@ -96,7 +96,12 @@ _STATIC_DIR = _TEMPLATES_DIR / "static"
 _UK_REGIONS_PATH = Path(__file__).parent / "uk_regions.json"
 
 #: The shape in uk_regions.json that stands for each site region on the map.
-_MAP_SHAPE = {"london": "london", "midlands": "midlands", "north": "north"}
+_MAP_SHAPE = {
+    "london": "london",
+    "midlands": "midlands",
+    "north": "north",
+    "south-east": "south-east",
+}
 
 
 def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, Any] | None:
