@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}WeddingRoomFinder: compare London register office ceremony rooms{% endblock %}</title>
-  <meta name="description" content="{% block description %}{{ site_disclaimer }}{% endblock %}">
+  <title>{% block title %}WeddingRoomFinder: compare {{ region.adjective }} register office ceremony rooms{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ site_disclaimer_for(region) }}{% endblock %}">
   {% if page_path in private_pages %}<meta name="robots" content="noindex">
   {% elif site_url and page_path %}<link rel="canonical" href="{{ site_url }}{{ page_path }}">
   {% endif %}
@@ -18,7 +18,7 @@
   <meta property="og:description" content="{{ self.description() }}">
   {% block share_image %}
   <meta property="og:image" content="{{ site_url }}/static/share-card.png">
-  <meta property="og:image:alt" content="WeddingRoomFinder: compare register office ceremony rooms across London">
+  <meta property="og:image:alt" content="WeddingRoomFinder: compare register office ceremony rooms across {{ region.name }}">
   {% endblock %}
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,7 +38,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container site-header-inner">
-      <a class="brand" href="{{ static_prefix }}/">
+      <a class="brand" href="{{ region_prefix }}/">
         {# The arch from static/weddingroomfinder-logo.svg, drawn inline so
            its colour can follow the light or dark theme. #}
         <svg class="brand-mark" viewBox="8 4 98 96" fill="none" aria-hidden="true" focusable="false">
@@ -51,12 +51,12 @@
         </svg>
         <span class="brand-text">
           <span class="brand-name">WeddingRoomFinder</span>
-          <span class="brand-tagline">London register office rooms, compared</span>
+          <span class="brand-tagline">{{ region.adjective }} register office rooms, compared</span>
         </span>
       </a>
       <nav class="site-nav" aria-label="Main">
-        <a href="{{ static_prefix }}/" data-keeps-search>Compare rooms</a>
-        <a href="{{ static_prefix }}/map/" data-keeps-search>Map</a>
+        <a href="{{ region_prefix }}/" data-keeps-search>Compare rooms</a>
+        <a href="{{ region_prefix }}/map/" data-keeps-search>Map</a>
         <a href="{{ static_prefix }}/guide/" data-keeps-search>How it works</a>
         <a href="{{ static_prefix }}/about/" data-keeps-search>About</a>
         <a href="{{ static_prefix }}/shortlist/" data-keeps-search class="nav-shortlist">Shortlist<span class="nav-count" id="nav-shortlist-count" hidden></span></a>
@@ -72,8 +72,8 @@
     <div class="container footer-grid">
       <div>
         <p class="footer-title">About this data</p>
-        <p>{{ site_disclaimer }}</p>
-        <p><a href="{{ static_prefix }}/guides/">Guides: lowest fees, by area, Saturdays, Sundays, larger weddings, costs</a></p>
+        <p>{{ site_disclaimer_for(region) }}</p>
+        <p><a href="{{ region_prefix }}/guides/">Guides: lowest fees, by area, Saturdays, Sundays, larger weddings, costs</a></p>
         <p><a href="{{ static_prefix }}/about/">About WeddingRoomFinder</a></p>
         {% if site_url %}<p><a href="{{ static_prefix }}/data/">Download the data</a></p>{% endif %}
         {% if contact_form %}<p><a href="{{ static_prefix }}/contact/">Contact us or report a mistake</a></p>{% endif %}

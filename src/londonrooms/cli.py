@@ -64,7 +64,12 @@ from londonrooms.quest import (
 from londonrooms.quest import State as QuestState
 from londonrooms.quest import render as render_quest
 from londonrooms.refresh import refresh_registry
-from londonrooms.regions import regions_with_files
+from londonrooms.regions import (
+    LIVE_EXTRA_REGIONS,
+    LONDON,
+    REGIONS,
+    regions_with_files,
+)
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
     RegistryError,
@@ -988,9 +993,23 @@ def site_build(
     out: Annotated[
         Path | None, typer.Option("--out", help="Directory to write the site into.")
     ] = None,
+    region: Annotated[
+        list[str] | None,
+        typer.Option(
+            "--region",
+            help="Also build this region under /<id>/ (repeatable), e.g. to preview it "
+            "before it goes live. Live regions are always built.",
+        ),
+    ] = None,
 ) -> None:
     """Render the static site from data/verified/ only."""
     settings = get_settings()
+    wanted = [*LIVE_EXTRA_REGIONS, *(r for r in region or [] if r not in LIVE_EXTRA_REGIONS)]
+    unknown = [r for r in wanted if r not in REGIONS or REGIONS[r] is LONDON]
+    if unknown:
+        console.print(f"[red]unknown region(s): {', '.join(unknown)}[/red]")
+        raise typer.Exit(code=1)
+    extra_regions = tuple(REGIONS[r] for r in wanted)
     verified_dir = verified_path or settings.verified_dir
     out_dir = out or settings.site_out_dir
 
@@ -1024,6 +1043,7 @@ def site_build(
             checked=WatchBaseline.load(settings.data_dir / "watch_baseline.json").confirmed_dates(),
             analytics_token=settings.analytics_token,
             indexnow_key=settings.indexnow_key,
+            extra_regions=extra_regions,
         )
     except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
         console.print(f"[red]{exc}[/red]")

@@ -40,6 +40,7 @@ from londonrooms.constants import (
     GOV_UK_PLAN_CEREMONY_URL,
     GUIDE_CHECKED_ON,
     SITE_DISCLAIMER,
+    SITE_DISCLAIMER_TEMPLATE,
 )
 from londonrooms.fee_view import (
     ALL_DAYS,
@@ -77,7 +78,7 @@ from londonrooms.photos import (
     with_photo_sources,
     write_web_photos,
 )
-from londonrooms.regions import LONDON, OTHER_AREA, Region, region_of_authority
+from londonrooms.regions import LONDON, OTHER_AREA, REGIONS, Region, region_of_authority
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
 from londonrooms.room_types import (
@@ -441,10 +442,29 @@ def webpage_structured_data(site_url: str, page_path: str, dates: PageDates) -> 
     }
 
 
-def all_page_dates(data: SiteData, confirmed: dict[str, date]) -> dict[str, PageDates]:
+def all_page_dates(
+    data: SiteData, confirmed: dict[str, date], region: Region = LONDON
+) -> dict[str, PageDates]:
     """Dates for every page built from the data, by clean address. Pages of
-    fixed text (about, privacy, contact) have none."""
-    from londonrooms.guides import GUIDES
+    fixed text (about, privacy, contact) have none. Another region's home,
+    map and guides live under /<region id>/ and it has no data page; council
+    and room pages share the root with London's."""
+    from londonrooms.guides import GUIDES, guides_for
+
+    if region is not LONDON:
+        london_shaped = all_page_dates(data, confirmed)
+        dated: dict[str, PageDates] = {
+            path: value
+            for path, value in london_shaped.items()
+            if path.startswith(("/authorities/", "/rooms/"))
+        }
+        for path in ("/", "/map/", "/guides/"):
+            if path in london_shaped:
+                dated[f"/{region.id}{path}"] = london_shaped[path]
+        if "/" in london_shaped:
+            for guide in guides_for(region):
+                dated[f"/{region.id}/guides/{guide.slug}/"] = london_shaped["/"]
+        return dated
 
     dates: dict[str, PageDates] = {}
     everything = [record for page in data.authorities for record in page.records]
@@ -678,7 +698,8 @@ def load_site_data(
     region: Region = LONDON,
 ) -> SiteData:
     """Read every ``data/verified/<authority>.json`` file of one region into
-    render-ready pages. Files of councils in another region are skipped."""
+    render-ready pages. Files of councils in another region are skipped (one
+    that no region lists belongs to London)."""
     paths = sorted(verified_dir.glob("*.json"))
     if not paths:
         raise SiteError(f"no verified authority files found in {verified_dir}")
@@ -686,8 +707,8 @@ def load_site_data(
     authorities: list[AuthorityPage] = []
     for path in paths:
         authority_id = path.stem
-        other = region_of_authority(authority_id)
-        if other is not None and other is not region:
+        # A council no region lists counts as London's.
+        if (region_of_authority(authority_id) or LONDON) is not region:
             continue
         records = load_verified(verified_dir, authority_id)
         for kind in RECORD_KINDS:
@@ -792,6 +813,9 @@ def _environment() -> Environment:
     env.filters["fee_order"] = _fee_order
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
+        site_disclaimer_for=lambda region: SITE_DISCLAIMER_TEMPLATE.format(
+            councils=region.adjective
+        ),
         room_type_descriptions={t.value: d for t, d in ROOM_TYPE_DESCRIPTIONS.items()},
         room_type_labels={t.value: t.label for t in RoomType},
         gov_uk_marriage_venues_url=GOV_UK_MARRIAGE_VENUES_URL,
@@ -877,20 +901,60 @@ def _fee_order(fees: list[Any]) -> list[Any]:
     return sorted(fees, key=key)
 
 
-def _render_guides(env: Environment, data: SiteData, out_dir: Path) -> None:
-    """The guide pages for common searches (see londonrooms.guides)."""
+def _render_council_pages(env: Environment, data: SiteData, out_dir: Path) -> None:
+    """Every council page and room page of one region, at the site root."""
+    from londonrooms.answers import council_answer, council_faq
+    from londonrooms.guides import GuideRow, qualifying_fees
+
+    on = data.built_on or data.generated_at.date()
+    for page in data.authorities:
+        authority_dir = out_dir / "authorities" / page.authority_id
+        fee_rows = [
+            GuideRow(rp.room, page.authority_id, page.authority.name, fee, rp.fees)
+            for rp in page.rooms
+            for fee in qualifying_fees(rp.fees, on)
+        ]
+        _render(
+            env,
+            "authority.html.jinja",
+            authority_dir / "index.html",
+            site=data,
+            authority=page,
+            answer=council_answer(page, fee_rows),
+            faq=council_faq(page, on),
+            static_prefix="../..",
+        )
+        for room_page in page.rooms:
+            room_dir = out_dir / "rooms" / room_page.room.id
+            _render(
+                env,
+                "room.html.jinja",
+                room_dir / "index.html",
+                site=data,
+                authority=page,
+                room=room_page,
+                static_prefix="../..",
+            )
+
+
+def _render_guides(
+    env: Environment, data: SiteData, out_dir: Path, region: Region = LONDON, up: str = ".."
+) -> None:
+    """The guide pages for common searches (see londonrooms.guides), written
+    under ``out_dir``; ``up`` leads from ``out_dir`` back to the site root."""
     from londonrooms import guides
 
+    region_guides = guides.GUIDES if region is LONDON else guides.guides_for(region)
     on = data.built_on or data.generated_at.date()
     _render(
         env,
         "guides.html.jinja",
         out_dir / "guides" / "index.html",
         site=data,
-        guides=guides.GUIDES,
-        static_prefix="..",
+        guides=region_guides,
+        static_prefix=up,
     )
-    for guide in guides.GUIDES:
+    for guide in region_guides:
         rows_for = {
             "cheapest": guides.cheapest_rows,
             "saturday": guides.saturday_rows,
@@ -900,42 +964,44 @@ def _render_guides(env: Environment, data: SiteData, out_dir: Path) -> None:
         rows = rows_for(data, on) if rows_for else []
         costs = guides.council_costs(data, on) if guide.kind == "cost" else []
         areas = guides.area_rows(data, on) if guide.kind == "area" else []
-        answer = _guide_answer(guide.kind, rows, costs, areas)
+        answer = _guide_answer(guide.kind, rows, costs, areas, region)
         _render(
             env,
             "guide_list.html.jinja",
             out_dir / "guides" / guide.slug / "index.html",
             site=data,
             guide=guide,
-            guides=guides.GUIDES,
+            guides=region_guides,
             rows=rows,
             costs=costs,
             areas=areas,
             answer=answer,
             large_min=guides.LARGE_ROOM_MIN,
-            static_prefix="../..",
+            static_prefix=f"../{up}",
         )
 
 
-def _guide_answer(kind: str, rows: Any, costs: Any, areas: Any) -> str | None:
+def _guide_answer(
+    kind: str, rows: Any, costs: Any, areas: Any, region: Region = LONDON
+) -> str | None:
     """The sentence that opens a guide (see londonrooms.answers)."""
     from londonrooms import answers
     from londonrooms.guides import LARGE_ROOM_MIN
 
     if kind == "cheapest":
-        return answers.lowest_fee_answer(rows, "register office ceremony fee")
+        return answers.lowest_fee_answer(rows, "register office ceremony fee", region)
     if kind == "saturday":
-        return answers.lowest_fee_answer(rows, "Saturday register office ceremony fee")
+        return answers.lowest_fee_answer(rows, "Saturday register office ceremony fee", region)
     if kind == "sunday":
         parts = [
-            answers.lowest_fee_answer(rows, "Sunday register office ceremony fee"),
-            answers.count_answer(rows, "a Sunday ceremony fee"),
+            answers.lowest_fee_answer(rows, "Sunday register office ceremony fee", region),
+            answers.count_answer(rows, "a Sunday ceremony fee", region),
         ]
         return " ".join(p for p in parts if p) or None
     if kind == "large":
-        return answers.largest_room_answer(rows, LARGE_ROOM_MIN)
+        return answers.largest_room_answer(rows, LARGE_ROOM_MIN, region)
     if kind == "cost":
-        return answers.cost_range_answer(costs)
+        return answers.cost_range_answer(costs, region)
     if kind == "area":
         return answers.area_answer(areas)
     return None
@@ -946,6 +1012,16 @@ def _render(env: Environment, template_name: str, out_path: Path, **context: Any
     feeds the canonical link; the 404 page, served at every missing address,
     has none."""
     root: Path | None = env.globals.get("out_root")  # type: ignore[assignment]
+    # Links to the region's own home, map and guides. London's live at the
+    # site root; another region's under /<region id>/.
+    region = env.globals.get("region", LONDON)
+    if "static_prefix" in context and "region_prefix" not in context:
+        prefix = context["static_prefix"]
+        context["region_prefix"] = (
+            f"{prefix}/{region.id}"
+            if isinstance(region, Region) and region is not LONDON
+            else prefix
+        )
     if root is not None and out_path.name == "index.html":
         folder = out_path.parent.relative_to(root).as_posix()
         context.setdefault("page_path", "/" if folder == "." else f"/{folder}/")
@@ -1226,7 +1302,9 @@ def _money_text(value: Decimal | None) -> str | None:
     return text[:-3] if text.endswith(".00") else text
 
 
-def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dict[str, Any]:
+def _room_json(
+    row: IndexRow, local_photos: dict[str, str] | None = None, root: str = ".."
+) -> dict[str, Any]:
     """One room for the pages' scripts (map pop-ups, shortlist): stated values only."""
     money = _money_text
     return {
@@ -1235,9 +1313,9 @@ def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dic
         "authority_id": row.authority_id,
         "authority_name": row.authority_name,
         "area": row.area,
-        # Map pages live in map/, so local photos are one level up.
+        # Map pages live in map/, so local photos are one level up (``root``).
         "image_url": (
-            f"../photos/thumbs/{local_photos[row.room_id]}"
+            f"{root}/photos/thumbs/{local_photos[row.room_id]}"
             if local_photos and row.room_id in local_photos
             else row.image_url
         ),
@@ -1273,7 +1351,7 @@ def _room_json(row: IndexRow, local_photos: dict[str, str] | None = None) -> dic
 
 
 def _map_sites(
-    rows: list[IndexRow], local_photos: dict[str, str] | None = None
+    rows: list[IndexRow], local_photos: dict[str, str] | None = None, root: str = ".."
 ) -> list[dict[str, Any]]:
     """Group pinned rooms by point: one map marker per site, with its lowest day fee."""
     sites: dict[tuple[float, float], list[IndexRow]] = defaultdict(list)
@@ -1303,7 +1381,7 @@ def _map_sites(
                 "lowest_fee_value": float(min(fees)) if fees else None,
                 "only_statutory": only_statutory,
                 "rooms": [
-                    _room_json(row, local_photos)
+                    _room_json(row, local_photos, root)
                     for row in sorted(site_rows, key=lambda r: r.room_name.casefold())
                 ],
             }
@@ -1330,22 +1408,32 @@ def build_site(
     analytics_token: str | None = None,
     indexnow_key: str | None = None,
     region: Region = LONDON,
+    extra_regions: tuple[Region, ...] = (),
 ) -> SiteBuildResult:
     """Render one region's static site into ``out_dir``. Raises :class:`SiteError`.
 
     Councils of other regions in the registry, and their verified files, are
-    left out, so adding a region changes nothing on another region's pages."""
-    registry = Registry(a for a in registry.authorities if a.region == region.id)
-    data = load_site_data(
-        verified_dir,
-        registry,
-        locations=locations,
-        geocode=geocode,
-        room_types=room_types,
-        photo_sources=photo_sources,
-        today=today,
-        region=region,
-    )
+    left out, so adding a region changes nothing on another region's pages.
+
+    Each of ``extra_regions`` gets its own home page, map and guides under
+    /<region id>/; its council and room pages sit beside the first region's,
+    and the shared pages (about, contact, shortlist, sitemap...) cover all."""
+    full_registry = registry
+
+    def region_data(one: Region) -> SiteData:
+        return load_site_data(
+            verified_dir,
+            Registry(a for a in full_registry.authorities if a.region == one.id),
+            locations=locations,
+            geocode=geocode,
+            room_types=room_types,
+            photo_sources=photo_sources,
+            today=today,
+            region=one,
+        )
+
+    data = region_data(region)
+    extras = [(one, region_data(one)) for one in extra_regions]
     env = _environment()
 
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -1363,10 +1451,18 @@ def build_site(
     ):
         if (out_dir / generated).exists():
             shutil.rmtree(out_dir / generated)
+    for other in REGIONS.values():
+        if other is not region and (out_dir / other.id).is_dir():
+            shutil.rmtree(out_dir / other.id)
     # Local web copies of room photos; anything not saved stays on its original URL.
     photos_out = out_dir / "photos"
     if photos is not None:
-        rooms = [room_page.room for page in data.authorities for room_page in page.rooms]
+        rooms = [
+            room_page.room
+            for site_data in (data, *(more for _, more in extras))
+            for page in site_data.authorities
+            for room_page in page.rooms
+        ]
         local_photos = write_web_photos(photos, photos.local_files(rooms), photos_out)
     else:
         local_photos = {}
@@ -1405,6 +1501,8 @@ def build_site(
     env.globals["analytics_script"] = ANALYTICS_SCRIPT
     confirmed = checked or {}
     dates = all_page_dates(data, confirmed)
+    for one, more in extras:
+        dates.update(all_page_dates(more, confirmed, one))
     env.globals["page_dates"] = dates
     env.globals["webpage_structured_data"] = webpage_structured_data
     env.globals["fees_checked_line"] = lambda fees: fees_checked_line(fees, confirmed)
@@ -1472,42 +1570,43 @@ def build_site(
         "shortlist.html.jinja",
         out_dir / "shortlist" / "index.html",
         site=data,
-        rooms_json=[_room_json(row, local_photos) for row in data.index_rows],
+        rooms_json=[
+            _room_json(row, local_photos)
+            for site_data in (data, *(more for _, more in extras))
+            for row in site_data.index_rows
+        ],
         static_prefix="..",
     )
 
-    from londonrooms.answers import council_answer, council_faq
-    from londonrooms.guides import GuideRow, qualifying_fees
+    _render_council_pages(env, data, out_dir)
 
-    on = data.built_on or data.generated_at.date()
-    for page in data.authorities:
-        authority_dir = out_dir / "authorities" / page.authority_id
-        fee_rows = [
-            GuideRow(rp.room, page.authority_id, page.authority.name, fee, rp.fees)
-            for rp in page.rooms
-            for fee in qualifying_fees(rp.fees, on)
-        ]
+    for one, more in extras:
+        env.globals["region"] = one
+        region_dir = out_dir / one.id
         _render(
             env,
-            "authority.html.jinja",
-            authority_dir / "index.html",
-            site=data,
-            authority=page,
-            answer=council_answer(page, fee_rows),
-            faq=council_faq(page, on),
-            static_prefix="../..",
+            "index.html.jinja",
+            region_dir / "index.html",
+            site=more,
+            static_prefix="..",
+            root_dir="../",
         )
-        for room_page in page.rooms:
-            room_dir = out_dir / "rooms" / room_page.room.id
-            _render(
-                env,
-                "room.html.jinja",
-                room_dir / "index.html",
-                site=data,
-                authority=page,
-                room=room_page,
-                static_prefix="../..",
-            )
+        _render(
+            env,
+            "map.html.jinja",
+            region_dir / "map" / "index.html",
+            site=more,
+            map_sites=_map_sites(more.index_rows, local_photos, "../.."),
+            unmapped_rows=[row for row in more.index_rows if row.lat is None],
+            unmapped_json=[
+                _room_json(row, local_photos, "../..") for row in more.index_rows if row.lat is None
+            ],
+            static_prefix="../..",
+            map_root="../..",
+        )
+        _render_guides(env, more, region_dir, one, up="../..")
+        _render_council_pages(env, more, out_dir)
+    env.globals["region"] = region
 
     static_out = out_dir / "static"
     if static_out.exists():

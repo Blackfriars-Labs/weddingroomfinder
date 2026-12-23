@@ -4,7 +4,7 @@
 {% block description %}{{ guide.description }}{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ static_prefix }}/guides/">Guides</a>
+  <a href="{{ region_prefix }}/guides/">Guides</a>
   <span aria-hidden="true">/</span>
   <span aria-current="page">{{ guide.title }}</span>
 </nav>
@@ -108,7 +108,7 @@
   {% endif %}
   <p class="section-lede">
     Fees shown are those valid when this page was built. Fees for venues that also charge their own hire are left
-    out, as their total is not published. <a href="{{ static_prefix }}/">Compare every room</a>, or pick a date there to see each room's fee for that day.
+    out, as their total is not published. <a href="{{ region_prefix }}/">Compare every room</a>, or pick a date there to see each room's fee for that day.
   </p>
 </section>
 
@@ -116,7 +116,7 @@
   <h2>More guides</h2>
   <ul class="guide-list">
     {% for other in guides if other.slug != guide.slug %}
-    <li><a href="{{ static_prefix }}/guides/{{ other.slug }}/">{{ other.title }}</a></li>
+    <li><a href="{{ region_prefix }}/guides/{{ other.slug }}/">{{ other.title }}</a></li>
     {% endfor %}
     <li><a href="{{ static_prefix }}/guide/">How civil weddings work</a></li>
   </ul>

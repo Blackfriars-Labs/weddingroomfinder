@@ -12,7 +12,7 @@
 {% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ static_prefix }}/" data-keeps-search>All rooms</a>
+  <a href="{{ region_prefix }}/" data-keeps-search>All rooms</a>
   <span aria-hidden="true">/</span>
   <a href="{{ static_prefix }}/authorities/{{ authority.authority_id }}/">{{ authority.authority.name }}</a>
   <span aria-hidden="true">/</span>
@@ -60,7 +60,7 @@
           <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a>
           {% endif %}
           {% if row.lat is not none %}
-          <br><a class="view-on-map" href="{{ static_prefix }}/map/#room={{ r.id }}">View on map</a>
+          <br><a class="view-on-map" href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
           {% endif %}
         </td></tr>
         {% endif %}
