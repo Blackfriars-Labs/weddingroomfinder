@@ -1,0 +1,204 @@
+{
+  "authority_id": "rochdale",
+  "rooms": [
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Having your ceremony at the Red Rose Suite at Rochdale Register Office costs: Tuesday £148.50 plus £39.50 non-refundable booking fee ... You can book a ceremony at Rochdale Register Office at the following times. Tuesday, Thursday and Friday: 9.30am–12noon and 2pm–3.30pm. Saturday: 11.30am–3.45pm",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite",
+      "authority_id": "rochdale",
+      "room_name": "Red Rose Suite",
+      "building_name": "Rochdale Register Office",
+      "address": null,
+      "postcode": "OL16 1XU",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Thursday morning: £74.50 (this is a standard ceremony for the couple and their 2 witnesses only)",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite-thursday-morning-dafe9727",
+      "room_id": "rochdale-room-red-rose-suite",
+      "day_type": "Thursday morning",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "morning",
+      "includes": "standard ceremony for the couple and their 2 witnesses only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Having your ceremony at the Red Rose Suite at Rochdale Register Office costs: Tuesday: £148.50 plus £39.50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite-tuesday-7a1fd43c",
+      "room_id": "rochdale-room-red-rose-suite",
+      "day_type": "Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "148.5",
+      "time_band": null,
+      "includes": "plus £39.50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Having your ceremony at the Red Rose Suite at Rochdale Register Office costs: Thursday afternoon: £148.50 plus £39.50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite-thursday-afternoon-de4c92bf",
+      "room_id": "rochdale-room-red-rose-suite",
+      "day_type": "Thursday afternoon",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "148.5",
+      "time_band": "afternoon",
+      "includes": "plus £39.50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Having your ceremony at the Red Rose Suite at Rochdale Register Office costs: Friday: £180.50 plus £39.50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite-friday-0e3dc711",
+      "room_id": "rochdale-room-red-rose-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "180.5",
+      "time_band": null,
+      "includes": "plus £39.50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "Having your ceremony at the Red Rose Suite at Rochdale Register Office costs: Saturday: £223.50 plus £39.50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-room-red-rose-suite-saturday-20144baa",
+      "room_id": "rochdale-room-red-rose-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "223.5",
+      "time_band": null,
+      "includes": "plus £39.50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies",
+      "source_snippet": "£39.50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:30:28.048866Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:56.391023Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rochdale-booking-terms",
+      "authority_id": "rochdale",
+      "deposit_gbp_or_pct": "£39.50 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [],
+  "room_facts": []
+}

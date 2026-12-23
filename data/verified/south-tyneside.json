@@ -1,0 +1,389 @@
+{
+  "authority_id": "south-tyneside",
+  "rooms": [
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office (Bride, Groom and 2 witnesses) | Wednesday mornings and the first Saturday of each month between April and September | £62",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-register-office",
+      "authority_id": "south-tyneside",
+      "room_name": "Register Office",
+      "building_name": "The Register Office, South Shields",
+      "address": "10 Broughton Road, South Shields, Tyne and Wear",
+      "postcode": "NE33 2RN",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The couple and 2 Witnesses",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday mornings",
+        "first Saturday of each month between April and September"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite (Garden Room) | Monday to Friday | £185",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite-garden-room",
+      "authority_id": "south-tyneside",
+      "room_name": "Barrington Suite (Garden Room)",
+      "building_name": "The Register Office, South Shields",
+      "address": "10 Broughton Road, South Shields, Tyne and Wear",
+      "postcode": "NE33 2RN",
+      "nearest_station": null,
+      "capacity_total": 18,
+      "capacity_source_snippet": "Seats up to 18 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "weekdays",
+        "Saturday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite | Monday to Friday | £340",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite",
+      "authority_id": "south-tyneside",
+      "room_name": "Barrington Suite",
+      "building_name": "The Register Office, South Shields",
+      "address": "10 Broughton Road, South Shields, Tyne and Wear",
+      "postcode": "NE33 2RN",
+      "nearest_station": null,
+      "capacity_total": 48,
+      "capacity_source_snippet": "Seats up to 48 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "weekdays",
+        "Saturday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office (Bride, Groom and 2 witnesses) | Wednesday mornings and the first Saturday of each month between April and September | £62",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-register-office-wednesday-mornings-and-the-first-saturday-of-each-month-f770723e-b2bbba7f",
+      "room_id": "south-tyneside-room-register-office",
+      "day_type": "Wednesday mornings and the first Saturday of each month between April and September",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite (Garden Room) | Monday to Friday | £185",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite-garden-room-monday-to-friday-7a16b0ab",
+      "room_id": "south-tyneside-room-barrington-suite-garden-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "185",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite (Garden Room) | Saturday | £232",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite-garden-room-saturday-3650dd81",
+      "room_id": "south-tyneside-room-barrington-suite-garden-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "232",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite | Monday to Friday | £340",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite-monday-to-friday-03f70515",
+      "room_id": "south-tyneside-room-barrington-suite",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Register Office - Barrington Suite | Saturday | £422",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-room-barrington-suite-saturday-4c4555c9",
+      "room_id": "south-tyneside-room-barrington-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "422",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "Non-refundable ceremony booking fee | All licenced venues | £45. Admin fee to change a ceremony booking | All licenced venues | £35",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-booking-terms",
+      "authority_id": "south-tyneside",
+      "deposit_gbp_or_pct": "£45 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "35",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Little Haven Hotel / Holiday Inn Newcastle South / Hedworth Hall / The Customs House / The Grotto / The Sea Hotel / The New Sundial | Monday to Friday | £519",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-approved-venue-monday-to-friday-95e4d097",
+      "authority_id": "south-tyneside",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "519",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Little Haven Hotel / Holiday Inn Newcastle South / Hedworth Hall / The Customs House / The Grotto / The Sea Hotel / The New Sundial | Saturday | £604",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-approved-venue-saturday-567508be",
+      "authority_id": "south-tyneside",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "604",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Little Haven Hotel / Holiday Inn Newcastle South / Hedworth Hall / The Customs House / The Grotto / The Sea Hotel / The New Sundial | Sunday | £703",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-approved-venue-sunday-577a26dc",
+      "authority_id": "south-tyneside",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "703",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees",
+      "source_snippet": "The Little Haven Hotel / Holiday Inn Newcastle South / Hedworth Hall / The Customs House / The Grotto / The Sea Hotel / The New Sundial | Bank Holiday | £729",
+      "fetched_at": "2026-12-23T16:44:29.065083Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:28.306387Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-tyneside-approved-venue-bank-holiday-ecbd856b",
+      "authority_id": "south-tyneside",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "729",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

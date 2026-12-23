@@ -1,0 +1,650 @@
+{
+  "authority_id": "westmorland-and-furness",
+  "rooms": [
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Traditional ceremonies at Kendal and Penrith Register Offices: Kendal, Monday to Thursday\t£286",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-kendal-register-office-ceremony-room",
+      "authority_id": "westmorland-and-furness",
+      "room_name": "Kendal Register Office ceremony room",
+      "building_name": "Kendal Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Traditional ceremonies at Kendal and Penrith Register Offices: Penrith, Friday\t£155",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-penrith-register-office-ceremony-room",
+      "authority_id": "westmorland-and-furness",
+      "room_name": "Penrith Register Office ceremony room",
+      "building_name": "Penrith Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Ceremonies held at partnership venues: Dock Museum, Barrow. Ceremony rooms, Monday to Thursday\t£400",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-dock-museum",
+      "authority_id": "westmorland-and-furness",
+      "room_name": "Dock Museum",
+      "building_name": "Dock Museum, Barrow-in-Furness",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Statutory ceremonies (excludes booking fee £45, restricted days/times apply)\t£62",
+      "fetched_at": "2026-12-23T16:31:26.775789Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-statutory-ceremony-room",
+      "authority_id": "westmorland-and-furness",
+      "room_name": "Statutory ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The page does not name the room for statutory ceremonies."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Traditional ceremonies at Kendal and Penrith Register Offices: Penrith, Friday\t£155. There are no ceremonies held on Sunday or bank holidays at these venues.",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-penrith-register-office-ceremony-room-friday-6ad642db",
+      "room_id": "westmorland-and-furness-room-penrith-register-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "155",
+      "time_band": null,
+      "includes": "traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Kendal, Monday to Thursday\t£286. There are no ceremonies held on Sunday or bank holidays at these venues.",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-kendal-register-office-ceremony-room-monday-to-thursday-fd08b11b",
+      "room_id": "westmorland-and-furness-room-kendal-register-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "286",
+      "time_band": null,
+      "includes": "traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Kendal, Friday\t£300. There are no ceremonies held on Sunday or bank holidays at these venues.",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-kendal-register-office-ceremony-room-friday-2d241f13",
+      "room_id": "westmorland-and-furness-room-kendal-register-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": "traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Kendal and Penrith, Saturday\t£431. There are no ceremonies held on Sunday or bank holidays at these venues.",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-kendal-register-office-ceremony-room-saturday-cc896782",
+      "room_id": "westmorland-and-furness-room-kendal-register-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "431",
+      "time_band": null,
+      "includes": "traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Kendal and Penrith, Saturday\t£431. There are no ceremonies held on Sunday or bank holidays at these venues.",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-penrith-register-office-ceremony-room-saturday-6fa6e935",
+      "room_id": "westmorland-and-furness-room-penrith-register-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "431",
+      "time_band": null,
+      "includes": "traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Dock Museum, Barrow: Ceremony rooms, Monday to Thursday\t£400",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-dock-museum-monday-to-thursday-16247ecb",
+      "room_id": "westmorland-and-furness-room-dock-museum",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Dock Museum, Barrow: Ceremony rooms, Friday\t£420",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-dock-museum-friday-a119ed41",
+      "room_id": "westmorland-and-furness-room-dock-museum",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Dock Museum, Barrow: Ceremony rooms, Saturday\t£504",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-dock-museum-saturday-d76f12cc",
+      "room_id": "westmorland-and-furness-room-dock-museum",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "504",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Dock Museum, Barrow: Ceremony rooms, Sunday and bank holidays (including VAT)\t£613",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-dock-museum-sunday-and-bank-holidays-including-vat-03aa81f4",
+      "room_id": "westmorland-and-furness-room-dock-museum",
+      "day_type": "Sunday and bank holidays (including VAT)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "613",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Statutory ceremonies (excludes booking fee £45, restricted days/times apply)\t£62",
+      "fetched_at": "2026-12-23T16:31:26.775789Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-room-statutory-ceremony-room-restricted-days-times-apply-5c240de0",
+      "room_id": "westmorland-and-furness-room-statutory-ceremony-room",
+      "day_type": "restricted days/times apply",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes booking fee £45",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Booking fee for statutory/church ceremonies\t£45. Amendments\t£48. Late payment fee - if fees are not paid 12 weeks prior to the ceremony\t£37.40",
+      "fetched_at": "2026-12-23T16:31:26.775789Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-booking-terms",
+      "authority_id": "westmorland-and-furness",
+      "deposit_gbp_or_pct": "£45 booking fee for statutory ceremonies",
+      "balance_due_rule": "fees paid 12 weeks prior to the ceremony (late payment fee £37.40)",
+      "amendment_fee_gbp": "48",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Traditional ceremony, Monday to Thursday\t£644",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-monday-to-thursday-323e49fe",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "644",
+      "time_band": null,
+      "includes": "Traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Traditional ceremony, Friday\t£680",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-friday-7193a9a0",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": "Traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Traditional ceremony, Saturday\t£758",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-saturday-f61df2e3",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "758",
+      "time_band": null,
+      "includes": "Traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Traditional ceremony, Sunday and bank holidays\t£815",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-sunday-and-bank-holidays-6b160330",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "815",
+      "time_band": null,
+      "includes": "Traditional ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Bespoke ceremony, Monday to Thursday\t£743",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-monday-to-thursday-b9c9eb5c",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "743",
+      "time_band": null,
+      "includes": "Bespoke ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Bespoke ceremony, Friday\t£775",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-friday-fa2f09fe",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "775",
+      "time_band": null,
+      "includes": "Bespoke ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Bespoke ceremony, Saturday\t£872",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-saturday-333e1f38",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "872",
+      "time_band": null,
+      "includes": "Bespoke ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved venues: Bespoke ceremony, Sunday and bank holidays\t£981",
+      "fetched_at": "2026-12-23T16:31:22.878025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:29:08.092041Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "westmorland-and-furness-approved-venue-sunday-and-bank-holidays-e6558635",
+      "authority_id": "westmorland-and-furness",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "981",
+      "time_band": null,
+      "includes": "Bespoke ceremony; includes a £135 non-refundable deposit, deducted from the ceremony fee shown",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

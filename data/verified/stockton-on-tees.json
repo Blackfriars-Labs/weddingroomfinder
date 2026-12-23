@@ -1,0 +1,351 @@
+{
+  "authority_id": "stockton-on-tees",
+  "rooms": [
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Statutory Room. Current fees include one certificate. Monday to Friday £74.50",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-statutory-room",
+      "authority_id": "stockton-on-tees",
+      "room_name": "Statutory Room",
+      "building_name": "Stockton Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The room holds 6 people - you and your partner, 2 witnesses and 2 registrars.",
+      "capacity_includes": "the couple and 2 witnesses (6 with the 2 registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday (excluding Bank Holidays)"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Nightingale Suite. Current fees include one certificate.",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-nightingale-suite",
+      "authority_id": "stockton-on-tees",
+      "room_name": "Nightingale Suite",
+      "building_name": "Stockton Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday (excluding Bank Holidays)"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Statutory Room. Current fees include one certificate. Monday to Friday £74.50",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-statutory-room-monday-to-friday-3695e9d9",
+      "room_id": "stockton-on-tees-room-statutory-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Nightingale Suite. Current fees include one certificate. Monday to Thursday £270",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-nightingale-suite-monday-to-thursday-a89d0609",
+      "room_id": "stockton-on-tees-room-nightingale-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Nightingale Suite. Current fees include one certificate. Friday £311",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-nightingale-suite-friday-09544a8a",
+      "room_id": "stockton-on-tees-room-nightingale-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "311",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony in the Register Office - Nightingale Suite. Current fees include one certificate. Saturday £361",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-room-nightingale-suite-saturday-7df05cc6",
+      "room_id": "stockton-on-tees-room-nightingale-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "361",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Ceremony booking fee (non-refundable) £55",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-booking-terms",
+      "authority_id": "stockton-on-tees",
+      "deposit_gbp_or_pct": "£55 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Registrars' attendance at Approved Premise Venues. Excluding room hire cost. Current fees include one certificate. Monday to Thursday £519",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-approved-venue-monday-to-thursday-a967d1ac",
+      "authority_id": "stockton-on-tees",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "519",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Registrars' attendance at Approved Premise Venues. Excluding room hire cost. Current fees include one certificate. Friday £582",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-approved-venue-friday-1cba25b1",
+      "authority_id": "stockton-on-tees",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "582",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Registrars' attendance at Approved Premise Venues. Excluding room hire cost. Current fees include one certificate. Saturday £693",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-approved-venue-saturday-82121991",
+      "authority_id": "stockton-on-tees",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "693",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Registrars' attendance at Approved Premise Venues. Excluding room hire cost. Current fees include one certificate. Sunday £751",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-approved-venue-sunday-05aa0057",
+      "authority_id": "stockton-on-tees",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "751",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony",
+      "source_snippet": "Registrars' attendance at Approved Premise Venues. Excluding room hire cost. Current fees include one certificate. Bank Holiday £751",
+      "fetched_at": "2026-12-23T16:44:28.964765Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:42.571249Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockton-on-tees-approved-venue-bank-holiday-0a81f579",
+      "authority_id": "stockton-on-tees",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "751",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

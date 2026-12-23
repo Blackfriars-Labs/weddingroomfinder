@@ -1,0 +1,287 @@
+{
+  "authority_id": "rotherham",
+  "rooms": [
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/premium-ceremonies/2",
+      "source_snippet": "Our statutory marriage and civil partnership ceremonies are held at the Register Office in Riverside House, Main Street, Rotherham, S60 1AE on Tuesday afternoons. Share your ceremony with a maximum of 4 guests (two must be the legal witnesses, this number also includes babies and children). Register office ceremonies do not include any music or readings.",
+      "fetched_at": "2026-12-23T16:34:07.789333Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-room-register-office-riverside-house",
+      "authority_id": "rotherham",
+      "room_name": "Register Office, Riverside House",
+      "building_name": "Riverside House",
+      "address": "Main Street, Rotherham",
+      "postcode": "S60 1AE",
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "a maximum of 4 guests (two must be the legal witnesses, this number also includes babies and children)",
+      "capacity_includes": "the couple and 4 guests including the witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday afternoons"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Clifton Park Museum - All marriage and civil partnership fees include one certificate",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-room-clifton-park-museum",
+      "authority_id": "rotherham",
+      "room_name": "Clifton Park Museum",
+      "building_name": "Clifton Park Museum",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Register Office ceremonies - All marriage and civil partnership fees include one certificate. Statutory Marriage / Civil Partnership - Riverside House\t74.50",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-room-register-office-riverside-house-fee-b6f1869f",
+      "room_id": "rotherham-room-register-office-riverside-house",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Clifton Park Museum - All marriage and civil partnership fees include one certificate. Statutory Marriage / Civil Partnership\tThursday AM only\t191.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-room-clifton-park-museum-thursday-am-only-16b7262f",
+      "room_id": "rotherham-room-clifton-park-museum",
+      "day_type": "Thursday AM only",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "191",
+      "time_band": "AM",
+      "includes": "statutory ceremony; one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Clifton Park Museum - All marriage and civil partnership fees include one certificate. Premium Marriage / Civil Partnership\tPer ceremony\t350.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-room-clifton-park-museum-per-ceremony-b49437ac",
+      "room_id": "rotherham-room-clifton-park-museum",
+      "day_type": "Per ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": "premium ceremony; one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Booking fee\t42.00. Administration fee\t42.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-booking-terms",
+      "authority_id": "rotherham",
+      "deposit_gbp_or_pct": "£42 booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "42",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Approved Venue - All marriage and civil partnership fees include one certificate. Marriage / Civil Partnership\tMonday to Friday\t398.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-approved-venue-monday-to-friday-bda9797d",
+      "authority_id": "rotherham",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "398",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Approved Venue - All marriage and civil partnership fees include one certificate. Marriage / Civil Partnership\tSaturday\t447.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-approved-venue-saturday-8ee1150c",
+      "authority_id": "rotherham",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "447",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Approved Venue - All marriage and civil partnership fees include one certificate. Marriage / Civil Partnership\tSunday\t447.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-approved-venue-sunday-cc084288",
+      "authority_id": "rotherham",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "447",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges",
+      "source_snippet": "Approved Venue - All marriage and civil partnership fees include one certificate. Marriage / Civil Partnership\tBank holiday and 18:00 - 20:00\t550.00",
+      "fetched_at": "2026-12-23T16:34:10.253685Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:28.563665Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rotherham-approved-venue-bank-holiday-and-18-00-20-00-fef7715b",
+      "authority_id": "rotherham",
+      "day_type": "Bank holiday and 18:00 - 20:00",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "18:00 - 20:00",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Registration Service Fees from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

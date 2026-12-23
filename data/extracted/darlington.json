@@ -1,6 +1,6 @@
 {
   "authority_id": "darlington",
-  "extracted_at": "2026-12-23T16:51:17.033293+00:00",
+  "extracted_at": "2026-12-23T17:31:18.409314+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -171,13 +171,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "darlington-room-statutory-marriage-room-fee-933fbcf6",
+      "id": "darlington-room-statutory-marriage-room-fee-5038c844",
       "room_id": "darlington-room-statutory-marriage-room",
       "day_type": null,
       "day_type_normalised": null,
-      "amount_gbp": "142",
+      "amount_gbp": "62.0",
       "time_band": null,
-      "includes": "includes a £55 booking fee and two marriage certificates",
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -195,13 +195,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "darlington-room-council-chamber-foyer-fee-0f3ae76e",
+      "id": "darlington-room-council-chamber-foyer-fee-4c96bbce",
       "room_id": "darlington-room-council-chamber-foyer",
       "day_type": null,
       "day_type_normalised": null,
-      "amount_gbp": "255",
+      "amount_gbp": "175.0",
       "time_band": null,
-      "includes": "includes a £55 booking fee and two marriage certificates",
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -219,13 +219,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "darlington-room-oak-room-fee-f6cc6b51",
+      "id": "darlington-room-oak-room-fee-cf1ff31d",
       "room_id": "darlington-room-oak-room",
       "day_type": null,
       "day_type_normalised": null,
-      "amount_gbp": "460",
+      "amount_gbp": "380.0",
       "time_band": null,
-      "includes": "includes a £55 booking fee and two marriage certificates",
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -239,7 +239,7 @@
       "source_snippet": "Less than 3 months of date to ceremony = no refunds; 3 months or more of date to ceremony = refund minus £55.00 booking fee. A provisional booking can be held for three calendars months from the date of enquiry",
       "fetched_at": "2026-12-23T16:49:53.336509Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -247,7 +247,7 @@
       },
       "id": "darlington-booking-terms",
       "authority_id": "darlington",
-      "deposit_gbp_or_pct": "£55 booking fee (included in the price)",
+      "deposit_gbp_or_pct": "£55 booking fee (shown separately from the ceremony fee)",
       "balance_due_rule": null,
       "amendment_fee_gbp": null,
       "cancellation_rules": "3 months or more before: refund minus £55 booking fee; less than 3 months: no refund",
@@ -271,13 +271,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "darlington-approved-venue-fee-90a9f53b",
+      "id": "darlington-approved-venue-any-day-3c0ac79b",
       "authority_id": "darlington",
-      "day_type": null,
+      "day_type": "Any day",
       "day_type_normalised": null,
-      "amount_gbp": "785",
+      "amount_gbp": "705.0",
       "time_band": null,
-      "includes": "includes a £55 booking fee and two marriage certificates",
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -287,6 +287,7 @@
   ],
   "warnings": [
     "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
-    "replaced booking terms with a more complete record from https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf"
+    "replaced booking terms with a more complete record from https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+    "review: 'darlington-booking-terms' (booking_terms) marked needs_recheck by refresh: Booking-fee wording updated: fee now shown separately (owner decision 2026-12-23)"
   ]
 }

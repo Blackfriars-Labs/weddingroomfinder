@@ -1,6 +1,6 @@
 {
   "authority_id": "lancashire",
-  "extracted_at": "2026-12-23T16:49:26.769174+00:00",
+  "extracted_at": "2026-12-23T17:29:01.862081+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -100,13 +100,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "lancashire-room-lancashire-register-office-with-two-witnesses-only-e0439549",
+      "id": "lancashire-room-lancashire-register-office-with-two-witnesses-only-9a5ef4bb",
       "room_id": "lancashire-room-lancashire-register-office",
       "day_type": "with two witnesses only",
       "day_type_normalised": null,
-      "amount_gbp": "124.5",
+      "amount_gbp": "62",
       "time_band": null,
-      "includes": "£62 + £50 non-refundable administration fee + £12.50 certificate fee",
+      "includes": "excludes the £50 non-refundable administration fee and the £12.50 certificate",
       "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-06",
       "valid_to": null,

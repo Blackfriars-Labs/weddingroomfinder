@@ -1,0 +1,323 @@
+{
+  "authority_id": "bolton",
+  "rooms": [
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/2",
+      "source_snippet": "Ceremonies at Bolton Town Hall are held in either the Register Office (for the couple and 2 witnesses) ... the Register Office can be booked on Tuesday mornings at 9.30 am and 10.10 am.",
+      "fetched_at": "2026-12-23T16:29:12.432395Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-register-office",
+      "authority_id": "bolton",
+      "room_name": "Register Office",
+      "building_name": "Bolton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "the Register Office (for the couple and 2 witnesses)",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday mornings at 9.30 am and 10.10 am"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/2",
+      "source_snippet": "the Queen Elizabeth II Room (for the couple and up to 48 guests) ... The Queen Elizabeth II room can be booked on Tuesday, Fridays and Saturdays.",
+      "fetched_at": "2026-12-23T16:29:12.432395Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-queen-elizabeth-ii-room",
+      "authority_id": "bolton",
+      "room_name": "Queen Elizabeth II Room",
+      "building_name": "Bolton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "the Queen Elizabeth II Room (for the couple and up to 48 guests)",
+      "capacity_includes": "the couple and up to 48 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "QEII Civil Marriages Monday to Thursday - £160. All prices include the cost of one marriage certificate. Prices are reviewed annually in April.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-queen-elizabeth-ii-room-monday-to-thursday-4cce3be9",
+      "room_id": "bolton-room-queen-elizabeth-ii-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "160",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "QEII Civil Marriages Friday - £200. All prices include the cost of one marriage certificate. Prices are reviewed annually in April.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-queen-elizabeth-ii-room-friday-25220d0b",
+      "room_id": "bolton-room-queen-elizabeth-ii-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "QEII Civil Marriages Saturday (AM) - £220. All prices include the cost of one marriage certificate. Prices are reviewed annually in April.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-queen-elizabeth-ii-room-saturday-am-62102a38",
+      "room_id": "bolton-room-queen-elizabeth-ii-room",
+      "day_type": "Saturday (AM)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "220",
+      "time_band": "AM",
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "QEII Civil Marriages Saturday (PM) - £270. All prices include the cost of one marriage certificate. Prices are reviewed annually in April.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-room-queen-elizabeth-ii-room-saturday-pm-529f8b72",
+      "room_id": "bolton-room-queen-elizabeth-ii-room",
+      "day_type": "Saturday (PM)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "270",
+      "time_band": "PM",
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/2",
+      "source_snippet": "A provisional booking can be made to secure a date and time in advance of the notice of marriage/civil partnership and is £54 (non-refundable).",
+      "fetched_at": "2026-12-23T16:29:12.432395Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-booking-terms",
+      "authority_id": "bolton",
+      "deposit_gbp_or_pct": "£54 non-refundable provisional booking",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "Outside Venues Civil Marriages and Civil Partnerships Monday to Thursday - £390. All prices include the cost of one marriage certificate.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-approved-venue-monday-to-thursday-b9f3c137",
+      "authority_id": "bolton",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "Outside Venues Civil Marriages and Civil Partnerships Friday - £425. All prices include the cost of one marriage certificate.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-approved-venue-friday-c319dbe6",
+      "authority_id": "bolton",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "Outside Venues Civil Marriages and Civil Partnerships Saturday - £450. All prices include the cost of one marriage certificate.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-approved-venue-saturday-71a57e4f",
+      "authority_id": "bolton",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3",
+      "source_snippet": "Outside Venues Civil Marriages and Civil Partnerships Sunday - £480. All prices include the cost of one marriage certificate.",
+      "fetched_at": "2026-12-23T16:29:14.736098Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:53.201967Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bolton-approved-venue-sunday-b34fdbac",
+      "authority_id": "bolton",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -349,7 +349,7 @@
       "source_snippet": "Our simple ceremonies take place in our ceremony room at Huddersfield Town Hall on Monday mornings, excluding bank holidays, with ceremonies at 10am and 11am. The cost for these ceremonies is currently £62",
       "fetched_at": "2026-12-23T16:32:31.786513Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -573,6 +573,7 @@
     "room 'Ceremony Room, Dewsbury Town Hall' enriched with fields from https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx",
     "fee 'Monday mornings, excluding bank holidays' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
     "fee 'Tuesday to Thursday' for 'Register Office (express ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)",
-    "fee 'Friday' for 'Register Office (express ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+    "fee 'Friday' for 'Register Office (express ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "review: 'kirklees-room-ceremony-room-huddersfield-town-hall-monday-mornings-excluding-bank-holidays-c8a1c3f1' (fee) marked needs_recheck by Project owner: Duplicate of the fees-page Monday-morning simple ceremony (£62)"
   ]
 }

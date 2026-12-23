@@ -1,0 +1,367 @@
+{
+  "authority_id": "newcastle-upon-tyne",
+  "rooms": [
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Register Office\tMonday to Saturday\t£74.50",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-register-office",
+      "authority_id": "newcastle-upon-tyne",
+      "room_name": "Register Office",
+      "building_name": "Newcastle Civic Centre",
+      "address": "Civic Centre, Newcastle upon Tyne",
+      "postcode": "NE1 8QH",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The Register Office holds a maximum of 4 people - the couple marrying or entering into a civil partnership and two witnesses.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday at 9am and 9.30am"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Carliol Room\tMonday to Wednesday\t£155",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-carliol-room",
+      "authority_id": "newcastle-upon-tyne",
+      "room_name": "Carliol Room",
+      "building_name": "Newcastle Civic Centre",
+      "address": "Civic Centre, Newcastle upon Tyne",
+      "postcode": "NE1 8QH",
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "The room holds a maximum of 12 people including: witnesses, guests",
+      "capacity_includes": "people including witnesses and guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday between 9am and 10.30am"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Leazes Room\tMonday to Wednesday\t£255",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-leazes-room",
+      "authority_id": "newcastle-upon-tyne",
+      "room_name": "Leazes Room",
+      "building_name": "Newcastle Civic Centre",
+      "address": "Civic Centre, Newcastle upon Tyne",
+      "postcode": "NE1 8QH",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The room holds a maximum of 50 people including: witnesses, guests",
+      "capacity_includes": "people including witnesses and guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Register Office\tMonday to Saturday\t£74.50",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-register-office-monday-to-saturday-fb218b50",
+      "room_id": "newcastle-upon-tyne-room-register-office",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Carliol Room\tMonday to Wednesday\t£155",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-carliol-room-monday-to-wednesday-8fb3a07d",
+      "room_id": "newcastle-upon-tyne-room-carliol-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "155",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Carliol Room ... Thursday to Friday\t£165",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-carliol-room-thursday-to-friday-289175c2",
+      "room_id": "newcastle-upon-tyne-room-carliol-room",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "165",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Leazes Room\tMonday to Wednesday\t£255",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-leazes-room-monday-to-wednesday-8b03b0cf",
+      "room_id": "newcastle-upon-tyne-room-leazes-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "255",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Leazes Room ... Thursday to Saturday\t£270",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-room-leazes-room-thursday-to-saturday-a86e76a3",
+      "room_id": "newcastle-upon-tyne-room-leazes-room",
+      "day_type": "Thursday to Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Non-refundable booking fee\t£45. Administration fee for requests to change ceremony bookings\t£45. Non-refundable deposit\t£80",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-booking-terms",
+      "authority_id": "newcastle-upon-tyne",
+      "deposit_gbp_or_pct": "£45 non-refundable booking fee; £80 non-refundable deposit",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Approved venue\tMonday to Wednesday\t£555",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-approved-venue-monday-to-wednesday-9c2aee94",
+      "authority_id": "newcastle-upon-tyne",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "555",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Approved venue\tThursday to Saturday\t£650",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-approved-venue-thursday-to-saturday-5ce62f62",
+      "authority_id": "newcastle-upon-tyne",
+      "day_type": "Thursday to Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees",
+      "source_snippet": "Approved venue\tSundays and Bank Holidays\t£750",
+      "fetched_at": "2026-12-23T16:23:46.487166Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:24.192437Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newcastle-upon-tyne-approved-venue-sundays-and-bank-holidays-ca0bb43d",
+      "authority_id": "newcastle-upon-tyne",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
