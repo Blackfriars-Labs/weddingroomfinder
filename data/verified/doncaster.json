@@ -1,0 +1,681 @@
+{
+  "authority_id": "doncaster",
+  "rooms": [
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Standard Ceremony at the Civic Office (strictly 2 witnesses only) **only available on Wednesday** £74.50",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-civic-office-standard-ceremony-room",
+      "authority_id": "doncaster",
+      "room_name": "Civic Office standard ceremony room",
+      "building_name": "Civic Office, Waterdale",
+      "address": null,
+      "postcode": "DN1 3BU",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "strictly 2 witnesses only",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Standard Plus Ceremonies held at Cusworth Hall (up to 30 guests) **only available on Tuesday afternoon** £160",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-standard-plus-ceremony-room-cusworth-hall",
+      "authority_id": "doncaster",
+      "room_name": "Standard Plus ceremony room, Cusworth Hall",
+      "building_name": "Cusworth Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "(up to 30 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday afternoon"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Relocated Ceremonies at Grand Salon, Cusworth Hall ... Grand Salon - up to 50 guests",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-grand-salon",
+      "authority_id": "doncaster",
+      "room_name": "Grand Salon",
+      "building_name": "Cusworth Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Grand Salon - up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Premium ceremonies booked for January to April 2027 are relocated here while the Mansion House is temporarily closed."
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Premium Ceremonies at Priory Place ... Great Kitchen - up to 40 guests",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-great-kitchen",
+      "authority_id": "doncaster",
+      "room_name": "Great Kitchen",
+      "building_name": "3 Priory Place",
+      "address": null,
+      "postcode": "DN1 1AA",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Great Kitchen - up to 40 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Premium Register Office Service at 3 Priory Place from May 2027."
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Premium Ceremonies at Priory Place ... Priory Suite - up to 50 guests",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-priory-suite",
+      "authority_id": "doncaster",
+      "room_name": "Priory Suite",
+      "building_name": "3 Priory Place",
+      "address": null,
+      "postcode": "DN1 1AA",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Priory Suite - up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Premium Register Office Service at 3 Priory Place from May 2027."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Standard Ceremony at the Civic Office (strictly 2 witnesses only) **only available on Wednesday** £74.50 - includes 1 marriage certificate posted after the ceremony, the use of the room and 2 registrars in attendance",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-civic-office-standard-ceremony-room-wednesday-8bbb6aaa",
+      "room_id": "doncaster-room-civic-office-standard-ceremony-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Standard Plus Ceremonies held at Cusworth Hall (up to 30 guests) **only available on Tuesday afternoon** £160 - includes 1 marriage certificate posted after the ceremony, the use of the room and 2 registrars in attendance",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-standard-plus-ceremony-room-cusworth-hall-tuesday-afternoon-befde74c",
+      "room_id": "doncaster-room-standard-plus-ceremony-room-cusworth-hall",
+      "day_type": "Tuesday afternoon",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "160",
+      "time_band": "afternoon",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Grand Salon - Thurs £200",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-grand-salon-thurs-4d1bad6c",
+      "room_id": "doncaster-room-grand-salon",
+      "day_type": "Thurs",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Grand Salon - Friday and Saturday morning £260",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-grand-salon-friday-and-saturday-morning-ede00b8e",
+      "room_id": "doncaster-room-grand-salon",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "260",
+      "time_band": "Saturday morning",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Grand Salon - Saturday afternoon £350",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-grand-salon-saturday-afternoon-1cc62d54",
+      "room_id": "doncaster-room-grand-salon",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": "afternoon",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Sunday by special request - £500",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-grand-salon-sunday-by-special-request-5e98ca97",
+      "room_id": "doncaster-room-grand-salon",
+      "day_type": "Sunday by special request",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Great Kitchen - Thurs £230",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-great-kitchen-thurs-223f3cad",
+      "room_id": "doncaster-room-great-kitchen",
+      "day_type": "Thurs",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Great Kitchen - Friday and Saturday morning £330",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-great-kitchen-friday-and-saturday-morning-c8e38ff7",
+      "room_id": "doncaster-room-great-kitchen",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "330",
+      "time_band": "Saturday morning",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Great Kitchen - Saturday afternoon £420",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-great-kitchen-saturday-afternoon-e2173e9a",
+      "room_id": "doncaster-room-great-kitchen",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "420",
+      "time_band": "afternoon",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Sunday by special request - £500 either room",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-great-kitchen-sunday-by-special-request-0a42ea86",
+      "room_id": "doncaster-room-great-kitchen",
+      "day_type": "Sunday by special request",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Priory Suite - Thurs £200",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-priory-suite-thurs-885c1217",
+      "room_id": "doncaster-room-priory-suite",
+      "day_type": "Thurs",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Priory Suite - Friday and Saturday morning £260",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-priory-suite-friday-and-saturday-morning-8afd9496",
+      "room_id": "doncaster-room-priory-suite",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "260",
+      "time_band": "Saturday morning",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Priory Suite - Saturday afternoon £350",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-priory-suite-saturday-afternoon-5edb83e5",
+      "room_id": "doncaster-room-priory-suite",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": "afternoon",
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Sunday by special request - £500 either room",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-room-priory-suite-sunday-by-special-request-a203483e",
+      "room_id": "doncaster-room-priory-suite",
+      "day_type": "Sunday by special request",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "1 marriage certificate, the use of the room and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Provisional Booking Fee - this is not deducted later from ceremony fees £50. Changes to venue or ceremony date £35. Fees for Register Office ceremonies are required to be paid at least 1 full calendar month prior to the ceremony",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-booking-terms",
+      "authority_id": "doncaster",
+      "deposit_gbp_or_pct": "£50 provisional booking fee (not deducted from ceremony fees)",
+      "balance_due_rule": "at least 1 full calendar month prior to the ceremony",
+      "amendment_fee_gbp": "35",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Registrars attendance at an approved premises - fee includes 1 marriage certificate posted after the ceremony and 2 registrars in attendance. Monday to Thursday £375.00",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-approved-venue-monday-to-thursday-7a53d9bb",
+      "authority_id": "doncaster",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "1 marriage certificate and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Registrars attendance at an approved premises - fee includes 1 marriage certificate posted after the ceremony and 2 registrars in attendance. Friday £420.00",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-approved-venue-friday-974cf3c6",
+      "authority_id": "doncaster",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": "1 marriage certificate and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Registrars attendance at an approved premises - fee includes 1 marriage certificate posted after the ceremony and 2 registrars in attendance. Saturday £500.00",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-approved-venue-saturday-87f76987",
+      "authority_id": "doncaster",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "1 marriage certificate and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage",
+      "source_snippet": "Registrars attendance at an approved premises - fee includes 1 marriage certificate posted after the ceremony and 2 registrars in attendance. Sunday and Bank Holidays £650.00",
+      "fetched_at": "2026-12-23T16:44:28.366671Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:25.545208Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "doncaster-approved-venue-sunday-and-bank-holidays-6230236c",
+      "authority_id": "doncaster",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "1 marriage certificate and 2 registrars in attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "fees are from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

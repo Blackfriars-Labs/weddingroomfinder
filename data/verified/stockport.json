@@ -1,0 +1,459 @@
+{
+  "authority_id": "stockport",
+  "rooms": [
+    {
+      "source_url": "https://www.stockport.gov.uk/town-hall-ceremonies-wedding-breakfasts-receptions",
+      "source_snippet": "Register Office ceremony\tTuesday (morning only): / £74.50\tThe couple, plus 2 witnesses",
+      "fetched_at": "2026-12-23T16:31:03.786570Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-henry-bell-room",
+      "authority_id": "stockport",
+      "room_name": "Henry Bell Room",
+      "building_name": "Stockport Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The couple, plus 2 witnesses",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday mornings only"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/town-hall-ceremonies-wedding-breakfasts-receptions",
+      "source_snippet": "Robert Hyde Room ceremony (including registrars fee)\tMonday to Thursday: / £145 / / Friday: / £175 / / Saturday: / £235 / (morning only)\tThe couple, plus 12 guests",
+      "fetched_at": "2026-12-23T16:31:03.786570Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-robert-hyde-room",
+      "authority_id": "stockport",
+      "room_name": "Robert Hyde Room",
+      "building_name": "Stockport Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 14,
+      "capacity_source_snippet": "The couple, plus 12 guests",
+      "capacity_includes": "the couple and 12 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/town-hall-ceremonies-wedding-breakfasts-receptions",
+      "source_snippet": "Sir A Brumwell Thomas Room ceremony (including registrars fee)\tMonday to Thursday: / £205 / / Friday: / £295 / / Saturday: / £360\tThe couple, plus up to 55 guests",
+      "fetched_at": "2026-12-23T16:31:03.786570Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-sir-a-brumwell-thomas-room",
+      "authority_id": "stockport",
+      "room_name": "Sir A Brumwell Thomas Room",
+      "building_name": "Stockport Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 57,
+      "capacity_source_snippet": "The couple, plus up to 55 guests",
+      "capacity_includes": "the couple and up to 55 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "Use of Henry Bell Room (available on Tuesday mornings only)\t£74.50. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-henry-bell-room-tuesday-mornings-only-f013c313",
+      "room_id": "stockport-room-henry-bell-room",
+      "day_type": "Tuesday mornings only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "morning",
+      "includes": "£40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Robert Hyde Room, inclusive of one marriage or civil partnership certificate, are as follows: Monday to Thursday: £145. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-robert-hyde-room-monday-to-thursday-9845d636",
+      "room_id": "stockport-room-robert-hyde-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "145",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Robert Hyde Room, inclusive of one marriage or civil partnership certificate, are as follows: Friday: £175. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-robert-hyde-room-friday-7fd33912",
+      "room_id": "stockport-room-robert-hyde-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "175",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Robert Hyde Room, inclusive of one marriage or civil partnership certificate, are as follows: Saturday (morning only): £235. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-robert-hyde-room-saturday-morning-only-a135e533",
+      "room_id": "stockport-room-robert-hyde-room",
+      "day_type": "Saturday (morning only)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "235",
+      "time_band": "morning only",
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Sir A Brumwell Thomas Room, inclusive of one marriage or civil partnership certificate, are as follows: Monday to Thursday: £205. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-sir-a-brumwell-thomas-room-monday-to-thursday-caebac07",
+      "room_id": "stockport-room-sir-a-brumwell-thomas-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "205",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Sir A Brumwell Thomas Room, inclusive of one marriage or civil partnership certificate, are as follows: Friday: £295. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-sir-a-brumwell-thomas-room-friday-39338729",
+      "room_id": "stockport-room-sir-a-brumwell-thomas-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for the Sir A Brumwell Thomas Room, inclusive of one marriage or civil partnership certificate, are as follows: Saturday: £360. An additional booking fee of £40, including VAT, is required",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-room-sir-a-brumwell-thomas-room-saturday-0e154c80",
+      "room_id": "stockport-room-sir-a-brumwell-thomas-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate; £40 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "An additional booking fee of £40, including VAT, is required to secure the date and time of your choice. This fee is non-refundable, non-transferrable and does not come off the cost of the ceremony. To change the date or time of your ceremony, you must pay another booking fee of £40.",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-booking-terms",
+      "authority_id": "stockport",
+      "deposit_gbp_or_pct": "£40 non-refundable booking fee (not deducted from the ceremony)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "40",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for marriages or civil partnerships at approved venues, inclusive of one marriage or civil partnership certificate, are as follows: Monday to Thursday: £400",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-approved-venue-monday-to-thursday-facc21a7",
+      "authority_id": "stockport",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for marriages or civil partnerships at approved venues, inclusive of one marriage or civil partnership certificate, are as follows: Friday: £480",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-approved-venue-friday-d1c16472",
+      "authority_id": "stockport",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for marriages or civil partnerships at approved venues, inclusive of one marriage or civil partnership certificate, are as follows: Saturday: £540",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-approved-venue-saturday-a2892759",
+      "authority_id": "stockport",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for marriages or civil partnerships at approved venues, inclusive of one marriage or civil partnership certificate, are as follows: Sunday: £565",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-approved-venue-sunday-1d8be459",
+      "authority_id": "stockport",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stockport.gov.uk/info-for-getting-married/marriage-fees",
+      "source_snippet": "The fees for marriages or civil partnerships at approved venues, inclusive of one marriage or civil partnership certificate, are as follows: Bank Holiday: £1130",
+      "fetched_at": "2026-12-23T16:31:06.587326Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:44.691595Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stockport-approved-venue-bank-holiday-b3178d77",
+      "authority_id": "stockport",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1130",
+      "time_band": null,
+      "includes": "one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

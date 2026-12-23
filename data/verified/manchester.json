@@ -1,0 +1,577 @@
+{
+  "authority_id": "manchester",
+  "rooms": [
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "The Pankhurst Suite, Heron House. Standard Ceremony (Couple and two witnesses only. No guests permitted.) ... Enhanced Ceremonies (Up to 70 guests)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-pankhurst-suite",
+      "authority_id": "manchester",
+      "room_name": "Pankhurst Suite",
+      "building_name": "Heron House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "Enhanced Ceremonies (Up to 70 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Manchester Town Hall. Ceremony Only. Booked directly with Manchester Register Office. Enhanced Ceremony (Monday, Tuesday, Thursday and Friday, up to 85 guests)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-manchester-town-hall",
+      "authority_id": "manchester",
+      "room_name": "Manchester Town Hall",
+      "building_name": "Manchester Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 85,
+      "capacity_source_snippet": "up to 85 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Standard Ceremony (Couple and two witnesses only. No guests permitted.) Monday, Tuesday and Thursday at 9.10am or 9.50am | 6 April 2026 to 31 March 2027 | £74.50 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-pankhurst-suite-monday-tuesday-and-thursday-at-9-10am-or-9-50am-cb654a4a",
+      "room_id": "manchester-room-pankhurst-suite",
+      "day_type": "Monday, Tuesday and Thursday at 9.10am or 9.50am",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "thursday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9.10am or 9.50am",
+      "includes": "Standard Ceremony (couple and two witnesses only); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Enhanced Ceremonies (Up to 70 guests) Monday, Tuesday, Thursday and Friday | 6 April 2026 to 31 December 2027 | £280 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-pankhurst-suite-monday-tuesday-thursday-and-friday-15e381e8",
+      "room_id": "manchester-room-pankhurst-suite",
+      "day_type": "Monday, Tuesday, Thursday and Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "Enhanced Ceremony (up to 70 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Enhanced Ceremonies (Up to 70 guests) Saturday Morning | 6 April 2026 to 31 December 2027 | £410 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-pankhurst-suite-saturday-morning-818599cd",
+      "room_id": "manchester-room-pankhurst-suite",
+      "day_type": "Saturday Morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "410",
+      "time_band": "morning",
+      "includes": "Enhanced Ceremony (up to 70 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Enhanced Ceremonies (Up to 70 guests) Saturday Afternoon | 6 April 2026 to 31 December 2027 | £440 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-pankhurst-suite-saturday-afternoon-a4bddd88",
+      "room_id": "manchester-room-pankhurst-suite",
+      "day_type": "Saturday Afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "440",
+      "time_band": "afternoon",
+      "includes": "Enhanced Ceremony (up to 70 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-12-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Manchester Town Hall ... Monday, Tuesday, Thursday and Friday (up to 85 guests) | 1 January 2028 to 31 March 2029 | £320 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-manchester-town-hall-monday-tuesday-thursday-and-friday-7a490302",
+      "room_id": "manchester-room-manchester-town-hall",
+      "day_type": "Monday, Tuesday, Thursday and Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "Enhanced Ceremony (up to 85 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-01-01",
+      "valid_to": "2029-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Manchester Town Hall ... Saturday Morning (up to 85 guests) | 1 January 2028 to 31 March 2029 | £460 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-manchester-town-hall-saturday-morning-8c2c33c9",
+      "room_id": "manchester-room-manchester-town-hall",
+      "day_type": "Saturday Morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "460",
+      "time_band": "morning",
+      "includes": "Enhanced Ceremony (up to 85 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-01-01",
+      "valid_to": "2029-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Manchester Town Hall ... Saturday Afternoon (up to 85 guests) | 1 January 2028 to 31 March 2029 | £500 plus £50 non-refundable booking fee",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-room-manchester-town-hall-saturday-afternoon-89ea8ef3",
+      "room_id": "manchester-room-manchester-town-hall",
+      "day_type": "Saturday Afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "afternoon",
+      "includes": "Enhanced Ceremony (up to 85 guests); plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-01-01",
+      "valid_to": "2029-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "The balance of the fee must be paid three months before the ceremony. If you book within three months of the ceremony date, the full, non-refundable fee will need to be paid at the time of booking.",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-booking-terms",
+      "authority_id": "manchester",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee",
+      "balance_due_rule": "balance paid three months before the ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Monday to Friday (before 4pm) | £585 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £600 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-monday-to-friday-cf510a38",
+      "authority_id": "manchester",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "585",
+      "time_band": "before 4pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Monday to Friday (before 4pm) | £585 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £600 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-monday-to-friday-b52f947c",
+      "authority_id": "manchester",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": "before 4pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Monday to Friday (6pm) | £715 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £735 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-monday-to-friday-ef854efb",
+      "authority_id": "manchester",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "715",
+      "time_band": "6pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Monday to Friday (6pm) | £715 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £735 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-monday-to-friday-068aa0df",
+      "authority_id": "manchester",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "735",
+      "time_band": "6pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Saturday (before 4.30pm) | £645 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £665 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-saturday-c804d41a",
+      "authority_id": "manchester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "645",
+      "time_band": "before 4.30pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Saturday (before 4.30pm) | £645 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £665 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-saturday-0eba0dcb",
+      "authority_id": "manchester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "before 4.30pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Saturday (6pm) | £715 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £735 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-saturday-77396b25",
+      "authority_id": "manchester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "715",
+      "time_band": "6pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Saturday (6pm) | £715 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £735 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-saturday-5b6c4b59",
+      "authority_id": "manchester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "735",
+      "time_band": "6pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Sunday and Bank Holidays (before 4.30pm) | £760 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £785 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-sunday-and-bank-holidays-cb4feeac",
+      "authority_id": "manchester",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "760",
+      "time_band": "before 4.30pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment",
+      "source_snippet": "Fees for Registrars Attending Licensed Venues in Manchester: Sunday and Bank Holidays (before 4.30pm) | £760 plus £50 non-refundable booking fee (6 April 2026 to 31 March 2027) | £785 plus £50 non-refundable booking fee (1 April 2027 to 31 March 2028)",
+      "fetched_at": "2026-12-23T16:44:28.670275Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:50.324931Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "manchester-approved-venue-sunday-and-bank-holidays-0f81123c",
+      "authority_id": "manchester",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "785",
+      "time_band": "before 4.30pm",
+      "includes": "plus £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

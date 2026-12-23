@@ -1,0 +1,240 @@
+{
+  "authority_id": "darlington",
+  "rooms": [
+    {
+      "source_url": "https://www.darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/register-office-weddings",
+      "source_snippet": "The Statutory Marriage Room ... Availability\tPlease contact the register office to discuss availability. Number of people who can attend.\tThe couple being married and 2 witnesses only.",
+      "fetched_at": "2026-12-23T16:23:14.415537Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:36.469064Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-statutory-marriage-room",
+      "authority_id": "darlington",
+      "room_name": "Statutory Marriage Room",
+      "building_name": "Darlington Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The couple being married and 2 witnesses only.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/register-office-weddings",
+      "source_snippet": "The Council Chamber Foyer ... Availability\tMonday to Saturdays only at either / 11am, midday, 1pm, 2pm, 3pm and 4pm (4pm available Saturdays but not Fridays). Number of people who can attend.\tThe couple being married, 12 guests (including 2 witnesses) and 1 photographer.",
+      "fetched_at": "2026-12-23T16:23:14.415537Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:36.469064Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-council-chamber-foyer",
+      "authority_id": "darlington",
+      "room_name": "Council Chamber Foyer",
+      "building_name": "Darlington Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 14,
+      "capacity_source_snippet": "The couple being married, 12 guests (including 2 witnesses) and 1 photographer.",
+      "capacity_includes": "the couple and 12 guests including 2 witnesses (plus 1 photographer)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/register-office-weddings",
+      "source_snippet": "The Oak Room ... Availability\tSundays and Mondays - not available. / Tuesdays, Wednesdays and Thursdays - 3pm only / Fridays - 11am, midday, 1pm, 2pm and 3pm / Saturdays ... Number of people who can attend.\tThe couple being married, 50 guests (including the 2 witnesses) and 1 photographer.",
+      "fetched_at": "2026-12-23T16:23:14.415537Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:36.469064Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-oak-room",
+      "authority_id": "darlington",
+      "room_name": "Oak Room",
+      "building_name": "Darlington Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 52,
+      "capacity_source_snippet": "The couple being married, 50 guests (including the 2 witnesses) and 1 photographer.",
+      "capacity_includes": "the couple and 50 guests including 2 witnesses (plus 1 photographer)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+      "source_snippet": "Register Office: Statutory Marriage or Civil Partnership Formation (couple + 2 witnesses only) £142.00. The fees quoted are inclusive of a booking fee of £55.00 and two marriage certificates.",
+      "fetched_at": "2026-12-23T16:49:53.336509Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:32:15.742141Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-statutory-marriage-room-fee-5038c844",
+      "room_id": "darlington-room-statutory-marriage-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62.0",
+      "time_band": null,
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Payment made from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+      "source_snippet": "Register Office: Council Chamber Foyer (couple + 12 guests maximum) £255.00. The fees quoted are inclusive of a booking fee of £55.00 and two marriage certificates.",
+      "fetched_at": "2026-12-23T16:49:53.336509Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:32:15.742141Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-council-chamber-foyer-fee-4c96bbce",
+      "room_id": "darlington-room-council-chamber-foyer",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "175.0",
+      "time_band": null,
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Payment made from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+      "source_snippet": "Register Office: Oak Marriage Room (couple + 50 guests maximum) £460.00. The fees quoted are inclusive of a booking fee of £55.00 and two marriage certificates.",
+      "fetched_at": "2026-12-23T16:49:53.336509Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:32:15.742141Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-room-oak-room-fee-cf1ff31d",
+      "room_id": "darlington-room-oak-room",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "380.0",
+      "time_band": null,
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Payment made from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+      "source_snippet": "Less than 3 months of date to ceremony = no refunds; 3 months or more of date to ceremony = refund minus £55.00 booking fee. A provisional booking can be held for three calendars months from the date of enquiry",
+      "fetched_at": "2026-12-23T16:49:53.336509Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:32:24.312676Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-booking-terms",
+      "authority_id": "darlington",
+      "deposit_gbp_or_pct": "£55 booking fee (shown separately from the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "3 months or more before: refund minus £55 booking fee; less than 3 months: no refund",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Payment made from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf",
+      "source_snippet": "Approved venue (Hotel) £785.00. The fees quoted are inclusive of a booking fee of £55.00 and two marriage certificates.",
+      "fetched_at": "2026-12-23T16:49:53.336509Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:32:15.742141Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "darlington-approved-venue-any-day-3c0ac79b",
+      "authority_id": "darlington",
+      "day_type": "Any day",
+      "day_type_normalised": null,
+      "amount_gbp": "705.0",
+      "time_band": null,
+      "includes": "excludes the £55 booking fee and two marriage certificates (£25)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Payment made from 1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
