@@ -6,9 +6,9 @@ from londonrooms.models import Authority
 from londonrooms.regions import (
     DEFAULT_REGION_ID,
     LONDON,
+    MIDLANDS,
     OTHER_AREA,
     REGIONS,
-    WEST_MIDLANDS,
     region_of_authority,
     regions_with_files,
 )
@@ -28,8 +28,8 @@ def _london() -> list[Authority]:
 
 
 def test_regions_do_not_share_councils() -> None:
-    assert not LONDON.authority_ids & WEST_MIDLANDS.authority_ids
-    assert set(REGIONS) == {"london", "west-midlands"}
+    assert not LONDON.authority_ids & MIDLANDS.authority_ids
+    assert set(REGIONS) == {"london", "midlands"}
 
 
 def test_london_is_the_33_councils_and_the_default() -> None:
@@ -39,11 +39,14 @@ def test_london_is_the_33_councils_and_the_default() -> None:
     assert _council("camden").region == "london"
 
 
-def test_west_midlands_is_its_seven_boroughs() -> None:
-    assert WEST_MIDLANDS.authority_ids == {
+def test_the_midlands_is_the_west_and_east_midlands_councils() -> None:
+    west_midlands_county = {
         "birmingham", "coventry", "dudley", "sandwell", "solihull", "walsall", "wolverhampton",
     }  # fmt: skip
-    assert region_of_authority("birmingham") is WEST_MIDLANDS
+    assert west_midlands_county < MIDLANDS.authority_ids
+    assert len(MIDLANDS.authority_ids) == 24
+    assert {"nottingham", "leicester", "lincolnshire", "herefordshire"} < MIDLANDS.authority_ids
+    assert region_of_authority("birmingham") is MIDLANDS
     assert region_of_authority("camden") is LONDON
     assert region_of_authority("not-a-council") is None
 
@@ -55,7 +58,7 @@ def test_every_london_area_council_is_a_london_council() -> None:
 
 
 def test_a_region_without_areas_groups_everything_under_other() -> None:
-    assert WEST_MIDLANDS.area_of("birmingham") == OTHER_AREA
+    assert MIDLANDS.area_of("birmingham") == OTHER_AREA
     assert area_of("birmingham") == OTHER_AREA
     assert area_of("westminster") == "Central"
 
@@ -65,14 +68,13 @@ def test_london_alone_is_complete_and_a_planned_region_is_not_checked() -> None:
 
 
 def test_a_started_region_must_list_all_its_councils() -> None:
-    registry = Registry([*_london(), _council("birmingham", "west-midlands")])
-    assert registry.coverage_problems() == [
-        "missing authorities: coventry, dudley, sandwell, solihull, walsall, wolverhampton"
-    ]
+    registry = Registry([*_london(), _council("birmingham", "midlands")])
+    missing = ", ".join(sorted(MIDLANDS.authority_ids - {"birmingham"}))
+    assert registry.coverage_problems() == [f"missing authorities: {missing}"]
 
 
 def test_a_complete_second_region_passes() -> None:
-    west = [_council(i, "west-midlands") for i in sorted(WEST_MIDLANDS.authority_ids)]
+    west = [_council(i, "midlands") for i in sorted(MIDLANDS.authority_ids)]
     assert Registry([*_london(), *west]).coverage_problems() == []
 
 
@@ -88,7 +90,7 @@ def test_an_unknown_region_is_caught() -> None:
 
 def test_london_must_stay_complete_even_when_another_region_is_present() -> None:
     london = [a for a in _london() if a.id != "camden"]
-    west = [_council(i, "west-midlands") for i in sorted(WEST_MIDLANDS.authority_ids)]
+    west = [_council(i, "midlands") for i in sorted(MIDLANDS.authority_ids)]
     assert Registry([*london, *west]).coverage_problems() == ["missing authorities: camden"]
 
 
@@ -101,11 +103,11 @@ def test_region_wording() -> None:
     assert LONDON.area_label("Central") == "Central London"
     assert LONDON.areas_phrase() == "Central, East, North, South and West London"
     assert LONDON.spatial_name == "London, United Kingdom"
-    assert WEST_MIDLANDS.name == "the West Midlands"
-    assert WEST_MIDLANDS.adjective == "West Midlands"
-    assert WEST_MIDLANDS.possessive == "the West Midlands'"
-    assert WEST_MIDLANDS.spatial_name == "West Midlands, United Kingdom"
-    assert WEST_MIDLANDS.areas_phrase() == ""
+    assert MIDLANDS.name == "the Midlands"
+    assert MIDLANDS.adjective == "Midlands"
+    assert MIDLANDS.possessive == "the Midlands'"
+    assert MIDLANDS.spatial_name == "Midlands, United Kingdom"
+    assert MIDLANDS.areas_phrase() == ""
 
 
 def test_london_guides_keep_their_addresses_and_titles() -> None:
@@ -126,14 +128,14 @@ def test_london_guides_keep_their_addresses_and_titles() -> None:
 def test_west_midlands_guides_read_well_and_skip_the_area_guide() -> None:
     from londonrooms.guides import guides_for
 
-    guides = guides_for(WEST_MIDLANDS)
+    guides = guides_for(MIDLANDS)
     assert [g.kind for g in guides] == ["cheapest", "saturday", "sunday", "large", "cost"]
-    assert guides[0].slug == "cheapest-register-office-wedding-west-midlands"
-    assert guides[1].title == "Register office weddings on a Saturday in the West Midlands"
-    assert guides[3].title == "West Midlands register office rooms for larger weddings"
+    assert guides[0].slug == "cheapest-register-office-wedding-midlands"
+    assert guides[1].title == "Register office weddings on a Saturday in the Midlands"
+    assert guides[3].title == "Midlands register office rooms for larger weddings"
     for guide in guides:
         assert "London" not in guide.title + guide.description
-        assert "in West Midlands" not in guide.title + guide.description
+        assert "in Midlands" not in guide.title + guide.description
 
 
 def test_answers_use_the_region() -> None:
@@ -144,15 +146,15 @@ def test_answers_use_the_region() -> None:
         count_answer(rows, "a Sunday fee") == "3 London register office rooms publish a Sunday fee."
     )  # type: ignore[arg-type]
     assert (
-        count_answer(rows, "a Sunday fee", WEST_MIDLANDS)  # type: ignore[arg-type]
-        == "3 West Midlands register office rooms publish a Sunday fee."
+        count_answer(rows, "a Sunday fee", MIDLANDS)  # type: ignore[arg-type]
+        == "3 Midlands register office rooms publish a Sunday fee."
     )
 
 
 def test_regions_with_files_lists_each_region_once_in_order(tmp_path):
     for name in ("westminster", "camden", "birmingham", "not-a-council"):
         (tmp_path / f"{name}.json").write_text("{}")
-    assert [region.id for region in regions_with_files(tmp_path)] == ["london", "west-midlands"]
+    assert [region.id for region in regions_with_files(tmp_path)] == ["london", "midlands"]
 
 
 def test_regions_with_files_is_empty_for_an_empty_folder(tmp_path):

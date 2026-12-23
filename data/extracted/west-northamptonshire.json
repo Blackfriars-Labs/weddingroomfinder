@@ -1,0 +1,621 @@
+{
+  "authority_id": "west-northamptonshire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships",
+      "final_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships",
+      "fetched_at": "2026-12-23T11:49:36.333177+00:00",
+      "relative_path": "west-northamptonshire/2026-12-23/registration_service-weddings-and-civil-partnerships-ed06974d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1d0d67e89b77e650032c8a2157852edf663e17ac37368229294db3e320f01e0f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "final_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "fetched_at": "2026-12-23T11:49:38.534737+00:00",
+      "relative_path": "west-northamptonshire/2026-12-23/fees_page-weddings-and-civil-partnerships-ceremony-fees-888d6327.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c6ddddd433d8ca9259a007af734df4fbc425df1605dcb33e2731f9770b2b8113"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "authority_id": "west-northamptonshire",
+      "room_name": "Registration Service ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The council publishes one fee table for its Registration Service ceremony rooms and approved venues; ceremonies after 5pm cost extra."
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Simple Ceremonies – The Forum – Towcester (couple, 2 witnesses and 6 guests) Monday/Tuesday/Wednesday £364 Not available Thursday, Friday, Saturday, Sunday or bank holidays",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies",
+      "authority_id": "west-northamptonshire",
+      "room_name": "The Forum, Towcester (simple ceremonies)",
+      "building_name": "The Forum, Towcester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Simple Ceremonies – The Forum – Towcester (couple, 2 witnesses and 6 guests)",
+      "capacity_includes": "couple, 2 witnesses and 6 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday, Tuesday or Wednesday (not available Thursday to Sunday or bank holidays)"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Mondays between 9am to 11am at Northampton Registry Office (Central Library)",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-northampton-registry-office",
+      "authority_id": "west-northamptonshire",
+      "room_name": "Northampton Registry Office",
+      "building_name": "Northampton Registry Office (Central Library)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Mondays between 9am to 11am"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Tuesdays between 9:30am to 10:30am at Towcester Registry Office (The Forum)",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-towcester-registry-office",
+      "authority_id": "west-northamptonshire",
+      "room_name": "Towcester Registry Office",
+      "building_name": "Towcester Registry Office (The Forum)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesdays between 9:30am to 10:30am"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-monday-to-thursday-8e8d5d70",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "634",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-friday-summer-season-1-june-t-d6efc588-c2bfb0a9",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Friday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "717",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-friday-rest-of-the-year-25f06a7c",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Friday - Rest of the year",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "686",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-saturday-summer-season-1-june-bb48bdb1-a72c8755",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Saturday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "753",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-saturday-rest-of-the-year-bdbec88a",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Saturday - Rest of the year",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "712",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-registration-service-ceremony-room-sunday-bank-holidays-and-spec-8b1f9ffb-7ff2e91a",
+      "room_id": "west-northamptonshire-room-registration-service-ceremony-room",
+      "day_type": "Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "769",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Simple Ceremonies – The Forum – Towcester (couple, 2 witnesses and 6 guests) Fee (Outside the scope of VAT) 2026/27 ... Monday/Tuesday/Wednesday £364",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies-monday-tuesday-wednesday-343b18b1",
+      "room_id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies",
+      "day_type": "Monday/Tuesday/Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "364",
+      "time_band": null,
+      "includes": "Simple ceremony; includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage or Civil Partnership Registration ... Mondays between 9am to 11am at Northampton Registry Office (Central Library) or Tuesdays between 9:30am to 10:30am at Towcester Registry Office (The Forum)* £74.50",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-northampton-registry-office-mondays-between-9am-to-11am-037047e8",
+      "room_id": "west-northamptonshire-room-northampton-registry-office",
+      "day_type": "Mondays between 9am to 11am",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9am to 11am",
+      "includes": "Marriage or Civil Partnership Registration; includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage or Civil Partnership Registration ... Mondays between 9am to 11am at Northampton Registry Office (Central Library) or Tuesdays between 9:30am to 10:30am at Towcester Registry Office (The Forum)* £74.50",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-room-towcester-registry-office-tuesdays-between-9-30am-to-10-30am-bd2d9688",
+      "room_id": "west-northamptonshire-room-towcester-registry-office",
+      "day_type": "Tuesdays between 9:30am to 10:30am",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9:30am to 10:30am",
+      "includes": "Marriage or Civil Partnership Registration; includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Ceremony fee is payable in full at the time of booking. ... Cancellation, change of date, time and venue to an existing booking £42 ... Over 6 months before the date of the ceremony 100% Less than 6 months 0%",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-booking-terms",
+      "authority_id": "west-northamptonshire",
+      "deposit_gbp_or_pct": "Ceremony fee is payable in full at the time of booking",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "42",
+      "cancellation_rules": "Refund: over 6 months before the ceremony 100%; less than 6 months 0%.",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-monday-to-thursday-6d09260e",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "634",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-friday-summer-season-1-june-to-30-september-851fa703",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Friday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "717",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-friday-rest-of-the-year-7924e443",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Friday - Rest of the year",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "686",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-saturday-summer-season-1-june-to-30-september-865a9880",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Saturday Summer Season (1 June to 30 September)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "753",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-saturday-rest-of-the-year-64039afe",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Saturday - Rest of the year",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "712",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "All fees and charges below are effective from 1 April 2026 ... Ceremony held at a Registration Service ceremony room or an approved venue between 9am and 5pm Fee (Outside the scope of VAT) 2026/27 ... Monday to Thursday £634 Friday Summer Season (1 June to 30 September) £717 Friday - Rest of the year £686 Saturday Summer Season (1 June to 30 September) £753 Saturday - Rest of the year £712 Sunday, Bank Holidays and special dates ... £769",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-northamptonshire-approved-venue-sunday-bank-holidays-and-special-dates-e-g-valentine-s-669b4840-673544b6",
+      "authority_id": "west-northamptonshire",
+      "day_type": "Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "769",
+      "time_band": "between 9am and 5pm",
+      "includes": "includes the statutory fee for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Thursday' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Friday Summer Season (1 June to 30 September)' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Friday - Rest of the year' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Saturday Summer Season (1 June to 30 September)' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Saturday - Rest of the year' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day' for 'Registration Service ceremony room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Monday/Tuesday/Wednesday' for 'The Forum, Towcester (simple ceremonies)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Mondays between 9am to 11am' for 'Northampton Registry Office': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "fee 'Tuesdays between 9:30am to 10:30am' for 'Towcester Registry Office': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday Summer Season (1 June to 30 September)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday - Rest of the year': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday Summer Season (1 June to 30 September)': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday - Rest of the year': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "booking terms amendment fee: validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)"
+  ]
+}

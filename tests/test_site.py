@@ -1274,7 +1274,7 @@ def test_another_regions_councils_stay_off_the_london_site(
     verified_dir: Path, authority: Authority, tmp_path: Path
 ) -> None:
     birmingham = Authority.model_validate(
-        {"id": "birmingham", "name": "Birmingham City Council", "region": "west-midlands"}
+        {"id": "birmingham", "name": "Birmingham City Council", "region": "midlands"}
     )
     # A verified file for Birmingham, too: it must be skipped, not rejected.
     source = next(verified_dir.glob("*.json"))
@@ -1291,7 +1291,7 @@ def test_another_regions_councils_stay_off_the_london_site(
 
 def _with_birmingham(verified_dir: Path, authority: Authority) -> Registry:
     birmingham = Authority.model_validate(
-        {"id": "birmingham", "name": "Birmingham City Council", "region": "west-midlands"}
+        {"id": "birmingham", "name": "Birmingham City Council", "region": "midlands"}
     )
     source = verified_dir / f"{AUTHORITY_ID}.json"
     (verified_dir / "birmingham.json").write_text(
@@ -1305,7 +1305,7 @@ def test_an_extra_region_gets_its_own_home_map_and_guides(
 ) -> None:
     import re
 
-    from londonrooms.regions import WEST_MIDLANDS
+    from londonrooms.regions import MIDLANDS
 
     out_dir = tmp_path / "site"
     build_site(
@@ -1313,19 +1313,19 @@ def test_an_extra_region_gets_its_own_home_map_and_guides(
         _with_birmingham(verified_dir, authority),
         out_dir,
         site_url="https://example.org",
-        extra_regions=(WEST_MIDLANDS,),
+        extra_regions=(MIDLANDS,),
     )
 
-    home = (out_dir / "west-midlands" / "index.html").read_text(encoding="utf-8")
-    assert '<html lang="en" data-region="the West Midlands">' in home
-    assert "West Midlands register office rooms, compared" in home
-    assert 'href="https://example.org/west-midlands/"' in home  # canonical
-    assert (out_dir / "west-midlands" / "map" / "index.html").exists()
-    assert (out_dir / "west-midlands" / "guides" / "index.html").exists()
+    home = (out_dir / "midlands" / "index.html").read_text(encoding="utf-8")
+    assert '<html lang="en" data-region="the Midlands">' in home
+    assert "Midlands register office rooms, compared" in home
+    assert 'href="https://example.org/midlands/"' in home  # canonical
+    assert (out_dir / "midlands" / "map" / "index.html").exists()
+    assert (out_dir / "midlands" / "guides" / "index.html").exists()
     # Council and room pages sit beside London's, and name their own region.
     council = (out_dir / "authorities" / "birmingham" / "index.html").read_text(encoding="utf-8")
     assert "London" not in council
-    assert 'href="../../west-midlands/map/"' in council
+    assert 'href="../../midlands/map/"' in council
     # London's home page is unchanged by the extra region.
     london = (out_dir / "index.html").read_text(encoding="utf-8")
     assert "Birmingham" not in london
@@ -1335,22 +1335,22 @@ def test_an_extra_region_gets_its_own_home_map_and_guides(
             if link and not link.startswith(("http", "mailto:", "tel:", "data:", "/")):
                 assert (page.parent / link).resolve().exists(), (page, link)
     sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
-    assert "https://example.org/west-midlands/map/" in sitemap
+    assert "https://example.org/midlands/map/" in sitemap
     assert "https://example.org/authorities/birmingham/" in sitemap
 
 
 def test_a_region_left_out_of_the_build_is_taken_off_the_site(
     verified_dir: Path, authority: Authority, tmp_path: Path
 ) -> None:
-    from londonrooms.regions import WEST_MIDLANDS
+    from londonrooms.regions import MIDLANDS
 
     registry = _with_birmingham(verified_dir, authority)
     out_dir = tmp_path / "site"
-    build_site(verified_dir, registry, out_dir, extra_regions=(WEST_MIDLANDS,))
-    assert (out_dir / "west-midlands").is_dir()
+    build_site(verified_dir, registry, out_dir, extra_regions=(MIDLANDS,))
+    assert (out_dir / "midlands").is_dir()
 
     build_site(verified_dir, registry, out_dir)
-    assert not (out_dir / "west-midlands").exists()
+    assert not (out_dir / "midlands").exists()
     assert not (out_dir / "authorities" / "birmingham").exists()
 
 
@@ -1376,7 +1376,7 @@ def test_the_room_page_shows_its_approved_note_above_the_fees(
 def test_the_region_map_shows_once_the_site_has_two_regions(
     verified_dir: Path, authority: Authority, tmp_path: Path
 ) -> None:
-    from londonrooms.regions import WEST_MIDLANDS
+    from londonrooms.regions import MIDLANDS
 
     registry = _with_birmingham(verified_dir, authority)
     alone = tmp_path / "alone"
@@ -1385,25 +1385,52 @@ def test_the_region_map_shows_once_the_site_has_two_regions(
     assert "Region map" not in (alone / "about" / "index.html").read_text("utf-8")
 
     both = tmp_path / "both"
-    build_site(verified_dir, registry, both, extra_regions=(WEST_MIDLANDS,))
+    build_site(verified_dir, registry, both, extra_regions=(MIDLANDS,))
     london = (both / "index.html").read_text("utf-8")
-    west = (both / "west-midlands" / "index.html").read_text("utf-8")
+    west = (both / "midlands" / "index.html").read_text("utf-8")
     # Each home page highlights itself and links to the other.
-    assert 'aria-label="West Midlands" ' not in london
-    assert '<a href="./west-midlands/" aria-label="The West Midlands">' in london
+    assert 'aria-label="Midlands" ' not in london
+    assert '<a href="./midlands/" aria-label="The Midlands">' in london
     assert '<a href="../" aria-label="London">' in west
     assert west.count('aria-current="page"') == 1
-    assert "You're looking at <strong>West Midlands</strong>" in west
+    assert "You're looking at <strong>Midlands</strong>" in west
     assert (
         'Go to: <span class="region-go" aria-live="polite"><a href="../">London</a></span>.' in west
     )
     assert "coming soon." not in west.lower().replace("(coming soon)", "")
     assert 'data-name="Scotland (coming soon)"' in west
     assert "static/region-map.js" in west
-    assert 'class="uk-ring"' in west
+    # A small region (London) gets a ring so it stands out; the Midlands is big enough.
+    assert 'class="uk-ring"' in london
+    assert 'class="uk-ring"' not in west
     # Regions not built yet are on the map, marked as coming soon.
     assert "Scotland: coming soon" in west
     assert "Northern Ireland: coming soon" in west
     assert "Contains OS data © Crown copyright" in (both / "about" / "index.html").read_text(
         "utf-8"
     )
+
+
+def test_guides_leave_out_charges_on_top_of_the_ceremony_fee() -> None:
+    from datetime import date
+    from decimal import Decimal
+
+    from londonrooms.fee_view import is_surcharge
+    from londonrooms.guides import qualifying_fees
+    from londonrooms.models import FeeEntry
+
+    def fee(**kw: object) -> FeeEntry:
+        base = dict(id="f", room_id="r", amount_gbp=Decimal("256.50"), valid_from=None)
+        return FeeEntry.model_construct(**{**base, **kw})
+
+    ceremony = fee(day_type="Monday to Thursday", includes="one certificate")
+    # Barking and Dagenham's Woodlands House, word for word.
+    extra = fee(
+        amount_gbp=Decimal("96"),
+        day_type="St Valentine's Day, Christmas Eve, New Year's Eve, public holidays",
+        includes="additional charge on top of the standard ceremony fee for this suite",
+    )
+    assert is_surcharge(extra)
+    assert not is_surcharge(ceremony)
+    assert is_surcharge(fee(includes="Bank holiday surcharge"))
+    assert qualifying_fees([ceremony, extra], date(2026, 12, 20)) == [ceremony]

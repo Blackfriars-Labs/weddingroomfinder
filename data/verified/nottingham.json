@@ -1,0 +1,1783 @@
+{
+  "authority_id": "nottingham",
+  "rooms": [
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "A Statutory Ceremony is a Wedding or Civil Partnership held in a licensed working office in the Council House. This ceremony has no music and is a very low-key ceremony with you, your partner and just two witnesses.",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-statutory-ceremony-office",
+      "authority_id": "nottingham",
+      "room_name": "Statutory ceremony office",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": "NG1 2DT",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "a very low-key ceremony with you, your partner and just two witnesses",
+      "capacity_includes": "you, your partner and just two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Ballroom 120 ... 01/04/2024 - 31/03/2025 Mon-Thursday 385 Friday 425 Saturday 425",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom",
+      "authority_id": "nottingham",
+      "room_name": "The Ballroom",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 120,
+      "capacity_source_snippet": "Room SEATING CAPACITY The Ballroom 120",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Dining Room 90 ... 01/04/2024 - 31/03/2025 Mon-Thursday 315 Friday 370 Saturday 370",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room",
+      "authority_id": "nottingham",
+      "room_name": "The Dining Room",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 90,
+      "capacity_source_snippet": "Room SEATING CAPACITY The Dining Room 90",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Tea Room 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-tea-room",
+      "authority_id": "nottingham",
+      "room_name": "Tea Room",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Room SEATING CAPACITY Tea Room 50",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Members’ Lounge 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge",
+      "authority_id": "nottingham",
+      "room_name": "Members’ Lounge",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Room SEATING CAPACITY Members’ Lounge 50",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Lord Mayor’s Parlour 32 ... 01/04/2024 - 31/03/2025 Mon-Thursday n/a Friday n/a Saturday 280",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-lord-mayor-s-parlour",
+      "authority_id": "nottingham",
+      "room_name": "Lord Mayor’s Parlour",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 32,
+      "capacity_source_snippet": "Room SEATING CAPACITY Lord Mayor’s Parlour 32",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Sheriff’s Room 16 ... 01/04/2024 - 31/03/2025 Mon-Thursday n/a Friday n/a Saturday 255",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-sheriff-s-room",
+      "authority_id": "nottingham",
+      "room_name": "Sheriff’s Room",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "Room SEATING CAPACITY Sheriff’s Room 16",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Robin Hood Suite 12 ... 01/04/2024 - 31/03/2025 Mon-Thursday 160 Friday 195 Saturday 195",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite",
+      "authority_id": "nottingham",
+      "room_name": "Robin Hood Suite",
+      "building_name": "The Council House",
+      "address": "Old Market Square, Nottingham",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "Room SEATING CAPACITY Robin Hood Suite 12",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "The current fee for this ceremony is £62 plus £12.50 per certificate.",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-statutory-ceremony-office-fee-73c0c7ee",
+      "room_id": "nottingham-room-statutory-ceremony-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "£62 plus £12.50 per certificate",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "The current fee",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Ballroom 120 ... 01/04/2024 - 31/03/2025 Mon-Thursday 385 Friday 425 Saturday 425",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-mon-thursday-16adb2ff",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Mon-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Ballroom 120 ... 01/04/2024 - 31/03/2025 Mon-Thursday 385 Friday 425 Saturday 425",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-friday-4068008d",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Ballroom 120 ... 01/04/2024 - 31/03/2025 Mon-Thursday 385 Friday 425 Saturday 425",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-saturday-006e8318",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Dining Room 90 ... 01/04/2024 - 31/03/2025 Mon-Thursday 315 Friday 370 Saturday 370",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-mon-thursday-75af89a6",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Mon-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "315",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Dining Room 90 ... 01/04/2024 - 31/03/2025 Mon-Thursday 315 Friday 370 Saturday 370",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-friday-3d37620e",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "The Dining Room 90 ... 01/04/2024 - 31/03/2025 Mon-Thursday 315 Friday 370 Saturday 370",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-saturday-2e88af2c",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Tea Room 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-tea-room-mon-thursday-db4f8ceb",
+      "room_id": "nottingham-room-tea-room",
+      "day_type": "Mon-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Tea Room 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-tea-room-friday-92780cbd",
+      "room_id": "nottingham-room-tea-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Tea Room 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-tea-room-saturday-8f8a0570",
+      "room_id": "nottingham-room-tea-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Members’ Lounge 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-mon-thursday-d34d9d20",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Mon-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Members’ Lounge 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-friday-3fa016af",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Members’ Lounge 50 ... 01/04/2024 - 31/03/2025 Mon-Thursday 270 Friday 305 Saturday 305",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-saturday-c08f67d2",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Lord Mayor’s Parlour 32 ... 01/04/2024 - 31/03/2025 Mon-Thursday n/a Friday n/a Saturday 280",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-lord-mayor-s-parlour-saturday-e45c8b5a",
+      "room_id": "nottingham-room-lord-mayor-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Sheriff’s Room 16 ... 01/04/2024 - 31/03/2025 Mon-Thursday n/a Friday n/a Saturday 255",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-sheriff-s-room-saturday-4a983f66",
+      "room_id": "nottingham-room-sheriff-s-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "255",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Robin Hood Suite 12 ... 01/04/2024 - 31/03/2025 Mon-Thursday 160 Friday 195 Saturday 195",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-mon-thursday-735f5b30",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Mon-Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "160",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Robin Hood Suite 12 ... 01/04/2024 - 31/03/2025 Mon-Thursday 160 Friday 195 Saturday 195",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-friday-b2407a60",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "195",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Robin Hood Suite 12 ... 01/04/2024 - 31/03/2025 Mon-Thursday 160 Friday 195 Saturday 195",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-saturday-d298f311",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "195",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-monday-thursday-92b6c619",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-friday-0e0c36b2",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-saturday-cbae8224",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-monday-thursday-77f6bd10",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "465",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-friday-6adbff00",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "515",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Ballroom 120 440 490 490 465 515 515",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-ballroom-saturday-8a0cadd4",
+      "room_id": "nottingham-room-the-ballroom",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "515",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-monday-thursday-9f3a8dcd",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-friday-ab73a10a",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-saturday-e44e358a",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-monday-thursday-88da48f3",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-friday-cf82fbe0",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "445",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... The Dining Room 90 365 425 425 385 445 445",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-the-dining-room-saturday-fc012734",
+      "room_id": "nottingham-room-the-dining-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "445",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-monday-thursday-c1448605",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-friday-3cbe9f07",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-saturday-05a50a15",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-monday-thursday-fe630f30",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-friday-ea6bd73d",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Members’ Lounge 50 310 355 355 325 375 375",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-members-lounge-saturday-94a14921",
+      "room_id": "nottingham-room-members-lounge",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Lord Mayor’s Parlour 32 n/a n/a 330 n/a n/a 345",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-lord-mayor-s-parlour-saturday-04b015de",
+      "room_id": "nottingham-room-lord-mayor-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Lord Mayor’s Parlour 32 n/a n/a 330 n/a n/a 345",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-lord-mayor-s-parlour-saturday-d30c7b01",
+      "room_id": "nottingham-room-lord-mayor-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Sheriff’s Room 16 n/a n/a 295 n/a n/a 310",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-sheriff-s-room-saturday-141c1990",
+      "room_id": "nottingham-room-sheriff-s-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Sheriff’s Room 16 n/a n/a 295 n/a n/a 310",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-sheriff-s-room-saturday-e0f35ddc",
+      "room_id": "nottingham-room-sheriff-s-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-monday-thursday-118b7f17",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "185",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-friday-557fd79f",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "225",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-saturday-d47321d3",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "225",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-monday-thursday-3afb4570",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "195",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-friday-2b57ab2d",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Room SEATING CAPACITY 01/04/2026 - 31/03/2027 01/04/2027 - 31/03/2028 Monday -Thursday Friday Saturday Monday -Thursday Friday Saturday ... Robin Hood Suite 12 185 225 225 195 240 240",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-room-robin-hood-suite-saturday-4d65b1a7",
+      "room_id": "nottingham-room-robin-hood-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "A deposit of £75 is required to book a ceremony at the Council House ... The balance is payable one month before the ceremony and no refunds will be given for cancelled ceremonies within one month of the date ... For multiple changes of dates an administration fee of £25 will be payable",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-booking-terms",
+      "authority_id": "nottingham",
+      "deposit_gbp_or_pct": "£75 (Council House); £100 (approved premises)",
+      "balance_due_rule": "The balance is payable one month before the ceremony",
+      "amendment_fee_gbp": "25",
+      "cancellation_rules": "No refunds for ceremonies cancelled within one month of the date (this does not apply to the Statutory Ceremony fee). If a ceremony is rearranged no further fee is payable; for multiple changes of dates an administration fee of £25 is payable.",
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises ... 01/04/2024 - 31/03/2025 Mon-Thu 450 Fri & Sat 495 Sun & Bank Holiday 550",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-mon-thu-1f11c800",
+      "authority_id": "nottingham",
+      "day_type": "Mon-Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises ... 01/04/2024 - 31/03/2025 Mon-Thu 450 Fri & Sat 495 Sun & Bank Holiday 550",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-fri-sat-83a1f5fe",
+      "authority_id": "nottingham",
+      "day_type": "Fri & Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "495",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises ... 01/04/2024 - 31/03/2025 Mon-Thu 450 Fri & Sat 495 Sun & Bank Holiday 550",
+      "fetched_at": "2026-12-23T11:49:23.335590Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:36.393626Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-sun-bank-holiday-d708ab25",
+      "authority_id": "nottingham",
+      "day_type": "Sun & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-04-01",
+      "valid_to": "2025-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-mon-thu-215f93e9",
+      "authority_id": "nottingham",
+      "day_type": "Mon-Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-fri-sat-632a70f3",
+      "authority_id": "nottingham",
+      "day_type": "Fri & Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "570",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-sun-bank-holiday-a2ec2285",
+      "authority_id": "nottingham",
+      "day_type": "Sun & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-mon-thu-0f07a26b",
+      "authority_id": "nottingham",
+      "day_type": "Mon-Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "535",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-fri-sat-4d9f735e",
+      "authority_id": "nottingham",
+      "day_type": "Fri & Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
+      "source_snippet": "Ceremony fees for Marriages and Civil Partnerships at Approved Premises (Hotels etc) ... Mon-Thu Fri & Sat Sun & Bank Holiday Mon-Thu Fri & Sat Sun & Bank Holiday ... 520 570 625 535 595 655",
+      "fetched_at": "2026-12-23T13:07:09.924851Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:08:23.677227Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottingham-approved-venue-sun-bank-holiday-870722fb",
+      "authority_id": "nottingham",
+      "day_type": "Sun & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "655",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

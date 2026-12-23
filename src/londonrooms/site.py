@@ -96,8 +96,7 @@ _STATIC_DIR = _TEMPLATES_DIR / "static"
 _UK_REGIONS_PATH = Path(__file__).parent / "uk_regions.json"
 
 #: The shape in uk_regions.json that stands for each site region on the map.
-#: The West Midlands is the metropolitan county, inside the wider Midlands.
-_MAP_SHAPE = {"london": "london", "west-midlands": "west_midlands_county"}
+_MAP_SHAPE = {"london": "london", "midlands": "midlands"}
 
 
 def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, Any] | None:
@@ -129,9 +128,6 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
         }
 
     shapes = [shape(item["id"], item["d"], item["name"]) for item in outlines["regions"]]
-    shapes.append(
-        shape("west_midlands_county", outlines["west_midlands_county"], "the West Midlands")
-    )
     return {
         "view_box": outlines["view_box"],
         "shapes": shapes,
@@ -146,7 +142,7 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
 
 def _ring(d: str) -> dict[str, float] | None:
     """A circle drawn around the page's region when its shape is too small to
-    spot on the map (London, the West Midlands); none for a large one."""
+    spot on the map (London); none for a large one."""
     numbers = [float(n) for n in re.findall(r"-?[\d.]+", d)]
     xs, ys = numbers[0::2], numbers[1::2]
     width, height = max(xs) - min(xs), max(ys) - min(ys)

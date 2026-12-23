@@ -1,0 +1,266 @@
+{
+  "authority_id": "stoke-on-trent",
+  "rooms": [
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent",
+      "source_snippet": "Register Office: ceremonies are available in the Superintendent Registrar’s office every Tuesday from 2pm to 4.30pm (except bank holidays). The couple and 2 witnesses are permitted",
+      "fetched_at": "2026-12-23T11:47:54.695443Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-room-register-office",
+      "authority_id": "stoke-on-trent",
+      "room_name": "Register Office",
+      "building_name": "Civic Centre",
+      "address": "Civic Centre, Glebe Street, Stoke-on-Trent",
+      "postcode": "ST4 1HH",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The couple and 2 witnesses are permitted, unfortunately babies and children cannot be accommodated.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "every Tuesday from 2pm to 4.30pm (except bank holidays)"
+      ],
+      "booking_method": null,
+      "notes": "Ceremonies take place in the Superintendent Registrar’s office."
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent",
+      "source_snippet": "Stoke Town Hall, Queen Elizabeth II room: standalone ceremonies can be conducted in this prestigious grade two listed Victorian building ... this room is located on the first floor of an historic building accessed by a sweeping staircase with a lift for customers.",
+      "fetched_at": "2026-12-23T11:47:54.695443Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-room-queen-elizabeth-ii-room",
+      "authority_id": "stoke-on-trent",
+      "room_name": "Queen Elizabeth II room",
+      "building_name": "Stoke Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "In addition to the couple, it holds up to 60 guests including babies and children.",
+      "capacity_includes": "guests in addition to the couple, including babies and children",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "On the first floor of an historic building, reached by a sweeping staircase with a lift for customers."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Register office ceremonies are available every Tuesday from 11am to 4.30pm (except bank holidays) and cost £62.",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-room-register-office-every-tuesday-f3c4c1c9",
+      "room_id": "stoke-on-trent-room-register-office",
+      "day_type": "every Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "11am to 4.30pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Cost of a standalone ceremony at Stoke Town Hall, Queen Elizabeth II room - holds up to 60 guests (balance payable 4 weeks in advance). Friday £285 Saturday £325",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-room-queen-elizabeth-ii-room-friday-40d679cb",
+      "room_id": "stoke-on-trent-room-queen-elizabeth-ii-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Cost of a standalone ceremony at Stoke Town Hall, Queen Elizabeth II room - holds up to 60 guests (balance payable 4 weeks in advance). Friday £285 Saturday £325",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-room-queen-elizabeth-ii-room-saturday-c65c06e9",
+      "room_id": "stoke-on-trent-room-queen-elizabeth-ii-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Booking fees ... Marriage at the register office £41 Marriage ceremony at Stoke Town Hall, Queen Elizabeth II room £100 ... Amendment fee £36",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-booking-terms",
+      "authority_id": "stoke-on-trent",
+      "deposit_gbp_or_pct": "Booking fee £41 (register office), £100 (Queen Elizabeth II room)",
+      "balance_due_rule": "balance payable 4 weeks in advance",
+      "amendment_fee_gbp": "36",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Cost of registrar to carry out marriage ceremonies at approved premises ... Monday to Friday £490 Saturday £525 Sunday and bank holidays £600",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-approved-venue-monday-to-friday-cf1b3851",
+      "authority_id": "stoke-on-trent",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Cost of registrar to carry out marriage ceremonies at approved premises ... Monday to Friday £490 Saturday £525 Sunday and bank holidays £600",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-approved-venue-saturday-a877e51a",
+      "authority_id": "stoke-on-trent",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent/2",
+      "source_snippet": "Cost of registrar to carry out marriage ceremonies at approved premises ... Monday to Friday £490 Saturday £525 Sunday and bank holidays £600",
+      "fetched_at": "2026-12-23T11:47:57.114484Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:17.496897Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stoke-on-trent-approved-venue-sunday-and-bank-holidays-105c4e56",
+      "authority_id": "stoke-on-trent",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

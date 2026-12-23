@@ -1,0 +1,617 @@
+{
+  "authority_id": "staffordshire",
+  "extracted_at": "2026-12-23T11:58:54.188534+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies",
+      "final_url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies",
+      "fetched_at": "2026-12-23T11:47:47.832441+00:00",
+      "relative_path": "staffordshire/2026-12-23/registration_service-births-ceremonies-and-deaths-ceremonies-d72901da.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1e986ed26f5b84262fb73d1753d45bdc16960bd2739786c81ca136b75af8e17d"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "final_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "fetched_at": "2026-12-23T11:47:49.879965+00:00",
+      "relative_path": "staffordshire/2026-12-23/fees_page-fees-charges-c30904a1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b53aed3ba08fe38335dc9aafcbf54c8e50439da0e127694add616cea3ac330eb"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies/booking-ceremony",
+      "final_url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/ceremonies/booking-ceremony",
+      "fetched_at": "2026-12-23T11:47:52.589456+00:00",
+      "relative_path": "staffordshire/2026-12-23/booking_page-births-ceremonies-and-deaths-ceremonies-booking-ceremony-f00ad808.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6dd4440d1586302575dca21c56f3fd52a918fca5273c7b13fc2f0f344fd4b757"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices",
+      "final_url": "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices",
+      "fetched_at": "2026-12-23T11:47:52.636132+00:00",
+      "relative_path": "staffordshire/2026-12-23/info_page-births-ceremonies-and-deaths-registration-offices-32bf8388.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "33aac7978b3426f0dc5b65de5d54866e82268339b4ce249d2bccd5a9e4bfd33a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Traditional Ceremony – includes readings/promises from our booklet and 2 witnesses. Enhanced Ceremony – the option to include your own readings/promises, Sand or Hand ceremony, live music and up to 4 Witnesses.",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room",
+      "authority_id": "staffordshire",
+      "room_name": "Registration office ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The same fees apply at the council's registration offices; Traditional includes readings/promises from the council's booklet and 2 witnesses, Enhanced allows your own readings/promises, live music and up to 4 witnesses."
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at County Buildings 2025 – 2027 County Buildings – Ceremony plus Room Hire (Saturday 2 hours): £800",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-county-buildings",
+      "authority_id": "staffordshire",
+      "room_name": "County Buildings",
+      "building_name": "County Buildings",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday or Sunday, 2 hours"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Statutory Ceremony (Stafford Only) ... this service will take place in a small room. Only 2 witnesses are permitted to attend with you. This is a very basic ceremony which cannot be personalised in any way.",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-statutory-ceremony-room-stafford",
+      "authority_id": "staffordshire",
+      "room_name": "Statutory ceremony room, Stafford",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Only 2 witnesses are permitted to attend with you.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday, Thursday and Saturday am"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Monday-Friday: £325",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-monday-friday-5649ff48",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Monday-Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Saturday: £375",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-saturday-a0358c03",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Sunday & Bank Holiday: £425",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-sunday-bank-holiday-6028df42",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Sunday & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Monday-Friday: £375",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-monday-friday-58cfef4f",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Monday-Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Saturday: £425",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-saturday-b0dc6fa1",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at a Registration Office ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Sunday & Bank Holiday: £475",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-registration-office-ceremony-room-sunday-bank-holiday-2085c48c",
+      "room_id": "staffordshire-room-registration-office-ceremony-room",
+      "day_type": "Sunday & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at County Buildings 2025 – 2027 ... County Buildings – Ceremony plus Room Hire (Saturday 2 hours): £800",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-county-buildings-saturday-6abb6f2a",
+      "room_id": "staffordshire-room-county-buildings",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "800",
+      "time_band": "2 hours",
+      "includes": "Ceremony plus Room Hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2025 – 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at County Buildings 2025 – 2027 ... County Buildings – Ceremony plus Room Hire (Sunday 2 hours): £900",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-county-buildings-sunday-f1c3a17b",
+      "room_id": "staffordshire-room-county-buildings",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "900",
+      "time_band": "2 hours",
+      "includes": "Ceremony plus Room Hire",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "2025 – 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Statutory Ceremony (Stafford Only) – Tuesday, Thursday and Saturday am: £74.50 (£62.00 plus £12.50 for a certificate)",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-room-statutory-ceremony-room-stafford-tuesday-thursday-and-saturday-am-5c9a7538",
+      "room_id": "staffordshire-room-statutory-ceremony-room-stafford",
+      "day_type": "Tuesday, Thursday and Saturday am",
+      "day_type_normalised": [
+        "tuesday",
+        "thursday",
+        "saturday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "am",
+      "includes": "£62.00 plus £12.50 for a certificate",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "At the time of booking, you’ll need to pay a non-refundable booking fee. In addition, there is a Ceremony fee which is due no later than 6 weeks before the date of your Ceremony. ... Non-refundable Booking Fee: £100 (please note this is a separate cost and not deducted from the ceremony fee listed below)",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-booking-terms",
+      "authority_id": "staffordshire",
+      "deposit_gbp_or_pct": "£100 non-refundable booking fee (a separate cost, not deducted from the ceremony fee)",
+      "balance_due_rule": "Ceremony fee due no later than 6 weeks before the date of your Ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Monday-Friday: £550",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-monday-friday-d21fbb91",
+      "authority_id": "staffordshire",
+      "day_type": "Monday-Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Saturday: £600",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-saturday-89a597de",
+      "authority_id": "staffordshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Traditional Ceremony Fees April 2026 – March 2027: Traditional Ceremony Fee – Sunday and Bank Holidays: £650",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-sunday-and-bank-holidays-f0343b46",
+      "authority_id": "staffordshire",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "Traditional Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Monday-Friday: £600",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-monday-friday-85c04712",
+      "authority_id": "staffordshire",
+      "day_type": "Monday-Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Saturday: £650",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-saturday-fd7f91d5",
+      "authority_id": "staffordshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Ceremonies at an Approved Venue ... Enhanced Ceremony Fees April 2026 – March 2027: Enhanced Ceremony Fee – Sunday and Bank Holidays: £700",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "staffordshire-approved-venue-sunday-and-bank-holidays-08b51d5b",
+      "authority_id": "staffordshire",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": "Enhanced Ceremony; includes 1 certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 – March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday-Friday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday & Bank Holiday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday-Friday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday & Bank Holiday' for 'Registration office ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'County Buildings': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday' for 'County Buildings': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday, Thursday and Saturday am' for 'Statutory ceremony room, Stafford': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday-Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday-Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}
