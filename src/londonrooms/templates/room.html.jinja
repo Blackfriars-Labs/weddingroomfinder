@@ -156,7 +156,7 @@
   <div class="card card-flush">
     {% if shared_includes or shared_cert is not none or shared_valid or shared_source %}
     <dl class="fees-shared">
-      {% if shared_includes %}<div><dt>Every fee includes</dt><dd>{{ shared_includes }}</dd></div>{% endif %}
+      {% if shared_includes %}{% set shared_excludes = shared_includes.lower().startswith("excludes ") %}<div><dt>Every fee {{ "excludes" if shared_excludes else "includes" }}</dt><dd>{{ shared_includes[9:] if shared_excludes else shared_includes }}</dd></div>{% endif %}
       {% if shared_cert is not none %}<div><dt>Certificate</dt><dd>{{ shared_cert | price }}</dd></div>{% endif %}
       {% if shared_valid %}<div><dt>Valid</dt><dd>{{ shared_valid }}</dd></div>{% endif %}
       {% if shared_source %}<div><dt>Source</dt><dd><a class="room-source-link" href="{{ shared_source }}">council page</a></dd></div>{% endif %}
