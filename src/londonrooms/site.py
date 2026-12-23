@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import json
 import math
 import re
 import shutil
@@ -91,6 +92,68 @@ from londonrooms.room_types import (
 
 _TEMPLATES_DIR = Path(__file__).parent / "templates"
 _STATIC_DIR = _TEMPLATES_DIR / "static"
+#: Outlines of the UK's regions for the region picker (scripts/make_region_map.py).
+_UK_REGIONS_PATH = Path(__file__).parent / "uk_regions.json"
+
+#: The shape in uk_regions.json that stands for each site region on the map.
+#: The West Midlands is the metropolitan county, inside the wider Midlands.
+_MAP_SHAPE = {"london": "london", "west-midlands": "west_midlands_county"}
+
+
+def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, Any] | None:
+    """The UK map beside a region's home page heading: every region of the
+    UK, the page's own highlighted, the others built into this site as
+    links, the rest marked "coming soon". ``prefix`` leads to the site root.
+    None while the site has a single region."""
+    if len(built) < 2:
+        return None
+    outlines = json.loads(_UK_REGIONS_PATH.read_text(encoding="utf-8"))
+    pages = {_MAP_SHAPE[one.id]: one for one in built}
+
+    def shape(key: str, d: str, name: str) -> dict[str, Any]:
+        one = pages.get(key)
+        if one is None:
+            return {"d": d, "label": f"{name[0].upper()}{name[1:]}: coming soon", "state": "soon"}
+        return {
+            "d": d,
+            "label": f"{one.name[0].upper()}{one.name[1:]}",
+            "state": "current" if one is current else "live",
+            "href": None if one is current else _region_home(one, prefix),
+        }
+
+    shapes = [shape(item["id"], item["d"], item["name"]) for item in outlines["regions"]]
+    shapes.append(
+        shape("west_midlands_county", outlines["west_midlands_county"], "the West Midlands")
+    )
+    return {
+        "view_box": outlines["view_box"],
+        "shapes": shapes,
+        "ring": next((_ring(item["d"]) for item in shapes if item["state"] == "current"), None),
+        "others": [
+            {"name": one.name.removeprefix("the "), "href": _region_home(one, prefix)}
+            for one in built
+            if one is not current
+        ],
+    }
+
+
+def _ring(d: str) -> dict[str, float] | None:
+    """A circle drawn around the page's region when its shape is too small to
+    spot on the map (London, the West Midlands); none for a large one."""
+    numbers = [float(n) for n in re.findall(r"-?[\d.]+", d)]
+    xs, ys = numbers[0::2], numbers[1::2]
+    width, height = max(xs) - min(xs), max(ys) - min(ys)
+    if max(width, height) > 40:
+        return None
+    return {
+        "cx": round((max(xs) + min(xs)) / 2, 1),
+        "cy": round((max(ys) + min(ys)) / 2, 1),
+        "r": round(max(width, height) / 2 + 11, 1),
+    }
+
+
+def _region_home(one: Region, prefix: str) -> str:
+    return f"{prefix}/" if one is LONDON else f"{prefix}/{one.id}/"
 
 
 class SiteError(Exception):
@@ -1515,7 +1578,16 @@ def build_site(
     env.globals["out_root"] = out_dir
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
-    _render(env, "index.html.jinja", out_dir / "index.html", site=data, static_prefix=".")
+    built = [region, *(one for one, _ in extras)]
+    env.globals["region_map_shown"] = len(built) > 1
+    _render(
+        env,
+        "index.html.jinja",
+        out_dir / "index.html",
+        site=data,
+        static_prefix=".",
+        region_map=region_map(region, built, "."),
+    )
     map_sites = _map_sites(data.index_rows, local_photos)
     _render(
         env,
@@ -1593,6 +1665,7 @@ def build_site(
             site=more,
             static_prefix="..",
             root_dir="../",
+            region_map=region_map(one, built, ".."),
         )
         _render(
             env,

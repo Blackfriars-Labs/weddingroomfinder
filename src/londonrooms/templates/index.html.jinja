@@ -25,7 +25,7 @@
 {% block content %}
 {% set has_types = site.index_rows | selectattr("room_type") | list | length > 0 %}
 {% set authority_count = site.index_rows | map(attribute="authority_id") | unique | list | length %}
-<section class="hero">
+<section class="hero{% if region_map %} hero-with-map{% endif %}">
   <p class="eyebrow">{{ region.adjective }} register offices</p>
   <h1>Compare ceremony rooms across {{ region.name }}</h1>
   <p class="lede">
@@ -35,6 +35,7 @@
   <p class="stats-line">
     {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms
   </p>
+  {% if region_map %}{% include "_region_map.html.jinja" %}{% endif %}
   {% if guided_start %}
   <button type="button" class="guided-open" id="guided-open" aria-controls="guided" aria-expanded="false" hidden>Help me choose: 4 quick questions</button>
   {% endif %}
