@@ -1,0 +1,17 @@
+# Council and room facts for warwickshire, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://ceremonies.warwickshire.gov.uk/fees/fees-1
+  snippet: Legal notice £46.50 per person
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person with Home Office referral
+  url: https://ceremonies.warwickshire.gov.uk/fees/fees-1
+  snippet: Legal notice with Home Office referral £63 per person
+  validity_basis: as_verified

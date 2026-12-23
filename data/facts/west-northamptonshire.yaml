@@ -1,0 +1,11 @@
+# Council and room facts for west-northamptonshire, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person, during normal opening hours
+  url: https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees
+  snippet: Notice of Marriage or Civil Partnership (given during normal opening hours)* £46.50
+  validity_basis: as_verified

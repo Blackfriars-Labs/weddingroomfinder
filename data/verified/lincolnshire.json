@@ -1527,6 +1527,31 @@
       "validity_basis": "fee_year"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "Contact us Email: registration@lincolnshire.gov.uk",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:30.199825Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lincolnshire-email-95eac9d95f",
+      "authority_id": "lincolnshire",
+      "fact": "email",
+      "label": "Registration service",
+      "value": "registration@lincolnshire.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

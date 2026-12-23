@@ -241,6 +241,55 @@
       "validity_basis": "stated_date"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx",
+      "source_snippet": "Or email functions@derbyshire.gov.uk or telephone: 01629 536066",
+      "fetched_at": "2026-12-23T11:48:31.563178Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:22.272477Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "derbyshire-email-c7b0fbe348",
+      "authority_id": "derbyshire",
+      "fact": "email",
+      "label": "County Hall weddings",
+      "value": "functions@derbyshire.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx",
+      "source_snippet": "Or email functions@derbyshire.gov.uk or telephone: 01629 536066",
+      "fetched_at": "2026-12-23T11:48:31.563178Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:22.272477Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "derbyshire-phone-2b7f9d0426",
+      "authority_id": "derbyshire",
+      "fact": "phone",
+      "label": "County Hall weddings",
+      "value": "01629 536066",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

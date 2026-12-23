@@ -484,5 +484,57 @@
     "approved-venue registrar fee 'Friday and Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
     "approved-venue registrar fee 'Sunday or bank holiday': page states no validity date; recorded as valid from today's date (2026-12-23)",
     "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/",
+      "source_snippet": "To email in a form for countersigning, please send it to ceremonies@herefordshire.gov.uk",
+      "fetched_at": "2026-12-23T11:47:37.655024Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "herefordshire-email-90ecdcb2db",
+      "authority_id": "herefordshire",
+      "fact": "email",
+      "label": "Ceremonies team",
+      "value": "ceremonies@herefordshire.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/ceremony-and-civil-partnership-fees/",
+      "source_snippet": "Notice of marriage or civil partnership £46.50 per person",
+      "fetched_at": "2026-12-23T11:47:39.762977Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "herefordshire-notice-fee-e422f59daf",
+      "authority_id": "herefordshire",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

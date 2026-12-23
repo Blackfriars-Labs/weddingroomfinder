@@ -360,6 +360,31 @@
       "validity_basis": "stated_date"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "make an appointment with one of our Registrars through the online form, or telephone 01332 640000",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:18.632163Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "derby-phone-026ae743d0",
+      "authority_id": "derby",
+      "fact": "phone",
+      "label": "Registrars",
+      "value": "01332 640000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

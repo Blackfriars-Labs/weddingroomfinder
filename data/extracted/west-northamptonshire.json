@@ -617,5 +617,33 @@
     "approved-venue registrar fee 'Saturday - Rest of the year': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "approved-venue registrar fee 'Sunday, Bank Holidays and special dates e.g. Valentine’s Day, Easter Monday, Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "booking terms amendment fee: validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Notice of Marriage or Civil Partnership (given during normal opening hours)* £46.50",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "west-northamptonshire-notice-fee-ee0433dbe1",
+      "authority_id": "west-northamptonshire",
+      "fact": "notice_fee",
+      "label": "per person, during normal opening hours",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

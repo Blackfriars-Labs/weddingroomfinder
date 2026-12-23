@@ -1718,5 +1718,33 @@
     "fee 'Monday and Tuesday' for 'The New Welland Room': validity derived from fee year wording '2026 to 2027' (2026-04-01 to 2027-03-31)",
     "fee 'Wednesday and Thursday' for 'The New Welland Room': validity derived from fee year wording '2026 to 2027' (2026-04-01 to 2027-03-31)",
     "fee 'Friday and Saturday' for 'The New Welland Room': validity derived from fee year wording '2026 to 2027' (2026-04-01 to 2027-03-31)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "Contact us Email: registration@lincolnshire.gov.uk",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "lincolnshire-email-95eac9d95f",
+      "authority_id": "lincolnshire",
+      "fact": "email",
+      "label": "Registration service",
+      "value": "registration@lincolnshire.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

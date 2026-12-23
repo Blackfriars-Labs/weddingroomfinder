@@ -521,5 +521,57 @@
   ],
   "warnings": [
     "fee 'unknown' for 'Statutory Room': page states no validity date; recorded as valid from today's date (2026-12-23)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.telford.gov.uk/about-my-council/find-a-council-building/register-office/",
+      "source_snippet": "TF1 1LX Telephone: 01952 382444",
+      "fetched_at": "2026-12-23T11:48:05.184453Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "telford-and-wrekin-phone-0e11f5caf7",
+      "authority_id": "telford-and-wrekin",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "01952 382444",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/",
+      "source_snippet": "Register Office register.office@telford.gov.uk",
+      "fetched_at": "2026-12-23T11:48:03.169469Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "telford-and-wrekin-email-09b799885a",
+      "authority_id": "telford-and-wrekin",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@telford.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

@@ -602,6 +602,55 @@
       "validity_basis": "stated_date"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://ceremonies.warwickshire.gov.uk/fees/fees-1",
+      "source_snippet": "Legal notice £46.50 per person",
+      "fetched_at": "2026-12-23T11:48:09.340876Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:11.408580Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "warwickshire-notice-fee-a69e31009a",
+      "authority_id": "warwickshire",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.warwickshire.gov.uk/fees/fees-1",
+      "source_snippet": "Legal notice with Home Office referral £63 per person",
+      "fetched_at": "2026-12-23T11:48:09.340876Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:11.408580Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "warwickshire-notice-fee-5a2b873914",
+      "authority_id": "warwickshire",
+      "fact": "notice_fee",
+      "label": "per person with Home Office referral",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "room_facts": []
 }

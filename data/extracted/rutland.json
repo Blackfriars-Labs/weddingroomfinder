@@ -296,5 +296,33 @@
     "room 'Register Office': 'bookable_days' differs between https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-fees (['Monday to Wednesday']) and https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues (['Monday to Wednesday between 10am to 2pm (excluding bank holidays)']); kept the first value",
     "room 'Register Office' enriched with fields from https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
     "room 'Catmose Cottage' enriched with fields from https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
+      "source_snippet": "email registrars@rutland.gov.uk",
+      "fetched_at": "2026-12-23T11:49:34.364350Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "rutland-email-046de89186",
+      "authority_id": "rutland",
+      "fact": "email",
+      "label": "Registration service",
+      "value": "registrars@rutland.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

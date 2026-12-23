@@ -725,6 +725,55 @@
       "validity_basis": "as_verified"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "call the Registration Service on 0116 454 1000",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:26.092877Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "leicester-phone-e3c5489676",
+      "authority_id": "leicester",
+      "fact": "phone",
+      "label": "Registration Service",
+      "value": "0116 454 1000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "email register.office@leicester.gov.uk",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:26.092877Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "leicester-email-3ff3ed1baf",
+      "authority_id": "leicester",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@leicester.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

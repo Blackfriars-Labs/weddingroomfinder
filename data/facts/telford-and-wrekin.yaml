@@ -1,0 +1,15 @@
+# Council and room facts for telford-and-wrekin, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 01952 382444
+  label: Register office
+  url: https://www.telford.gov.uk/about-my-council/find-a-council-building/register-office/
+  snippet: 'TF1 1LX Telephone: 01952 382444'
+- fact: email
+  value: register.office@telford.gov.uk
+  label: Register office
+  url: https://www.telford.gov.uk/registration-services-and-bereavement/registration-and-ceremonies-fees/
+  snippet: Register Office register.office@telford.gov.uk

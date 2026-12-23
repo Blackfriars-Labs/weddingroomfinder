@@ -719,6 +719,55 @@
       "validity_basis": "stated_date"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "email: registeroffice@worcestershire.gov.uk",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:14.245544Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "worcestershire-email-f24c48bd56",
+      "authority_id": "worcestershire",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registeroffice@worcestershire.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites",
+      "source_snippet": "phone: 01905 768181",
+      "fetched_at": "2026-12-23T11:48:13.342739Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:14.245544Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "worcestershire-phone-739681a6e0",
+      "authority_id": "worcestershire",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "01905 768181",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

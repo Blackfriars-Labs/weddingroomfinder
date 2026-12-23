@@ -547,6 +547,79 @@
       "validity_basis": "as_verified"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "If you wish to book your ceremony, please contact a member of our team on 0300 111 8001",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:03.702093Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "staffordshire-phone-1860e9c5b0",
+      "authority_id": "staffordshire",
+      "fact": "phone",
+      "label": "Ceremonies team",
+      "value": "0300 111 8001",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Notice of Marriage or Civil Partnership: £46.50 per person",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:03.702093Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "staffordshire-notice-fee-43fd13cf6b",
+      "authority_id": "staffordshire",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://staffordshireceremonies.co.uk/fees-charges/",
+      "source_snippet": "Notice of Marriage or Civil Partnership: (Foreign National): £63 per person",
+      "fetched_at": "2026-12-23T11:47:49.879965Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:03.702093Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "staffordshire-notice-fee-bcbba379e7",
+      "authority_id": "staffordshire",
+      "fact": "notice_fee",
+      "label": "per person (foreign national)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "room_facts": []
 }

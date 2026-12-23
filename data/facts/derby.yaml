@@ -1,0 +1,11 @@
+# Council and room facts for derby, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 01332 640000
+  label: Registrars
+  url: https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/
+  snippet: make an appointment with one of our Registrars through the online form, or telephone 01332
+    640000
