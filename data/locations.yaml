@@ -2577,3 +2577,643 @@ locations:
   approved_at: '2026-12-23'
   note: Civic Offices, Shute End, Wokingham, RG40 1BN, as on the council's page (another council page
     uses RG40 1WH for the same site).
+- id: bath-and-north-east-somerset-guildhall-bath
+  authority_id: bath-and-north-east-somerset
+  building: Guildhall, Bath
+  rooms:
+  - bath-and-north-east-somerset-room-alkmaar-room
+  - bath-and-north-east-somerset-room-abbey-view-room
+  - bath-and-north-east-somerset-room-jane-austen-room
+  - bath-and-north-east-somerset-room-georgian-room
+  - bath-and-north-east-somerset-room-register-office
+  - bath-and-north-east-somerset-room-blue-room
+  - bath-and-north-east-somerset-room-small-jane-austen-ceremony
+  postcode: BA1 5AW
+  source_url: https://www.bathnes.gov.uk/registration-service-fees
+  approved_by: null
+  approved_at: null
+  note: Bath register office, Guildhall, High Street, Bath BA1 5AW. Found on the council's saved page.
+- id: blaenau-gwent-blaenau-gwent-register-office
+  authority_id: blaenau-gwent
+  building: Blaenau Gwent Register Office
+  rooms:
+  - blaenau-gwent-room-the-register-office
+  postcode: NP23 6DN
+  source_url: https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/
+  approved_by: null
+  approved_at: null
+  note: The General Offices, Steelworks Road, Ebbw Vale NP23 6DN (the council's registration contact address).
+    Found on the council's saved page.
+- id: blaenau-gwent-bedwellty-house-tredegar
+  authority_id: blaenau-gwent
+  building: Bedwellty House, Tredegar
+  rooms:
+  - blaenau-gwent-room-homfray-room
+  postcode: NP22 3XN
+  source_url: https://blaenau-gwent.gov.uk/en/visitors/attractions/bedwellty-house-park
+  approved_by: null
+  approved_at: null
+  note: Bedwellty House, Morgan Street, Tredegar NP22 3XN (postcode from a venue directory). Found by
+    a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: bournemouth-christchurch-and-poole-bcp-civic-centre-town-hall-bournemouth
+  authority_id: bournemouth-christchurch-and-poole
+  building: BCP Civic Centre (Town Hall), Bournemouth
+  rooms:
+  - bournemouth-christchurch-and-poole-room-register-office-bournemouth
+  - bournemouth-christchurch-and-poole-room-the-laurels
+  - bournemouth-christchurch-and-poole-room-the-willows
+  - bournemouth-christchurch-and-poole-room-council-chambers
+  postcode: BH2 6DY
+  source_url: https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/contact-or-visit-a-register-office
+  approved_by: null
+  approved_at: null
+  note: BCP Council Civic Centre (Town Hall), Bourne Avenue, Bournemouth BH2 6DY. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: bournemouth-christchurch-and-poole-the-guildhall-poole
+  authority_id: bournemouth-christchurch-and-poole
+  building: The Guildhall, Poole
+  rooms:
+  - bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space
+  - bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space
+  postcode: BH15 1NF
+  source_url: https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/contact-or-visit-a-register-office
+  approved_by: null
+  approved_at: null
+  note: The Guildhall, Market Street, Poole BH15 1NF. Found by a web search on 2026-12-23 (not on the
+    council's saved pages); check before approving.
+- id: caerphilly-penallta-house-ystrad-mynach
+  authority_id: caerphilly
+  building: Penallta House, Ystrad Mynach
+  rooms:
+  - caerphilly-room-statutory-register-office
+  - caerphilly-room-craig-penallta
+  postcode: CF82 7PG
+  source_url: https://www.caerphilly.gov.uk/ceremonies-at-penallta-house
+  approved_by: null
+  approved_at: null
+  note: Penallta House, Tredomen Park, Ystrad Mynach CF82 7PG. Not confirmed by any search result; check
+    carefully. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: cardiff-glamorgan-archives-leckwith-cardiff
+  authority_id: cardiff
+  building: Glamorgan Archives, Leckwith, Cardiff
+  rooms:
+  - cardiff-room-the-register-office-at-glamorgan-archives
+  postcode: CF11 8AW
+  source_url: https://glamarchives.gov.uk/visiting-us/
+  approved_by: null
+  approved_at: null
+  note: Glamorgan Archives, Clos Parc Morgannwg, Leckwith, Cardiff CF11 8AW. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: cardiff-insole-court-llandaff-cardiff
+  authority_id: cardiff
+  building: Insole Court, Llandaff, Cardiff
+  rooms:
+  - cardiff-room-cedar-room-llandaff-suite
+  - cardiff-room-walnut-room-llandaff-suite
+  postcode: CF5 2LN
+  source_url: https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite
+  approved_by: null
+  approved_at: null
+  note: Insole Court, Fairwater Road, Llandaff, Cardiff CF5 2LN (postcode from address listings). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: carmarthenshire-the-old-school-carmarthen
+  authority_id: carmarthenshire
+  building: The Old School, Carmarthen
+  rooms:
+  - carmarthenshire-room-the-merlin
+  - carmarthenshire-room-the-old-school-library
+  - carmarthenshire-room-the-old-oak
+  - carmarthenshire-room-the-dwynwen
+  - carmarthenshire-room-statutory-ceremony-carmarthen
+  postcode: SA31 1HQ
+  source_url: https://www.carmarthenshire.gov.wales/council-services/births-deaths-marriages-civil-partnerships-celebrant-led-ceremonies/ceremony-venues/the-old-school/
+  approved_by: null
+  approved_at: null
+  note: The Old School (Yr Hen Ysgol), Parc Myrddin, Richmond Terrace, Carmarthen SA31 1HQ. Found by a
+    web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: carmarthenshire-llanelli-town-hall
+  authority_id: carmarthenshire
+  building: Llanelli Town Hall
+  rooms:
+  - carmarthenshire-room-the-town-hall-ceremony-room
+  - carmarthenshire-room-the-chair-s-room
+  - carmarthenshire-room-the-registrar-s-room
+  postcode: SA15 3AH
+  source_url: https://www.carmarthenshire.gov.wales/council-services/births-deaths-marriages-civil-partnerships-celebrant-led-ceremonies/ceremony-venues/the-town-hall/
+  approved_by: null
+  approved_at: null
+  note: The Town Hall, Town Hall Square, Llanelli SA15 3AH. Found by a web search on 2026-12-23 (not on
+    the council's saved pages); check before approving.
+- id: conwy-town-hall-llandudno
+  authority_id: conwy
+  building: Town Hall, Llandudno
+  rooms:
+  - conwy-room-register-office
+  - conwy-room-tudno-room
+  - conwy-room-conwy-suite
+  - conwy-room-assembly-hall
+  postcode: LL30 2UP
+  source_url: https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Contact-us-Births-Marriages-and-Deaths.aspx
+  approved_by: null
+  approved_at: null
+  note: Superintendent Registrar, Town Hall, Lloyd Street, Llandudno LL30 2UP. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: cornwall-cornwall-registration-office-ceremony-rooms-bodmin-bude-camborne-falmouth-helston-launceston-liskeard-penzance-st-austell-truro
+  authority_id: cornwall
+  building: Cornwall registration office ceremony rooms (Bodmin, Bude, Camborne, Falmouth, Helston, Launceston,
+    Liskeard, Penzance, St Austell, Truro)
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: cornwall-selected-cornwall-registration-offices
+  authority_id: cornwall
+  building: Selected Cornwall registration offices
+  rooms:
+  - cornwall-room-statutory-marriage-appointment
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: denbighshire-rhyl-town-hall
+  authority_id: denbighshire
+  building: Rhyl Town Hall
+  rooms:
+  - denbighshire-room-register-office-rhyl-town-hall
+  postcode: LL18 1BA
+  source_url: https://www.sirddinbych.gov.uk/en/contact-us/council-offices/register-offices.aspx
+  approved_by: null
+  approved_at: null
+  note: The Register Office, Town Hall, Wellington Road, Rhyl LL18 1BA. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: denbighshire-ystafell-glan-y-m-r-rhyl
+  authority_id: denbighshire
+  building: Ystafell Glan y Môr, Rhyl
+  rooms:
+  - denbighshire-room-ystafell-glan-y-m-r
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: denbighshire-ystafell-menlli-ruthin
+  authority_id: denbighshire
+  building: Ystafell Menlli, Ruthin
+  rooms:
+  - denbighshire-room-ystafell-menlli
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: dorset-dorset-register-office-dorchester
+  authority_id: dorset
+  building: Dorset Register Office, Dorchester
+  rooms:
+  - dorset-room-dorset-register-office-dorchester
+  postcode: DT1 1XJ
+  source_url: https://dorsetcouncil.gov.uk/w/dorchester-registration-office
+  approved_by: null
+  approved_at: null
+  note: Dorset Register Office, County Hall, Colliton Park, Dorchester DT1 1XJ (moved there 1 May 2024).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: dorset-mountfield-bridport
+  authority_id: dorset
+  building: Mountfield, Bridport
+  rooms:
+  - dorset-room-bridport-mountfield
+  postcode: DT6 3JP
+  source_url: https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/wedding-venues/-/ddl_display/ddl/452760/451519/maximized
+  approved_by: null
+  approved_at: null
+  note: Mountfield, Rax Lane, Bridport DT6 3JP (another site says DT6 3JL). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: dorset-gillingham-town-hall
+  authority_id: dorset
+  building: Gillingham Town Hall
+  rooms:
+  - dorset-room-gillingham-town-hall
+  postcode: SP8 4QR
+  source_url: https://gillinghamdorset-tc.gov.uk/services/weddings-room-hire
+  approved_by: null
+  approved_at: null
+  note: Gillingham Town Hall, School Road, Gillingham SP8 4QR. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: dorset-manor-house-sherborne
+  authority_id: dorset
+  building: Manor House, Sherborne
+  rooms:
+  - dorset-room-sherborne-council-chamber-manor-house
+  postcode: DT9 3JL
+  source_url: https://sherborne-tc.gov.uk
+  approved_by: null
+  approved_at: null
+  note: The Manor House, Newland, Sherborne DT9 3JL. Found by a web search on 2026-12-23 (not on the council's
+    saved pages); check before approving.
+- id: dorset-swanage-town-hall
+  authority_id: dorset
+  building: Swanage Town Hall
+  rooms:
+  - dorset-room-swanage-council-chamber
+  postcode: BH19 2NZ
+  source_url: https://www.swanage.gov.uk/townhall
+  approved_by: null
+  approved_at: null
+  note: The Town Hall, High Street, Swanage BH19 2NZ. Found by a web search on 2026-12-23 (not on the
+    council's saved pages); check before approving.
+- id: dorset-weymouth
+  authority_id: dorset
+  building: Weymouth
+  rooms:
+  - dorset-room-weymouth-ceremony-rooms
+  postcode: DT4 8NG
+  source_url: https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/wedding-venues/-/ddl_display/ddl/1579917/451519/maximized
+  approved_by: null
+  approved_at: null
+  note: Weymouth Ceremony Rooms, New Town Hall, Commercial Road, Weymouth DT4 8NG. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: flintshire-llwynegrin-hall-mold
+  authority_id: flintshire
+  building: Llwynegrin Hall, Mold
+  rooms:
+  - flintshire-room-the-ceremony-room-llwynegrin-hall
+  - flintshire-room-register-office-statutory-service
+  postcode: CH7 6NR
+  source_url: https://www.flintshire.gov.uk/en/Resident/Registration-Service/Registration-Service.aspx
+  approved_by: null
+  approved_at: null
+  note: The Register Office, Llwynegrin Hall, Mold CH7 6NR. Found by a web search on 2026-12-23 (not on
+    the council's saved pages); check before approving.
+- id: gloucestershire-cheltenham-and-gloucester-register-offices
+  authority_id: gloucestershire
+  building: Cheltenham and Gloucester register offices
+  rooms:
+  - gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester
+  - gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester
+  - gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: gloucestershire-stroud-and-cinderford-register-offices
+  authority_id: gloucestershire
+  building: Stroud and Cinderford register offices
+  rooms:
+  - gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: gwynedd-gwynedd-register-offices-caernarfon-pwllheli-dolgellau
+  authority_id: gwynedd
+  building: Gwynedd register offices (Caernarfon, Pwllheli, Dolgellau)
+  rooms:
+  - gwynedd-room-basic-ceremony-register-office
+  - gwynedd-room-enhanced-ceremony-register-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: gwynedd-council-offices-shirehall-street-caernarfon
+  authority_id: gwynedd
+  building: Council Offices, Shirehall Street, Caernarfon
+  rooms:
+  - gwynedd-room-dafydd-orwig-s-chamber
+  - gwynedd-room-the-chairman-s-room
+  postcode: LL55 1SH
+  source_url: https://www.gwynedd.llyw.cymru/en-gb/council-and-democracy/information/council-services-privacy-notices/registrars-privacy-notices
+  approved_by: null
+  approved_at: null
+  note: Gwynedd Register Office, Shirehall Street, Caernarfon LL55 1SH. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: gwynedd-meirionnydd-area-office-dolgellau
+  authority_id: gwynedd
+  building: Meirionnydd Area Office, Dolgellau
+  rooms:
+  - gwynedd-room-dolgellau-ceremonies-room
+  postcode: LL40 2YB
+  source_url: https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/approved-hotelsproperties
+  approved_by: null
+  approved_at: null
+  note: Meirionnydd Area Office, Cae Penarlag, Dolgellau LL40 2YB. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: gwynedd-dwyfor-area-office-pwllheli
+  authority_id: gwynedd
+  building: Dwyfor Area Office, Pwllheli
+  rooms:
+  - gwynedd-room-pwllheli-ceremonies-room
+  postcode: LL53 5AA
+  source_url: https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/approved-hotelsproperties
+  approved_by: null
+  approved_at: null
+  note: Dwyfor Area Office, Ffordd y Cob, Pwllheli LL53 5AA. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: isles-of-scilly-isles-of-scilly-register-office-st-mary-s
+  authority_id: isles-of-scilly
+  building: Isles of Scilly Register Office, St Mary's
+  rooms:
+  - isles-of-scilly-room-register-office-superintendent-registrar-s-office
+  postcode: TR21 0JL
+  source_url: https://www.scilly.gov.uk/ceremonies-registration/ceremony-venues
+  approved_by: null
+  approved_at: null
+  note: Isles of Scilly Register Office, Porthcressa, St Mary's TR21 0JL. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: isles-of-scilly-porthcressa-st-mary-s
+  authority_id: isles-of-scilly
+  building: Porthcressa, St Mary's
+  rooms:
+  - isles-of-scilly-room-porthcressa-beachside-room
+  postcode: TR21 0JZ
+  source_url: https://www.scilly.gov.uk/ceremonies-registration/ceremony-venues
+  approved_by: null
+  approved_at: null
+  note: Porthcressa Beachside Room, St Mary's TR21 0JZ (postcode from a venue directory). Found by a web
+    search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: merthyr-tydfil-ty-penderyn-26-high-street-merthyr-tydfil
+  authority_id: merthyr-tydfil
+  building: Ty Penderyn, 26 High Street, Merthyr Tydfil
+  rooms:
+  - merthyr-tydfil-room-register-office
+  - merthyr-tydfil-room-the-fountain-room
+  postcode: CF47 8DP
+  source_url: https://www.merthyr.gov.uk/resident/births-deaths-marriages/registering-a-birth/
+  approved_by: null
+  approved_at: null
+  note: Merthyr Tydfil Register Office, Ty Penderyn, 26 High Street, Merthyr Tydfil CF47 8DP. Found by
+    a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: newport-the-mansion-house-newport
+  authority_id: newport
+  building: The Mansion House, Newport
+  rooms:
+  - newport-room-you-plus-two-mansion-house
+  - newport-room-garden-room-mansion-house
+  - newport-room-mansion-house-up-to-60-guests
+  postcode: NP20 4HE
+  source_url: https://newport.gov.uk/en/Council-Democracy/Registrar-service/Contact-details.aspx
+  approved_by: null
+  approved_at: null
+  note: The Mansion House, 4 Stow Park Circle, Newport NP20 4HE. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: newport-newport-register-office
+  authority_id: newport
+  building: Newport Register Office
+  rooms:
+  - newport-room-statutory-register-office
+  postcode: NP20 4HE
+  source_url: https://newport.gov.uk/en/Council-Democracy/Registrar-service/Contact-details.aspx
+  approved_by: null
+  approved_at: null
+  note: Newport's register office is at the Mansion House, 4 Stow Park Circle, Newport NP20 4HE. Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: north-somerset-town-hall-weston-super-mare
+  authority_id: north-somerset
+  building: Town Hall, Weston-super-Mare
+  rooms:
+  - north-somerset-room-hutton-suite-classic-ceremony
+  - north-somerset-room-old-council-chamber-classic-ceremony
+  - north-somerset-room-hutton-suite-enhanced-ceremony
+  - north-somerset-room-old-council-chamber-enhanced-ceremony
+  - north-somerset-room-register-office
+  postcode: BS23 1UJ
+  source_url: https://www.somerset.gov.uk/births-ceremonies-and-deaths/registration-contacts/
+  approved_by: null
+  approved_at: null
+  note: Town Hall, Walliscote Grove Road, Weston-super-Mare BS23 1UJ (listed on Somerset Council's saved
+    registration contacts page).
+- id: plymouth-derriford-park-plymouth
+  authority_id: plymouth
+  building: Derriford Park, Plymouth
+  rooms:
+  - plymouth-room-raleigh-room
+  postcode: PL6 5QZ
+  source_url: https://www.plymouth.gov.uk/plymouth-register-office
+  approved_by: null
+  approved_at: null
+  note: Plymouth Register Office, 1 Derriford Business Park, Plymouth PL6 5QZ. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: plymouth-plymouth-register-office
+  authority_id: plymouth
+  building: Plymouth Register Office
+  rooms:
+  - plymouth-room-register-office-statutory-legal-marriage
+  postcode: PL6 5QZ
+  source_url: https://www.plymouth.gov.uk/plymouth-register-office
+  approved_by: null
+  approved_at: null
+  note: Plymouth Register Office, 1 Derriford Business Park, Plymouth PL6 5QZ. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: plymouth-council-house-armada-way-plymouth
+  authority_id: plymouth
+  building: Council House, Armada Way, Plymouth
+  rooms:
+  - plymouth-room-reception-room-council-house
+  postcode: PL1 2AA
+  source_url: https://www.visitplymouth.co.uk/information/product-catch-all/the-council-house-p3145683
+  approved_by: null
+  approved_at: null
+  note: The Council House, Armada Way, Plymouth PL1 2AA. Found by a web search on 2026-12-23 (not on the
+    council's saved pages); check before approving.
+- id: powys-the-gwalia-llandrindod-wells
+  authority_id: powys
+  building: The Gwalia, Llandrindod Wells
+  rooms:
+  - powys-room-powys-register-office-statutory-ceremony
+  postcode: LD1 6AA
+  source_url: https://en.powys.gov.uk/article/2515/Llandrindod-Wells-Register-Office
+  approved_by: null
+  approved_at: null
+  note: Llandrindod Wells Register Office, The Gwalia, Ithon Road, Llandrindod Wells LD1 6AA. Found by
+    a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: powys-t-brycheiniog-brecon-enterprise-park
+  authority_id: powys
+  building: Tŷ Brycheiniog, Brecon Enterprise Park
+  rooms:
+  - powys-room-t-brycheiniog-ceremony-room
+  - powys-room-y-bannau
+  postcode: LD3 8BT
+  source_url: https://en.powys.gov.uk/article/2510/Brecon-Registration-Office
+  approved_by: null
+  approved_at: null
+  note: Tŷ Brycheiniog, Brecon Enterprise Park, Brecon LD3 8BT. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: powys-county-hall-llandrindod-wells
+  authority_id: powys
+  building: County Hall, Llandrindod Wells
+  rooms:
+  - powys-room-ystafell-dwynwen
+  - powys-room-the-chamber
+  postcode: LD1 5LG
+  source_url: https://nationalarchives.gov.uk/information-management/manage-information/places-of-deposit/place-of-deposit.php?id=223
+  approved_by: null
+  approved_at: null
+  note: County Hall, Spa Road East, Llandrindod Wells LD1 5LG. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: powys-ladywell-house-park-street-newtown
+  authority_id: powys
+  building: Ladywell House, Park Street, Newtown
+  rooms:
+  - powys-room-ladywell-house-ceremony-room
+  postcode: SY16 1JB
+  source_url: https://en.powys.gov.uk/article/2519/Newtown-Registry-Office
+  approved_by: null
+  approved_at: null
+  note: Newtown Registration Office, Ladywell House, Park Street, Newtown SY16 1JB. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: powys-t-maldwyn-brook-street-welshpool
+  authority_id: powys
+  building: Tŷ Maldwyn, Brook Street, Welshpool
+  rooms:
+  - powys-room-t-maldwyn-ceremony-room
+  postcode: SY21 7PH
+  source_url: https://en.powys.gov.uk/article/2520/Welshpool-Registration-Office
+  approved_by: null
+  approved_at: null
+  note: Welshpool Registration Office, Tŷ Maldwyn, Brook Street, Welshpool SY21 7PH. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: powys-ystradgynlais-library
+  authority_id: powys
+  building: Ystradgynlais Library
+  rooms:
+  - powys-room-tawe-room
+  postcode: SA9 1JP
+  source_url: https://en.powys.gov.uk/article/1226/Ystradgynlais-Library-Contacts
+  approved_by: null
+  approved_at: null
+  note: Ystradgynlais Library, Temperance Lane, Ystradgynlais SA9 1JP (another council page says SA9 1JJ).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: swansea-the-guildhall-swansea
+  authority_id: swansea
+  building: The Guildhall, Swansea
+  rooms:
+  - swansea-room-statutory-register-office
+  - swansea-room-lady-mayoress-s-parlour
+  - swansea-room-lord-mayor-s-parlour
+  - swansea-room-lord-mayor-s-reception-room
+  postcode: SA1 4PE
+  source_url: https://www.swansea.gov.uk/ceremoniesatapprovedvenues
+  approved_by: null
+  approved_at: null
+  note: The Guildhall, Swansea SA1 4PE. Found by a web search on 2026-12-23 (not on the council's saved
+    pages); check before approving.
+- id: swindon-swindon-register-office-and-ceremony-rooms-civic-offices-swindon
+  authority_id: swindon
+  building: Swindon Register Office and Ceremony Rooms, Civic Offices, Swindon
+  rooms:
+  - swindon-room-the-garden-room
+  - swindon-room-the-juno-room
+  - swindon-room-the-courtyard-room-and-garden
+  - swindon-room-statutory-ceremony-room
+  postcode: SN1 2JH
+  source_url: https://www.swindon.gov.uk/registrationservices
+  approved_by: null
+  approved_at: null
+  note: Swindon Register Office, Civic Offices, Euclid Street, Swindon SN1 2JH. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: torbay-paignton-library
+  authority_id: torbay
+  building: Paignton Library
+  rooms:
+  - torbay-room-torbay-register-office-paignton-library
+  postcode: TQ4 5AG
+  source_url: https://www.torbay.gov.uk/registrars/marriages/register-office
+  approved_by: null
+  approved_at: null
+  note: Torbay Register Office, Paignton Library and Information Centre, Great Western Road, Paignton
+    TQ4 5AG. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: torbay-cockington-court
+  authority_id: torbay
+  building: Cockington Court
+  rooms:
+  - torbay-room-cockington-court-ceremony-room
+  postcode: TQ2 6XA
+  source_url: https://www.torbay.gov.uk/registrars/marriages/ceremony-room/
+  approved_by: null
+  approved_at: null
+  note: The Ceremony Room, Cockington Court, Cockington Lane, Torquay TQ2 6XA. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: torfaen-civic-centre-pontypool
+  authority_id: torfaen
+  building: Civic Centre, Pontypool
+  rooms:
+  - torfaen-room-register-office
+  - torfaen-room-small-ceremony-room
+  - torfaen-room-large-ceremony-room
+  postcode: NP4 6YB
+  source_url: https://www.torfaen.gov.uk/en/births-deaths-ceremonies/hours-and-locations
+  approved_by: null
+  approved_at: null
+  note: Pontypool Register Office, Civic Centre, Pontypool NP4 6YB. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: vale-of-glamorgan-civic-offices-barry
+  authority_id: vale-of-glamorgan
+  building: Civic Offices, Barry
+  rooms:
+  - vale-of-glamorgan-room-vale-of-glamorgan-register-office-statutory
+  - vale-of-glamorgan-room-vale-of-glamorgan-suite
+  postcode: CF63 4RU
+  source_url: https://www.valeofglamorgan.gov.uk/en/living/Registration-Service
+  approved_by: null
+  approved_at: null
+  note: Vale of Glamorgan Register Office, Civic Offices, Holton Road, Barry CF63 4RU. Found by a web
+    search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: wiltshire-bourne-hill-salisbury
+  authority_id: wiltshire
+  building: Bourne Hill, Salisbury
+  rooms:
+  - wiltshire-room-the-study
+  - wiltshire-room-the-library
+  - wiltshire-room-wyndham-room
+  postcode: SP1 3UZ
+  source_url: https://cms.wiltshire.gov.uk/mgLocationDetails.aspx?RID=31
+  approved_by: null
+  approved_at: null
+  note: Wiltshire Council Offices, The Council House, Bourne Hill, Salisbury SP1 3UZ. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: wiltshire-4-timber-street-chippenham
+  authority_id: wiltshire
+  building: 4 Timber Street, Chippenham
+  rooms:
+  - wiltshire-room-the-persimmon-room
+  - wiltshire-room-wessex-room
+  postcode: SN15 3BZ
+  source_url: https://guidesforbrides.co.uk/wedding-venues/wiltshire/chippenham-registration-office/117619
+  approved_by: null
+  approved_at: null
+  note: Chippenham Registration Office, 4 Timber Street, Chippenham SN15 3BZ (postcode from venue directories).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: wiltshire-county-hall-trowbridge
+  authority_id: wiltshire
+  building: County Hall, Trowbridge
+  rooms:
+  - wiltshire-room-the-grand-staircase
+  - wiltshire-room-weavers-room
+  - wiltshire-room-members-room
+  - wiltshire-room-wiltshire-register-office-statutory-ceremony
+  postcode: BA14 8JN
+  source_url: https://apps.wiltshire.gov.uk/marriageceremony/Home/Contact
+  approved_by: null
+  approved_at: null
+  note: The Register Office, County Hall, Bythesea Road, Trowbridge BA14 8JN. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: wrexham-the-guildhall-wrexham
+  authority_id: wrexham
+  building: The Guildhall, Wrexham
+  rooms:
+  - wrexham-room-register-office
+  - wrexham-room-the-ceremony-room
+  postcode: LL11 1AY
+  source_url: https://wrexham.gov.uk/service/wrexham-register-office
+  approved_by: null
+  approved_at: null
+  note: The Guildhall, Wrexham LL11 1AY (the council gives LL13 8BG for sat nav). Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.

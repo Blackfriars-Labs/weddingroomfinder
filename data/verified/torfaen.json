@@ -1,0 +1,373 @@
+{
+  "authority_id": "torfaen",
+  "rooms": [
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Ceremonies at the Register Office\nTuesday only - £62 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-register-office",
+      "authority_id": "torfaen",
+      "room_name": "Register Office",
+      "building_name": "Civic Centre, Pontypool",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Approved Ceremony Rooms in the Civic Centre\nMonday - Friday\n... Small Ceremony Room (10 guests) - £165 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-small-ceremony-room",
+      "authority_id": "torfaen",
+      "room_name": "Small Ceremony Room",
+      "building_name": "Civic Centre, Pontypool",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Small Ceremony Room (10 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Approved Ceremony Rooms in the Civic Centre\nMonday - Friday\n... Large Ceremony Room (50 guests) - £270 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-large-ceremony-room",
+      "authority_id": "torfaen",
+      "room_name": "Large Ceremony Room",
+      "building_name": "Civic Centre, Pontypool",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Large Ceremony Room (50 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Ceremonies at the Register Office\nTuesday only - £62 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-register-office-tuesday-only-6f71313e",
+      "room_id": "torfaen-room-register-office",
+      "day_type": "Tuesday only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Monday - Friday\n... Small Ceremony Room (10 guests) - £165 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-small-ceremony-room-monday-friday-730f63fe",
+      "room_id": "torfaen-room-small-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "165",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Saturday\n... Small Ceremony Room (10 guests) - £210 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-small-ceremony-room-saturday-5f4231c7",
+      "room_id": "torfaen-room-small-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "210",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Monday - Friday\n... Large Ceremony Room (50 guests) - £270 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-large-ceremony-room-monday-friday-5e39aa6d",
+      "room_id": "torfaen-room-large-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Saturday\n... Large Ceremony Room (50 guests) - £295 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-room-large-ceremony-room-saturday-61bbbdc5",
+      "room_id": "torfaen-room-large-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "A non-refundable deposit of £50 is required to confirm a booking",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-booking-terms",
+      "authority_id": "torfaen",
+      "deposit_gbp_or_pct": "£50 non-refundable deposit",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Monday - Friday - £400 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-approved-venue-monday-friday-b18d45ae",
+      "authority_id": "torfaen",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Saturday & Sunday - £450 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-approved-venue-saturday-sunday-db0f0d1a",
+      "authority_id": "torfaen",
+      "day_type": "Saturday & Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees",
+      "source_snippet": "Bank Holidays - £505 *",
+      "fetched_at": "2026-12-23T21:54:49.616164Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:40.045381Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torfaen-approved-venue-bank-holidays-ae50a579",
+      "authority_id": "torfaen",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "plus £12.50 certificate fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,0 +1,561 @@
+{
+  "authority_id": "bristol",
+  "rooms": [
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-bristol-room",
+      "source_snippet": "Available on a Monday and a Tuesday for the couple and up to 10 guests.\nAlthough no music or readings are permitted, this room is ideal for a smaller, more relaxed ceremony.",
+      "fetched_at": "2026-12-23T21:51:42.332284Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-bristol-room",
+      "authority_id": "bristol",
+      "room_name": "The Bristol Room",
+      "building_name": "Old Council House, Corn Street, Bristol",
+      "address": null,
+      "postcode": "BS1 1JG",
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "for the couple and up to 10 guests",
+      "capacity_includes": "couple and up to 10 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber",
+      "source_snippet": "The Grand Council Chamber is one of our premium ceremony rooms, offering an impressive and luxurious setting with more space, choice and flexibility for your ceremony.",
+      "fetched_at": "2026-12-23T21:51:46.137549Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-grand-council-chamber",
+      "authority_id": "bristol",
+      "room_name": "The Grand Council Chamber",
+      "building_name": "Old Council House, Corn Street, Bristol",
+      "address": null,
+      "postcode": "BS1 1JG",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-mayoral-room",
+      "source_snippet": "The Mayoral Room is a popular choice for couples looking for a traditional and intimate setting for their ceremony.",
+      "fetched_at": "2026-12-23T21:51:48.128976Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-mayoral-room",
+      "authority_id": "bristol",
+      "room_name": "The Mayoral Room",
+      "building_name": "Old Council House, Corn Street, Bristol",
+      "address": null,
+      "postcode": "BS1 1JG",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room",
+      "source_snippet": "The Lantern Room is one of our premium ceremony rooms, offering an elegant and intimate setting alongside more choice and personalisation for your ceremony.",
+      "fetched_at": "2026-12-23T21:51:50.265419Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-lantern-room",
+      "authority_id": "bristol",
+      "room_name": "The Lantern Room",
+      "building_name": "Old Council House, Corn Street, Bristol",
+      "address": null,
+      "postcode": "BS1 1JG",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-bristol-room",
+      "source_snippet": "From 1 April 2026 to 31 March 2027: £200",
+      "fetched_at": "2026-12-23T21:51:42.332284Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-bristol-room-monday-or-tuesday-1d1d74f6",
+      "room_id": "bristol-room-the-bristol-room",
+      "day_type": "Monday or Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "187.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... Monday to Friday: £1,125",
+      "fetched_at": "2026-12-23T21:51:46.137549Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-grand-council-chamber-monday-to-friday-9f93be38",
+      "room_id": "bristol-room-the-grand-council-chamber",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "1112.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... Saturday: £1,220",
+      "fetched_at": "2026-12-23T21:51:46.137549Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-grand-council-chamber-saturday-7f18e6c0",
+      "room_id": "bristol-room-the-grand-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1207.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... Sunday: £1,410",
+      "fetched_at": "2026-12-23T21:51:46.137549Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-grand-council-chamber-sunday-374825f0",
+      "room_id": "bristol-room-the-grand-council-chamber",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1397.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... Bank Holiday: £1,420",
+      "fetched_at": "2026-12-23T21:51:46.137549Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-grand-council-chamber-bank-holiday-92d4fc28",
+      "room_id": "bristol-room-the-grand-council-chamber",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1407.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-mayoral-room",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\nMonday to Friday: £355",
+      "fetched_at": "2026-12-23T21:51:48.128976Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-mayoral-room-monday-to-friday-fed7170a",
+      "room_id": "bristol-room-the-mayoral-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "342.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-mayoral-room",
+      "source_snippet": "Saturday: £390",
+      "fetched_at": "2026-12-23T21:51:48.128976Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-mayoral-room-saturday-570936d6",
+      "room_id": "bristol-room-the-mayoral-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "377.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room",
+      "source_snippet": "Prices for ceremony\nFrom 1 April 2026 to 31 March 2027:\n... Monday to Friday: £945",
+      "fetched_at": "2026-12-23T21:51:50.265419Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-lantern-room-monday-to-friday-3b79c784",
+      "room_id": "bristol-room-the-lantern-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "932.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room",
+      "source_snippet": "Prices for ceremony\nFrom 1 April 2026 to 31 March 2027:\n... Saturday: £1,040",
+      "fetched_at": "2026-12-23T21:51:50.265419Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-lantern-room-saturday-da703eda",
+      "room_id": "bristol-room-the-lantern-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1027.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room",
+      "source_snippet": "Prices for ceremony\nFrom 1 April 2026 to 31 March 2027:\n... Sunday: £1,195",
+      "fetched_at": "2026-12-23T21:51:50.265419Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-lantern-room-sunday-44d362f2",
+      "room_id": "bristol-room-the-lantern-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "1182.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room",
+      "source_snippet": "Prices for ceremony\nFrom 1 April 2026 to 31 March 2027:\n... Bank Holiday: £1,210",
+      "fetched_at": "2026-12-23T21:51:50.265419Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-room-the-lantern-room-bank-holiday-50c55ea8",
+      "room_id": "bristol-room-the-lantern-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1197.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony",
+      "source_snippet": "If you book your ceremony with us before you give notice, you'll also have to pay a £50 non-refundable booking fee.",
+      "fetched_at": "2026-12-23T21:51:37.654592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-booking-terms",
+      "authority_id": "bristol",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee if booked before giving notice",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... £700 for a ceremony Monday to Saturday",
+      "fetched_at": "2026-12-23T21:51:37.654592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-approved-venue-monday-to-saturday-eb9fa0d4",
+      "authority_id": "bristol",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... £725 for a ceremony on a Sunday",
+      "fetched_at": "2026-12-23T21:51:37.654592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-approved-venue-sunday-8fcd4986",
+      "authority_id": "bristol",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony",
+      "source_snippet": "From 1 April 2026 to 31 March 2027:\n... £815 for a ceremony on a bank holiday",
+      "fetched_at": "2026-12-23T21:51:37.654592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:33.658750Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bristol-approved-venue-bank-holiday-1508ea3e",
+      "authority_id": "bristol",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "815",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

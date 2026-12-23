@@ -1,0 +1,224 @@
+{
+  "authority_id": "caerphilly",
+  "rooms": [
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "Ceremony in the Statutory Register Office, Penallta House (smaller room for couple and 2 witnesses only) £62",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-room-statutory-register-office",
+      "authority_id": "caerphilly",
+      "room_name": "Statutory Register Office",
+      "building_name": "Penallta House, Ystrad Mynach",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(smaller room for couple and 2 witnesses only)",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "Ceremonies in Craig Penallta, Penallta House (larger ceremony room seating the couple and up to 48 guests)",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-room-craig-penallta",
+      "authority_id": "caerphilly",
+      "room_name": "Craig Penallta",
+      "building_name": "Penallta House, Ystrad Mynach",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "seating the couple and up to 48 guests",
+      "capacity_includes": "couple and up to 48 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "Ceremony in the Statutory Register Office, Penallta House (smaller room for couple and 2 witnesses only) £62",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-room-statutory-register-office-statutory-ceremony-133a4a8d",
+      "room_id": "caerphilly-room-statutory-register-office",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "£272 (Monday to Friday)",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-room-craig-penallta-monday-to-friday-dffcdf17",
+      "room_id": "caerphilly-room-craig-penallta",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "272",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "£382 (Saturday)",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-room-craig-penallta-saturday-c64cfa5d",
+      "room_id": "caerphilly-room-craig-penallta",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "382",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "Ceremonies at other approved venues\n£355 (Monday to Friday)",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-approved-venue-monday-to-friday-62891a50",
+      "authority_id": "caerphilly",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees",
+      "source_snippet": "£520 (Saturday, Sunday and bank holidays)",
+      "fetched_at": "2026-12-23T22:00:37.897253Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:10.518570Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "caerphilly-approved-venue-saturday-sunday-and-bank-holidays-e5dd5d24",
+      "authority_id": "caerphilly",
+      "day_type": "Saturday, Sunday and bank holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

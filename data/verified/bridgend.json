@@ -1,0 +1,255 @@
+{
+  "authority_id": "bridgend",
+  "rooms": [
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/bridgend-register-office",
+      "source_snippet": "Bridgend Register Office offers full ceremonies for up to 50 guests in our newly licensed Swit Pen-y-Bont ceremony room.\nThe ceremony suite is accessible for all with ramps",
+      "fetched_at": "2026-12-23T21:53:01.900680Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-room-swit-penybont",
+      "authority_id": "bridgend",
+      "room_name": "Swit Penybont",
+      "building_name": "Civic Offices, Angel Street, Bridgend",
+      "address": null,
+      "postcode": "CF31 4WB",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "A ceremony room with seating for up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "in the Register Office (maximum of 4 guests)\nMonday and Tuesday: £62",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-room-register-office",
+      "authority_id": "bridgend",
+      "room_name": "Register Office",
+      "building_name": "Civic Offices, Angel Street, Bridgend",
+      "address": null,
+      "postcode": "CF31 4WB",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(maximum of 4 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "in the Register Office (maximum of 4 guests)\nMonday and Tuesday: £62",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-room-register-office-monday-and-tuesday-9a2d617b",
+      "room_id": "bridgend-room-register-office",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "Swit Penybont (maximum 50 guests)\nMonday to Saturday: £275",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-room-swit-penybont-monday-to-saturday-c2a2af99",
+      "room_id": "bridgend-room-swit-penybont",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "275",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "Fees for marriage or civil partnership in a licensed venue:\n... Monday to Friday: £525",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-approved-venue-monday-to-friday-a791f6a3",
+      "authority_id": "bridgend",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "Fees for marriage or civil partnership in a licensed venue:\n... Saturday: £555",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-approved-venue-saturday-9fdda297",
+      "authority_id": "bridgend",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "555",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "Fees for marriage or civil partnership in a licensed venue:\n... Sunday: £631",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-approved-venue-sunday-8e59bf99",
+      "authority_id": "bridgend",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "631",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/",
+      "source_snippet": "Fees for marriage or civil partnership in a licensed venue:\n... Bank holidays: £704",
+      "fetched_at": "2026-12-23T21:53:04.254566Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:58.193157Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bridgend-approved-venue-bank-holidays-30bf224a",
+      "authority_id": "bridgend",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "704",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

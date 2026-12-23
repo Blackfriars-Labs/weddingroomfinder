@@ -1,0 +1,1396 @@
+{
+  "authority_id": "dorset",
+  "rooms": [
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Dorset Register Office, Dorchester £62 not applicable",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-dorset-register-office-dorchester",
+      "authority_id": "dorset",
+      "room_name": "Dorset Register Office, Dorchester",
+      "building_name": "Dorset Register Office, Dorchester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £580 £630",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield",
+      "authority_id": "dorset",
+      "room_name": "Bridport - Mountfield",
+      "building_name": "Mountfield, Bridport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £718 £768",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall",
+      "authority_id": "dorset",
+      "room_name": "Gillingham Town Hall",
+      "building_name": "Gillingham Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £666 £759",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house",
+      "authority_id": "dorset",
+      "room_name": "Sherborne Council Chamber, Manor House",
+      "building_name": "Manor House, Sherborne",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £764 £817",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber",
+      "authority_id": "dorset",
+      "room_name": "Swanage Council Chamber",
+      "building_name": "Swanage Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £678 £728",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms",
+      "authority_id": "dorset",
+      "room_name": "Weymouth Ceremony Rooms",
+      "building_name": "Weymouth",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Dorset Register Office, Dorchester £62 not applicable",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-dorset-register-office-dorchester-weekdays-ed4bc826",
+      "room_id": "dorset-room-dorset-register-office-dorchester",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Dorset Register Office, Dorchester £62 not applicable",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-dorset-register-office-dorchester-weekdays-23829ec3",
+      "room_id": "dorset-room-dorset-register-office-dorchester",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Dorset Register Office, Dorchester £62 not applicable",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-dorset-register-office-dorchester-weekdays-2e922021",
+      "room_id": "dorset-room-dorset-register-office-dorchester",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £580 £630",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-weekdays-d906d712",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £580 £630",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-saturdays-f290ec08",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "630",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £609 £661",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-weekdays-7a61a0a9",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "609",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £609 £661",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-saturdays-6303342c",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "661",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £639 £694",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-weekdays-b7beacc9",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "639",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bridport - Mountfield £639 £694",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-bridport-mountfield-saturdays-424d2bdd",
+      "room_id": "dorset-room-bridport-mountfield",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "694",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £718 £768",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-weekdays-02f4b2d8",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "718",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £718 £768",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-saturdays-bc931ddc",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "768",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £754 £806",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-weekdays-17380d25",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "754",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £754 £806",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-saturdays-d7832d27",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "806",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £791 £846",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-weekdays-4178daa9",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "791",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Gillingham Town Hall £791 £846",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-gillingham-town-hall-saturdays-5e1c44b2",
+      "room_id": "dorset-room-gillingham-town-hall",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "846",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £666 £759",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-weekdays-2584b2b9",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "666",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £666 £759",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-saturdays-3da81525",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "759",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £699 £797",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-weekdays-041e7493",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "699",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £699 £797",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-saturdays-6a4ebe72",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "797",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £734 £837",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-weekdays-dec9171b",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "734",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Sherborne Council Chamber, Manor House £734 £837",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-sherborne-council-chamber-manor-house-saturdays-885a9564",
+      "room_id": "dorset-room-sherborne-council-chamber-manor-house",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "837",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £764 £817",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-weekdays-538639ca",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "764",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £764 £817",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-saturdays-1f9f6e7c",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "817",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £802 £858",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-weekdays-81ed71b0",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "802",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £802 £858",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-saturdays-959f06d2",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "858",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £842 £901",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-weekdays-70f43256",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "842",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Swanage Council Chamber £842 £901",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-swanage-council-chamber-saturdays-339b5696",
+      "room_id": "dorset-room-swanage-council-chamber",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "901",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £678 £728",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-weekdays-897457cb",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "678",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £678 £728",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-saturdays-2c310aae",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "728",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £712 £765",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-weekdays-aa9a56df",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "712",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £712 £765",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-saturdays-704e6e17",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "765",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £748 £803",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-weekdays-869d9bbe",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "748",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Weymouth Ceremony Rooms £748 £803",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-room-weymouth-ceremony-rooms-saturdays-cea04fcf",
+      "room_id": "dorset-room-weymouth-ceremony-rooms",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "803",
+      "time_band": null,
+      "includes": "room and registrars' attendance",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029 fees",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Monday to Friday £658 £690 £725",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-monday-to-friday-4202154b",
+      "authority_id": "dorset",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "658",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Monday to Friday £658 £690 £725",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-monday-to-friday-47a9dc59",
+      "authority_id": "dorset",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Monday to Friday £658 £690 £725",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-monday-to-friday-ade14d18",
+      "authority_id": "dorset",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Saturday or Sunday £729 £766 £804",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-saturday-or-sunday-20ba4295",
+      "authority_id": "dorset",
+      "day_type": "Saturday or Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "729",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Saturday or Sunday £729 £766 £804",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-saturday-or-sunday-7c95e393",
+      "authority_id": "dorset",
+      "day_type": "Saturday or Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "766",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Saturday or Sunday £729 £766 £804",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-saturday-or-sunday-c5213c89",
+      "authority_id": "dorset",
+      "day_type": "Saturday or Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "804",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bank Holiday £787 £827 £868",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-bank-holiday-20de83c0",
+      "authority_id": "dorset",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "787",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bank Holiday £787 £827 £868",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-bank-holiday-cfd9faa3",
+      "authority_id": "dorset",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "827",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees",
+      "source_snippet": "Bank Holiday £787 £827 £868",
+      "fetched_at": "2026-12-23T21:56:16.208664Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:46.588047Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dorset-approved-venue-bank-holiday-4a3fb477",
+      "authority_id": "dorset",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "868",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 to March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

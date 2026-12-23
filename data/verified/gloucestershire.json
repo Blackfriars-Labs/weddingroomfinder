@@ -1,0 +1,953 @@
+{
+  "authority_id": "gloucestershire",
+  "rooms": [
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Statutory Ceremony - Register Office (Cheltenham & Gloucester)\nAvailable Monday & Tuesday afternoons -\nFee: £74.50",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester",
+      "authority_id": "gloucestershire",
+      "room_name": "Statutory Ceremony - Register Office (Cheltenham & Gloucester)",
+      "building_name": "Cheltenham and Gloucester register offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Classic Ceremony - Register Office (Cheltenham & Gloucester)",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester",
+      "authority_id": "gloucestershire",
+      "room_name": "Classic Ceremony - Register Office (Cheltenham & Gloucester)",
+      "building_name": "Cheltenham and Gloucester register offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Enhanced Ceremony - Register Office (Cheltenham & Gloucester)",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "authority_id": "gloucestershire",
+      "room_name": "Enhanced Ceremony - Register Office (Cheltenham & Gloucester)",
+      "building_name": "Cheltenham and Gloucester register offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Enhanced Ceremony - Register Office (Stroud & Cinderford)",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "authority_id": "gloucestershire",
+      "room_name": "Enhanced Ceremony - Register Office (Stroud & Cinderford)",
+      "building_name": "Stroud and Cinderford register offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Available Monday & Tuesday afternoons -\nFee: £74.50",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester-monday-tuesda-89b9aa1c-901fa770",
+      "room_id": "gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Monday & Tuesday afternoons",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2025-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "(2025–2028)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Monday - Wednesday\t£175\t£189\t£205",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester-monday-wednesday-b647c4f0",
+      "room_id": "gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "189",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Monday - Wednesday\t£175\t£189\t£205",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester-monday-wednesday-1c5c2434",
+      "room_id": "gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "205",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Wednesday ( / Cheltenham Only / )\t£300\t£325\t£352",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-wednesday-chel-6440f431-632f9d34",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Wednesday (Cheltenham only)",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Wednesday ( / Cheltenham Only / )\t£300\t£325\t£352",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-wednesday-chel-6440f431-2c88be0d",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Wednesday (Cheltenham only)",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "352",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Thursday / (Cheltenham only)\t£300\t£325\t£352",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-thursday-chelt-0f2e8123-ae9f1a1e",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Thursday (Cheltenham only)",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Thursday / (Cheltenham only)\t£300\t£325\t£352",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-thursday-chelt-0f2e8123-d276a77c",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Thursday (Cheltenham only)",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "352",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Friday\t£300\t£340\t£368",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-friday-bbf106fc",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Friday\t£300\t£340\t£368",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-friday-f01eefeb",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "368",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Saturday\t£350\t£380\t£412",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-saturday-8d88467a",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Saturday\t£350\t£380\t£412",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-saturday-16dacc08",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "412",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Sunday/Bank Holiday\t£370\t£400\t£432",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-sunday-bank-holiday-f63d132d",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Sunday/Bank Holiday\t£370\t£400\t£432",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester-sunday-bank-holiday-c1d67658",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "432",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Mon - Thurs\t£320\t£345\t£375",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-mon-thurs-e5b1c6a4",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Mon - Thurs",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Mon - Thurs\t£320\t£345\t£375",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-mon-thurs-955fa2ab",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Mon - Thurs",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Friday\t£320\t£360\t£389",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-friday-d053f3f4",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Friday\t£320\t£360\t£389",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-friday-1b2575b7",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "389",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Saturday\t£375\t£405\t£438",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-saturday-c694d1e4",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "405",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Saturday\t£375\t£405\t£438",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-saturday-62a81173",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "438",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Sunday/Bank Holiday\t£395\t£425\t£460",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-sunday-bank-holiday-516d56da",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Sunday/Bank Holiday\t£395\t£425\t£460",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford-sunday-bank-holiday-287e311c",
+      "room_id": "gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Booking Admin Fee (non-refundable) Payable on all ceremony bookings\t£60",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-booking-terms",
+      "authority_id": "gloucestershire",
+      "deposit_gbp_or_pct": "£60 non-refundable booking admin fee (all ceremonies)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "55",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Mon – Thurs\t£535\t£580\t£627",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-mon-thurs-1c48713b",
+      "authority_id": "gloucestershire",
+      "day_type": "Mon – Thurs",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Mon – Thurs\t£535\t£580\t£627",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-mon-thurs-2d2c7e59",
+      "authority_id": "gloucestershire",
+      "day_type": "Mon – Thurs",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "627",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Friday\t£535\t£600\t£648",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-friday-df74c360",
+      "authority_id": "gloucestershire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Friday\t£535\t£600\t£648",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-friday-680456e8",
+      "authority_id": "gloucestershire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "648",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Saturday\t£610\t£660\t£713",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-saturday-39ece17b",
+      "authority_id": "gloucestershire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "660",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Saturday\t£610\t£660\t£713",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-saturday-230cb9a1",
+      "authority_id": "gloucestershire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "713",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Sunday/Bank Holiday\t£640\t£690\t£746",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-sunday-bank-holiday-bef89411",
+      "authority_id": "gloucestershire",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees",
+      "source_snippet": "Approved Venues in Gloucestershire ... Sunday/Bank Holiday\t£640\t£690\t£746",
+      "fetched_at": "2026-12-23T21:52:08.956431Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:52.605197Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gloucestershire-approved-venue-sunday-bank-holiday-688bfb21",
+      "authority_id": "gloucestershire",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "746",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
