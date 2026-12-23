@@ -24,11 +24,9 @@ from dataclasses import asdict, dataclass, field
 from datetime import UTC, date, datetime
 from decimal import Decimal
 from pathlib import Path
-from typing import Annotated, Any, Protocol
+from typing import TYPE_CHECKING, Annotated, Any, Protocol
 from urllib.parse import urljoin
 
-import anthropic
-from anthropic.types import ToolChoiceToolParam, ToolParam
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, ValidationError
 
@@ -49,6 +47,12 @@ from londonrooms.models import (
 from londonrooms.provenance import apply_snippet_check
 from londonrooms.registry import Registry, UrlKind
 from londonrooms.snapshots import SnapshotMeta, SnapshotStore, select_urls
+
+if TYPE_CHECKING:
+    # The Anthropic SDK takes seconds to import; only the paid extractor needs it,
+    # so it is imported there, keeping every other command quick to start.
+    import anthropic
+    from anthropic.types import ToolChoiceToolParam, ToolParam
 
 TOOL_NAME = "emit_records"
 
@@ -271,10 +275,14 @@ class AnthropicPageExtractor:
             raise ExtractionError(
                 "ANTHROPIC_API_KEY is not configured; add it to .env or the environment"
             )
+        import anthropic
+
         self._settings = settings
         self._client = client or anthropic.Anthropic(api_key=settings.anthropic_api_key)
 
     def extract(self, document: PageDocument) -> ExtractionResult:
+        import anthropic
+
         text = document.text[: self._settings.extraction_max_page_chars]
         try:
             message = self._client.messages.create(

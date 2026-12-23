@@ -17,10 +17,12 @@ from londonrooms.locations import (
     LocationEntry,
     LocationError,
     approve_location,
+    approve_locations,
     approved_entries_by_room,
     geocode_postcodes,
     load_locations,
     normalise_postcode,
+    pending_location_ids,
     room_postcode,
     sync_locations,
     write_locations,
@@ -147,6 +149,48 @@ def test_location_file_round_trip_and_approval(tmp_path: Path) -> None:
 
     with pytest.raises(LocationError, match="no location"):
         approve_location(path, "missing", by="Jane Doe", source_url=None)
+
+
+def test_several_locations_are_approved_in_one_write(tmp_path: Path) -> None:
+    path = tmp_path / "locations.yaml"
+    source = "https://example.gov.uk/register-office"
+    write_locations(
+        path,
+        [
+            _entry(source_url=source),
+            _entry(id="example-borough-annexe", source_url=source),
+            _entry(id="example-borough-no-source"),
+            _entry(id="example-borough-no-postcode", postcode=None, source_url=source),
+        ],
+    )
+    ready = pending_location_ids(load_locations(path))
+    assert ready == ["example-borough-town-hall", "example-borough-annexe"]
+
+    approved = approve_locations(path, ready, by="Jane Doe", today=date(2026, 12, 24))
+    assert [entry.id for entry in approved] == ready
+    assert [entry.approved for entry in load_locations(path)] == [True, True, False, False]
+    assert pending_location_ids(load_locations(path)) == []
+
+
+def test_approving_several_locations_is_all_or_nothing(tmp_path: Path) -> None:
+    path = tmp_path / "locations.yaml"
+    write_locations(
+        path,
+        [_entry(source_url="https://example.gov.uk/a"), _entry(id="example-borough-no-source")],
+    )
+    with pytest.raises(LocationError, match="source_url"):
+        approve_locations(
+            path, ["example-borough-town-hall", "example-borough-no-source"], by="Jane Doe"
+        )
+    assert not any(entry.approved for entry in load_locations(path))
+
+    with pytest.raises(LocationError, match="single entry"):
+        approve_locations(
+            path,
+            ["example-borough-town-hall", "example-borough-no-source"],
+            by="Jane Doe",
+            source_url="https://example.gov.uk/b",
+        )
 
 
 def test_missing_location_file_means_no_entries(tmp_path: Path) -> None:

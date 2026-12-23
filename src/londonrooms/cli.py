@@ -35,10 +35,11 @@ from londonrooms.indexnow import submit as indexnow_submit
 from londonrooms.locations import (
     GeocodeCache,
     LocationError,
-    approve_location,
+    approve_locations,
     approved_entries_by_room,
     geocode_postcodes,
     load_locations,
+    pending_location_ids,
     room_postcode,
     sync_locations,
     write_locations,
@@ -1127,21 +1128,43 @@ def locations_status() -> None:
 
 @locations_app.command("approve")
 def locations_approve(
-    location_id: Annotated[str, typer.Option("--id", help="Entry id in data/locations.yaml.")],
     by: Annotated[str, typer.Option("--by", help="Reviewer name.")],
+    location_ids: Annotated[
+        list[str] | None,
+        typer.Option("--id", help="Entry id in data/locations.yaml; repeat to approve several."),
+    ] = None,
+    approve_all: Annotated[
+        bool,
+        typer.Option(
+            "--all", help="Approve every pending entry that has a postcode and a source page."
+        ),
+    ] = False,
     source_url: Annotated[
         str | None,
-        typer.Option("--source-url", help="Page where the postcode was confirmed."),
+        typer.Option("--source-url", help="Page where the postcode was confirmed (one --id only)."),
     ] = None,
 ) -> None:
-    """Approve one building's postcode after checking it on its source page."""
+    """Approve buildings' postcodes after checking them on their source pages."""
     settings = get_settings()
     try:
-        entry = approve_location(settings.locations_path, location_id, by=by, source_url=source_url)
+        if approve_all:
+            if location_ids:
+                raise LocationError("give either --id or --all, not both")
+            ids = pending_location_ids(load_locations(settings.locations_path))
+        elif location_ids:
+            ids = list(location_ids)
+        else:
+            raise LocationError("give --id (one or more) or --all")
+        if not ids:
+            console.print("nothing to approve")
+            return
+        entries = approve_locations(settings.locations_path, ids, by=by, source_url=source_url)
     except LocationError as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
-    console.print(f"[green]approved[/green] {entry.id}: {entry.building} -> {entry.postcode}")
+    for entry in entries:
+        console.print(f"[green]approved[/green] {entry.id}: {entry.building} -> {entry.postcode}")
+    console.print(f"approved {len(entries)} location(s)")
 
 
 @locations_app.command("geocode")

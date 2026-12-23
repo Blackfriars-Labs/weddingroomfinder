@@ -107,17 +107,38 @@ def approve_location(
     The file is regenerated from its entries, so hand-written comments outside
     the standard header are not kept; put notes in an entry's ``note`` field.
     """
+    return approve_locations(path, [location_id], by=by, source_url=source_url, today=today)[0]
+
+
+def approve_locations(
+    path: Path,
+    location_ids: list[str],
+    *,
+    by: str,
+    source_url: str | None = None,
+    today: date | None = None,
+) -> list[LocationEntry]:
+    """Mark several entries approved, writing the file once.
+
+    Every id is checked before anything is written: if one is unknown or not
+    ready (no valid postcode, no source_url), nothing is approved.
+    """
+    if source_url is not None and len(location_ids) != 1:
+        raise LocationError("--source-url can only be given when approving a single entry")
     entries = load_locations(path)
-    for index, entry in enumerate(entries):
-        if entry.id != location_id:
-            continue
-        update: dict[str, object] = {
-            "approved_by": by,
-            "approved_at": today or datetime.now(UTC).date(),
-        }
+    index_by_id = {entry.id: index for index, entry in enumerate(entries)}
+    stamp = today or datetime.now(UTC).date()
+    approved: list[LocationEntry] = []
+    for location_id in location_ids:
+        if location_id not in index_by_id:
+            raise LocationError(f"no location with id '{location_id}' in {path}")
+        index = index_by_id[location_id]
+        update: dict[str, object] = {"approved_by": by, "approved_at": stamp}
         if source_url is not None:
             update["source_url"] = source_url
-        candidate = LocationEntry.model_validate({**entry.model_dump(mode="json"), **update})
+        candidate = LocationEntry.model_validate(
+            {**entries[index].model_dump(mode="json"), **update}
+        )
         if not candidate.postcode or not normalise_postcode(candidate.postcode):
             raise LocationError(f"'{location_id}' has no valid postcode to approve")
         if candidate.source_url is None:
@@ -125,9 +146,21 @@ def approve_location(
                 f"'{location_id}' needs a source_url (pass --source-url) before approval"
             )
         entries[index] = candidate
-        write_locations(path, entries)
-        return candidate
-    raise LocationError(f"no location with id '{location_id}' in {path}")
+        approved.append(candidate)
+    write_locations(path, entries)
+    return approved
+
+
+def pending_location_ids(entries: list[LocationEntry]) -> list[str]:
+    """Ids of unapproved entries that have a postcode and a source, ready to approve."""
+    return [
+        entry.id
+        for entry in entries
+        if not entry.approved
+        and entry.postcode
+        and normalise_postcode(entry.postcode)
+        and entry.source_url is not None
+    ]
 
 
 LOCATIONS_HEADER = """\
