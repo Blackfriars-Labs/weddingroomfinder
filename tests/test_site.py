@@ -416,6 +416,33 @@ def test_council_photos_are_marked_so_failed_loads_can_be_hidden(
     assert (out_dir / "static" / "images.js").exists()
 
 
+def test_an_open_licence_photo_shows_its_author_and_licence(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from datetime import date
+
+    from londonrooms.photos import PhotoSource
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    bare = records.rooms[0].model_copy(update={"image_url": None})
+    records.rooms = [bare]
+    write_verified(verified_dir, records)
+    source = PhotoSource(
+        room_id=bare.id,
+        image_url="https://upload.example.org/hall.jpg",
+        page_url="https://commons.example.org/wiki/File:Hall.jpg",
+        credit="A. Photographer, CC BY-SA 4.0",
+        approved_by="Project owner",
+        approved_at=date(2026, 12, 23),
+    )
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, photo_sources=[source])
+    page = (out_dir / "rooms" / bare.id / "index.html").read_text(encoding="utf-8")
+    assert "commons.example.org/wiki/File:Hall.jpg" in page
+    assert "A. Photographer, CC BY-SA 4.0" in page
+
+
 def test_pages_use_the_local_photo_copy_when_one_is_saved(
     verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
 ) -> None:
