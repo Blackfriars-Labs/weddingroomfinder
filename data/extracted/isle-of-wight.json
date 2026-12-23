@@ -1,0 +1,292 @@
+{
+  "authority_id": "isle-of-wight",
+  "extracted_at": "2026-12-23T19:21:00.640925+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "final_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "fetched_at": "2026-12-23T19:15:17.890643+00:00",
+      "relative_path": "isle-of-wight/2026-12-23/fees_page-article-3509-registrar-fees-and-charges-3877f617.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f47ddf633c00b5c8bd0b08f1c4d789ac26a268c6fa9453c27a81a7b4a69775f9"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "This room has space for the couple plus 12 other people including children of any age and photographer.",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-room-st-catherine-s-room",
+      "authority_id": "isle-of-wight",
+      "room_name": "St Catherine's Room",
+      "building_name": "Seaclose Offices, Newport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 14,
+      "capacity_source_snippet": "space for the couple plus 12 other people",
+      "capacity_includes": "the couple plus 12 others, including children and photographer",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Statutory Register Office marriage or civil partnership ceremony\ntwo witnesses only",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-room-statutory-register-office",
+      "authority_id": "isle-of-wight",
+      "room_name": "Statutory Register Office",
+      "building_name": "Seaclose Offices, Newport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Tuesday, Thursday, Friday, and Saturday £175.00 £180.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-room-st-catherine-s-room-tuesday-thursday-friday-and-saturday-7b1811a7",
+      "room_id": "isle-of-wight-room-st-catherine-s-room",
+      "day_type": "Tuesday, Thursday, Friday, and Saturday",
+      "day_type_normalised": [
+        "tuesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "180",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Wednesday 9.30am or 10am £56.00 £62.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-room-statutory-register-office-wednesday-9-30am-or-10am-d3d35617",
+      "room_id": "isle-of-wight-room-statutory-register-office",
+      "day_type": "Wednesday 9.30am or 10am",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Non-refundable fee £45.00 £45.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-booking-terms",
+      "authority_id": "isle-of-wight",
+      "deposit_gbp_or_pct": "£45 non-refundable deposit (deducted from the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Monday to Thursday £560.00 £580.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-approved-venue-monday-to-thursday-c175993c",
+      "authority_id": "isle-of-wight",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Friday £605.00 £625.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-approved-venue-friday-a096b97b",
+      "authority_id": "isle-of-wight",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Saturday £635.00 £660.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-approved-venue-saturday-f039b180",
+      "authority_id": "isle-of-wight",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "660",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.iow.gov.uk/article/3509/Registrar-fees-and-charges",
+      "source_snippet": "Sunday and bank holidays £665.00 £690.00",
+      "fetched_at": "2026-12-23T19:15:17.890643Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-wight-approved-venue-sunday-and-bank-holidays-b09c2095",
+      "authority_id": "isle-of-wight",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-04-05",
+      "validity_text": "2026 / 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

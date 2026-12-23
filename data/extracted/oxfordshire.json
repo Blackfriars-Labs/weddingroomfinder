@@ -1,0 +1,34 @@
+{
+  "authority_id": "oxfordshire",
+  "extracted_at": "2026-12-23T19:21:00.640925+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 0,
+  "snapshots": [],
+  "failed_pages": [
+    "https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/fees",
+    "https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/oxford-ceremony-room",
+    "https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/abingdon-ceremony-room",
+    "https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/banbury-ceremony-room",
+    "https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/witney-ceremony-room",
+    "https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/didcot-ceremony-room",
+    "https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/bicester-ceremony-room"
+  ],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "failed https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/fees: no snapshot body for https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/fees",
+    "failed https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/oxford-ceremony-room: no snapshot body for https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/oxford-ceremony-room",
+    "failed https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/abingdon-ceremony-room: no snapshot body for https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/abingdon-ceremony-room",
+    "failed https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/banbury-ceremony-room: no snapshot body for https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/banbury-ceremony-room",
+    "failed https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/witney-ceremony-room: no snapshot body for https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/witney-ceremony-room",
+    "failed https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/didcot-ceremony-room: no snapshot body for https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/didcot-ceremony-room",
+    "failed https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/bicester-ceremony-room: no snapshot body for https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/bicester-ceremony-room"
+  ]
+}

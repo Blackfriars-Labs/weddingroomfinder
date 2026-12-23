@@ -1,0 +1,405 @@
+{
+  "authority_id": "wokingham",
+  "extracted_at": "2026-12-23T19:21:00.640925+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-1-choose-what-type-ceremony-you-would",
+      "final_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-1-choose-what-type-ceremony-you-would",
+      "fetched_at": "2026-12-23T19:11:18.048710+00:00",
+      "relative_path": "wokingham/2026-12-23/registration_service-births-deaths-and-ceremonies-marriages-civil-partnerships-an-4da001f2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8cfcd1108ff43f5a5962c7ea41940c8e4bb090d95a687145f71917f54ba9fa38"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-2-choose-your-perfect-ceremony-venue",
+      "final_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-2-choose-your-perfect-ceremony-venue",
+      "fetched_at": "2026-12-23T19:11:20.228851+00:00",
+      "relative_path": "wokingham/2026-12-23/info_page-births-deaths-and-ceremonies-marriages-civil-partnerships-an-c7f16b5a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a7db9d1c01991233c2d9f2d07aadbdc29efcc98992d67f7f7e0b8a52ba65b6ab"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "final_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "fetched_at": "2026-12-23T19:05:03.524891+00:00",
+      "relative_path": "wokingham/2026-12-23/info_page-births-deaths-and-ceremonies-marriages-civil-partnerships-an-cf53cd23.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "65e3f8cbf95b52a906667cec77e88ca4744d29b5ec7bc6ae1c33465d83edf4de"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-2-choose-your-perfect-ceremony-venue",
+      "source_snippet": "The Wokingham Ceremony room is available 7 days a week and can accommodate up to 28 people, including the couple.",
+      "fetched_at": "2026-12-23T19:11:20.228851Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room",
+      "authority_id": "wokingham",
+      "room_name": "Wokingham Ceremony Room",
+      "building_name": "Wokingham Register Office, Shute End",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 28,
+      "capacity_source_snippet": "can accommodate up to 28 people, including the couple",
+      "capacity_includes": "people including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-2-choose-your-perfect-ceremony-venue",
+      "source_snippet": "Our other licenced room is the Wokingham Register Office. This room is used for very simple legal ceremonies and is for the couple and two witnesses only.",
+      "fetched_at": "2026-12-23T19:11:20.228851Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-register-office",
+      "authority_id": "wokingham",
+      "room_name": "Wokingham Register Office",
+      "building_name": "Wokingham Register Office, Shute End",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "for the couple and two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Monday to Thursday: £215 (4.30pm to 8pm: £386)",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-monday-to-thursday-2e3f8a83",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "215",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Monday to Thursday: £215 (4.30pm to 8pm: £386)",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-monday-to-thursday-4-30pm-to-8pm-0bc0eb1f",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Monday to Thursday, 4.30pm to 8pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "386",
+      "time_band": "evening",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Friday: £375 (4.30pm to 8pm: £431)",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-friday-7722d6ac",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Friday: £375 (4.30pm to 8pm: £431)",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-friday-4-30pm-to-8pm-238fc7a3",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Friday, 4.30pm to 8pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "431",
+      "time_band": "evening",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Saturday: £431",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-saturday-f4dff016",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "431",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Sunday and Bank Holidays: £601",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-ceremony-room-sunday-and-bank-holidays-99fc96a6",
+      "room_id": "wokingham-room-wokingham-ceremony-room",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "601",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Tuesdays and Thursdays only: £62 (plus £12.50 per certificate)",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-room-wokingham-register-office-tuesdays-and-thursdays-only-842936e8",
+      "room_id": "wokingham-room-wokingham-register-office",
+      "day_type": "Tuesdays and Thursdays only",
+      "day_type_normalised": [
+        "tuesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Monday to Thursday: £585",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-approved-venue-monday-to-thursday-bfc1e513",
+      "authority_id": "wokingham",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "585",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Friday and Saturday: £673",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-approved-venue-friday-and-saturday-dc2437f8",
+      "authority_id": "wokingham",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "673",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony",
+      "source_snippet": "Sunday and Bank Holidays: £772",
+      "fetched_at": "2026-12-23T19:05:03.524891Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wokingham-approved-venue-sunday-and-bank-holidays-0f8176d5",
+      "authority_id": "wokingham",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "772",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Thursday' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday, 4.30pm to 8pm' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday, 4.30pm to 8pm' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and Bank Holidays' for 'Wokingham Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesdays and Thursdays only' for 'Wokingham Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday and Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

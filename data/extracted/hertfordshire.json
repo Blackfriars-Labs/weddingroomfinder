@@ -1,0 +1,616 @@
+{
+  "authority_id": "hertfordshire",
+  "extracted_at": "2026-12-23T19:21:00.640925+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "final_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "fetched_at": "2026-12-23T18:58:26.017486+00:00",
+      "relative_path": "hertfordshire/2026-12-23/registration_service-services-births-deaths-marriages-and-citizenship-ceremonies--1330d21f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f77f20909f0504335d23daaccc6a6ffc7e7ea1a0eb89d8afc5458b60747900cb"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/",
+      "final_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "fetched_at": "2026-12-23T18:58:28.261850+00:00",
+      "relative_path": "hertfordshire/2026-12-23/info_page-services-births-deaths-marriages-and-citizenship-ceremonies-c2746c6c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f77f20909f0504335d23daaccc6a6ffc7e7ea1a0eb89d8afc5458b60747900cb"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "At one of our lovely register offices\n– there are 8 register offices across the county, each with its own unique style and character.",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices",
+      "authority_id": "hertfordshire",
+      "room_name": "Register office ceremony room (any of the 8 register offices)",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Monday mornings (Hatfield Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hatfield-register-office-you-and-two",
+      "authority_id": "hertfordshire",
+      "room_name": "Hatfield Register Office (You and two)",
+      "building_name": "Hatfield Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to the couple and 2 witnesses.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Tuesday mornings (Stevenage Register Office\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-stevenage-register-office-you-and-two",
+      "authority_id": "hertfordshire",
+      "room_name": "Stevenage Register Office (You and two)",
+      "building_name": "Stevenage Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to the couple and 2 witnesses.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Tuesday mornings (Hemel Hempstead Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hemel-hempstead-register-office-you-and-two",
+      "authority_id": "hertfordshire",
+      "room_name": "Hemel Hempstead Register Office (You and two)",
+      "building_name": "Hemel Hempstead Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to the couple and 2 witnesses.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Wednesday mornings (Watford Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-watford-register-office-you-and-two",
+      "authority_id": "hertfordshire",
+      "room_name": "Watford Register Office (You and two)",
+      "building_name": "Watford Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to the couple and 2 witnesses.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "A small statutory ceremony is available at Hatfield Register Office at 9.30am on Tuesdays. The statutory fee for this ceremony is £62.",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hatfield-register-office-statutory-ceremony",
+      "authority_id": "hertfordshire",
+      "room_name": "Hatfield Register Office statutory ceremony",
+      "building_name": "Hatfield Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Monday – Friday\t£476",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-monday-friday-8b430ada",
+      "room_id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices",
+      "day_type": "Monday – Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "476",
+      "time_band": null,
+      "includes": "includes a £75 non-refundable booking fee; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Monday – Friday / (for ceremonies at 4.30pm)\t£612",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-monday-frida-a290e632-17cb2a5b",
+      "room_id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices",
+      "day_type": "Monday – Friday / (for ceremonies at 4.30pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "612",
+      "time_band": "evening",
+      "includes": "includes a £75 non-refundable booking fee; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Saturday\t£612",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-saturday-162b438f",
+      "room_id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "612",
+      "time_band": null,
+      "includes": "includes a £75 non-refundable booking fee; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Sunday / bank holiday\t£661",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-sunday-bank-holiday-e5be8ad1",
+      "room_id": "hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices",
+      "day_type": "Sunday / bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "661",
+      "time_band": null,
+      "includes": "includes a £75 non-refundable booking fee; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Monday mornings (Hatfield Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hatfield-register-office-you-and-two-monday-mornings-hatfield-register-office-9b04322b",
+      "room_id": "hertfordshire-room-hatfield-register-office-you-and-two",
+      "day_type": "Monday mornings (Hatfield Register Office)",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "187",
+      "time_band": "morning",
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Tuesday mornings (Stevenage Register Office\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-stevenage-register-office-you-and-two-tuesday-mornings-stevenage-register-office-2b3e0b42",
+      "room_id": "hertfordshire-room-stevenage-register-office-you-and-two",
+      "day_type": "Tuesday mornings (Stevenage Register Office",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "187",
+      "time_band": "morning",
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Tuesday mornings (Hemel Hempstead Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hemel-hempstead-register-office-you-and-two-tuesday-mornings-hemel-hemps-5336cad3-bcfb0f21",
+      "room_id": "hertfordshire-room-hemel-hempstead-register-office-you-and-two",
+      "day_type": "Tuesday mornings (Hemel Hempstead Register Office)",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "187",
+      "time_band": "morning",
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Wednesday mornings (Watford Register Office)\t£187",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-watford-register-office-you-and-two-wednesday-mornings-watford-register-office-d6d3b97b",
+      "room_id": "hertfordshire-room-watford-register-office-you-and-two",
+      "day_type": "Wednesday mornings (Watford Register Office)",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "187",
+      "time_band": "morning",
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "A small statutory ceremony is available at Hatfield Register Office at 9.30am on Tuesdays. The statutory fee for this ceremony is £62.",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-room-hatfield-register-office-statutory-ceremony-tuesdays-at-9-30am-f6c1cc18",
+      "room_id": "hertfordshire-room-hatfield-register-office-statutory-ceremony",
+      "day_type": "Tuesdays at 9.30am",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "A booking fee of £75 forms part of the final fee charged for attendance at your ceremony.",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-booking-terms",
+      "authority_id": "hertfordshire",
+      "deposit_gbp_or_pct": "£75 non-refundable booking fee (part of the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Monday – Friday\t£",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-approved-venue-monday-friday-330a4103",
+      "authority_id": "hertfordshire",
+      "day_type": "Monday – Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "591",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Saturday\t£",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-approved-venue-saturday-2113b480",
+      "authority_id": "hertfordshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "688",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx",
+      "source_snippet": "Sunday / bank holiday\t£",
+      "fetched_at": "2026-12-23T18:58:26.017486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hertfordshire-approved-venue-sunday-bank-holiday-30bdde7f",
+      "authority_id": "hertfordshire",
+      "day_type": "Sunday / bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "737",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony costs (1 April 2026 – 31 March 2027)",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "fee 'Tuesdays at 9.30am' for 'Hatfield Register Office statutory ceremony': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-monday-friday-8b430ada skipped",
+    "duplicate fee hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-monday-frida-a290e632-17cb2a5b skipped",
+    "duplicate fee hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-saturday-162b438f skipped",
+    "duplicate fee hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices-sunday-bank-holiday-e5be8ad1 skipped",
+    "duplicate fee hertfordshire-room-hatfield-register-office-you-and-two-monday-mornings-hatfield-register-office-9b04322b skipped",
+    "duplicate fee hertfordshire-room-stevenage-register-office-you-and-two-tuesday-mornings-stevenage-register-office-2b3e0b42 skipped",
+    "duplicate fee hertfordshire-room-hemel-hempstead-register-office-you-and-two-tuesday-mornings-hemel-hemps-5336cad3-bcfb0f21 skipped",
+    "duplicate fee hertfordshire-room-watford-register-office-you-and-two-wednesday-mornings-watford-register-office-d6d3b97b skipped",
+    "fee 'Tuesdays at 9.30am' for 'Hatfield Register Office statutory ceremony': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee hertfordshire-room-hatfield-register-office-statutory-ceremony-tuesdays-at-9-30am-f6c1cc18 skipped",
+    "duplicate approved-venue fee hertfordshire-approved-venue-monday-friday-330a4103 skipped",
+    "duplicate approved-venue fee hertfordshire-approved-venue-saturday-2113b480 skipped",
+    "duplicate approved-venue fee hertfordshire-approved-venue-sunday-bank-holiday-30bdde7f skipped",
+    "duplicate booking terms from https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx; kept the existing record"
+  ]
+}
