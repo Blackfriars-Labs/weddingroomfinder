@@ -1,0 +1,1499 @@
+{
+  "authority_id": "bath-and-north-east-somerset",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 6,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "final_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "fetched_at": "2026-12-23T22:08:03.587322+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/fees_page-registration-service-fees-1eb4b94c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1b69e7d97cbfd06919b697daac4446548267bd75d92effa811c89a13addb2559"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://bathnes.gov.uk/approved-wedding-venues/register-office",
+      "final_url": "https://bathnes.gov.uk/approved-wedding-venues/register-office",
+      "fetched_at": "2026-12-23T22:09:00.345613+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/info_page-approved-wedding-venues-register-office-5f4a122d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "56dbc7ff2c0b8f325a85da9ea2964d83a466257e1ca08159d148901868546715"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://bathnes.gov.uk/approved-wedding-venues/georgian-room-guildhall",
+      "final_url": "https://bathnes.gov.uk/approved-wedding-venues/georgian-room-guildhall",
+      "fetched_at": "2026-12-23T22:09:03.020043+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/info_page-approved-wedding-venues-georgian-room-guildhall-7fc1d45a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "05da12fde0e9a9a8f4db4df34c4eec4a7f4c9887daeac98528ef2a1a2dff51ca"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://bathnes.gov.uk/approved-wedding-venues/jane-austen-room-guildhall",
+      "final_url": "https://bathnes.gov.uk/approved-wedding-venues/jane-austen-room-guildhall",
+      "fetched_at": "2026-12-23T22:09:06.303807+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/info_page-approved-wedding-venues-jane-austen-room-guildhall-93cd7846.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "135ea0e8eee10cb4a05a321c324dacffbb46299bf9fdb4500a286aecb0a52f53"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://bathnes.gov.uk/approved-wedding-venues/alkmaar-room-guildhall",
+      "final_url": "https://bathnes.gov.uk/approved-wedding-venues/alkmaar-room-guildhall",
+      "fetched_at": "2026-12-23T22:09:10.506749+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/info_page-approved-wedding-venues-alkmaar-room-guildhall-26beec60.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "54bc8306518610ce0efc001bd0752731f0bcff50fab2c16ce71be17abb2f02a6"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://bathnes.gov.uk/approved-wedding-venues/abbey-view-room-guildhall",
+      "final_url": "https://bathnes.gov.uk/approved-wedding-venues/abbey-view-room-guildhall",
+      "fetched_at": "2026-12-23T22:09:16.417997+00:00",
+      "relative_path": "bath-and-north-east-somerset/2026-12-23/info_page-approved-wedding-venues-abbey-view-room-guildhall-67b7305d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a36d78a343b278910a3c7a04fabed3d3f53b970156bff519837a0ee1fd0e3ae9"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - Alkmaar Room",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Alkmaar Room",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 120,
+      "capacity_source_snippet": "can accommodate between 2 and 120 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - Abbey View Room/Jane Austen Room",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Abbey View Room",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 23,
+      "capacity_source_snippet": "With seating for up to 23 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - Abbey View Room/Jane Austen Room",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Jane Austen Room",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 19,
+      "capacity_source_snippet": "the perfect setting for your ceremony and up to 19 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - The Georgian Room",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Georgian Room",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The room can accommodate up to 50 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - Register Office 2025/2026 Fees (couple plus two witnesses only)",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-register-office",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Register Office",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "couple plus two witnesses only",
+      "capacity_includes": "couple plus two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - The Blue Room",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-blue-room",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Blue Room",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "These ceremonies are for four guests (two of whom will act as your witnesses.)",
+      "capacity_includes": "couple and four guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Ceremony fees - Small Jane Austen Ceremony",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony",
+      "authority_id": "bath-and-north-east-somerset",
+      "room_name": "Small Jane Austen Ceremony",
+      "building_name": "Guildhall, Bath",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "These ceremonies are for four guests (two of whom will act as your witnesses.)",
+      "capacity_includes": "couple and four guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £550",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-monday-to-thursday-5893c5a9",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Friday - Saturday | £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-friday-saturday-ce90414a",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Sunday/Bank Holiday | £610",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-sunday-bank-holiday-e952d47e",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "After 5pm | £610",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-after-5pm-161107ac",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "After 5pm",
+      "day_type_normalised": null,
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-monday-to-thursday-03164e60",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-friday-saturday-ac08149b",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-alkmaar-room-sunday-4d03cc3c",
+      "room_id": "bath-and-north-east-somerset-room-alkmaar-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £550",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-monday-to-thursday-a506f1c2",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Friday - Saturday | £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-friday-saturday-bfbb2d8f",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Sunday/Bank Holiday | £610",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-sunday-bank-holiday-cc656700",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "After 5pm | £610",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-after-5pm-2d56b25d",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "After 5pm",
+      "day_type_normalised": null,
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-monday-to-thursday-6edfde2f",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-friday-saturday-cce93a5f",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £600; Friday - Saturday £650; Sunday £680",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-georgian-room-sunday-0f70d905",
+      "room_id": "bath-and-north-east-somerset-room-georgian-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £460",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-monday-to-thursday-9c38af4a",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Friday - Saturday | £490",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-friday-saturday-5fc10368",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Sunday/Bank Holiday | £520",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-sunday-bank-holiday-c302689d",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "After 5pm | £520",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-after-5pm-5fb31b42",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "After 5pm",
+      "day_type_normalised": null,
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-monday-to-thursday-8720d367",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-friday-saturday-bc0a2f4c",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "530",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-sunday-3f1aa1b1",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £460",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-monday-to-thursday-db44a194",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Friday - Saturday | £490",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-friday-saturday-5bc91acf",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Sunday/Bank Holiday | £520",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-sunday-bank-holiday-b0229bd1",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "After 5pm | £520",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-after-5pm-e7e93b68",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "After 5pm",
+      "day_type_normalised": null,
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-monday-to-thursday-02ca7b9f",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-friday-saturday-8653b749",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "530",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £500; Friday - Saturday £530; Sunday £580",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-jane-austen-room-sunday-57f916dc",
+      "room_id": "bath-and-north-east-somerset-room-jane-austen-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "room and registrars; Non-refundable deposit of £100 taken off total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Candlelight ceremonies 2026/2027: Friday 4pm, 5pm, 6pm | £540",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-abbey-view-room-friday-4pm-5pm-6pm-candlelight-october-to-march-349c2bee",
+      "room_id": "bath-and-north-east-somerset-room-abbey-view-room",
+      "day_type": "Friday 4pm, 5pm, 6pm (candlelight, October to March)",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £62",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-register-office-monday-to-thursday-2cf1ec89",
+      "room_id": "bath-and-north-east-somerset-room-register-office",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "plus non-refundable booking fee of £50",
+      "certificate_fee_gbp": null,
+      "valid_from": "2025-04-01",
+      "valid_to": "2026-03-31",
+      "validity_text": "2025/2026 Fees (couple plus two witnesses only)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Saturday | £280",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-blue-room-saturday-f304866f",
+      "room_id": "bath-and-north-east-somerset-room-blue-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Monday to Thursday | £279",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony-monday-to-thursday-7937f154",
+      "room_id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "279",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028 Fees 1 April 2027 - 31 March 2028: Monday to Thursday £270",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony-monday-to-thursday-8b694008",
+      "room_id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://bathnes.gov.uk/approved-wedding-venues/register-office",
+      "source_snippet": "We can offer ceremonies here Monday to Thursday ... The fee for all slots is £270",
+      "fetched_at": "2026-12-23T22:09:00.345613Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony-monday-to-thursday-760d60f7",
+      "room_id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://bathnes.gov.uk/approved-wedding-venues/register-office",
+      "source_snippet": "Saturday morning 9am, 9:30am and 10am ... The fee for all slots is £270",
+      "fetched_at": "2026-12-23T22:09:00.345613Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-room-blue-room-saturday-morning-546d919b",
+      "room_id": "bath-and-north-east-somerset-room-blue-room",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "Non-refundable deposit of £100 taken off total",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-booking-terms",
+      "authority_id": "bath-and-north-east-somerset",
+      "deposit_gbp_or_pct": "£100 non-refundable deposit (taken off the total)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2026/2027: Monday to Thursday £620; Friday - Saturday £670; Sunday/Bank Holiday £695; After 5pm £695",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-monday-to-thursday-3bb93d88",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "620",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2026/2027: Monday to Thursday £620; Friday - Saturday £670; Sunday/Bank Holiday £695; After 5pm £695",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-friday-saturday-ed48dfbf",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "670",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2026/2027: Monday to Thursday £620; Friday - Saturday £670; Sunday/Bank Holiday £695; After 5pm £695",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-sunday-bank-holiday-8ff0eb4d",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2026/2027: Monday to Thursday £620; Friday - Saturday £670; Sunday/Bank Holiday £695; After 5pm £695",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-after-5pm-adaf7b1f",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "After 5pm",
+      "day_type_normalised": null,
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028: Monday to Thursday £680; Friday - Saturday £720; Sunday/Bank Holiday £780",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-monday-to-thursday-6a873dec",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028: Monday to Thursday £680; Friday - Saturday £720; Sunday/Bank Holiday £780",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-friday-saturday-2bdf1e56",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Friday - Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
+      "source_snippet": "2027/2028: Monday to Thursday £680; Friday - Saturday £720; Sunday/Bank Holiday £780",
+      "fetched_at": "2026-12-23T22:08:03.587322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bath-and-north-east-somerset-approved-venue-sunday-bank-holiday-bf749614",
+      "authority_id": "bath-and-north-east-somerset",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "780",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/2028 Fees 1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "skipped https://www.bathnes.gov.uk/get-married-or-form-civil-partnership: JavaScript-rendered page",
+    "room 'Register Office': 'capacity_source_snippet' differs between https://www.bathnes.gov.uk/registration-service-fees ('couple plus two witnesses only') and https://bathnes.gov.uk/approved-wedding-venues/register-office ('The ceremony is for the couple and two witnesses only'); kept the first value",
+    "room 'Register Office': 'capacity_includes' differs between https://www.bathnes.gov.uk/registration-service-fees ('couple plus two witnesses') and https://bathnes.gov.uk/approved-wedding-venues/register-office ('couple and two witnesses'); kept the first value",
+    "room 'Small Jane Austen Ceremony' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/register-office",
+    "room 'Blue Room' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/register-office",
+    "fee 'Monday to Thursday' for 'Small Jane Austen Ceremony': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday morning' for 'Blue Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "room 'Georgian Room' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/georgian-room-guildhall",
+    "room 'Jane Austen Room' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/jane-austen-room-guildhall",
+    "room 'Alkmaar Room' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/alkmaar-room-guildhall",
+    "room 'Abbey View Room' enriched with fields from https://bathnes.gov.uk/approved-wedding-venues/abbey-view-room-guildhall"
+  ]
+}

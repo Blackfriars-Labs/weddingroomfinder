@@ -1,0 +1,962 @@
+{
+  "authority_id": "swindon",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.swindon.gov.uk/info/20052/marriages_and_civil_partnerships",
+      "final_url": "https://www.swindon.gov.uk/info/20052/marriages_and_civil_partnerships",
+      "fetched_at": "2026-12-23T21:52:38.592961+00:00",
+      "relative_path": "swindon/2026-12-23/registration_service-info-20052-marriages-and-civil-partnerships-405f19a9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "36971b797546390a19733ea106b5a47d29d67d1522706ae7ee9aeeb95ada8149"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "final_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "fetched_at": "2026-12-23T22:11:14.718791+00:00",
+      "relative_path": "swindon/2026-12-23/fees_page-info-20052-marriage-and-civil-partnerships-1764-marriage-and-23946b44.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7c245bd54cb23b9ed4016a78d7d50a7cae6066033bb9a7a41c44f2eea7e4633b"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.swindon.gov.uk/ceremonyrooms",
+      "final_url": "https://www.swindon.gov.uk/ceremonyrooms",
+      "fetched_at": "2026-12-23T21:52:42.705667+00:00",
+      "relative_path": "swindon/2026-12-23/info_page-ceremonyrooms-727260b0.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a5fd4e0309560495a63381097de70307e39eb90f52d3d2e7bc161d9acdc3f9a2"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "The Garden room\nCapacity for 65 people",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room",
+      "authority_id": "swindon",
+      "room_name": "The Garden Room",
+      "building_name": "Swindon Register Office and Ceremony Rooms, Civic Offices, Swindon",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 65,
+      "capacity_source_snippet": "Capacity for 65 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "The Juno room\nCapacity for 20 people",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room",
+      "authority_id": "swindon",
+      "room_name": "The Juno Room",
+      "building_name": "Swindon Register Office and Ceremony Rooms, Civic Offices, Swindon",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "Capacity for 20 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "The Courtyard room and garden\nCapacity for eight people",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-courtyard-room-and-garden",
+      "authority_id": "swindon",
+      "room_name": "The Courtyard Room and garden",
+      "building_name": "Swindon Register Office and Ceremony Rooms, Civic Offices, Swindon",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "Capacity for eight people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "The Statutory ceremony room\nCapacity for two people\nThis room can only be booked a maximum of four months before the date",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-statutory-ceremony-room",
+      "authority_id": "swindon",
+      "room_name": "Statutory Ceremony Room",
+      "building_name": "Swindon Register Office and Ceremony Rooms, Civic Offices, Swindon",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Only the couple and two witnesses may attend",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Wednesday\t10.00am to 4.00pm\t£425\t£465",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-monday-to-wednesday-9e809fe7",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Wednesday\t10.00am to 4.00pm\t£425\t£465",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-monday-to-wednesday-989ec00f",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "465",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Thursday\t10.00am to 4.00pm\t£460\t£500",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-thursday-aff48d7f",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "460",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Thursday\t10.00am to 4.00pm\t£460\t£500",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-thursday-a6850038",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Friday\t10.00am to 4.00pm\t£500\t£550",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-friday-514c81c1",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Friday\t10.00am to 4.00pm\t£500\t£550",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-friday-da6749dc",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Saturday\tFrom 10.00am\t£550\t£600",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-saturday-343bedd6",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "From 10.00am",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Saturday\tFrom 10.00am\t£550\t£600",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-saturday-c1d8d0a7",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": "From 10.00am",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Sundays and bank holidays\tFrom 10.00am\t£660\t£720",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-sundays-and-bank-holidays-c3defc05",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Sundays and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "660",
+      "time_band": "From 10.00am",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Sundays and bank holidays\tFrom 10.00am\t£660\t£720",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-garden-room-sundays-and-bank-holidays-8af47adb",
+      "room_id": "swindon-room-the-garden-room",
+      "day_type": "Sundays and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "720",
+      "time_band": "From 10.00am",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Wednesday\t10.00am to 4.00pm\t£255\t£300",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-monday-to-wednesday-4ea098fb",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "255",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Wednesday\t10.00am to 4.00pm\t£255\t£300",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-monday-to-wednesday-f5e0d5b4",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "300",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Thursday\t10.00am to 4.00pm\t£285\t£320",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-thursday-35ab8442",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "285",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Thursday\t10.00am to 4.00pm\t£285\t£320",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-thursday-32984039",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Friday\t10.00am to 4.00pm\t£400\t£450",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-friday-885abf70",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Friday\t10.00am to 4.00pm\t£400\t£450",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-juno-room-friday-5e1c8360",
+      "room_id": "swindon-room-the-juno-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "10.00am to 4.00pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Thursday\t10.00am to 3.30pm\t£165\t£180",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-courtyard-room-and-garden-monday-to-thursday-dfc39bc0",
+      "room_id": "swindon-room-the-courtyard-room-and-garden",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "165",
+      "time_band": "10.00am to 3.30pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Thursday\t10.00am to 3.30pm\t£165\t£180",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-the-courtyard-room-and-garden-monday-to-thursday-93d94330",
+      "room_id": "swindon-room-the-courtyard-room-and-garden",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "180",
+      "time_band": "10.00am to 3.30pm",
+      "includes": "includes the £65 non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Monday to Tuesday\t10.30am to 11.30am\t£68.50\t£74.50\tTBC",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-room-statutory-ceremony-room-monday-to-tuesday-aa56290c",
+      "room_id": "swindon-room-statutory-ceremony-room",
+      "day_type": "Monday to Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "10.30am to 11.30am",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Fee from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "A non-refundable deposit of £65 is required to secure the booking. This will be deducted from your total ceremony fee.",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-booking-terms",
+      "authority_id": "swindon",
+      "deposit_gbp_or_pct": "£65 non-refundable deposit (deducted from the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Monday to Thursday\t£640\t£650",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-monday-to-thursday-a7460386",
+      "authority_id": "swindon",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "640",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Monday to Thursday\t£640\t£650",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-monday-to-thursday-d745f714",
+      "authority_id": "swindon",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Friday\t£695\t£720",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-friday-006c12fc",
+      "authority_id": "swindon",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Friday\t£695\t£720",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-friday-3f3b8d0e",
+      "authority_id": "swindon",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Saturday\t£750\t£775",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-saturday-54c10d48",
+      "authority_id": "swindon",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Saturday\t£750\t£775",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-saturday-907e777a",
+      "authority_id": "swindon",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "775",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Sunday and bank holidays\t£785\t£800",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-sunday-and-bank-holidays-7689a2eb",
+      "authority_id": "swindon",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "785",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "Fee for 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees",
+      "source_snippet": "Ceremony at an approved venue fees ... Sunday and bank holidays\t£785\t£800",
+      "fetched_at": "2026-12-23T22:11:14.718791Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swindon-approved-venue-sunday-and-bank-holidays-fea84135",
+      "authority_id": "swindon",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "Fee for 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'The Garden Room': 'capacity_total' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees (65) and https://www.swindon.gov.uk/ceremonyrooms (67); kept the first value",
+    "room 'The Garden Room': 'capacity_source_snippet' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('Capacity for 65 people') and https://www.swindon.gov.uk/ceremonyrooms ('Seating for up to 65 guests, plus the couple'); kept the first value",
+    "room 'The Garden Room': 'capacity_includes' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('people') and https://www.swindon.gov.uk/ceremonyrooms ('65 guests plus the couple'); kept the first value",
+    "room 'The Garden Room' enriched with fields from https://www.swindon.gov.uk/ceremonyrooms",
+    "room 'The Juno Room': 'capacity_total' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees (20) and https://www.swindon.gov.uk/ceremonyrooms (22); kept the first value",
+    "room 'The Juno Room': 'capacity_source_snippet' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('Capacity for 20 people') and https://www.swindon.gov.uk/ceremonyrooms ('Seating for up to 20 guests, plus the couple'); kept the first value",
+    "room 'The Juno Room': 'capacity_includes' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('people') and https://www.swindon.gov.uk/ceremonyrooms ('20 guests plus the couple'); kept the first value",
+    "room 'The Juno Room' enriched with fields from https://www.swindon.gov.uk/ceremonyrooms",
+    "room 'The Courtyard Room and garden': 'capacity_total' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees (8) and https://www.swindon.gov.uk/ceremonyrooms (10); kept the first value",
+    "room 'The Courtyard Room and garden': 'capacity_source_snippet' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('Capacity for eight people') and https://www.swindon.gov.uk/ceremonyrooms ('the couple, plus a maximum of eight guests (this includes two witnesses and any children)'); kept the first value",
+    "room 'The Courtyard Room and garden': 'capacity_includes' differs between https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees ('people') and https://www.swindon.gov.uk/ceremonyrooms ('couple plus eight guests including witnesses'); kept the first value",
+    "room 'Statutory Ceremony Room' enriched with fields from https://www.swindon.gov.uk/ceremonyrooms"
+  ]
+}

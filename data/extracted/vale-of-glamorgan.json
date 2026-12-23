@@ -1,0 +1,283 @@
+{
+  "authority_id": "vale-of-glamorgan",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships",
+      "final_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Weddings-and-Civil-Partnerships.aspx",
+      "fetched_at": "2026-12-23T21:54:53.830437+00:00",
+      "relative_path": "vale-of-glamorgan/2026-12-23/registration_service-en-living-registration-service-marriage-and-civil-partnershi-9e72f2b3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8936799cdd4602620c3610d106e222b9d80e8cfccc85afcfa0e076eab212a711"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "final_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "fetched_at": "2026-12-23T21:54:56.540195+00:00",
+      "relative_path": "vale-of-glamorgan/2026-12-23/fees_page-en-living-registration-service-marriage-and-civil-partnershi-7876161d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f45ffcca57e7c9141c7aa8216319f14587c6e5fe8a0ba84ccfbc114b75796f56"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Statutory Ceremony or Registration in Vale of Glamorgan Register Office\t8 (couple, 2 witnesses, 2 registrars, 2 guests)\tMonday to Thursday (from 09.00 – 16.00)\t£62",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-register-office-statutory",
+      "authority_id": "vale-of-glamorgan",
+      "room_name": "Vale of Glamorgan Register Office (statutory)",
+      "building_name": "Civic Offices, Barry",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "8 (couple, 2 witnesses, 2 registrars, 2 guests)",
+      "capacity_includes": "couple, 2 witnesses, 2 registrars and 2 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Enhanced Ceremony in Vale of Glamorgan Suite\tMaximum 75 (including couple, 2 witnesses, 2 Registrars)",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-suite",
+      "authority_id": "vale-of-glamorgan",
+      "room_name": "Vale of Glamorgan Suite",
+      "building_name": "Civic Offices, Barry",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 75,
+      "capacity_source_snippet": "Maximum 75 (including couple, 2 witnesses, 2 Registrars)",
+      "capacity_includes": "including couple, 2 witnesses and 2 registrars",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Monday to Thursday (from 09.00 – 16.00)\t£62",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-register-office-statutory-monday-to-thursday-e0b4874b",
+      "room_id": "vale-of-glamorgan-room-vale-of-glamorgan-register-office-statutory",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "09.00 to 16.00",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Enhanced Ceremony in Vale of Glamorgan Suite\tMaximum 75 (including couple, 2 witnesses, 2 Registrars)\tMonday to Thursday (from 09.00 – 18.00) / Friday (from 09.00 - 18.00\t£210* / £260*",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-suite-monday-to-thursday-2a86919e",
+      "room_id": "vale-of-glamorgan-room-vale-of-glamorgan-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "210",
+      "time_band": "09.00 to 18.00",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Monday to Thursday (from 09.00 – 18.00) / Friday (from 09.00 - 18.00\t£210* / £260*",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-suite-friday-206c67cd",
+      "room_id": "vale-of-glamorgan-room-vale-of-glamorgan-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "260",
+      "time_band": "09.00 to 18.00",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Enhanced Ceremony in Vale of Glamorgan Suite\tMaximum 75 (including couple, 2 witnesses, 2 Registrars)\tSaturday (up to 10.00)\t£260*",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-room-vale-of-glamorgan-suite-saturday-up-to-10-00-0f3c91c2",
+      "room_id": "vale-of-glamorgan-room-vale-of-glamorgan-suite",
+      "day_type": "Saturday (up to 10.00)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "260",
+      "time_band": "up to 10.00",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Ceremonies 1st April 2026 - 31st March 2027 - £620*\n... * of which £100.00 Non Refundable Booking fee",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-approved-venue-any-day-0557e047",
+      "authority_id": "vale-of-glamorgan",
+      "day_type": "Any day",
+      "day_type_normalised": null,
+      "amount_gbp": "620",
+      "time_band": null,
+      "includes": "includes the £100 non-refundable booking fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 - 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx",
+      "source_snippet": "Ceremonie 1st April 2027 - 31st March 2028 - £650*",
+      "fetched_at": "2026-12-23T21:54:56.540195Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "vale-of-glamorgan-approved-venue-any-day-e2b1e97d",
+      "authority_id": "vale-of-glamorgan",
+      "day_type": "Any day",
+      "day_type_normalised": null,
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "includes the £100 non-refundable booking fee",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1st April 2027 - 31st March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Thursday' for 'Vale of Glamorgan Register Office (statutory)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'Vale of Glamorgan Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Vale of Glamorgan Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (up to 10.00)' for 'Vale of Glamorgan Suite': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

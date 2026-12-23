@@ -1,0 +1,567 @@
+{
+  "authority_id": "swansea",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.swansea.gov.uk/registrationfees",
+      "final_url": "https://www.swansea.gov.uk/registrationfees",
+      "fetched_at": "2026-12-23T22:05:34.094844+00:00",
+      "relative_path": "swansea/2026-12-23/fees_page-registrationfees-452e611b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "36f136f29f1102dbaa0501ff569f873b8b310dd82094688b65f401ba56f501c1"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Statutory Register Office (couple and two witnesses only) | Monday - Wednesday morning only | £62",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-statutory-register-office",
+      "authority_id": "swansea",
+      "room_name": "Statutory Register Office",
+      "building_name": "The Guildhall, Swansea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(couple and two witnesses only)",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lady Mayoress's Parlour (couple and up to 10 guests) | Monday - Friday £160; Saturday £300; Sunday/Bank Holiday £350",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lady-mayoress-s-parlour",
+      "authority_id": "swansea",
+      "room_name": "Lady Mayoress's Parlour",
+      "building_name": "The Guildhall, Swansea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "(couple and up to 10 guests)",
+      "capacity_includes": "couple and up to 10 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Parlour (couple and up to 25 guests) | Monday - Friday £250; Saturday £350; Sunday/Bank Holiday £400",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-parlour",
+      "authority_id": "swansea",
+      "room_name": "Lord Mayor's Parlour",
+      "building_name": "The Guildhall, Swansea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 27,
+      "capacity_source_snippet": "(couple and up to 25 guests)",
+      "capacity_includes": "couple and up to 25 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Reception Room (couple and up to 80 guests) | Monday - Friday £350; Saturday £450; Sunday/Bank Holiday £500",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-reception-room",
+      "authority_id": "swansea",
+      "room_name": "Lord Mayor's Reception Room",
+      "building_name": "The Guildhall, Swansea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 82,
+      "capacity_source_snippet": "(couple and up to 80 guests)",
+      "capacity_includes": "couple and up to 80 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Statutory Register Office (couple and two witnesses only) | Monday - Wednesday morning only | £62",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-statutory-register-office-monday-wednesday-morning-only-da41dfa4",
+      "room_id": "swansea-room-statutory-register-office",
+      "day_type": "Monday - Wednesday morning only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning only",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lady Mayoress's Parlour (couple and up to 10 guests) | Monday - Friday £160; Saturday £300; Sunday/Bank Holiday £350",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lady-mayoress-s-parlour-monday-friday-a2122fc9",
+      "room_id": "swansea-room-lady-mayoress-s-parlour",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "160",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lady Mayoress's Parlour (couple and up to 10 guests) | Monday - Friday £160; Saturday £300; Sunday/Bank Holiday £350",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lady-mayoress-s-parlour-saturday-dddb305a",
+      "room_id": "swansea-room-lady-mayoress-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lady Mayoress's Parlour (couple and up to 10 guests) | Monday - Friday £160; Saturday £300; Sunday/Bank Holiday £350",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lady-mayoress-s-parlour-sunday-bank-holiday-177afd29",
+      "room_id": "swansea-room-lady-mayoress-s-parlour",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Parlour (couple and up to 25 guests) | Monday - Friday £250; Saturday £350; Sunday/Bank Holiday £400",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-parlour-monday-friday-2ca57d67",
+      "room_id": "swansea-room-lord-mayor-s-parlour",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Parlour (couple and up to 25 guests) | Monday - Friday £250; Saturday £350; Sunday/Bank Holiday £400",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-parlour-saturday-d7d74b81",
+      "room_id": "swansea-room-lord-mayor-s-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Parlour (couple and up to 25 guests) | Monday - Friday £250; Saturday £350; Sunday/Bank Holiday £400",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-parlour-sunday-bank-holiday-2a41fdc8",
+      "room_id": "swansea-room-lord-mayor-s-parlour",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Reception Room (couple and up to 80 guests) | Monday - Friday £350; Saturday £450; Sunday/Bank Holiday £500",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-reception-room-monday-friday-fb20cb90",
+      "room_id": "swansea-room-lord-mayor-s-reception-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Reception Room (couple and up to 80 guests) | Monday - Friday £350; Saturday £450; Sunday/Bank Holiday £500",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-reception-room-saturday-74394d74",
+      "room_id": "swansea-room-lord-mayor-s-reception-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Lord Mayor's Reception Room (couple and up to 80 guests) | Monday - Friday £350; Saturday £450; Sunday/Bank Holiday £500",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-room-lord-mayor-s-reception-room-sunday-bank-holiday-f7f450dd",
+      "room_id": "swansea-room-lord-mayor-s-reception-room",
+      "day_type": "Sunday/Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Save the date fee | £30.00\n... Fee to change a booking | £30.00",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-booking-terms",
+      "authority_id": "swansea",
+      "deposit_gbp_or_pct": "£30 save-the-date fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "30",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Monday - Friday | £510.00",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-approved-venue-monday-friday-f904bead",
+      "authority_id": "swansea",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "510",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Saturday | £575.00",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-approved-venue-saturday-115847b6",
+      "authority_id": "swansea",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.swansea.gov.uk/registrationfees",
+      "source_snippet": "Sunday, Statutory and Extra Statutory Holidays | £670.00",
+      "fetched_at": "2026-12-23T22:05:34.094844Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "swansea-approved-venue-sunday-statutory-and-extra-statutory-holidays-14810423",
+      "authority_id": "swansea",
+      "day_type": "Sunday, Statutory and Extra Statutory Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "670",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday - Wednesday morning only' for 'Statutory Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Lady Mayoress's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Lady Mayoress's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday/Bank Holiday' for 'Lady Mayoress's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Lord Mayor's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Lord Mayor's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday/Bank Holiday' for 'Lord Mayor's Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Lord Mayor's Reception Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Lord Mayor's Reception Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday/Bank Holiday' for 'Lord Mayor's Reception Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday - Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday, Statutory and Extra Statutory Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

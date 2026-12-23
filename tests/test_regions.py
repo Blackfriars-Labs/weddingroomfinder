@@ -11,6 +11,7 @@ from londonrooms.regions import (
     OTHER_AREA,
     REGIONS,
     SOUTH_EAST,
+    SOUTH_WEST,
     region_of_authority,
     regions_with_files,
 )
@@ -36,7 +37,9 @@ def test_regions_do_not_share_councils() -> None:
     assert not LONDON.authority_ids & SOUTH_EAST.authority_ids
     assert not MIDLANDS.authority_ids & SOUTH_EAST.authority_ids
     assert not NORTH.authority_ids & SOUTH_EAST.authority_ids
-    assert set(REGIONS) == {"london", "midlands", "north", "south-east"}
+    for other in (LONDON, MIDLANDS, NORTH, SOUTH_EAST):
+        assert not other.authority_ids & SOUTH_WEST.authority_ids
+    assert set(REGIONS) == {"london", "midlands", "north", "south-east", "south-west"}
 
 
 def test_london_is_the_33_councils_and_the_default() -> None:
@@ -73,6 +76,13 @@ def test_the_south_east_is_the_south_east_and_east_of_england_councils() -> None
     assert {"kent", "surrey", "hampshire", "essex", "norfolk"} < SOUTH_EAST.authority_ids
     assert region_of_authority("brighton-and-hove") is SOUTH_EAST
     assert SOUTH_EAST.name == "the South East and East"
+
+
+def test_the_south_west_is_the_south_west_councils_and_wales() -> None:
+    assert len(SOUTH_WEST.authority_ids) == 37
+    assert {"cornwall", "devon", "bristol", "cardiff", "gwynedd"} < SOUTH_WEST.authority_ids
+    assert region_of_authority("isle-of-anglesey") is SOUTH_WEST
+    assert SOUTH_WEST.name == "the South West and Wales"
 
 
 def test_every_london_area_council_is_a_london_council() -> None:

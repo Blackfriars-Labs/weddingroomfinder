@@ -258,7 +258,63 @@ SOUTH_EAST = Region(
     possessive="the South East and East's",
 )
 
-REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST)}
+#: The South West of England region (ONS) and Wales, as one site region. Each
+#: entry is a registration authority: a county or unitary council in England,
+#: a principal council in Wales.
+SOUTH_WEST = Region(
+    id="south-west",
+    name="the South West and Wales",
+    authority_ids=frozenset(
+        {
+            # South West.
+            "bath-and-north-east-somerset",
+            "bournemouth-christchurch-and-poole",
+            "bristol",
+            "cornwall",
+            "devon",
+            "dorset",
+            "gloucestershire",
+            "isles-of-scilly",
+            "north-somerset",
+            "plymouth",
+            "somerset",
+            "south-gloucestershire",
+            "swindon",
+            "torbay",
+            "wiltshire",
+            # Wales.
+            "blaenau-gwent",
+            "bridgend",
+            "caerphilly",
+            "cardiff",
+            "carmarthenshire",
+            "ceredigion",
+            "conwy",
+            "denbighshire",
+            "flintshire",
+            "gwynedd",
+            "isle-of-anglesey",
+            "merthyr-tydfil",
+            "monmouthshire",
+            "neath-port-talbot",
+            "newport",
+            "pembrokeshire",
+            "powys",
+            "rhondda-cynon-taf",
+            "swansea",
+            "torfaen",
+            "vale-of-glamorgan",
+            "wrexham",
+        }
+    ),
+    map_centre=(51.9, -3.6, 7),
+    adjective="South West and Wales",
+    possessive="the South West and Wales's",
+)
+
+REGIONS: dict[str, Region] = {
+    region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST)
+}
 
 #: Regions the live site publishes beside London. A region is added here on
 #: launch day; until then `londonrooms site build --region <id>` previews it.

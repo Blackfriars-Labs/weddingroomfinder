@@ -1,0 +1,953 @@
+{
+  "authority_id": "powys",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "final_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "fetched_at": "2026-12-23T22:04:13.851974+00:00",
+      "relative_path": "powys/2026-12-23/fees_page-article-2548-registration-service-fees-2156cdba.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2560633a5262de5b75e40750000713d65fca33d9a776f316cd1da82baa8c8979"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Statutory Marriage / Civil Partnership (to be paid at time of booking)\nOnly available at Powys Register Office, The Gwalia, Llandrindod Wells",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-powys-register-office-statutory-ceremony",
+      "authority_id": "powys",
+      "room_name": "Powys Register Office (statutory ceremony)",
+      "building_name": "The Gwalia, Llandrindod Wells",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Council Ceremony Rooms (to be paid at least one month before event)\nBrecon - Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - Ystafell Dwynwen, County Hall; Newtown - Ladywell House, Park Street; Welshpool - Tŷ Maldwyn, Brook Street; Ystradgynlais - Tawe Room, Ystradgynlais Library",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-brycheiniog-ceremony-room",
+      "authority_id": "powys",
+      "room_name": "Tŷ Brycheiniog ceremony room",
+      "building_name": "Tŷ Brycheiniog, Brecon Enterprise Park",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Council Ceremony Rooms (to be paid at least one month before event)\nBrecon - Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - Ystafell Dwynwen, County Hall; Newtown - Ladywell House, Park Street; Welshpool - Tŷ Maldwyn, Brook Street; Ystradgynlais - Tawe Room, Ystradgynlais Library",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ystafell-dwynwen",
+      "authority_id": "powys",
+      "room_name": "Ystafell Dwynwen",
+      "building_name": "County Hall, Llandrindod Wells",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Council Ceremony Rooms (to be paid at least one month before event)\nBrecon - Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - Ystafell Dwynwen, County Hall; Newtown - Ladywell House, Park Street; Welshpool - Tŷ Maldwyn, Brook Street; Ystradgynlais - Tawe Room, Ystradgynlais Library",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ladywell-house-ceremony-room",
+      "authority_id": "powys",
+      "room_name": "Ladywell House ceremony room",
+      "building_name": "Ladywell House, Park Street, Newtown",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Council Ceremony Rooms (to be paid at least one month before event)\nBrecon - Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - Ystafell Dwynwen, County Hall; Newtown - Ladywell House, Park Street; Welshpool - Tŷ Maldwyn, Brook Street; Ystradgynlais - Tawe Room, Ystradgynlais Library",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-maldwyn-ceremony-room",
+      "authority_id": "powys",
+      "room_name": "Tŷ Maldwyn ceremony room",
+      "building_name": "Tŷ Maldwyn, Brook Street, Welshpool",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Registration fees for Council Ceremony Rooms (to be paid at least one month before event)\nBrecon - Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - Ystafell Dwynwen, County Hall; Newtown - Ladywell House, Park Street; Welshpool - Tŷ Maldwyn, Brook Street; Ystradgynlais - Tawe Room, Ystradgynlais Library",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-tawe-room",
+      "authority_id": "powys",
+      "room_name": "Tawe Room",
+      "building_name": "Ystradgynlais Library",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Larger Rooms\nBrecon - Y Bannau, Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - The Chamber, County Hall",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-y-bannau",
+      "authority_id": "powys",
+      "room_name": "Y Bannau",
+      "building_name": "Tŷ Brycheiniog, Brecon Enterprise Park",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Larger Rooms\nBrecon - Y Bannau, Tŷ Brycheiniog, Brecon Enterprise Park; Llandrindod Wells - The Chamber, County Hall",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-the-chamber",
+      "authority_id": "powys",
+      "room_name": "The Chamber",
+      "building_name": "County Hall, Llandrindod Wells",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £62 (£74.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-powys-register-office-statutory-ceremony-monday-friday-12bd45cd",
+      "room_id": "powys-room-powys-register-office-statutory-ceremony",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £238 (£250.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-powys-register-office-statutory-ceremony-saturday-before-12pm-ed65e7d1",
+      "room_id": "powys-room-powys-register-office-statutory-ceremony",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "238",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £252 (£264.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-brycheiniog-ceremony-room-monday-friday-6bcf53d1",
+      "room_id": "powys-room-t-brycheiniog-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £310 (£322.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-brycheiniog-ceremony-room-saturday-before-12pm-cb625477",
+      "room_id": "powys-room-t-brycheiniog-ceremony-room",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £252 (£264.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ystafell-dwynwen-monday-friday-e575f487",
+      "room_id": "powys-room-ystafell-dwynwen",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £310 (£322.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ystafell-dwynwen-saturday-before-12pm-3f3654a6",
+      "room_id": "powys-room-ystafell-dwynwen",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £252 (£264.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ladywell-house-ceremony-room-monday-friday-ac851ce4",
+      "room_id": "powys-room-ladywell-house-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £310 (£322.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-ladywell-house-ceremony-room-saturday-before-12pm-6f122302",
+      "room_id": "powys-room-ladywell-house-ceremony-room",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £252 (£264.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-maldwyn-ceremony-room-monday-friday-5e298e76",
+      "room_id": "powys-room-t-maldwyn-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £310 (£322.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-t-maldwyn-ceremony-room-saturday-before-12pm-8ce9784c",
+      "room_id": "powys-room-t-maldwyn-ceremony-room",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £252 (£264.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-tawe-room-monday-friday-8f76e8c6",
+      "room_id": "powys-room-tawe-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £310 (£322.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-tawe-room-saturday-before-12pm-fe24aa23",
+      "room_id": "powys-room-tawe-room",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £376 (£388.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-y-bannau-monday-friday-3db97769",
+      "room_id": "powys-room-y-bannau",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "376",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £452 (£464.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-y-bannau-saturday-before-12pm-e2cb430a",
+      "room_id": "powys-room-y-bannau",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "452",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Friday: £376 (£388.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-the-chamber-monday-friday-0b1a0887",
+      "room_id": "powys-room-the-chamber",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "376",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday (before 12pm): £452 (£464.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-room-the-chamber-saturday-before-12pm-0236955e",
+      "room_id": "powys-room-the-chamber",
+      "day_type": "Saturday (before 12pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "452",
+      "time_band": "before 12pm",
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Booking fee (non-refundable / non-deductible): to be paid at time of booking. £32\nPlease note: the booking fee will be payable again if you move your booking more than once",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-booking-terms",
+      "authority_id": "powys",
+      "deposit_gbp_or_pct": "£32 non-refundable booking fee (not deducted)",
+      "balance_due_rule": "at least one month before the event (statutory ceremony: at booking)",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Monday - Thursday: £461 (£473.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-approved-venue-monday-thursday-5df4b711",
+      "authority_id": "powys",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "461",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Friday: £474 (£486.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-approved-venue-friday-443dbe45",
+      "authority_id": "powys",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "474",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Saturday: £545 (£557.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-approved-venue-saturday-9828a8ec",
+      "authority_id": "powys",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://en.powys.gov.uk/article/2548/Registration-service-fees",
+      "source_snippet": "Sunday / Bank Holidays: £644 (£656.50 + 1x Cert)",
+      "fetched_at": "2026-12-23T22:04:13.851974Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "powys-approved-venue-sunday-bank-holidays-5c0d485b",
+      "authority_id": "powys",
+      "day_type": "Sunday / Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "644",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday - Friday' for 'Powys Register Office (statutory ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Powys Register Office (statutory ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Tŷ Brycheiniog ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Tŷ Brycheiniog ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Ystafell Dwynwen': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Ystafell Dwynwen': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Ladywell House ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Ladywell House ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Tŷ Maldwyn ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Tŷ Maldwyn ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Tawe Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Tawe Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'Y Bannau': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'Y Bannau': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Friday' for 'The Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (before 12pm)' for 'The Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday - Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday / Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "authority_id": "newport",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "final_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "fetched_at": "2026-12-23T22:02:51.400076+00:00",
+      "relative_path": "newport/2026-12-23/fees_page-births-deaths-and-ceremonies-registrar-service-ceremony-fees-9e786bd6.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9b81fb083c1b3a59ea2b9606c265b0c4828032a8a4773dca4b4ac15db7a38079"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "You plus two (couple plus two witnesses) Monday to Thursday | £132 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-you-plus-two-mansion-house",
+      "authority_id": "newport",
+      "room_name": "You plus two, Mansion House",
+      "building_name": "The Mansion House, Newport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(couple plus two witnesses)",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Garden Room (up to 8 guests) Monday to Thursday | £228 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-garden-room-mansion-house",
+      "authority_id": "newport",
+      "room_name": "Garden Room, Mansion House",
+      "building_name": "The Mansion House, Newport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "(up to 8 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Mansion House (up to 60 guests) Monday to Friday | £420 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-mansion-house-up-to-60-guests",
+      "authority_id": "newport",
+      "room_name": "Mansion House (up to 60 guests)",
+      "building_name": "The Mansion House, Newport",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "(up to 60 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "A statutory ceremony at the register office costs £62.00, plus £12.50 for your certificate.\nThese ceremonies take place on Wednesdays only.\nIt's a simple ceremony with just the couple and two witnesses.",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-statutory-register-office",
+      "authority_id": "newport",
+      "room_name": "Statutory Register Office",
+      "building_name": "Newport Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "just the couple and two witnesses",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "You plus two (couple plus two witnesses) Monday to Thursday | £132 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-you-plus-two-mansion-house-monday-to-thursday-34509990",
+      "room_id": "newport-room-you-plus-two-mansion-house",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "132",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "The Mansion House prices 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Garden Room (up to 8 guests) Monday to Thursday | £228 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-garden-room-mansion-house-monday-to-thursday-8cb78891",
+      "room_id": "newport-room-garden-room-mansion-house",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "228",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "The Mansion House prices 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Mansion House (up to 60 guests) Monday to Friday | £420 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-mansion-house-up-to-60-guests-monday-to-friday-2a26560d",
+      "room_id": "newport-room-mansion-house-up-to-60-guests",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "The Mansion House prices 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Mansion House (up to 60 guests) Saturday and Sunday | £510 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-mansion-house-up-to-60-guests-saturday-and-sunday-6c310e69",
+      "room_id": "newport-room-mansion-house-up-to-60-guests",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "510",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "The Mansion House prices 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Mansion House (up to 60 guests) Bank holidays | £580 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-mansion-house-up-to-60-guests-bank-holidays-1933dfe8",
+      "room_id": "newport-room-mansion-house-up-to-60-guests",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "validity_text": "The Mansion House prices 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "A statutory ceremony at the register office costs £62.00, plus £12.50 for your certificate.\nThese ceremonies take place on Wednesdays only.",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-room-statutory-register-office-wednesdays-only-37d23c80",
+      "room_id": "newport-room-statutory-register-office",
+      "day_type": "Wednesdays only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Other fees to conduct and register a marriage are per couple and need to be paid at least six weeks before the ceremony.",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-booking-terms",
+      "authority_id": "newport",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": "at least six weeks before the ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Ceremonies in approved premises\n... Monday to Friday | £547 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-approved-venue-monday-to-friday-c5d892a5",
+      "authority_id": "newport",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "547",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Ceremonies in approved premises\n... Saturday to Sunday | £644 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-approved-venue-saturday-to-sunday-19580181",
+      "authority_id": "newport",
+      "day_type": "Saturday to Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "644",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees",
+      "source_snippet": "Ceremonies in approved premises\n... Bank holidays | £735 (plus certificate, £12.50)",
+      "fetched_at": "2026-12-23T22:02:51.400076Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "newport-approved-venue-bank-holidays-faa4176a",
+      "authority_id": "newport",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "735",
+      "time_band": null,
+      "includes": "plus certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Wednesdays only' for 'Statutory Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday to Sunday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Bank holidays': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

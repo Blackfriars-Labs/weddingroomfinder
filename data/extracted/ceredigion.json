@@ -1,0 +1,430 @@
+{
+  "authority_id": "ceredigion",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership",
+      "final_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership",
+      "fetched_at": "2026-12-23T21:53:30.213793+00:00",
+      "relative_path": "ceredigion/2026-12-23/registration_service-resident-births-deaths-marriages-civil-partnerships-marriage-8b85824a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "bf4482d5c676615bef085605e31b7c70b52ec811cae6d6f7614f9d1aafd96917"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "final_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "fetched_at": "2026-12-23T21:53:32.460186+00:00",
+      "relative_path": "ceredigion/2026-12-23/fees_page-resident-births-deaths-marriages-civil-partnerships-registra-6b7819b2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e03d44a56a81ffad8211c8268e0f0a0545b14859d2d4b870b6e55067c50d97af"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.ceredigion.gov.uk/media/btejqs2y/fees-and-charges-2026-2027.pdf",
+      "final_url": "https://www.ceredigion.gov.uk/media/btejqs2y/fees-and-charges-2026-2027.pdf",
+      "fetched_at": "2026-12-23T22:12:23.765149+00:00",
+      "relative_path": "ceredigion/2026-12-23/fees_page-media-btejqs2y-fees-and-charges-2026-2027-pdf-7f657b33.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a2d24e95c5551f52c78d75b76320a1fba523d04a3fdd12594559b471a444df5b"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+      "final_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+      "fetched_at": "2026-12-23T21:53:37.165975+00:00",
+      "relative_path": "ceredigion/2026-12-23/info_page-resident-births-deaths-marriages-civil-partnerships-marriage-3e77b937.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6c86e2acb2cada0dce9fee92d848da58dd21b60a57bb15b0433b0a0bb9a221c3"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Ceredigion Ceremony Room (up to 4 guests)\t£62",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-4-guests",
+      "authority_id": "ceredigion",
+      "room_name": "Ceredigion Ceremony Room (up to 4 guests)",
+      "building_name": "Canolfan Rheidol, Aberystwyth",
+      "address": null,
+      "postcode": "SY23 3UE",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(up to 4 guests)",
+      "capacity_includes": "guests including 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Ceredigion Ceremony Room (up to 20 guests)\t£186",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-20-guests",
+      "authority_id": "ceredigion",
+      "room_name": "Ceredigion Ceremony Room (up to 20 guests)",
+      "building_name": "Canolfan Rheidol, Aberystwyth",
+      "address": null,
+      "postcode": "SY23 3UE",
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "(up to 20 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "The Register Office\t£62 *",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-the-register-office",
+      "authority_id": "ceredigion",
+      "room_name": "The Register Office",
+      "building_name": "Canolfan Rheidol, Aberystwyth",
+      "address": null,
+      "postcode": "SY23 3UE",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Ceredigion Ceremony Room (up to 4 guests)\t£62",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-4-guests-tuesday-thursday-mornings-f331a386",
+      "room_id": "ceredigion-room-ceredigion-ceremony-room-up-to-4-guests",
+      "day_type": "Tuesday – Thursday mornings",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Ceredigion Ceremony Room (up to 20 guests)\t£186",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-20-guests-tuesday-friday-and-saturday-mornings-00f80764",
+      "room_id": "ceredigion-room-ceredigion-ceremony-room-up-to-20-guests",
+      "day_type": "Tuesday – Friday and Saturday mornings",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "186",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "The Register Office\t£62 *",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-the-register-office-statutory-ceremony-d3dda4bd",
+      "room_id": "ceredigion-room-the-register-office",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+      "source_snippet": "Tuesday – Thursday mornings (subject to availability)\nCapacity\n4 guests only (including 2 adult witnesses)\n£62",
+      "fetched_at": "2026-12-23T21:53:37.165975Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-4-guests-tuesday-thursday-mornings-28c9cb8e",
+      "room_id": "ceredigion-room-ceredigion-ceremony-room-up-to-4-guests",
+      "day_type": "Tuesday – Thursday mornings",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+      "source_snippet": "Tuesday – Friday and Saturday mornings (subject to availability)\nCapacity\nUp to a maximum of 20 guests (including children)\n£186",
+      "fetched_at": "2026-12-23T21:53:37.165975Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-room-ceredigion-ceremony-room-up-to-20-guests-tuesday-friday-and-saturday-mornings-dbdabc03",
+      "room_id": "ceredigion-room-ceredigion-ceremony-room-up-to-20-guests",
+      "day_type": "Tuesday – Friday and Saturday mornings",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "186",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Booking/administration fee (To book a registrar up to 2 years before the date of a ceremony)\t£30",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-booking-terms",
+      "authority_id": "ceredigion",
+      "deposit_gbp_or_pct": "£30 non-refundable booking/administration fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Approved Premises (Monday – Thursday)\t£474",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-approved-venue-approved-premises-monday-thursday-e689c031",
+      "authority_id": "ceredigion",
+      "day_type": "Approved Premises (Monday – Thursday)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "474",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Approved Premises (Friday and Saturday)\t£529",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-approved-venue-approved-premises-friday-and-saturday-86cd2115",
+      "authority_id": "ceredigion",
+      "day_type": "Approved Premises (Friday and Saturday)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "529",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges",
+      "source_snippet": "Approved Premises (Sunday, Statutory and Extra Statutory Holidays)\t£747",
+      "fetched_at": "2026-12-23T21:53:32.460186Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "ceredigion-approved-venue-approved-premises-sunday-statutory-and-extra-statutory-holidays-11965b07",
+      "authority_id": "ceredigion",
+      "day_type": "Approved Premises (Sunday, Statutory and Extra Statutory Holidays)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "747",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Below are the fees and charges for 01/04/2026 – 31/03/2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Ceredigion Ceremony Room (up to 4 guests)': 'capacity_total' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges (4) and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms (6); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 4 guests)': 'capacity_source_snippet' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges ('(up to 4 guests)') and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms ('4 guests only (including 2 adult witnesses)'); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 4 guests)': 'capacity_includes' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges ('guests including 2 witnesses') and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms ('couple plus 4 guests including witnesses'); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 4 guests)' enriched with fields from https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+    "room 'Ceredigion Ceremony Room (up to 20 guests)': 'capacity_total' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges (20) and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms (22); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 20 guests)': 'capacity_source_snippet' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges ('(up to 20 guests)') and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms ('Up to a maximum of 20 guests (including children)'); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 20 guests)': 'capacity_includes' differs between https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges ('guests') and https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms ('couple plus 20 guests'); kept the first value",
+    "room 'Ceredigion Ceremony Room (up to 20 guests)' enriched with fields from https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms",
+    "fee 'Tuesday – Thursday mornings' for 'Ceredigion Ceremony Room (up to 4 guests)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday – Friday and Saturday mornings' for 'Ceredigion Ceremony Room (up to 20 guests)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate booking terms from https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms; kept the existing record"
+  ]
+}

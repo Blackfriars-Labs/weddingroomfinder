@@ -1,0 +1,559 @@
+{
+  "authority_id": "denbighshire",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/marriages-and-civil-partnerships.aspx",
+      "final_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/marriages-and-civil-partnerships.aspx",
+      "fetched_at": "2026-12-23T21:53:42.598531+00:00",
+      "relative_path": "denbighshire/2026-12-23/registration_service-en-births-marriages-and-deaths-marriages-and-civil-partnersh-2479e42b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "203f9b96b56e678670370723d10ffd9a210da9c0ee84ff041f22b9dd0891474b"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "final_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "fetched_at": "2026-12-23T21:53:44.762718+00:00",
+      "relative_path": "denbighshire/2026-12-23/fees_page-en-births-marriages-and-deaths-marriages-and-civil-partnersh-604de8fb.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "cb03c35188cf49b75c4d77bcc046dfe50683e5ea63a72926b00704e702b58004"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Marriages and Civil Partnerships in the Register Office, Rhyl Town Hall\nThursday, morning only (excluding bank holidays): £62\nAttendance is limited to the couple and two witnesses only - a maximum of four people in total.",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-register-office-rhyl-town-hall",
+      "authority_id": "denbighshire",
+      "room_name": "Register Office, Rhyl Town Hall",
+      "building_name": "Rhyl Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "a maximum of four people in total",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "The fees for marriage and civil partnership ceremonies at Ystafell Glan y Môr, (Rhyl) and Ystafell Menlli (Ruthin) vary depending on the day of the week and how many guests there will be:",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r",
+      "authority_id": "denbighshire",
+      "room_name": "Ystafell Glan y Môr",
+      "building_name": "Ystafell Glan y Môr, Rhyl",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "(up to 60 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "The fees for marriage and civil partnership ceremonies at Ystafell Glan y Môr, (Rhyl) and Ystafell Menlli (Ruthin) vary depending on the day of the week and how many guests there will be:",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli",
+      "authority_id": "denbighshire",
+      "room_name": "Ystafell Menlli",
+      "building_name": "Ystafell Menlli, Ruthin",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "(up to 60 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Thursday, morning only (excluding bank holidays): £62",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-register-office-rhyl-town-hall-thursday-morning-only-excluding-bank-holidays-c6200886",
+      "room_id": "denbighshire-room-register-office-rhyl-town-hall",
+      "day_type": "Thursday, morning only (excluding bank holidays)",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning only",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Tuesday\nup to 30 guests: £190",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r-tuesday-up-to-30-guests-8dc4b148",
+      "room_id": "denbighshire-room-ystafell-glan-y-m-r",
+      "day_type": "Tuesday (up to 30 guests)",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "up to 60 guests: £375\nMonday, Wednesday and Thursday",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r-tuesday-up-to-60-guests-4426c251",
+      "room_id": "denbighshire-room-ystafell-glan-y-m-r",
+      "day_type": "Tuesday (up to 60 guests)",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Monday, Wednesday and Thursday\n(up to 60 guests): £375",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r-monday-wednesday-and-thursday-bdf6fc08",
+      "room_id": "denbighshire-room-ystafell-glan-y-m-r",
+      "day_type": "Monday, Wednesday and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Friday and Saturday\n(up to 60 guests): £400",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r-friday-and-saturday-67c043b0",
+      "room_id": "denbighshire-room-ystafell-glan-y-m-r",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "(up to 60 guests): £425\nbank holidays, Christmas Eve and New Year's Eve that fall on a Tuesday",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-glan-y-m-r-sundays-bank-holidays-christmas-eve-and-new-year-s-eve-075bc5a8",
+      "room_id": "denbighshire-room-ystafell-glan-y-m-r",
+      "day_type": "Sundays, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Tuesday\nup to 30 guests: £190",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli-tuesday-up-to-30-guests-be325e72",
+      "room_id": "denbighshire-room-ystafell-menlli",
+      "day_type": "Tuesday (up to 30 guests)",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "up to 60 guests: £375\nMonday, Wednesday and Thursday",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli-tuesday-up-to-60-guests-da85652c",
+      "room_id": "denbighshire-room-ystafell-menlli",
+      "day_type": "Tuesday (up to 60 guests)",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Monday, Wednesday and Thursday\n(up to 60 guests): £375",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli-monday-wednesday-and-thursday-6f53a52c",
+      "room_id": "denbighshire-room-ystafell-menlli",
+      "day_type": "Monday, Wednesday and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Friday and Saturday\n(up to 60 guests): £400",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli-friday-and-saturday-c0fcd3f3",
+      "room_id": "denbighshire-room-ystafell-menlli",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "(up to 60 guests): £425\nbank holidays, Christmas Eve and New Year's Eve that fall on a Tuesday",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-room-ystafell-menlli-sundays-bank-holidays-christmas-eve-and-new-year-s-eve-bdaa67c6",
+      "room_id": "denbighshire-room-ystafell-menlli",
+      "day_type": "Sundays, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "The provisional booking fee is £30 for a marriage in the register office or a place of worship, £110 for a Denbighshire County Council Ceremony Room: Ystafell Glan Y Môr, Rhyl or Ystafell Menlli, Ruthin",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-booking-terms",
+      "authority_id": "denbighshire",
+      "deposit_gbp_or_pct": "£30 register office; £110 council ceremony rooms; £190 approved premises (provisional booking fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Monday to Thursday (excluding bank holidays): £610",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-approved-venue-monday-to-thursday-excluding-bank-holidays-a0425767",
+      "authority_id": "denbighshire",
+      "day_type": "Monday to Thursday (excluding bank holidays)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Friday (excluding bank holidays) and Saturday: £640",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-approved-venue-friday-excluding-bank-holidays-and-saturday-add04658",
+      "authority_id": "denbighshire",
+      "day_type": "Friday (excluding bank holidays) and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "640",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx",
+      "source_snippet": "Sunday, bank holidays, Christmas Eve and New Year's Eve: £730",
+      "fetched_at": "2026-12-23T21:53:44.762718Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "denbighshire-approved-venue-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-790f0d32",
+      "authority_id": "denbighshire",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "730",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Thursday, morning only (excluding bank holidays)' for 'Register Office, Rhyl Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday (up to 30 guests)' for 'Ystafell Glan y Môr': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday (up to 60 guests)' for 'Ystafell Glan y Môr': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday, Wednesday and Thursday' for 'Ystafell Glan y Môr': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'Ystafell Glan y Môr': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sundays, bank holidays, Christmas Eve and New Year's Eve' for 'Ystafell Glan y Môr': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday (up to 30 guests)' for 'Ystafell Menlli': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday (up to 60 guests)' for 'Ystafell Menlli': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday, Wednesday and Thursday' for 'Ystafell Menlli': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'Ystafell Menlli': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sundays, bank holidays, Christmas Eve and New Year's Eve' for 'Ystafell Menlli': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday (excluding bank holidays)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday (excluding bank holidays) and Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday, bank holidays, Christmas Eve and New Year's Eve': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

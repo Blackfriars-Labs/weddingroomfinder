@@ -1,0 +1,908 @@
+{
+  "authority_id": "isles-of-scilly",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.scilly.gov.uk/node/72",
+      "final_url": "https://www.scilly.gov.uk/node/72",
+      "fetched_at": "2026-12-23T21:57:42.243433+00:00",
+      "relative_path": "isles-of-scilly/2026-12-23/registration_service-node-72-ada2a2e7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2858ef1778ead2d2dfc1b0e56e1ba4082b1d68f7742fdcdf8d56b53a358bcedf"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "final_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "fetched_at": "2026-12-23T21:57:10.973212+00:00",
+      "relative_path": "isles-of-scilly/2026-12-23/fees_page-ceremonies-registration-registration-fees-1d5cb90e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "df6389482e849d6cd963021162a2988e6f409bddc161aba837bbcbf4d3136ac6"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.scilly.gov.uk/node/74",
+      "final_url": "https://www.scilly.gov.uk/node/74",
+      "fetched_at": "2026-12-23T21:57:39.582898+00:00",
+      "relative_path": "isles-of-scilly/2026-12-23/info_page-node-74-4d356bed.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "035e5dfaad1f10b15033a22391c78de4218890923f8f5baea32b140f8a5d437e"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE REGISTER OFFICE\nWeekdays only between 9.00am and 4.30pm | £62 | £62 | £62",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office",
+      "authority_id": "isles-of-scilly",
+      "room_name": "Register Office (Superintendent Registrar's Office)",
+      "building_name": "Isles of Scilly Register Office, St Mary's",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "room for the couple and their 2 witnesses",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "authority_id": "isles-of-scilly",
+      "room_name": "Porthcressa Beachside Room",
+      "building_name": "Porthcressa, St Mary's",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 14,
+      "capacity_source_snippet": "perfect for ceremonies of 14 people (the couple and 12 guests)",
+      "capacity_includes": "couple and 12 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "Weekdays only between 9.00am and 4.30pm | £62 | £62 | £62",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office-weekdays-only-betwee-940a20c3-780a7057",
+      "room_id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office",
+      "day_type": "Weekdays only between 9.00am and 4.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "Weekdays only between 9.00am and 4.30pm | £62 | £62 | £62",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office-weekdays-only-betwee-940a20c3-be7e9b5d",
+      "room_id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office",
+      "day_type": "Weekdays only between 9.00am and 4.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "Weekdays only between 9.00am and 4.30pm | £62 | £62 | £62",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office-weekdays-only-betwee-940a20c3-05816e2f",
+      "room_id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office",
+      "day_type": "Weekdays only between 9.00am and 4.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Monday to Friday | £400 | £420 | £441",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-monday-to-friday-54312664",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Monday to Friday | £400 | £420 | £441",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-monday-to-friday-7d725a2a",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Monday to Friday | £400 | £420 | £441",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-monday-to-friday-c8135f20",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "441",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Saturday | £455 | £478 | £502",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-saturday-f8c7ae3e",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "455",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Saturday | £455 | £478 | £502",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-saturday-e77b3db9",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "478",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Saturday | £455 | £478 | £502",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-saturday-191d8b00",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "502",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Sunday and Bank Holidays | £480 | £504 | £529",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-sunday-and-bank-holidays-234bc393",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Sunday and Bank Holidays | £480 | £504 | £529",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-sunday-and-bank-holidays-6d3147d4",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "504",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Sunday and Bank Holidays | £480 | £504 | £529",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-sunday-and-bank-holidays-bc9dfd27",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "529",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Between 6pm and Midnight | £621 | £652 | £685",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-between-6pm-and-midnight-7c7362de",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "621",
+      "time_band": "6pm to midnight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Between 6pm and Midnight | £621 | £652 | £685",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-between-6pm-and-midnight-02d775e8",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "652",
+      "time_band": "6pm to midnight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "IN THE PORTHCRESSA BEACHSIDE ROOM ... Between 6pm and Midnight | £621 | £652 | £685",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-porthcressa-beachside-room-between-6pm-and-midnight-8783e769",
+      "room_id": "isles-of-scilly-room-porthcressa-beachside-room",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "685",
+      "time_band": "6pm to midnight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/node/74",
+      "source_snippet": "The most simple ceremony is provided at a statutory fee of £62 in the Superintendent Registrar's Office",
+      "fetched_at": "2026-12-23T21:57:39.582898Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office-statutory-ceremony-6ea933b3",
+      "room_id": "isles-of-scilly-room-register-office-superintendent-registrar-s-office",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "Non-Refundable fee for booking a Weddings or Civil Partnership Ceremony in an Approved Venue | £75 | £79 | £83",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-booking-terms",
+      "authority_id": "isles-of-scilly",
+      "deposit_gbp_or_pct": "£75 non-refundable booking fee for approved venues (2026-27)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Monday to Friday | £589 | £618 | £649",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-monday-to-friday-1218ea93",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "589",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Monday to Friday | £589 | £618 | £649",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-monday-to-friday-6ca7019b",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "618",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Monday to Friday | £589 | £618 | £649",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-monday-to-friday-25b00dc0",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "649",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Saturday | £628 | £659 | £692",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-saturday-a459370c",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "628",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Saturday | £628 | £659 | £692",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-saturday-faaab857",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "659",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Saturday | £628 | £659 | £692",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-saturday-c8c01cab",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "692",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Sunday and Bank Holidays | £762 | £800 | £840",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-sunday-and-bank-holidays-f1de3f38",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "762",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Sunday and Bank Holidays | £762 | £800 | £840",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-sunday-and-bank-holidays-508b9165",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Sunday and Bank Holidays | £762 | £800 | £840",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-sunday-and-bank-holidays-4c78bb23",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "840",
+      "time_band": null,
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Between 6pm and Midnight | £1223 | £1284 | £1348",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-between-6pm-and-midnight-1fede1da",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "1223",
+      "time_band": "6pm to midnight",
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Between 6pm and Midnight | £1223 | £1284 | £1348",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-between-6pm-and-midnight-0d23aaf6",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "1284",
+      "time_band": "6pm to midnight",
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scilly.gov.uk/ceremonies-registration/registration-fees",
+      "source_snippet": "OTHER APPROVED VENUES ON ST.MARY'S ... Between 6pm and Midnight | £1223 | £1284 | £1348",
+      "fetched_at": "2026-12-23T21:57:10.973212Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isles-of-scilly-approved-venue-between-6pm-and-midnight-7ff85256",
+      "authority_id": "isles-of-scilly",
+      "day_type": "Between 6pm and Midnight",
+      "day_type_normalised": null,
+      "amount_gbp": "1348",
+      "time_band": "6pm to midnight",
+      "includes": "other approved venues on St Mary's",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028-2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Register Office (Superintendent Registrar's Office)' enriched with fields from https://www.scilly.gov.uk/node/74",
+    "room 'Porthcressa Beachside Room' enriched with fields from https://www.scilly.gov.uk/node/74",
+    "fee 'Statutory ceremony' for 'Register Office (Superintendent Registrar's Office)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}
