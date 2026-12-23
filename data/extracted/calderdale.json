@@ -1,6 +1,6 @@
 {
   "authority_id": "calderdale",
-  "extracted_at": "2026-12-23T16:57:40.622502+00:00",
+  "extracted_at": "2026-12-23T17:31:18.409314+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -124,13 +124,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-register-office-fee-34051523",
+      "id": "calderdale-room-register-office-fee-c582f877",
       "room_id": "calderdale-room-register-office",
       "day_type": null,
       "day_type_normalised": null,
-      "amount_gbp": "124.5",
+      "amount_gbp": "62.0",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -148,7 +148,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-monday-to-wednesday-5d2e0d48",
+      "id": "calderdale-room-ceremony-room-monday-to-wednesday-24814633",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Monday to Wednesday",
       "day_type_normalised": [
@@ -156,9 +156,9 @@
         "tuesday",
         "wednesday"
       ],
-      "amount_gbp": "260",
+      "amount_gbp": "197.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -176,16 +176,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-thursday-and-friday-a0916dfe",
+      "id": "calderdale-room-ceremony-room-thursday-and-friday-0e30f61c",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Thursday and Friday",
       "day_type_normalised": [
         "thursday",
         "friday"
       ],
-      "amount_gbp": "340",
+      "amount_gbp": "277.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -203,15 +203,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-saturday-c70ddbc1",
+      "id": "calderdale-room-ceremony-room-saturday-c8348f9b",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "400",
+      "amount_gbp": "337.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -229,7 +229,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-monday-to-wednesday-cb27afc8",
+      "id": "calderdale-room-ceremony-room-monday-to-wednesday-f19a2afd",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Monday to Wednesday",
       "day_type_normalised": [
@@ -237,9 +237,9 @@
         "tuesday",
         "wednesday"
       ],
-      "amount_gbp": "280",
+      "amount_gbp": "217.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -257,16 +257,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-thursday-and-friday-4f553592",
+      "id": "calderdale-room-ceremony-room-thursday-and-friday-089bde17",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Thursday and Friday",
       "day_type_normalised": [
         "thursday",
         "friday"
       ],
-      "amount_gbp": "370",
+      "amount_gbp": "307.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -284,15 +284,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-room-ceremony-room-saturday-23bc15ae",
+      "id": "calderdale-room-ceremony-room-saturday-66198e8e",
       "room_id": "calderdale-room-ceremony-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "450",
+      "amount_gbp": "387.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -314,7 +314,7 @@
       },
       "id": "calderdale-booking-terms",
       "authority_id": "calderdale",
-      "deposit_gbp_or_pct": "£50 non-refundable booking fee (included in the ceremony fee)",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee, paid when you book (shown separately from the ceremony fee)",
       "balance_due_rule": "full balance no later than one month before the ceremony",
       "amendment_fee_gbp": null,
       "cancellation_rules": null,
@@ -338,7 +338,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-monday-to-wednesday-d8f9e347",
+      "id": "calderdale-approved-venue-monday-to-wednesday-cee4df41",
       "authority_id": "calderdale",
       "day_type": "Monday to Wednesday",
       "day_type_normalised": [
@@ -346,9 +346,9 @@
         "tuesday",
         "wednesday"
       ],
-      "amount_gbp": "570",
+      "amount_gbp": "507.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -366,16 +366,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-thursday-and-friday-6a003e28",
+      "id": "calderdale-approved-venue-thursday-and-friday-3d14b9da",
       "authority_id": "calderdale",
       "day_type": "Thursday and Friday",
       "day_type_normalised": [
         "thursday",
         "friday"
       ],
-      "amount_gbp": "625",
+      "amount_gbp": "562.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -393,15 +393,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-saturday-3b6c5db6",
+      "id": "calderdale-approved-venue-saturday-8ac0be23",
       "authority_id": "calderdale",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "700",
+      "amount_gbp": "637.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -419,16 +419,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-sundays-and-bank-holidays-6327d75d",
+      "id": "calderdale-approved-venue-sundays-and-bank-holidays-86899dab",
       "authority_id": "calderdale",
       "day_type": "Sundays and Bank Holidays",
       "day_type_normalised": [
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "750",
+      "amount_gbp": "687.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -446,13 +446,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-christmas-eve-new-year-s-eve-and-valentine-s-day-a6d3a4d5",
+      "id": "calderdale-approved-venue-christmas-eve-new-year-s-eve-and-valentine-s-day-5ef38b14",
       "authority_id": "calderdale",
       "day_type": "Christmas Eve, New Year's Eve and Valentine's Day",
       "day_type_normalised": null,
-      "amount_gbp": "750",
+      "amount_gbp": "687.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -470,7 +470,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-monday-to-wednesday-de39f677",
+      "id": "calderdale-approved-venue-monday-to-wednesday-5fae6449",
       "authority_id": "calderdale",
       "day_type": "Monday to Wednesday",
       "day_type_normalised": [
@@ -478,9 +478,9 @@
         "tuesday",
         "wednesday"
       ],
-      "amount_gbp": "600",
+      "amount_gbp": "537.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -498,16 +498,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-thursday-and-friday-e9a8486b",
+      "id": "calderdale-approved-venue-thursday-and-friday-30331c89",
       "authority_id": "calderdale",
       "day_type": "Thursday and Friday",
       "day_type_normalised": [
         "thursday",
         "friday"
       ],
-      "amount_gbp": "650",
+      "amount_gbp": "587.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -525,15 +525,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-saturday-4708ad61",
+      "id": "calderdale-approved-venue-saturday-3587e6f7",
       "authority_id": "calderdale",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "725",
+      "amount_gbp": "662.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,
@@ -551,16 +551,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "calderdale-approved-venue-sundays-and-bank-holidays-a943f16f",
+      "id": "calderdale-approved-venue-sundays-and-bank-holidays-a4c3071e",
       "authority_id": "calderdale",
       "day_type": "Sundays and Bank Holidays",
       "day_type_normalised": [
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "800",
+      "amount_gbp": "737.5",
       "time_band": null,
-      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "includes": "excludes the £50 non-refundable booking fee and one certificate (£12.50)",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": null,

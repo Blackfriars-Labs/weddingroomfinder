@@ -1,6 +1,6 @@
 {
   "authority_id": "leeds",
-  "extracted_at": "2026-12-23T16:58:45.795809+00:00",
+  "extracted_at": "2026-12-23T17:31:18.409314+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -162,15 +162,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-9dd564ad",
+      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-21d38439",
       "room_id": "leeds-room-west-room",
       "day_type": "Basic ceremony (last Monday of the month and 2 guests only)",
       "day_type_normalised": [
         "monday"
       ],
-      "amount_gbp": "118.5",
+      "amount_gbp": "74.5",
       "time_band": null,
-      "includes": "basic ceremony, 2 guests only; includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -188,15 +188,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-1930c063",
+      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-4d9e4b15",
       "room_id": "leeds-room-west-room",
       "day_type": "Basic ceremony (last Monday of the month and 2 guests only)",
       "day_type_normalised": [
         "monday"
       ],
-      "amount_gbp": "118.5",
+      "amount_gbp": "74.5",
       "time_band": null,
-      "includes": "basic ceremony, 2 guests only; includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -214,15 +214,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-a82fcecb",
+      "id": "leeds-room-west-room-basic-ceremony-last-monday-of-the-month-and-2-guests-only-35e972d2",
       "room_id": "leeds-room-west-room",
       "day_type": "Basic ceremony (last Monday of the month and 2 guests only)",
       "day_type_normalised": [
         "monday"
       ],
-      "amount_gbp": "118.5",
+      "amount_gbp": "74.5",
       "time_band": null,
-      "includes": "basic ceremony, 2 guests only; includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -240,16 +240,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-tuesday-and-thursday-1af2d08e",
+      "id": "leeds-room-west-room-tuesday-and-thursday-80826c0b",
       "room_id": "leeds-room-west-room",
       "day_type": "Tuesday and Thursday",
       "day_type_normalised": [
         "tuesday",
         "thursday"
       ],
-      "amount_gbp": "370",
+      "amount_gbp": "326.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -267,16 +267,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-tuesday-and-thursday-0cdaf237",
+      "id": "leeds-room-west-room-tuesday-and-thursday-5f3aee4a",
       "room_id": "leeds-room-west-room",
       "day_type": "Tuesday and Thursday",
       "day_type_normalised": [
         "tuesday",
         "thursday"
       ],
-      "amount_gbp": "380",
+      "amount_gbp": "336.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -294,16 +294,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-tuesday-and-thursday-a0efbe7a",
+      "id": "leeds-room-west-room-tuesday-and-thursday-9088e49c",
       "room_id": "leeds-room-west-room",
       "day_type": "Tuesday and Thursday",
       "day_type_normalised": [
         "tuesday",
         "thursday"
       ],
-      "amount_gbp": "390",
+      "amount_gbp": "346.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -321,15 +321,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-friday-178b0eaa",
+      "id": "leeds-room-west-room-friday-eb69cfbb",
       "room_id": "leeds-room-west-room",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "475",
+      "amount_gbp": "431.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -347,15 +347,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-friday-400c3ad4",
+      "id": "leeds-room-west-room-friday-42a4eb0f",
       "room_id": "leeds-room-west-room",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "490",
+      "amount_gbp": "446.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -373,15 +373,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-friday-ad978ef1",
+      "id": "leeds-room-west-room-friday-ea9b25bf",
       "room_id": "leeds-room-west-room",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "500",
+      "amount_gbp": "456.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -399,15 +399,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-saturday-fac3269e",
+      "id": "leeds-room-west-room-saturday-6bf4ceda",
       "room_id": "leeds-room-west-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "530",
+      "amount_gbp": "486.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -425,15 +425,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-saturday-c7923a58",
+      "id": "leeds-room-west-room-saturday-57ea8608",
       "room_id": "leeds-room-west-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "545",
+      "amount_gbp": "501.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -451,15 +451,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-west-room-saturday-b365b612",
+      "id": "leeds-room-west-room-saturday-706e1a49",
       "room_id": "leeds-room-west-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "560",
+      "amount_gbp": "516.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -477,15 +477,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-banquet-hall-saturday-91bc24c7",
+      "id": "leeds-room-banquet-hall-saturday-b164b25d",
       "room_id": "leeds-room-banquet-hall",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "595",
+      "amount_gbp": "551.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -503,15 +503,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-banquet-hall-saturday-8f310b0f",
+      "id": "leeds-room-banquet-hall-saturday-a75a1d76",
       "room_id": "leeds-room-banquet-hall",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "615",
+      "amount_gbp": "571.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -529,15 +529,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-banquet-hall-saturday-8dbaee1f",
+      "id": "leeds-room-banquet-hall-saturday-1e939f37",
       "room_id": "leeds-room-banquet-hall",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "635",
+      "amount_gbp": "591.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -555,15 +555,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-59473050",
+      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-1718c458",
       "room_id": "leeds-room-conference-room",
       "day_type": "Saturdays in July and August during Millennium Square concerts",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "550",
+      "amount_gbp": "506.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -581,15 +581,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-e4dfa291",
+      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-3ad7a986",
       "room_id": "leeds-room-conference-room",
       "day_type": "Saturdays in July and August during Millennium Square concerts",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "565",
+      "amount_gbp": "521.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -607,15 +607,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-2a8e2e60",
+      "id": "leeds-room-conference-room-saturdays-in-july-and-august-during-millennium-square-concerts-a97c1574",
       "room_id": "leeds-room-conference-room",
       "day_type": "Saturdays in July and August during Millennium Square concerts",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "580",
+      "amount_gbp": "536.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -637,7 +637,7 @@
       },
       "id": "leeds-booking-terms",
       "authority_id": "leeds",
-      "deposit_gbp_or_pct": "£44 booking administration fee (included in the ceremony prices)",
+      "deposit_gbp_or_pct": "£44 booking administration fee (shown separately from the ceremony fee)",
       "balance_due_rule": null,
       "amendment_fee_gbp": null,
       "cancellation_rules": null,
@@ -661,7 +661,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-monday-to-thursday-360f6972",
+      "id": "leeds-approved-venue-monday-to-thursday-8e8b3c00",
       "authority_id": "leeds",
       "day_type": "Monday to Thursday",
       "day_type_normalised": [
@@ -670,9 +670,9 @@
         "wednesday",
         "thursday"
       ],
-      "amount_gbp": "695",
+      "amount_gbp": "651.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -690,7 +690,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-monday-to-thursday-5506523e",
+      "id": "leeds-approved-venue-monday-to-thursday-4bd22c6c",
       "authority_id": "leeds",
       "day_type": "Monday to Thursday",
       "day_type_normalised": [
@@ -699,9 +699,9 @@
         "wednesday",
         "thursday"
       ],
-      "amount_gbp": "715",
+      "amount_gbp": "671.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -719,7 +719,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-monday-to-thursday-4b9e870d",
+      "id": "leeds-approved-venue-monday-to-thursday-c543edae",
       "authority_id": "leeds",
       "day_type": "Monday to Thursday",
       "day_type_normalised": [
@@ -728,9 +728,9 @@
         "wednesday",
         "thursday"
       ],
-      "amount_gbp": "730",
+      "amount_gbp": "686.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -748,15 +748,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-friday-cb5d0723",
+      "id": "leeds-approved-venue-friday-08eac5b9",
       "authority_id": "leeds",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "790",
+      "amount_gbp": "746.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -774,15 +774,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-friday-3ce833e5",
+      "id": "leeds-approved-venue-friday-b90701c1",
       "authority_id": "leeds",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "815",
+      "amount_gbp": "771.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -800,15 +800,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-friday-af649b89",
+      "id": "leeds-approved-venue-friday-9386522f",
       "authority_id": "leeds",
       "day_type": "Friday",
       "day_type_normalised": [
         "friday"
       ],
-      "amount_gbp": "830",
+      "amount_gbp": "786.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -826,15 +826,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-saturday-02858b83",
+      "id": "leeds-approved-venue-saturday-1e3f7aaa",
       "authority_id": "leeds",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "865",
+      "amount_gbp": "821.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -852,15 +852,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-saturday-3fd07adc",
+      "id": "leeds-approved-venue-saturday-8b3b2281",
       "authority_id": "leeds",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "890",
+      "amount_gbp": "846.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -878,15 +878,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-saturday-201651a1",
+      "id": "leeds-approved-venue-saturday-d4c05982",
       "authority_id": "leeds",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "905",
+      "amount_gbp": "861.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",
@@ -904,16 +904,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-sundays-and-bank-holidays-5a64aef7",
+      "id": "leeds-approved-venue-sundays-and-bank-holidays-ec2e59bf",
       "authority_id": "leeds",
       "day_type": "Sundays and bank holidays",
       "day_type_normalised": [
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "970",
+      "amount_gbp": "926.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2026-01-01",
       "valid_to": "2026-12-31",
@@ -931,16 +931,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-sundays-and-bank-holidays-f4396cda",
+      "id": "leeds-approved-venue-sundays-and-bank-holidays-4608d9aa",
       "authority_id": "leeds",
       "day_type": "Sundays and bank holidays",
       "day_type_normalised": [
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "995",
+      "amount_gbp": "951.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2027-01-01",
       "valid_to": "2027-12-31",
@@ -958,16 +958,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "leeds-approved-venue-sundays-and-bank-holidays-3dd4b5b3",
+      "id": "leeds-approved-venue-sundays-and-bank-holidays-0f5044b9",
       "authority_id": "leeds",
       "day_type": "Sundays and bank holidays",
       "day_type_normalised": [
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "995",
+      "amount_gbp": "951.0",
       "time_band": null,
-      "includes": "includes the booking fee",
+      "includes": "excludes the £44 booking administration fee",
       "certificate_fee_gbp": null,
       "valid_from": "2028-01-01",
       "valid_to": "2028-12-31",

@@ -1,6 +1,6 @@
 {
   "authority_id": "gateshead",
-  "extracted_at": "2026-12-23T16:48:08.862450+00:00",
+  "extracted_at": "2026-12-23T17:24:05.145365+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -207,7 +207,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "gateshead-room-register-office-monday-to-thursday-only-9-to-11-30am-only-5fe08359",
+      "id": "gateshead-room-register-office-monday-to-thursday-only-9-to-11-30am-only-e8c618ed",
       "room_id": "gateshead-room-register-office",
       "day_type": "Monday to Thursday only, 9 to 11.30am only",
       "day_type_normalised": [
@@ -216,7 +216,7 @@
         "wednesday",
         "thursday"
       ],
-      "amount_gbp": "56",
+      "amount_gbp": "62",
       "time_band": "9 to 11.30am only",
       "includes": "excludes the marriage or civil partnership certificate (£12.50)",
       "certificate_fee_gbp": "12.5",

@@ -365,7 +365,7 @@
       "source_snippet": "The fee for the statutory room is £62 plus the certificate fee of £12.50.",
       "fetched_at": "2026-12-23T16:30:47.188024Z",
       "meta": {
-        "status": "unverified",
+        "status": "needs_recheck",
         "verified_by": null,
         "verified_at": null,
         "extraction_model": "claude-sonnet-5-5",
@@ -731,6 +731,7 @@
     "room 'Salford Register Office statutory room': 'capacity_source_snippet' differs between https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees ('for four persons') and https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremonies-at-buile-hill-mansion/ ('The register office (space for four people)'); kept the first value",
     "room 'Salford Register Office statutory room': 'capacity_includes' differs between https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees ('persons') and https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremonies-at-buile-hill-mansion/ ('people'); kept the first value",
     "fee 'every Tuesday' for 'Salford Register Office statutory room': page states no validity date; recorded as valid from today's date (2026-12-23)",
-    "duplicate fee salford-room-salford-register-office-statutory-room-every-tuesday-d8ea1df5 skipped"
+    "duplicate fee salford-room-salford-register-office-statutory-room-every-tuesday-d8ea1df5 skipped",
+    "review: 'salford-room-salford-register-office-statutory-room-every-tuesday-d8ea1df5' (fee) marked needs_recheck by Project owner: Duplicate of the fees-page statutory price (£62, Tuesdays)"
   ]
 }
