@@ -1,0 +1,485 @@
+{
+  "authority_id": "north-east-lincolnshire",
+  "rooms": [
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Cleethorpes Town Hall: This room will accommodate you, your partner and two witnesses only. If you’d like to invite more guests or have your children in attendance, you will need to book either the Croft Baker Ceremony Room or the Council Chamber. This room is available every second Wednesday morning of the month for £62.",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-statutory-ceremony-room",
+      "authority_id": "north-east-lincolnshire",
+      "room_name": "Statutory ceremony room",
+      "building_name": "Cleethorpes Town Hall",
+      "address": "Knoll Street, Cleethorpes",
+      "postcode": "DN35 8LN",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This room will accommodate you, your partner and two witnesses only.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "every second Wednesday morning of the month"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 22 guests, which doesn’t include you, your partner and two witnesses. Number of guests must include any babies/children in attendance. Ceremonies during the week cannot be enhanced with personal vows or readings. The cost includes the Registrars.",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-croft-baker-ceremony-room",
+      "authority_id": "north-east-lincolnshire",
+      "room_name": "Croft Baker Ceremony Room",
+      "building_name": "Cleethorpes Town Hall",
+      "address": "Knoll Street, Cleethorpes",
+      "postcode": "DN35 8LN",
+      "nearest_station": null,
+      "capacity_total": 26,
+      "capacity_source_snippet": "Seating for 22 guests, which doesn’t include you, your partner and two witnesses.",
+      "capacity_includes": "22 guests plus the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The saved page text lost the room headings; the order (statutory room, Croft Baker Ceremony Room, Council Chamber) is inferred from the page."
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 60 guests, which doesn’t include you, your partner and two witnesses. Please note this room is located on the 1st floor, and lift access may not always be available. The cost includes the Registrars.",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-council-chamber",
+      "authority_id": "north-east-lincolnshire",
+      "room_name": "Council Chamber",
+      "building_name": "Cleethorpes Town Hall",
+      "address": "Knoll Street, Cleethorpes",
+      "postcode": "DN35 8LN",
+      "nearest_station": null,
+      "capacity_total": 64,
+      "capacity_source_snippet": "Seating for 60 guests, which doesn’t include you, your partner and two witnesses.",
+      "capacity_includes": "60 guests plus the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": false,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The saved page text lost the room headings; the order (statutory room, Croft Baker Ceremony Room, Council Chamber) is inferred from the page. First floor; lift access may not always be available."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "This room is available every second Wednesday morning of the month for £62.",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-statutory-ceremony-room-every-second-wednesday-morning-of-the-month-39c42fd1",
+      "room_id": "north-east-lincolnshire-room-statutory-ceremony-room",
+      "day_type": "every second Wednesday morning of the month",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 22 guests ... The cost includes the Registrars. Available to book on a: Tuesday to Thursday – £145",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-croft-baker-ceremony-room-tuesday-to-thursday-75ab207d",
+      "room_id": "north-east-lincolnshire-room-croft-baker-ceremony-room",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "145",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 22 guests ... The cost includes the Registrars. Available to book on a: Friday – £187",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-croft-baker-ceremony-room-friday-0bacb815",
+      "room_id": "north-east-lincolnshire-room-croft-baker-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "187",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 22 guests ... The cost includes the Registrars. Available to book on a: Saturday – £459",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-croft-baker-ceremony-room-saturday-ffedcd58",
+      "room_id": "north-east-lincolnshire-room-croft-baker-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "459",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 22 guests ... The cost includes the Registrars. Available to book on a: Sunday or a Bank Holiday – £612",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-croft-baker-ceremony-room-sunday-or-a-bank-holiday-880ac0bc",
+      "room_id": "north-east-lincolnshire-room-croft-baker-ceremony-room",
+      "day_type": "Sunday or a Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "612",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 60 guests ... The cost includes the Registrars. Available to book on a: Tuesday to Thursday – £345",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-council-chamber-tuesday-to-thursday-039c32c3",
+      "room_id": "north-east-lincolnshire-room-council-chamber",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 60 guests ... The cost includes the Registrars. Available to book on a: Friday – £410",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-council-chamber-friday-44bd9722",
+      "room_id": "north-east-lincolnshire-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 60 guests ... The cost includes the Registrars. Available to book on a: Saturday – £545",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-council-chamber-saturday-ecf31801",
+      "room_id": "north-east-lincolnshire-room-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Seating for 60 guests ... The cost includes the Registrars. Available to book on a: Sunday or a Bank Holiday – £612",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-room-council-chamber-sunday-or-a-bank-holiday-c79bad9a",
+      "room_id": "north-east-lincolnshire-room-council-chamber",
+      "day_type": "Sunday or a Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "612",
+      "time_band": null,
+      "includes": "registrars; £62 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "A non-refundable booking fee of £62 is required to secure your ceremony date/time.",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-booking-terms",
+      "authority_id": "north-east-lincolnshire",
+      "deposit_gbp_or_pct": "£62 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Grimsby Town Hall: Fees stated below are for the Registrars attendance only. This venue is classed as an Approved Premise therefore there will be additional costs for the room hire. Tuesday to Thursday – £316",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-approved-venue-tuesday-to-thursday-4f823508",
+      "authority_id": "north-east-lincolnshire",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "316",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Grimsby Town Hall: Fees stated below are for the Registrars attendance only. This venue is classed as an Approved Premise therefore there will be additional costs for the room hire. Friday – £362",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-approved-venue-friday-4f85fd97",
+      "authority_id": "north-east-lincolnshire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "362",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Grimsby Town Hall: Fees stated below are for the Registrars attendance only. This venue is classed as an Approved Premise therefore there will be additional costs for the room hire. Saturday – £479",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-approved-venue-saturday-fd656605",
+      "authority_id": "north-east-lincolnshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "479",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony/",
+      "source_snippet": "Grimsby Town Hall: Fees stated below are for the Registrars attendance only. This venue is classed as an Approved Premise therefore there will be additional costs for the room hire. Sunday or Bank Holiday – £550",
+      "fetched_at": "2026-12-23T16:32:45.278439Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:40.113954Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-east-lincolnshire-approved-venue-sunday-or-bank-holiday-5a4b08cc",
+      "authority_id": "north-east-lincolnshire",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

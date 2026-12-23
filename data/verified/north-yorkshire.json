@@ -1,0 +1,295 @@
+{
+  "authority_id": "north-yorkshire",
+  "rooms": [
+    {
+      "source_url": "https://www.northyorks.gov.uk/marriages-and-civil-partnerships/ceremonies",
+      "source_snippet": "Just like those we offer at venues, we offer personalised ceremonies at all of our registration offices. You can choose your own music, personally select meaningful readings",
+      "fetched_at": "2026-12-23T16:33:00.791029Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-registration-office-ceremony-room",
+      "authority_id": "north-yorkshire",
+      "room_name": "Registration office ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "One price list for all North Yorkshire registration offices (Harrogate, Malton, Northallerton/Thornborough Hall, Richmond, Scarborough, Selby, Skipton)."
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/marriages-and-civil-partnerships/ceremonies",
+      "source_snippet": "There is also a basic ceremony option (a standard ceremony) ... only two guests are allowed ... No music, readings, extra vows or photography ... Harrogate – the second Tuesday of the month; Malton – the first Monday of the month; Northallerton – the first Monday of the month; Richmond – the second Monday of the month; Scarborough- the first Wednesday of the month; Selby – the first Wednesday of the month; Skipton – the second Tuesday of the month",
+      "fetched_at": "2026-12-23T16:33:00.791029Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-standard-ceremony-registration-office",
+      "authority_id": "north-yorkshire",
+      "room_name": "Standard ceremony (registration office)",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "includes only two guests",
+      "capacity_includes": "the couple and two guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "one set day a month at each office"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Ceremonies at all registration offices. Including Thornborough Hall, Richmond Town Hall, Skipton Town Hall and Selby Town Hall. This includes the cost of two certificates. Day / Fee from 1 April 2026 to 31 March 2027: Monday to Wednesday\t£310",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-registration-office-ceremony-room-monday-to-wednesday-9ffb6724",
+      "room_id": "north-yorkshire-room-registration-office-ceremony-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Ceremonies at all registration offices. Including Thornborough Hall, Richmond Town Hall, Skipton Town Hall and Selby Town Hall. This includes the cost of two certificates. Day / Fee from 1 April 2026 to 31 March 2027: Thursday or Friday\t£350",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-registration-office-ceremony-room-thursday-or-friday-3d11145e",
+      "room_id": "north-yorkshire-room-registration-office-ceremony-room",
+      "day_type": "Thursday or Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Ceremonies at all registration offices. Including Thornborough Hall, Richmond Town Hall, Skipton Town Hall and Selby Town Hall. This includes the cost of two certificates. Day / Fee from 1 April 2026 to 31 March 2027: Saturday, Sunday or Bank Holiday\t£390",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-registration-office-ceremony-room-saturday-sunday-or-bank-holiday-c0a76804",
+      "room_id": "north-yorkshire-room-registration-office-ceremony-room",
+      "day_type": "Saturday, Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Standard ceremonies: Limited dates, includes only two guests with no readings or music. Standard ceremony only\t£62",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-room-standard-ceremony-registration-office-limited-dates-66d781cf",
+      "room_id": "north-yorkshire-room-standard-ceremony-registration-office",
+      "day_type": "Limited dates",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "a £50 deposit is required for all ceremony bookings, which will be deducted from the cost of the ceremony",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-booking-terms",
+      "authority_id": "north-yorkshire",
+      "deposit_gbp_or_pct": "£50 deposit, deducted from the ceremony fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Approved premises: These fees are charged by the registration service for attendance at ceremonies only. Further costs will be charged by the venue. This includes the cost of two certificates. Monday to Wednesday\t£545",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-approved-venue-monday-to-wednesday-53b66a78",
+      "authority_id": "north-yorkshire",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Approved premises: These fees are charged by the registration service for attendance at ceremonies only. Further costs will be charged by the venue. This includes the cost of two certificates. Thursday or Friday\t£595",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-approved-venue-thursday-or-friday-d261c087",
+      "authority_id": "north-yorkshire",
+      "day_type": "Thursday or Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.northyorks.gov.uk/births-deaths-marriages/births-deaths-marriages/registration-service-fees",
+      "source_snippet": "Approved premises: These fees are charged by the registration service for attendance at ceremonies only. Further costs will be charged by the venue. This includes the cost of two certificates. Saturday, Sunday or Bank Holiday\t£645",
+      "fetched_at": "2026-12-23T16:33:05.163665Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:30:35.740870Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-yorkshire-approved-venue-saturday-sunday-or-bank-holiday-0d77ecbe",
+      "authority_id": "north-yorkshire",
+      "day_type": "Saturday, Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,0 +1,914 @@
+{
+  "authority_id": "county-durham",
+  "rooms": [
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Register Office (The Story)\tCouple and two witnesses only\t£74.50 Tuesday and Wednesday (mornings only)",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-register-office-the-story",
+      "authority_id": "county-durham",
+      "room_name": "Register Office (The Story)",
+      "building_name": "The Story, Durham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Couple and two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday and Wednesday (mornings only)"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story",
+      "authority_id": "county-durham",
+      "room_name": "Manor Room (The Story)",
+      "building_name": "The Story, Durham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "Room holds 12 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Grand Staircase (The Story)\tRoom holds 16 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-grand-staircase-the-story",
+      "authority_id": "county-durham",
+      "room_name": "Grand Staircase (The Story)",
+      "building_name": "The Story, Durham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "Room holds 16 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Durham Room (The Story)\tRoom holds 80 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-durham-room-the-story",
+      "authority_id": "county-durham",
+      "room_name": "Durham Room (The Story)",
+      "building_name": "The Story, Durham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "Room holds 80 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Oswald Room (The Story)\tRoom holds 60 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-oswald-room-the-story",
+      "authority_id": "county-durham",
+      "room_name": "Oswald Room (The Story)",
+      "building_name": "The Story, Durham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Room holds 60 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Galgate (Barnard Castle)\tRoom holds 20 guests\t£285 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-galgate-barnard-castle",
+      "authority_id": "county-durham",
+      "room_name": "Galgate (Barnard Castle)",
+      "building_name": "Galgate, Barnard Castle",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "Room holds 20 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Register Office (The Story)\tCouple and two witnesses only\t£74.50 Tuesday and Wednesday (mornings only)",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-register-office-the-story-tuesday-and-wednesday-mornings-only-f6af6f6c",
+      "room_id": "county-durham-room-register-office-the-story",
+      "day_type": "Tuesday and Wednesday (mornings only)",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "mornings only",
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story-monday-to-thursday-4df6548f",
+      "room_id": "county-durham-room-manor-room-the-story",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "Enhanced ceremony; one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story-friday-5acd0a41",
+      "room_id": "county-durham-room-manor-room-the-story",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "Enhanced ceremony; one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story-saturday-7aff5a1a",
+      "room_id": "county-durham-room-manor-room-the-story",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "Enhanced ceremony; one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-d8e1ad7c",
+      "room_id": "county-durham-room-manor-room-the-story",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "Enhanced ceremony; one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Grand Staircase (The Story)\tRoom holds 16 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-grand-staircase-the-story-monday-to-thursday-b9b40122",
+      "room_id": "county-durham-room-grand-staircase-the-story",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Grand Staircase (The Story)\tRoom holds 16 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-grand-staircase-the-story-friday-a2259c20",
+      "room_id": "county-durham-room-grand-staircase-the-story",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Grand Staircase (The Story)\tRoom holds 16 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-grand-staircase-the-story-saturday-a6202f42",
+      "room_id": "county-durham-room-grand-staircase-the-story",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Grand Staircase (The Story)\tRoom holds 16 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-grand-staircase-the-story-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-0378bc3e",
+      "room_id": "county-durham-room-grand-staircase-the-story",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Durham Room (The Story)\tRoom holds 80 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-durham-room-the-story-monday-to-thursday-049de963",
+      "room_id": "county-durham-room-durham-room-the-story",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Durham Room (The Story)\tRoom holds 80 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-durham-room-the-story-friday-e3a06d20",
+      "room_id": "county-durham-room-durham-room-the-story",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Durham Room (The Story)\tRoom holds 80 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-durham-room-the-story-saturday-f33f19a3",
+      "room_id": "county-durham-room-durham-room-the-story",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Durham Room (The Story)\tRoom holds 80 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-durham-room-the-story-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-be46805e",
+      "room_id": "county-durham-room-durham-room-the-story",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Oswald Room (The Story)\tRoom holds 60 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-oswald-room-the-story-monday-to-thursday-f492ef54",
+      "room_id": "county-durham-room-oswald-room-the-story",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Oswald Room (The Story)\tRoom holds 60 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-oswald-room-the-story-friday-9cb90649",
+      "room_id": "county-durham-room-oswald-room-the-story",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Oswald Room (The Story)\tRoom holds 60 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-oswald-room-the-story-saturday-809c25db",
+      "room_id": "county-durham-room-oswald-room-the-story",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Oswald Room (The Story)\tRoom holds 60 guests\t£360 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-oswald-room-the-story-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-9b513204",
+      "room_id": "county-durham-room-oswald-room-the-story",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Galgate (Barnard Castle)\tRoom holds 20 guests\t£285 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-galgate-barnard-castle-monday-to-thursday-ba46eb5f",
+      "room_id": "county-durham-room-galgate-barnard-castle",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Galgate (Barnard Castle)\tRoom holds 20 guests\t£285 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-galgate-barnard-castle-friday-879cd42b",
+      "room_id": "county-durham-room-galgate-barnard-castle",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Galgate (Barnard Castle)\tRoom holds 20 guests\t£285 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-galgate-barnard-castle-saturday-3a30a7ee",
+      "room_id": "county-durham-room-galgate-barnard-castle",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Galgate (Barnard Castle)\tRoom holds 20 guests\t£285 Monday to Thursday / £410 Friday / £450 Saturday / £500 Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-galgate-barnard-castle-sunday-bank-holidays-christmas-eve-and-new-year-s-eve-d2d8f2b9",
+      "room_id": "county-durham-room-galgate-barnard-castle",
+      "day_type": "Sunday, bank holidays, Christmas Eve and New Year's Eve",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Manor Room (The Story)\tRoom holds 12 guests\tStandard ceremony / £195 Tuesday and Wednesday (10.30am)",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-room-manor-room-the-story-tuesday-and-wednesday-10-30am-7d566ff3",
+      "room_id": "county-durham-room-manor-room-the-story",
+      "day_type": "Tuesday and Wednesday (10.30am)",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "195",
+      "time_band": "10.30am",
+      "includes": "Standard ceremony; one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://durham.gov.uk/article/2224/Getting-married",
+      "source_snippet": "You will need to pay a non-refundable booking fee of £50. Changes to bookings will result in another £50 booking fee becoming payable.",
+      "fetched_at": "2026-12-23T16:22:35.761163Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-booking-terms",
+      "authority_id": "county-durham",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Ceremonies at a licensed venue: Monday to Thursday\t£600",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-approved-venue-monday-to-thursday-10db70f3",
+      "authority_id": "county-durham",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Ceremonies at a licensed venue: Friday to Sunday\t£655",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-approved-venue-friday-to-sunday-5bdba7f3",
+      "authority_id": "county-durham",
+      "day_type": "Friday to Sunday",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "655",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://durham.gov.uk/article/22655/Ceremony-fees",
+      "source_snippet": "Ceremonies at a licensed venue: Bank holiday weekend (including Saturday and Sunday)\t£695",
+      "fetched_at": "2026-12-23T16:45:29.631751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:34.400754Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "county-durham-approved-venue-bank-holiday-weekend-including-saturday-and-sunday-1fbac5cf",
+      "authority_id": "county-durham",
+      "day_type": "Bank holiday weekend (including Saturday and Sunday)",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "ceremonies taking place from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

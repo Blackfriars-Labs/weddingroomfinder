@@ -1,0 +1,650 @@
+{
+  "authority_id": "salford",
+  "rooms": [
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite",
+      "authority_id": "salford",
+      "room_name": "Kingslea Suite",
+      "building_name": "Buile Hill Mansion, Buile Hill Park",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "The Kingslea suite can seat up to 80 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday to Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Salford Register Office statutory room, for four persons, available Tuesday’s only - £62",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-salford-register-office-statutory-room",
+      "authority_id": "salford",
+      "room_name": "Salford Register Office statutory room",
+      "building_name": "Salford Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "for four persons",
+      "capacity_includes": "persons",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Salford Register Office statutory room, for four persons, available Tuesday’s only - £62. Statutory (legal) certificate - £12.50",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-salford-register-office-statutory-room-tuesday-s-only-312d6b67",
+      "room_id": "salford-room-salford-register-office-statutory-room",
+      "day_type": "Tuesday’s only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Monday to Thursday\t£220\t£220\t£220 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-monday-to-thursday-c631e282",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Monday to Thursday\t£220\t£220\t£220 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-monday-to-thursday-89664148",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Friday\t£220\t£220\t£220 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-friday-38443cd9",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Friday\t£220\t£220\t£220 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-friday-8d29fc98",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Saturday\t£300\t£300\t£300 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-saturday-6006f23e",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Saturday\t£300\t£300\t£300 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-saturday-bfaf85e4",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Special dates (New Year's Eve)\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-special-dates-new-year-s-eve-da2df5c8",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Special dates (New Year's Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Kingslea Suite, Buile Hill Mansion, Buile Hill Park: Special dates (New Year's Eve)\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-room-kingslea-suite-special-dates-new-year-s-eve-b92f2308",
+      "room_id": "salford-room-kingslea-suite",
+      "day_type": "Special dates (New Year's Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Provisional booking (save the date fee) - £40. Cancellation or amendment fee - £30",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-booking-terms",
+      "authority_id": "salford",
+      "deposit_gbp_or_pct": "£40 provisional booking (save the date) fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "30",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Monday to Thursday\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-monday-to-thursday-56ab3fe4",
+      "authority_id": "salford",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Monday to Thursday\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-monday-to-thursday-7f1bbfc9",
+      "authority_id": "salford",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Friday\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-friday-2c949a75",
+      "authority_id": "salford",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Friday\t£450\t£450\t£450 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-friday-a8641b89",
+      "authority_id": "salford",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Saturday\t£550\t£550\t£550 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-saturday-e8dbcc55",
+      "authority_id": "salford",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Saturday\t£550\t£550\t£550 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-saturday-ba9c96cc",
+      "authority_id": "salford",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Sunday/Bank holiday\t£550\t£550\t£550 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-sunday-bank-holiday-9b6f7091",
+      "authority_id": "salford",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": null,
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Sunday/Bank holiday\t£550\t£550\t£550 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-sunday-bank-holiday-b2f7da7c",
+      "authority_id": "salford",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": null,
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Special dates (Valentine's Day, Good Friday, Christmas Eve)\t£650\t£650\t£650 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-special-dates-valentine-s-day-good-friday-christmas-eve-94c4a8a8",
+      "authority_id": "salford",
+      "day_type": "Special dates (Valentine's Day, Good Friday, Christmas Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Special dates (Valentine's Day, Good Friday, Christmas Eve)\t£650\t£650\t£650 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-special-dates-valentine-s-day-good-friday-christmas-eve-51b6cbe5",
+      "authority_id": "salford",
+      "day_type": "Special dates (Valentine's Day, Good Friday, Christmas Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Special dates (New Year's Eve)\t£750\t£750\t£750 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-special-dates-new-year-s-eve-8b11db73",
+      "authority_id": "salford",
+      "day_type": "Special dates (New Year's Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved venues - city of Salford: Special dates (New Year's Eve)\t£750\t£750\t£750 (April 2025 to March 2026, April 2026 to March 2027, April 2027 to March 2028)",
+      "fetched_at": "2026-12-23T16:30:46.573336Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:27:20.757056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "salford-approved-venue-special-dates-new-year-s-eve-01b66cf8",
+      "authority_id": "salford",
+      "day_type": "Special dates (New Year's Eve)",
+      "day_type_normalised": null,
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

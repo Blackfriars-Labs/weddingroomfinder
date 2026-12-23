@@ -1,0 +1,510 @@
+{
+  "authority_id": "gateshead",
+  "rooms": [
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "Ceremony in Register Office, Monday to Thursday only, 9 to 11.30am only £56",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-register-office",
+      "authority_id": "gateshead",
+      "room_name": "Register Office",
+      "building_name": "Civic Centre, Gateshead",
+      "address": null,
+      "postcode": "NE8 1HH",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "Ravensworth Suite, Civic Centre - Monday to Thursday £190",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-ravensworth-suite",
+      "authority_id": "gateshead",
+      "room_name": "Ravensworth Suite",
+      "building_name": "Civic Centre, Gateshead",
+      "address": "Gateshead Register Office, Gateshead Council, Civic Centre, Regent Street, Gateshead",
+      "postcode": "NE8 1HH",
+      "nearest_station": null,
+      "capacity_total": 66,
+      "capacity_source_snippet": "accommodates up to 64 guests (66 including the couple)",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday",
+        "Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "Tyne Suite - Monday to Thursday £140",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-tyne-suite",
+      "authority_id": "gateshead",
+      "room_name": "Tyne Suite",
+      "building_name": "Civic Centre, Gateshead",
+      "address": "Gateshead Register Office, Gateshead Council, Civic Centre, Regent Street, Gateshead",
+      "postcode": "NE8 1HH",
+      "nearest_station": null,
+      "capacity_total": 37,
+      "capacity_source_snippet": "will accommodate up to 35 guests (37 including the couple)",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday",
+        "Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "Angel Room - Monday to Thursday £80",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-angel-room",
+      "authority_id": "gateshead",
+      "room_name": "Angel Room",
+      "building_name": "Civic Centre, Gateshead",
+      "address": "Gateshead Register Office, Gateshead Council, Civic Centre, Regent Street, Gateshead",
+      "postcode": "NE8 1HH",
+      "nearest_station": null,
+      "capacity_total": 11,
+      "capacity_source_snippet": "accommodating up to 9 guests (11 including the couple)",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Ceremony in Register Office, Monday to Thursday only, 9 to 11.30am only £56",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-register-office-monday-to-thursday-only-9-to-11-30am-only-e8c618ed",
+      "room_id": "gateshead-room-register-office",
+      "day_type": "Monday to Thursday only, 9 to 11.30am only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "9 to 11.30am only",
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Ravensworth Suite, Civic Centre - Monday to Thursday £190",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-ravensworth-suite-monday-to-thursday-4dcda99a",
+      "room_id": "gateshead-room-ravensworth-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "190",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Ravensworth Suite, Civic Centre - Friday and Saturday before 12 noon £260",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-ravensworth-suite-friday-and-saturday-5834fb95",
+      "room_id": "gateshead-room-ravensworth-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "260",
+      "time_band": "before 12 noon",
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Ravensworth Suite, Civic Centre - Friday and Saturday after 12 noon £320",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-ravensworth-suite-friday-and-saturday-d5c97aff",
+      "room_id": "gateshead-room-ravensworth-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "after 12 noon",
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Tyne Suite - Monday to Thursday £140",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-tyne-suite-monday-to-thursday-34dd17ef",
+      "room_id": "gateshead-room-tyne-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "140",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Tyne Suite - Friday and Saturday before 12 noon £215",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-tyne-suite-friday-and-saturday-cc0f6dcf",
+      "room_id": "gateshead-room-tyne-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "215",
+      "time_band": "before 12 noon",
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Tyne Suite - Friday and Saturday after 12 noon £265",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-tyne-suite-friday-and-saturday-f3ad9ab7",
+      "room_id": "gateshead-room-tyne-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "265",
+      "time_band": "after 12 noon",
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Angel Room - Monday to Thursday £80",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-angel-room-monday-to-thursday-61a4b5e1",
+      "room_id": "gateshead-room-angel-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "80",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Angel Room - Friday £90",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-room-angel-room-friday-577ac53a",
+      "room_id": "gateshead-room-angel-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "90",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "Administration fee to change the time or date of ceremony £24. Non-refundable booking fee for all ceremonies £40",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-booking-terms",
+      "authority_id": "gateshead",
+      "deposit_gbp_or_pct": "£40 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "24",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Attendance at an approved premises - Monday to Thursday £540",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-approved-venue-monday-to-thursday-e1c38062",
+      "authority_id": "gateshead",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Attendance at an approved premises - Friday and Saturday £635",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-approved-venue-friday-and-saturday-4b3a27a4",
+      "authority_id": "gateshead",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.gateshead.gov.uk/article/2846/Fees-and-charges",
+      "source_snippet": "All ceremony fees shown exclude marriage or civil partnership certificate £12.50. Attendance at an approved premises - Sundays, bank holidays, Christmas Eve and New Years Eve £745",
+      "fetched_at": "2026-12-23T16:44:28.467642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:22.156260Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "gateshead-approved-venue-sundays-bank-holidays-christmas-eve-and-new-years-eve-9fb98025",
+      "authority_id": "gateshead",
+      "day_type": "Sundays, bank holidays, Christmas Eve and New Years Eve",
+      "day_type_normalised": null,
+      "amount_gbp": "745",
+      "time_band": null,
+      "includes": "excludes the marriage or civil partnership certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

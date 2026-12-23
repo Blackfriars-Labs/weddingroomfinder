@@ -1,0 +1,731 @@
+{
+  "authority_id": "trafford",
+  "rooms": [
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/get-married-or-have-civil-partnership-us/trafford-register-office",
+      "source_snippet": "Trafford Register Office is a small modern office style room within Sale Town Hall ... The room can accommodate the couple and two guests who will act as witnesses. ... available Tuesday, Wednesday and Thursday, 9.30am and 10am only.",
+      "fetched_at": "2026-12-23T16:44:29.315318Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-trafford-register-office",
+      "authority_id": "trafford",
+      "room_name": "Trafford Register Office",
+      "building_name": "Sale Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The room can accommodate the couple and two guests who will act as witnesses.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Sale Town Hall | Days and times | 2026-2027 fee | Monday to Thursday £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-sale-town-hall",
+      "authority_id": "trafford",
+      "room_name": "Sale Town Hall",
+      "building_name": "Sale Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Council Chambers and Waterside Arts Centre | Monday to Thursday £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-council-chambers",
+      "authority_id": "trafford",
+      "room_name": "Council Chambers",
+      "building_name": "Council Chambers",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Council Chambers and Waterside Arts Centre | Monday to Thursday £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-waterside-arts-centre",
+      "authority_id": "trafford",
+      "room_name": "Waterside Arts Centre",
+      "building_name": "Waterside Arts Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Mayor's Parlour | Monday, Wednesday and Thursday £145",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-mayor-s-parlour",
+      "authority_id": "trafford",
+      "room_name": "Mayor's Parlour",
+      "building_name": "Sale Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Sale Town Hall | Monday to Thursday | £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-sale-town-hall-monday-to-thursday-7b6a94f2",
+      "room_id": "trafford-room-sale-town-hall",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Sale Town Hall | Friday and Saturday morning up to and including 12.15pm | £285",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-sale-town-hall-friday-and-saturday-morning-up-to-and-including-12-15pm-c1e1e9cf",
+      "room_id": "trafford-room-sale-town-hall",
+      "day_type": "Friday and Saturday morning up to and including 12.15pm",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "285",
+      "time_band": "up to and including 12.15pm on Saturday",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Sale Town Hall | Saturday afternoon up to and including 3.30pm | £380",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-sale-town-hall-saturday-afternoon-up-to-and-including-3-30pm-6f581857",
+      "room_id": "trafford-room-sale-town-hall",
+      "day_type": "Saturday afternoon up to and including 3.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": "afternoon up to and including 3.30pm",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Monday to Thursday | £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-council-chambers-monday-to-thursday-ceb4d657",
+      "room_id": "trafford-room-council-chambers",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Friday and Saturday morning up to and including 12.15pm | £285",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-council-chambers-friday-and-saturday-morning-up-to-and-including-12-15pm-9a6d8fab",
+      "room_id": "trafford-room-council-chambers",
+      "day_type": "Friday and Saturday morning up to and including 12.15pm",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "285",
+      "time_band": "up to and including 12.15pm on Saturday",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Saturday afternoon up to and including 3.30pm | £380",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-council-chambers-saturday-afternoon-up-to-and-including-3-30pm-0c95e620",
+      "room_id": "trafford-room-council-chambers",
+      "day_type": "Saturday afternoon up to and including 3.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": "afternoon up to and including 3.30pm",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Sunday and Bank Holidays | £565",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-council-chambers-sunday-and-bank-holidays-6bb19a54",
+      "room_id": "trafford-room-council-chambers",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Monday to Thursday | £200",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-waterside-arts-centre-monday-to-thursday-6399f617",
+      "room_id": "trafford-room-waterside-arts-centre",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Friday and Saturday morning up to and including 12.15pm | £285",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-waterside-arts-centre-friday-and-saturday-morning-up-to-and-including-12-15pm-f7acd946",
+      "room_id": "trafford-room-waterside-arts-centre",
+      "day_type": "Friday and Saturday morning up to and including 12.15pm",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "285",
+      "time_band": "up to and including 12.15pm on Saturday",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Saturday afternoon up to and including 3.30pm | £380",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-waterside-arts-centre-saturday-afternoon-up-to-and-including-3-30pm-7cee52bc",
+      "room_id": "trafford-room-waterside-arts-centre",
+      "day_type": "Saturday afternoon up to and including 3.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380",
+      "time_band": "afternoon up to and including 3.30pm",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Council Chambers and Waterside Arts Centre | Sunday and Bank Holidays | £565",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-waterside-arts-centre-sunday-and-bank-holidays-709429b7",
+      "room_id": "trafford-room-waterside-arts-centre",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "One certificate is included in the ceremony fee. Mayor's Parlour | Monday, Wednesday and Thursday | £145",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-mayor-s-parlour-monday-wednesday-and-thursday-70347925",
+      "room_id": "trafford-room-mayor-s-parlour",
+      "day_type": "Monday, Wednesday and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "145",
+      "time_band": null,
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Trafford Register Office | Tuesday to Thursday 9.30am, 10am | £74.50 (£62 plus £12.50 for one certificate)",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-room-trafford-register-office-tuesday-to-thursday-9-30am-10am-96a2accd",
+      "room_id": "trafford-room-trafford-register-office",
+      "day_type": "Tuesday to Thursday 9.30am, 10am",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9.30am, 10am",
+      "includes": "£62 plus £12.50 for one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee 2026 to 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Monday to Thursday daytime up to and including 3.30pm | £445",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-monday-to-thursday-daytime-up-to-and-including-3-30pm-49cbadf5",
+      "authority_id": "trafford",
+      "day_type": "Monday to Thursday daytime up to and including 3.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "445",
+      "time_band": "daytime",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Monday to Thursday evening up to and including 6.30pm | £495",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-monday-to-thursday-evening-up-to-and-including-6-30pm-5a8bb6aa",
+      "authority_id": "trafford",
+      "day_type": "Monday to Thursday evening up to and including 6.30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "495",
+      "time_band": "evening",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Friday daytime up to and including 3.30pm | £495",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-friday-daytime-up-to-and-including-3-30pm-cf18aed9",
+      "authority_id": "trafford",
+      "day_type": "Friday daytime up to and including 3.30pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "495",
+      "time_band": "daytime",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Friday evening up to and including 6.30pm | £565",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-friday-evening-up-to-and-including-6-30pm-af0493e8",
+      "authority_id": "trafford",
+      "day_type": "Friday evening up to and including 6.30pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "565",
+      "time_band": "evening",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Saturday daytime up to and including 4.30pm | £495",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-saturday-daytime-up-to-and-including-4-30pm-f53b33ce",
+      "authority_id": "trafford",
+      "day_type": "Saturday daytime up to and including 4.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "495",
+      "time_band": "daytime",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Saturday evening up to and including 6.30pm | £565",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-saturday-evening-up-to-and-including-6-30pm-b2d23283",
+      "authority_id": "trafford",
+      "day_type": "Saturday evening up to and including 6.30pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "565",
+      "time_band": "evening",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Approved premises | Sunday/Bank Holidays daytime up to and including 4.30pm | £565",
+      "fetched_at": "2026-12-23T16:44:29.265848Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:26:47.613194Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "trafford-approved-venue-sunday-bank-holidays-daytime-up-to-and-including-4-30pm-cf76905a",
+      "authority_id": "trafford",
+      "day_type": "Sunday/Bank Holidays daytime up to and including 4.30pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "565",
+      "time_band": "daytime",
+      "includes": "one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-2027 fee",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

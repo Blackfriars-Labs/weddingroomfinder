@@ -1,0 +1,381 @@
+{
+  "authority_id": "middlesbrough",
+  "rooms": [
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Premier ceremonies - enhanced ceremonies ... Victoria Room (16 guests maximum)",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-victoria-room",
+      "authority_id": "middlesbrough",
+      "room_name": "Victoria Room",
+      "building_name": "Middlesbrough Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "Victoria Room (16 guests maximum)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": "From 15 March 2027, the Register Office will temporarily relocate to Two Centre Square."
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Premier ceremonies - enhanced ceremonies ... Erimus Room (50 guests maximum)",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-erimus-room",
+      "authority_id": "middlesbrough",
+      "room_name": "Erimus Room",
+      "building_name": "Middlesbrough Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Erimus Room (50 guests maximum)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": "From 15 March 2027, the Register Office will temporarily relocate to Two Centre Square."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Monday to Thursday: Victoria Room (16 guests maximum): £281",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-victoria-room-monday-to-thursday-3e545bad",
+      "room_id": "middlesbrough-room-victoria-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "281",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Monday to Thursday: Erimus Room (50 guests maximum): £395",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-erimus-room-monday-to-thursday-0d7f6b24",
+      "room_id": "middlesbrough-room-erimus-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Friday: Victoria Room (16 guests maximum): £308",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-victoria-room-friday-73ded169",
+      "room_id": "middlesbrough-room-victoria-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "308",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Friday: Erimus Room (50 guests maximum): £421",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-erimus-room-friday-de81d6c6",
+      "room_id": "middlesbrough-room-erimus-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "421",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Saturday: Victoria Room (16 guests maximum): £333",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-victoria-room-saturday-c0d91da2",
+      "room_id": "middlesbrough-room-victoria-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "333",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Saturday: Erimus Room (50 guests maximum): £452",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-room-erimus-room-saturday-b9130873",
+      "room_id": "middlesbrough-room-erimus-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "452",
+      "time_band": null,
+      "includes": "Premier ceremony (enhanced); £55 non-refundable booking fee is separate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Non-refundable booking fee: £55. All ceremonies must be paid for at least 8 weeks before the date of the ceremony.",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-booking-terms",
+      "authority_id": "middlesbrough",
+      "deposit_gbp_or_pct": "£55 non-refundable booking fee",
+      "balance_due_rule": "at least 8 weeks before the date of the ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Monday to Thursday: Approved venue: £545",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-approved-venue-monday-to-thursday-5f050d30",
+      "authority_id": "middlesbrough",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Friday: Approved venue: £565",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-approved-venue-friday-26c36cac",
+      "authority_id": "middlesbrough",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Saturday: Approved venue: £628",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-approved-venue-saturday-1dc86e26",
+      "authority_id": "middlesbrough",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "628",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/",
+      "source_snippet": "Sunday and bank holiday: Approved venue: £705",
+      "fetched_at": "2026-12-23T16:44:28.719025Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T17:24:40.553042Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "middlesbrough-approved-venue-sunday-and-bank-holiday-d3dcc5d2",
+      "authority_id": "middlesbrough",
+      "day_type": "Sunday and bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "705",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Register Office fees (2026/2027)",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
