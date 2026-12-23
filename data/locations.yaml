@@ -1794,3 +1794,786 @@ locations:
   approved_by: Project owner
   approved_at: '2026-12-23'
   note: Chadderton Town Hall, Middleton Road, Chadderton, Oldham, OL9 6PP, as on the council's page.
+- id: bedford-bedford-register-office
+  authority_id: bedford
+  building: Bedford Register Office
+  rooms:
+  - bedford-room-bedford-register-office-statutory-ceremony
+  postcode: MK40 1SQ
+  source_url: https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships
+  approved_by: null
+  approved_at: null
+  note: Old Town Hall, St Paul's Square, Bedford. The council uses MK40 1SQ, and older pages give MK40
+    1SJ, which has since been retired.
+- id: bedford-old-town-hall-bedford
+  authority_id: bedford
+  building: Old Town Hall, Bedford
+  rooms:
+  - bedford-room-old-town-hall
+  postcode: MK40 1SQ
+  source_url: https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships
+  approved_by: null
+  approved_at: null
+  note: Old Town Hall, St Paul's Square, Bedford. The council uses MK40 1SQ, and older pages give MK40
+    1SJ, which has since been retired.
+- id: bracknell-forest-south-hill-park
+  authority_id: bracknell-forest
+  building: South Hill Park
+  rooms:
+  - bracknell-forest-room-haversham-room
+  postcode: RG12 7PA
+  source_url: https://www.bracknell-forest.gov.uk/parks-and-countryside/parks-visit/south-hill-park
+  approved_by: null
+  approved_at: null
+  note: South Hill Park, Bracknell, RG12 7PA, as on the council's page.
+- id: bracknell-forest-time-square
+  authority_id: bracknell-forest
+  building: Time Square
+  rooms:
+  - bracknell-forest-room-ceremonies-room
+  - bracknell-forest-room-register-office-signing
+  postcode: RG12 1JD
+  source_url: https://www.bracknell-forest.gov.uk/council-and-democracy/location-directory/time-square
+  approved_by: null
+  approved_at: null
+  note: Time Square, Market Street, Bracknell, RG12 1JD, as on the council's page.
+- id: brighton-and-hove-brighton-town-hall
+  authority_id: brighton-and-hove
+  building: Brighton Town Hall
+  rooms:
+  - brighton-and-hove-room-regency-suite
+  - brighton-and-hove-room-council-chamber
+  - brighton-and-hove-room-mayor-s-parlour
+  - brighton-and-hove-room-floral-room-bijou-ceremony
+  postcode: BN1 1JA
+  source_url: https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies
+  approved_by: null
+  approved_at: null
+  note: Brighton Town Hall, Bartholomew Square, Brighton, BN1 1JA (web search; council and directory pages).
+- id: buckinghamshire-judges-lodgings-aylesbury
+  authority_id: buckinghamshire
+  building: Judges Lodgings, Aylesbury
+  rooms:
+  - buckinghamshire-room-private-lounge
+  - buckinghamshire-room-large-dining-room
+  postcode: HP20 1US
+  source_url: https://ceremonies.buckinghamshire.gov.uk/venues/private-lounge-judges-lodgings-aylesbury
+  approved_by: null
+  approved_at: null
+  note: Judges Lodgings, Market Square, Aylesbury, HP20 1US (web search).
+- id: buckinghamshire-walton-street-offices-aylesbury
+  authority_id: buckinghamshire
+  building: Walton Street Offices, Aylesbury
+  rooms:
+  - buckinghamshire-room-john-hampden-room
+  - buckinghamshire-room-buckinghamshire-register-office-pearl
+  - buckinghamshire-room-john-hampden-room-emerald-up-to-10-guests
+  - buckinghamshire-room-john-hampden-room-topaz-up-to-6-guests
+  postcode: HP20 1XF
+  source_url: https://www.buckinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/find-a-register-office/aylesbury-register-office
+  approved_by: null
+  approved_at: null
+  note: Aylesbury Register Office, Walton Street Offices, Aylesbury, HP20 1XF, as on the council's page.
+- id: buckinghamshire-beaconsfield-old-town-registration-office
+  authority_id: buckinghamshire
+  building: Beaconsfield Old Town Registration Office
+  rooms:
+  - buckinghamshire-room-disraeli-room
+  - buckinghamshire-room-midsomer-court
+  - buckinghamshire-room-disraeli-room-emerald-up-to-10-guests
+  postcode: HP9 2JJ
+  source_url: https://www.buckinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/find-a-register-office/beaconsfield-old-town-registration-office
+  approved_by: null
+  approved_at: null
+  note: 29 Windsor End, Beaconsfield, HP9 2JJ, as on the council's page.
+- id: buckinghamshire-high-wycombe-library
+  authority_id: buckinghamshire
+  building: High Wycombe Library
+  rooms:
+  - buckinghamshire-room-dashwood-room
+  postcode: HP11 2DH
+  source_url: https://buckinghamshire.gov.uk/libraries/information-about-local-library/high-wycombe-library
+  approved_by: null
+  approved_at: null
+  note: High Wycombe Library, 5 Eden Place, High Wycombe, HP11 2DH, as on the council's page.
+- id: cambridgeshire-cambridgeshire-register-office
+  authority_id: cambridgeshire
+  building: Cambridgeshire Register Office
+  rooms:
+  - cambridgeshire-room-register-office-statutory-ceremony
+  postcode: CB4 2BD
+  source_url: https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/registration-offices
+  approved_by: null
+  approved_at: null
+  note: Cambridge Register Office, Ascham Road, Cambridge, CB4 2BD, as on the council's page.
+- id: cambridgeshire-council-ceremony-room
+  authority_id: cambridgeshire
+  building: Council Ceremony Room
+  rooms:
+  - cambridgeshire-room-council-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: cambridgeshire-council-ceremony-room-enhanced-ceremony
+  authority_id: cambridgeshire
+  building: Council Ceremony Room (enhanced ceremony)
+  rooms:
+  - cambridgeshire-room-council-ceremony-room-enhanced-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: cambridgeshire-orchard-ceremony-room
+  authority_id: cambridgeshire
+  building: Orchard Ceremony Room
+  rooms:
+  - cambridgeshire-room-orchard-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: central-bedfordshire-the-court-house-ampthill
+  authority_id: central-bedfordshire
+  building: The Court House, Ampthill
+  rooms:
+  - central-bedfordshire-room-woburn-room
+  - central-bedfordshire-room-ampthill-room
+  - central-bedfordshire-room-ampthill-garden
+  postcode: MK45 2HX
+  source_url: https://www.centralbedfordshire.gov.uk/registration-services/registration-offices-addresses-and-opening-hours
+  approved_by: null
+  approved_at: null
+  note: The Court House, Woburn Street, Ampthill, MK45 2HX, as on the council's page.
+- id: central-bedfordshire-central-bedfordshire-register-office
+  authority_id: central-bedfordshire
+  building: Central Bedfordshire Register Office
+  rooms:
+  - central-bedfordshire-room-central-bedfordshire-register-office-statutory-ceremony
+  postcode: MK45 2HX
+  source_url: https://www.centralbedfordshire.gov.uk/registration-services/registration-offices-addresses-and-opening-hours
+  approved_by: null
+  approved_at: null
+  note: The register office is at The Court House, Ampthill, MK45 2HX, as on the council's page.
+- id: east-sussex-southover-grange-lewes
+  authority_id: east-sussex
+  building: Southover Grange, Lewes
+  rooms:
+  - east-sussex-room-winterbourne-suite
+  - east-sussex-room-evelyn-room
+  - east-sussex-room-newton-room
+  - east-sussex-room-ainsworth-room
+  postcode: BN7 1TP
+  source_url: https://eastsussex.gov.uk/registration/register-offices/lewes-register-office
+  approved_by: null
+  approved_at: null
+  note: Southover Grange, Southover Road, Lewes, BN7 1TP, as on the council's page.
+- id: east-sussex-eastbourne-town-hall
+  authority_id: east-sussex
+  building: Eastbourne Town Hall
+  rooms:
+  - east-sussex-room-mayor-s-parlour-eastbourne
+  - east-sussex-room-southbourne-suite-eastbourne
+  - east-sussex-room-council-chamber-eastbourne
+  - east-sussex-room-court-room-eastbourne
+  postcode: BN21 4UG
+  source_url: https://www.eastsussex.gov.uk/registration/register-office/eastbourne-register-office
+  approved_by: null
+  approved_at: null
+  note: Eastbourne Town Hall, Grove Road, Eastbourne, BN21 4UG, as on the council's page.
+- id: east-sussex-hastings-town-hall
+  authority_id: east-sussex
+  building: Hastings Town Hall
+  rooms:
+  - east-sussex-room-mayor-s-parlour-hastings
+  - east-sussex-room-rossetti-room-hastings
+  - east-sussex-room-council-chamber-hastings
+  postcode: TN34 1QR
+  source_url: https://www.eastsussex.gov.uk/registration/register-office/hastings-register-office
+  approved_by: null
+  approved_at: null
+  note: Hastings Town Hall, Queens Road, Hastings, TN34 1QR, as on the council's page.
+- id: east-sussex-crowborough-register-office
+  authority_id: east-sussex
+  building: Crowborough Register Office
+  rooms:
+  - east-sussex-room-mackenzie-room
+  - east-sussex-room-statutory-ceremony-office
+  postcode: TN6 1RH
+  source_url: https://www.eastsussex.gov.uk/registration/register-office/crowborough-register-office
+  approved_by: null
+  approved_at: null
+  note: Hookstead, Goldsmith's Avenue, Crowborough, TN6 1RH, as on the council's page.
+- id: essex-essex-register-office-chelmsford
+  authority_id: essex
+  building: Essex Register Office, Chelmsford
+  rooms:
+  - essex-room-essex-register-office-you-plus-two
+  postcode: CM1 1QH
+  source_url: https://www.essex.gov.uk/visit-us
+  approved_by: null
+  approved_at: null
+  note: The register office page sends visitors to County Hall, Market Road, Chelmsford, CM1 1QH (Seax
+    House next door shares the postcode).
+- id: hertfordshire-register-office-ceremony-room-any-of-the-8-register-offices
+  authority_id: hertfordshire
+  building: Register office ceremony room (any of the 8 register offices)
+  rooms:
+  - hertfordshire-room-register-office-ceremony-room-any-of-the-8-register-offices
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: hertfordshire-hatfield-register-office
+  authority_id: hertfordshire
+  building: Hatfield Register Office
+  rooms:
+  - hertfordshire-room-hatfield-register-office-you-and-two
+  - hertfordshire-room-hatfield-register-office-statutory-ceremony
+  postcode: AL10 0NG
+  source_url: https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/register-office-opening-times/register-offices-in-hertfordshire.aspx
+  approved_by: null
+  approved_at: null
+  note: 19b St Albans Road East, Hatfield, AL10 0NG, as on the council's page.
+- id: hertfordshire-stevenage-register-office
+  authority_id: hertfordshire
+  building: Stevenage Register Office
+  rooms:
+  - hertfordshire-room-stevenage-register-office-you-and-two
+  postcode: SG1 1WW
+  source_url: https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/register-office-opening-times/register-offices-in-hertfordshire.aspx
+  approved_by: null
+  approved_at: null
+  note: Danesgate, Stevenage, SG1 1WW, as on the council's page.
+- id: hertfordshire-hemel-hempstead-register-office
+  authority_id: hertfordshire
+  building: Hemel Hempstead Register Office
+  rooms:
+  - hertfordshire-room-hemel-hempstead-register-office-you-and-two
+  postcode: HP1 1DN
+  source_url: https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/register-office-opening-times/register-offices-in-hertfordshire.aspx
+  approved_by: null
+  approved_at: null
+  note: The Forum, Marlowes, Hemel Hempstead, HP1 1DN, as on the council's page.
+- id: hertfordshire-watford-register-office
+  authority_id: hertfordshire
+  building: Watford Register Office
+  rooms:
+  - hertfordshire-room-watford-register-office-you-and-two
+  postcode: WD17 3EY
+  source_url: https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/register-offices/watford-register-office.aspx
+  approved_by: null
+  approved_at: null
+  note: 31 Hempstead Road, Watford, WD17 3EY, as on the council's page.
+- id: isle-of-wight-seaclose-offices-newport
+  authority_id: isle-of-wight
+  building: Seaclose Offices, Newport
+  rooms:
+  - isle-of-wight-room-st-catherine-s-room
+  - isle-of-wight-room-statutory-register-office
+  postcode: PO30 2QS
+  source_url: https://iwc.iow.gov.uk/Council/OtherServices/Registration-of-Marriages-and-Civil-Partnerships/Contact
+  approved_by: null
+  approved_at: null
+  note: Seaclose Offices, Fairlee Road, Newport, PO30 2QS, as on the council's contact page.
+- id: kent-wellington-house-canterbury
+  authority_id: kent
+  building: Wellington House, Canterbury
+  rooms:
+  - kent-room-the-study-canterbury
+  - kent-room-the-drawing-room
+  postcode: CT2 7RD
+  source_url: https://www.akentishceremony.com/register-offices/
+  approved_by: null
+  approved_at: null
+  note: Wellington House, 4 St Stephen's Road, Canterbury, CT2 7RD (web search; directory listings, not
+    the council).
+- id: kent-the-manor-gatehouse-dartford
+  authority_id: kent
+  building: The Manor Gatehouse, Dartford
+  rooms:
+  - kent-room-the-manor-room
+  postcode: DA1 2BJ
+  source_url: https://www.akentishceremony.com/register-offices/056a7474/
+  approved_by: null
+  approved_at: null
+  note: The Manor Gatehouse, Priory Road, Dartford, DA1 2BJ (web search; venue directories).
+- id: kent-oakwood-house-maidstone
+  authority_id: kent
+  building: Oakwood House, Maidstone
+  rooms:
+  - kent-room-the-study-maidstone
+  - kent-room-the-garden-room
+  - kent-room-the-kentish-suite
+  postcode: ME16 8AE
+  source_url: https://www.akentishceremony.com/register-offices/oakwood-house-maidstone/
+  approved_by: null
+  approved_at: null
+  note: Oakwood House, Oakwood Park, Maidstone, ME16 8AE (council notice).
+- id: kent-aberdeen-house-ramsgate
+  authority_id: kent
+  building: Aberdeen House, Ramsgate
+  rooms:
+  - kent-room-pugin-room
+  - kent-room-the-augustine-suite
+  postcode: CT11 9ST
+  source_url: https://www.akentishceremony.com/register-offices/
+  approved_by: null
+  approved_at: null
+  note: Aberdeen House, 68 Ellington Road, Ramsgate, CT11 9ST (web search; directory listing, not the
+    council).
+- id: kent-the-mansion-house-tunbridge-wells
+  authority_id: kent
+  building: The Mansion House, Tunbridge Wells
+  rooms:
+  - kent-room-wells-room
+  - kent-room-grove-room
+  - kent-room-regency-suite
+  postcode: TN1 1EP
+  source_url: https://www.akentishceremony.com/register-offices/the-mansion-house/
+  approved_by: null
+  approved_at: null
+  note: The Mansion House, 39 Grove Hill Road, Tunbridge Wells, TN1 1EP (web search; council and venue
+    listings).
+- id: kent-register-office-basic-registration
+  authority_id: kent
+  building: Register office basic registration
+  rooms:
+  - kent-room-register-office-basic-registration
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: kent-sittingbourne-library
+  authority_id: kent
+  building: Sittingbourne Library
+  rooms:
+  - kent-room-sittingbourne-library-basic-registration
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: luton-luton-register-office
+  authority_id: luton
+  building: Luton Register Office
+  rooms:
+  - luton-room-luton-register-office-ceremony
+  - luton-room-georgian-room
+  postcode: LU1 2BJ
+  source_url: https://www.luton.gov.uk/births-deaths-marriages-ceremonies/luton-register-office
+  approved_by: null
+  approved_at: null
+  note: 6 George Street West, Luton, LU1 2BJ, as on the council's pages.
+- id: milton-keynes-milton-keynes-register-office
+  authority_id: milton-keynes
+  building: Milton Keynes Register Office
+  rooms:
+  - milton-keynes-room-flowers-suite-enhanced-ceremony
+  - milton-keynes-room-flowers-suite-simple-ceremony
+  - milton-keynes-room-register-office-room
+  postcode: MK9 3EJ
+  source_url: https://www.milton-keynes.gov.uk/births-deaths-and-marriages
+  approved_by: null
+  approved_at: null
+  note: Civic, 1 Saxon Gate East, Milton Keynes, MK9 3EJ, as on the council's page.
+- id: norfolk-norwich-castle
+  authority_id: norfolk
+  building: Norwich Castle
+  rooms:
+  - norfolk-room-benefactors-room
+  postcode: NR1 3JU
+  source_url: https://www.norwichcastle.norfolk.gov.uk/article/64022/Opening-times-admission-and-location
+  approved_by: null
+  approved_at: null
+  note: Norwich Castle, Castle Hill, Norwich, NR1 3JU, as on the museum's page.
+- id: norfolk-downham-market-town-hall
+  authority_id: norfolk
+  building: Downham Market Town Hall
+  rooms:
+  - norfolk-room-assembly-room
+  postcode: PE38 9DW
+  source_url: https://norfolk.gov.uk/article/42585/Assembly-Room-Downham-Market
+  approved_by: null
+  approved_at: null
+  note: Town Hall, Bridge Street, Downham Market, PE38 9DW, as on the council's page.
+- id: norfolk-thomas-paine-hotel-thetford
+  authority_id: norfolk
+  building: Thomas Paine Hotel, Thetford
+  rooms:
+  - norfolk-room-franklin-room
+  postcode: IP24 1AA
+  source_url: https://norfolk.gov.uk/article/42592/The-Franklin-Room-Thetford
+  approved_by: null
+  approved_at: null
+  note: Thomas Paine Hotel, 33 White Hart Street, Thetford, IP24 1AA, as on the council's page.
+- id: norfolk-the-place-great-yarmouth
+  authority_id: norfolk
+  building: The Place, Great Yarmouth
+  rooms:
+  - norfolk-room-palmers-room
+  postcode: NR30 1LX
+  source_url: https://www.norfolk.gov.uk/article/42609/Great-Yarmouth-registration-office
+  approved_by: null
+  approved_at: null
+  note: The Place, 37-39 Market Place, Great Yarmouth, NR30 1LX, as on the council's page.
+- id: norfolk-the-cedars-north-walsham
+  authority_id: norfolk
+  building: The Cedars, North Walsham
+  rooms:
+  - norfolk-room-paston-room
+  postcode: NR28 9DE
+  source_url: https://norfolk.gov.uk/article/42586/Paston-Room-North-Walsham
+  approved_by: null
+  approved_at: null
+  note: The Cedars, New Road, North Walsham, NR28 9DE, as on the council's page.
+- id: norfolk-king-s-lynn-town-hall
+  authority_id: norfolk
+  building: King's Lynn Town Hall
+  rooms:
+  - norfolk-room-vancouver-suite
+  postcode: PE30 5DQ
+  source_url: https://www.kingslynntownhall.com/?p=45
+  approved_by: null
+  approved_at: null
+  note: King's Lynn Town Hall, Saturday Market Place, King's Lynn, PE30 5DQ, as on the venue's page.
+- id: norfolk-corn-hall-diss
+  authority_id: norfolk
+  building: Corn Hall, Diss
+  rooms:
+  - norfolk-room-walden-studio
+  postcode: IP22 4LB
+  source_url: https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/4049150/contact-information
+  approved_by: null
+  approved_at: null
+  note: Corn Hall, 9A St Nicholas Street, Diss, IP22 4LB (the Corn Hall trust's charity listing).
+- id: norfolk-small-ceremony-in-a-registration-office-great-yarmouth-king-s-lynn-or-norwich
+  authority_id: norfolk
+  building: Small ceremony in a registration office (Great Yarmouth, King's Lynn or Norwich)
+  rooms:
+  - norfolk-room-small-ceremony-in-a-registration-office-great-yarmouth-king-s-lynn-or-norwich
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: portsmouth-milldam-house-portsmouth-register-office
+  authority_id: portsmouth
+  building: Milldam House, Portsmouth Register Office
+  rooms:
+  - portsmouth-room-milldam-house-ceremony-room
+  - portsmouth-room-superintendent-registrar-s-office-statutory-ceremony
+  postcode: PO1 3AF
+  source_url: https://www.portsmouth.gov.uk/services/register-office/contact-the-register-office
+  approved_by: null
+  approved_at: null
+  note: Milldam House, Burnaby Road, Portsmouth, PO1 3AF, as on the council's page.
+- id: reading-reading-museum-and-town-hall
+  authority_id: reading
+  building: Reading Museum and Town Hall
+  rooms:
+  - reading-room-ceremony-room
+  - reading-room-the-forbury-room
+  postcode: RG1 1QH
+  source_url: https://www.reading.gov.uk/life-events/register-office-location-and-directions
+  approved_by: null
+  approved_at: null
+  note: Reading Museum and Town Hall, Blagrave Street, Reading, RG1 1QH, as on the council's page.
+- id: reading-reading-register-office
+  authority_id: reading
+  building: Reading Register Office
+  rooms:
+  - reading-room-reading-register-office
+  postcode: RG1 2LU
+  source_url: https://www.reading.gov.uk/life-events/register-office-location-and-directions
+  approved_by: null
+  approved_at: null
+  note: Civic Offices, Bridge Street, Reading, RG1 2LU, as on the council's page.
+- id: slough-slough-register-office-the-curve
+  authority_id: slough
+  building: Slough Register Office, The Curve
+  rooms:
+  - slough-room-elizabeth-room
+  - slough-room-slough-register-office-statutory-ceremony
+  postcode: SL1 1XY
+  source_url: https://www.slough.gov.uk/births-deaths-marriages/register-office-weddings-civil-partnerships
+  approved_by: null
+  approved_at: null
+  note: The Curve, William Street, Slough, SL1 1XY, as on the council's page.
+- id: southampton-westgate-hall
+  authority_id: southampton
+  building: Westgate Hall
+  rooms:
+  - southampton-room-westgate-hall
+  - southampton-room-signature-westgate
+  postcode: SO14 2AY
+  source_url: https://southampton.gov.uk/weddings-ceremonies-registrations/westgate-hall
+  approved_by: null
+  approved_at: null
+  note: Westgate Hall, Westgate Street, Southampton, SO14 2AY, as on the council's page.
+- id: southampton-golden-jubilee-room-elegance
+  authority_id: southampton
+  building: Golden Jubilee Room – Elegance
+  rooms:
+  - southampton-room-golden-jubilee-room-elegance
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/the-golden-jubilee-room
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southampton-golden-jubilee-room-classic-pre-set-ceremony
+  authority_id: southampton
+  building: Golden Jubilee Room – Classic pre-set ceremony
+  rooms:
+  - southampton-room-golden-jubilee-room-classic-pre-set-ceremony
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/the-golden-jubilee-room
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southampton-golden-jubilee-room-nearest-dearest-pre-set-ceremony
+  authority_id: southampton
+  building: Golden Jubilee Room – Nearest & Dearest pre-set ceremony
+  rooms:
+  - southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/the-golden-jubilee-room
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southampton-golden-jubilee-room-essentials-pre-set-ceremony
+  authority_id: southampton
+  building: Golden Jubilee Room – Essentials pre-set ceremony
+  rooms:
+  - southampton-room-golden-jubilee-room-essentials-pre-set-ceremony
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/the-golden-jubilee-room
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southampton-southampton-civic-centre
+  authority_id: southampton
+  building: Southampton Civic Centre
+  rooms:
+  - southampton-room-civic-centre-rooms-lord-mayor-s-reception-room-mayor-s-balcony-council-chamber-committee-rooms-3-and-4
+  postcode: SO14 7LY
+  source_url: https://southampton.gov.uk/council-democracy/voting-and-elections/electoral-register-and-registration/change-of-name
+  approved_by: null
+  approved_at: null
+  note: Civic Centre, Southampton, SO14 7LY, as on the council's page.
+- id: southampton-magnolia-room
+  authority_id: southampton
+  building: Magnolia Room
+  rooms:
+  - southampton-room-magnolia-room
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/magnolia-room
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southampton-statutory-office
+  authority_id: southampton
+  building: Statutory office
+  rooms:
+  - southampton-room-statutory-office
+  postcode: SO14 2AJ
+  source_url: https://southampton.gov.uk/weddings-and-ceremonies/southampton-wedding-and-ceremony-venues/statutory-office
+  approved_by: null
+  approved_at: null
+  note: Southampton Register Office, 6a Bugle Street, SO14 2AJ, as on the council's page.
+- id: southend-on-sea-civic-centre-southend-on-sea
+  authority_id: southend-on-sea
+  building: Civic Centre, Southend-on-Sea
+  rooms:
+  - southend-on-sea-room-register-office-room
+  - southend-on-sea-room-victoria-room
+  - southend-on-sea-room-jubilee-room
+  postcode: SS2 6LR
+  source_url: https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room
+  approved_by: null
+  approved_at: null
+  note: Civic Centre, Victoria Avenue, Southend-on-Sea, SS2 6LR, as on the council's page.
+- id: suffolk-bury-st-edmunds-register-office
+  authority_id: suffolk
+  building: Bury St Edmunds Register Office
+  rooms:
+  - suffolk-room-bury-st-edmunds-ceremony-room
+  postcode: IP33 1UZ
+  source_url: https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds
+  approved_by: null
+  approved_at: null
+  note: Suffolk House, 7 Angel Hill, Bury St Edmunds, IP33 1UZ (web search; data-protection register and
+    directories).
+- id: suffolk-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge
+  authority_id: suffolk
+  building: Local authority ceremony room (Ipswich, Stowmarket, Sudbury, Lowestoft or Woodbridge)
+  rooms:
+  - suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: suffolk-register-office-statutory-ceremony
+  authority_id: suffolk
+  building: Register office statutory ceremony
+  rooms:
+  - suffolk-room-register-office-statutory-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: surrey-leatherhead-registration-office
+  authority_id: surrey
+  building: Leatherhead Registration Office
+  rooms:
+  - surrey-room-windsor-option-room-leatherhead
+  - surrey-room-buckingham-option-room-leatherhead
+  postcode: KT22 8DP
+  source_url: https://surreycc.gov.uk/birth-death-and-ceremonies/register-offices/leatherhead
+  approved_by: null
+  approved_at: null
+  note: The Mansion, 70 Church Street, Leatherhead, KT22 8DP, as on the council's page.
+- id: surrey-farnham-registration-office
+  authority_id: surrey
+  building: Farnham Registration Office
+  rooms:
+  - surrey-room-windsor-option-room-farnham
+  - surrey-room-buckingham-option-room-farnham
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: surrey-guildford-harbour-hotel
+  authority_id: surrey
+  building: Guildford Harbour Hotel
+  rooms:
+  - surrey-room-suite-3-guildford-harbour-hotel-windsor-option
+  postcode: GU1 3DA
+  source_url: https://www.harbourhotels.co.uk/guildford
+  approved_by: null
+  approved_at: null
+  note: Guildford Harbour Hotel, 3 Alexandra Terrace, High Street, Guildford, GU1 3DA (hotel and directory
+    listings).
+- id: surrey-weybridge-registration-office
+  authority_id: surrey
+  building: Weybridge Registration Office
+  rooms:
+  - surrey-room-oatlands-option-room-weybridge
+  - surrey-room-buckingham-option-room-weybridge
+  postcode: KT13 9LN
+  source_url: https://surreycc.gov.uk/birth-death-and-ceremonies/register-offices/weybridge
+  approved_by: null
+  approved_at: null
+  note: Rylston, 81 Oatlands Drive, Weybridge, KT13 9LN, as on the council's page.
+- id: thurrock-thurrock-register-office-civic-offices-grays
+  authority_id: thurrock
+  building: Thurrock Register Office, Civic Offices, Grays
+  rooms:
+  - thurrock-room-registrar-s-office
+  - thurrock-room-lacey-room
+  - thurrock-room-mulberry-suite-option-1-small
+  - thurrock-room-mulberry-suite-option-2-large
+  postcode: RM17 6SL
+  source_url: https://www.thurrock.gov.uk/directions
+  approved_by: null
+  approved_at: null
+  note: Civic Offices, New Road, Grays, RM17 6SL, as on the council's pages.
+- id: thurrock-thurrock-town-hall
+  authority_id: thurrock
+  building: Thurrock Town Hall
+  rooms:
+  - thurrock-room-town-hall-council-chamber
+  - thurrock-room-town-hall-committee-room-option-1-small-1-room
+  - thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms
+  postcode: RM17 6SL
+  source_url: https://www.thurrock.gov.uk/directions
+  approved_by: null
+  approved_at: null
+  note: The Town Hall is part of the Civic Offices, New Road, Grays, RM17 6SL.
+- id: west-berkshire-west-berkshire-register-office
+  authority_id: west-berkshire
+  building: West Berkshire Register Office
+  rooms:
+  - west-berkshire-room-west-berkshire-register-office
+  postcode: RG14 2DR
+  source_url: https://westberks.gov.uk/register-office-shaw-house
+  approved_by: null
+  approved_at: null
+  note: The register office is in Shaw House, Church Road, Newbury, RG14 2DR, as on the council's page.
+- id: west-berkshire-shaw-house-newbury
+  authority_id: west-berkshire
+  building: Shaw House, Newbury
+  rooms:
+  - west-berkshire-room-the-newbury-room
+  - west-berkshire-room-the-ceremony-room
+  - west-berkshire-room-the-great-hall
+  postcode: RG14 2DR
+  source_url: https://westberks.gov.uk/register-office-shaw-house
+  approved_by: null
+  approved_at: null
+  note: Shaw House, Church Road, Shaw, Newbury, RG14 2DR, as on the council's page.
+- id: west-sussex-west-sussex-register-office-crawley
+  authority_id: west-sussex
+  building: West Sussex Register Office, Crawley
+  rooms:
+  - west-sussex-room-west-sussex-register-office-statutory
+  - west-sussex-room-the-balcony-room
+  - west-sussex-room-the-henshall-ceremony-suite
+  postcode: RH10 1SS
+  source_url: https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/
+  approved_by: null
+  approved_at: null
+  note: Sat nav postcode RH10 1SS, as on the council's page.
+- id: west-sussex-worthing-town-hall
+  authority_id: west-sussex
+  building: Worthing Town Hall
+  rooms:
+  - west-sussex-room-worthing-town-hall-partnership-room
+  postcode: BN11 1HA
+  source_url: https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/
+  approved_by: null
+  approved_at: null
+  note: Worthing Town Hall, Chapel Road, Worthing, BN11 1HA, as on the council's page.
+- id: west-sussex-edes-house-chichester
+  authority_id: west-sussex
+  building: Edes House, Chichester
+  rooms:
+  - west-sussex-room-the-cowdray-room
+  - west-sussex-room-the-richmond-room
+  - west-sussex-room-the-warnham-room
+  - west-sussex-room-the-norfolk-room
+  postcode: PO19 1RQ
+  source_url: https://www.westsussex.gov.uk/find-my-nearest/registration-office/details/api/type/registrationoffice/view/chichester-edes-house
+  approved_by: null
+  approved_at: null
+  note: Edes House, West Street, Chichester, PO19 1RQ, as on the council's page.
+- id: windsor-and-maidenhead-maidenhead-town-hall
+  authority_id: windsor-and-maidenhead
+  building: Maidenhead Town Hall
+  rooms:
+  - windsor-and-maidenhead-room-maidenhead-ceremony-room
+  postcode: SL6 1RF
+  source_url: https://rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/maidenhead-ceremony-room
+  approved_by: null
+  approved_at: null
+  note: Town Hall, St Ives Road, Maidenhead, SL6 1RF, as on the council's page.
+- id: wokingham-wokingham-register-office-shute-end
+  authority_id: wokingham
+  building: Wokingham Register Office, Shute End
+  rooms:
+  - wokingham-room-wokingham-ceremony-room
+  - wokingham-room-wokingham-register-office
+  postcode: RG40 1BN
+  source_url: https://wokingham.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/giving-notice
+  approved_by: null
+  approved_at: null
+  note: Civic Offices, Shute End, Wokingham, RG40 1BN, as on the council's page (another council page
+    uses RG40 1WH for the same site).

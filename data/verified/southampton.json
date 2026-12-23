@@ -1,0 +1,1032 @@
+{
+  "authority_id": "southampton",
+  "rooms": [
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Westgate Hall ceremonies\nCapacity: 74 seated guests",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-westgate-hall",
+      "authority_id": "southampton",
+      "room_name": "Westgate Hall",
+      "building_name": "Westgate Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 76,
+      "capacity_source_snippet": "Capacity: 74 seated guests",
+      "capacity_includes": "74 seated guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Signature@Westgate\nCapacity: 35 seated guests",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-signature-westgate",
+      "authority_id": "southampton",
+      "room_name": "Signature@Westgate",
+      "building_name": "Westgate Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 37,
+      "capacity_source_snippet": "Capacity: 35 seated guests",
+      "capacity_includes": "35 seated guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Elegance (up to 60 guests including two witnesses) Monday to Thursday £391",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-elegance",
+      "authority_id": "southampton",
+      "room_name": "Golden Jubilee Room – Elegance",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "Elegance (up to 60 guests including two witnesses)",
+      "capacity_includes": "up to 60 guests including two witnesses, plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Classic pre-set ceremony (up to 25 guests including two witnesses) Monday to Thursday £375",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony",
+      "authority_id": "southampton",
+      "room_name": "Golden Jubilee Room – Classic pre-set ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 27,
+      "capacity_source_snippet": "Classic pre-set ceremony (up to 25 guests including two witnesses)",
+      "capacity_includes": "up to 25 guests including two witnesses, plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Nearest & Dearest pre-set ceremony (up to 14 guests including two witnesses) Monday to Thursday £355",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony",
+      "authority_id": "southampton",
+      "room_name": "Golden Jubilee Room – Nearest & Dearest pre-set ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "Nearest & Dearest pre-set ceremony (up to 14 guests including two witnesses)",
+      "capacity_includes": "up to 14 guests including two witnesses, plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Essentials pre-set ceremony (up to four guests including two witnesses) Monday to Thursday £247",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony",
+      "authority_id": "southampton",
+      "room_name": "Golden Jubilee Room – Essentials pre-set ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "Essentials pre-set ceremony (up to four guests including two witnesses)",
+      "capacity_includes": "up to 4 guests including two witnesses, plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Lord Mayor's Reception Room (Mayor's Parlour)/Mayor's Balcony/Council Chamber/Committee Room 3 and 4 (Civic Centre)",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-civic-centre-rooms-lord-mayor-s-reception-room-mayor-s-balcony-council-chamber-committee-rooms-3-and-4",
+      "authority_id": "southampton",
+      "room_name": "Civic Centre rooms (Lord Mayor's Reception Room, Mayor's Balcony, Council Chamber, Committee Rooms 3 and 4)",
+      "building_name": "Southampton Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Magnolia Room ceremonies\nSeating for up to eight guests.",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-magnolia-room",
+      "authority_id": "southampton",
+      "room_name": "Magnolia Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Seating for up to eight guests.",
+      "capacity_includes": "up to eight seated guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "This room is limited to the couple and two adult witnesses only. This is a small working office and is designed for couples who wish to complete the legal paperwork only.",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-statutory-office",
+      "authority_id": "southampton",
+      "room_name": "Statutory office",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This room is limited to the couple and two adult witnesses only.",
+      "capacity_includes": "the couple and two adult witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Monday to Thursday £569",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-westgate-hall-monday-to-thursday-98ce0ebc",
+      "room_id": "southampton-room-westgate-hall",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "569",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Friday £682",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-westgate-hall-friday-2068facb",
+      "room_id": "southampton-room-westgate-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "682",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Saturday £795",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-westgate-hall-saturday-ceac334b",
+      "room_id": "southampton-room-westgate-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "795",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Monday to Thursday £510",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-signature-westgate-monday-to-thursday-9e428709",
+      "room_id": "southampton-room-signature-westgate",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "510",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-02-28",
+      "validity_text": "to take place between 1 November 2026\nto 28 February 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Friday £610",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-signature-westgate-friday-e03ddf2d",
+      "room_id": "southampton-room-signature-westgate",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-02-28",
+      "validity_text": "to take place between 1 November 2026\nto 28 February 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Saturday £675",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-signature-westgate-saturday-b06581af",
+      "room_id": "southampton-room-signature-westgate",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-11-01",
+      "valid_to": "2027-02-28",
+      "validity_text": "to take place between 1 November 2026\nto 28 February 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Elegance (up to 60 guests including two witnesses) Monday to Thursday £391",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-elegance-monday-to-thursday-219ca4a9",
+      "room_id": "southampton-room-golden-jubilee-room-elegance",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "391",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Elegance (up to 60 guests including two witnesses) Friday £493",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-elegance-friday-9baa181c",
+      "room_id": "southampton-room-golden-jubilee-room-elegance",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "493",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Elegance (up to 60 guests including two witnesses) Saturday £549",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-elegance-saturday-209adaef",
+      "room_id": "southampton-room-golden-jubilee-room-elegance",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "549",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Classic pre-set ceremony (up to 25 guests including two witnesses) Monday to Thursday £375",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony-monday-to-thursday-ff0cf4ef",
+      "room_id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Classic pre-set ceremony (up to 25 guests including two witnesses) Friday £434",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony-friday-f35f431f",
+      "room_id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "434",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Classic pre-set ceremony (up to 25 guests including two witnesses) Saturday £492",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony-saturday-79dda2dd",
+      "room_id": "southampton-room-golden-jubilee-room-classic-pre-set-ceremony",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "492",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Nearest & Dearest pre-set ceremony (up to 14 guests including two witnesses) Monday to Thursday £355",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony-monday-to-thursday-e149e13d",
+      "room_id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Nearest & Dearest pre-set ceremony (up to 14 guests including two witnesses) Friday £392",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony-friday-8332d433",
+      "room_id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "392",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Nearest & Dearest pre-set ceremony (up to 14 guests including two witnesses) Saturday £414",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony-saturday-dc6f5b6d",
+      "room_id": "southampton-room-golden-jubilee-room-nearest-dearest-pre-set-ceremony",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "414",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Essentials pre-set ceremony (up to four guests including two witnesses) Monday to Thursday £247",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony-monday-to-thursday-f2d772b8",
+      "room_id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "247",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Essentials pre-set ceremony (up to four guests including two witnesses) Friday £273",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony-friday-3ed033e1",
+      "room_id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "273",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Essentials pre-set ceremony (up to four guests including two witnesses) Saturday £301",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony-saturday-6c942684",
+      "room_id": "southampton-room-golden-jubilee-room-essentials-pre-set-ceremony",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "301",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Saturday £852",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-civic-centre-rooms-lord-mayor-s-reception-room-mayor-s-balcony-council-cha-666f67d7-acb1c0ad",
+      "room_id": "southampton-room-civic-centre-rooms-lord-mayor-s-reception-room-mayor-s-balcony-council-chamber-committee-rooms-3-and-4",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "852",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Monday to Thursday £324",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-magnolia-room-monday-to-thursday-6d3af449",
+      "room_id": "southampton-room-magnolia-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "324",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Friday £360",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-magnolia-room-friday-9a25ca8c",
+      "room_id": "southampton-room-magnolia-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Saturday £381",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-magnolia-room-saturday-b9b912ec",
+      "room_id": "southampton-room-magnolia-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "381",
+      "time_band": null,
+      "includes": "includes deposit of £85 and two certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "£62 plus £25 for two certificates and £85 deposit **",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-room-statutory-office-limited-availability-6bc6733c",
+      "room_id": "southampton-room-statutory-office",
+      "day_type": "Limited availability",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes two certificates (£25) and the £85 deposit",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Deposit (non-refundable) Secures your selected date and time of ceremony. It is payable at the time of booking and is deducted from the overall ceremony fee listed below (*exceptions) £85",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-booking-terms",
+      "authority_id": "southampton",
+      "deposit_gbp_or_pct": "£85 non-refundable deposit (deducted from the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "40",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Monday to Thursday £551",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-approved-venue-monday-to-thursday-b866f8b6",
+      "authority_id": "southampton",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "551",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Friday £653",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-approved-venue-friday-e4453ab9",
+      "authority_id": "southampton",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "653",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices",
+      "source_snippet": "Saturday £727",
+      "fetched_at": "2026-12-23T19:31:35.435248Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:59.936474Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southampton-approved-venue-saturday-5dddff7d",
+      "authority_id": "southampton",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "727",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "Ceremonies booked and to take place from 6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

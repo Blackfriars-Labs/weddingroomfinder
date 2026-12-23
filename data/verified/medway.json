@@ -1,0 +1,243 @@
+{
+  "authority_id": "medway",
+  "rooms": [
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "For small and intimate ceremonies, the Statutory Room is ideal. It holds up to 6 people (including the bride and groom).",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-room-statutory-room",
+      "authority_id": "medway",
+      "room_name": "Statutory Room",
+      "building_name": "Medway Register Office",
+      "address": "Northgate, Rochester, Kent",
+      "postcode": "ME1 1LS",
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "It holds up to 6 people (including the bride and groom).",
+      "capacity_includes": "people including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "The Library Room is perfect for up to 50 guests.",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-room-library-room",
+      "authority_id": "medway",
+      "room_name": "Library Room",
+      "building_name": "Medway Register Office",
+      "address": "Northgate, Rochester, Kent",
+      "postcode": "ME1 1LS",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Library Room is perfect for up to 50 guests.",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "Statutory Room\nCeremony fee: £62",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-room-statutory-room-statutory-room-f6602a11",
+      "room_id": "medway-room-statutory-room",
+      "day_type": "Statutory Room",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "Ceremony fee (Monday to Friday): £200",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-room-library-room-monday-to-friday-295c5029",
+      "room_id": "medway-room-library-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "200",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "Ceremony fee (Saturday, Sunday or Bank Holiday): £250",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-room-library-room-saturday-sunday-or-bank-holiday-6d167847",
+      "room_id": "medway-room-library-room",
+      "day_type": "Saturday, Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.medway.gov.uk/info/200275/medway_register_office",
+      "source_snippet": "Booking fee (non-refundable): £60",
+      "fetched_at": "2026-12-23T18:58:43.666640Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-booking-terms",
+      "authority_id": "medway",
+      "deposit_gbp_or_pct": "£60 non-refundable booking fee (Library Room)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.medway.gov.uk/weddings",
+      "source_snippet": "ceremony fee (Monday to Friday): £490",
+      "fetched_at": "2026-12-23T19:06:15.710309Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-approved-venue-monday-to-friday-cf1b3851",
+      "authority_id": "medway",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.medway.gov.uk/weddings",
+      "source_snippet": "ceremony fee (Saturday, Sunday or Bank Holiday): £590",
+      "fetched_at": "2026-12-23T19:06:15.710309Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:45.699631Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "medway-approved-venue-saturday-sunday-or-bank-holiday-35b3711d",
+      "authority_id": "medway",
+      "day_type": "Saturday, Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "590",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

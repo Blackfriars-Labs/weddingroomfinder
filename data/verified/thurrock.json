@@ -1,0 +1,786 @@
+{
+  "authority_id": "thurrock",
+  "rooms": [
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Registrar's office\tMonday and Thursday mornings only\t£62",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-registrar-s-office",
+      "authority_id": "thurrock",
+      "room_name": "Registrar's office",
+      "building_name": "Thurrock Register Office, Civic Offices, Grays",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday mornings",
+        "Thursday mornings"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Lacey Room\tMonday to Thursday\t£182",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-lacey-room",
+      "authority_id": "thurrock",
+      "room_name": "Lacey Room",
+      "building_name": "Thurrock Register Office, Civic Offices, Grays",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 1 – small\tMonday to Thursday\t£384",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-1-small",
+      "authority_id": "thurrock",
+      "room_name": "Mulberry Suite (option 1 – small)",
+      "building_name": "Thurrock Register Office, Civic Offices, Grays",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 2 – large\tMonday to Thursday\t£435",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-2-large",
+      "authority_id": "thurrock",
+      "room_name": "Mulberry Suite (option 2 – large)",
+      "building_name": "Thurrock Register Office, Civic Offices, Grays",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Town Hall Council Chamber\tSaturday – morning\t£570",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-council-chamber",
+      "authority_id": "thurrock",
+      "room_name": "Town Hall Council Chamber",
+      "building_name": "Thurrock Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 1 – small, 1 room\tSaturday – morning\t£455",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-room-option-1-small-1-room",
+      "authority_id": "thurrock",
+      "room_name": "Town Hall Committee Room (option 1 – small, 1 room)",
+      "building_name": "Thurrock Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 2 – large, 2 rooms\tSaturday – morning\t£515",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms",
+      "authority_id": "thurrock",
+      "room_name": "Town Hall Committee Rooms (option 2 – large, 2 rooms)",
+      "building_name": "Thurrock Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Registrar's office\tMonday and Thursday mornings only\t£62",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-registrar-s-office-monday-and-thursday-mornings-only-3aeb86c1",
+      "room_id": "thurrock-room-registrar-s-office",
+      "day_type": "Monday and Thursday mornings only",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Lacey Room\tMonday to Thursday\t£182",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-lacey-room-monday-to-thursday-d3f32a68",
+      "room_id": "thurrock-room-lacey-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "182",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – morning\t£249",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-lacey-room-friday-and-saturday-morning-ebc59463",
+      "room_id": "thurrock-room-lacey-room",
+      "day_type": "Friday and Saturday – morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "249",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – afternoon\t£327",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-lacey-room-friday-and-saturday-afternoon-0863978b",
+      "room_id": "thurrock-room-lacey-room",
+      "day_type": "Friday and Saturday – afternoon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "327",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 1 – small\tMonday to Thursday\t£384",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-1-small-monday-to-thursday-b38fd3ee",
+      "room_id": "thurrock-room-mulberry-suite-option-1-small",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "384",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – morning\t£445",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-1-small-friday-and-saturday-morning-673a444c",
+      "room_id": "thurrock-room-mulberry-suite-option-1-small",
+      "day_type": "Friday and Saturday – morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "445",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – afternoon\t£530",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-1-small-friday-and-saturday-afternoon-622042a8",
+      "room_id": "thurrock-room-mulberry-suite-option-1-small",
+      "day_type": "Friday and Saturday – afternoon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "530",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 2 – large\tMonday to Thursday\t£435",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-2-large-monday-to-thursday-cee16d24",
+      "room_id": "thurrock-room-mulberry-suite-option-2-large",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "435",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – morning\t£505",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-2-large-friday-and-saturday-morning-4ea36507",
+      "room_id": "thurrock-room-mulberry-suite-option-2-large",
+      "day_type": "Friday and Saturday – morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "505",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday – afternoon\t£585",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-mulberry-suite-option-2-large-friday-and-saturday-afternoon-3a72e55c",
+      "room_id": "thurrock-room-mulberry-suite-option-2-large",
+      "day_type": "Friday and Saturday – afternoon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "585",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Town Hall Council Chamber\tSaturday – morning\t£570",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-council-chamber-saturday-morning-d6022bad",
+      "room_id": "thurrock-room-town-hall-council-chamber",
+      "day_type": "Saturday – morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "570",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Saturday – afternoon\t£665",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-council-chamber-saturday-afternoon-c9a36a25",
+      "room_id": "thurrock-room-town-hall-council-chamber",
+      "day_type": "Saturday – afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 1 – small, 1 room\tSaturday – morning\t£455",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-room-option-1-small-1-room-saturday-morning-a8430333",
+      "room_id": "thurrock-room-town-hall-committee-room-option-1-small-1-room",
+      "day_type": "Saturday – morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "455",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Saturday – afternoon\t£550",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-room-option-1-small-1-room-saturday-afternoon-e28403bb",
+      "room_id": "thurrock-room-town-hall-committee-room-option-1-small-1-room",
+      "day_type": "Saturday – afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Option 2 – large, 2 rooms\tSaturday – morning\t£515",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms-saturday-morning-cd433f24",
+      "room_id": "thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms",
+      "day_type": "Saturday – morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "515",
+      "time_band": "morning",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Saturday – afternoon\t£635",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms-saturday-afternoon-2ae3cc84",
+      "room_id": "thurrock-room-town-hall-committee-rooms-option-2-large-2-rooms",
+      "day_type": "Saturday – afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "635",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "£50\n– admin fee to change the date or time of a ceremony.",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-booking-terms",
+      "authority_id": "thurrock",
+      "deposit_gbp_or_pct": "£70 (Lacey Room) or £110 (Mulberry Suite) deposit",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Monday to Thursday\t£700",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-approved-venue-monday-to-thursday-b765beb6",
+      "authority_id": "thurrock",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Friday and Saturday\t£765",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-approved-venue-friday-and-saturday-c874c4ed",
+      "authority_id": "thurrock",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "765",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges",
+      "source_snippet": "Sunday and public holidays\t£810",
+      "fetched_at": "2026-12-23T19:04:44.319386Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:07.988155Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "thurrock-approved-venue-sunday-and-public-holidays-29f4ffb2",
+      "authority_id": "thurrock",
+      "day_type": "Sunday and public holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "810",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "6 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

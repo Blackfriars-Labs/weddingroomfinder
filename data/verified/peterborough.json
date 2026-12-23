@@ -1,0 +1,550 @@
+{
+  "authority_id": "peterborough",
+  "rooms": [
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "This simple, relaxed ceremony lets you invite up to six guests such as your parents, closest friends or anyone else you want by your side.",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-thorpe-ceremony-room",
+      "authority_id": "peterborough",
+      "room_name": "Thorpe ceremony room",
+      "building_name": "Peterborough Register Office",
+      "address": "33 Thorpe Road, Peterborough",
+      "postcode": "PE3 6AB",
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "lets you invite up to six guests",
+      "capacity_includes": "six guests (including the two witnesses) plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/couple-and-two-witnesses-ceremonies",
+      "source_snippet": "The couple and two witnesses ceremony can take place at Peterborough Register Office on Mondays and Fridays (excluding bank holidays).",
+      "fetched_at": "2026-12-23T19:25:43.442057Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-couple-and-two-witnesses-ceremony-room",
+      "authority_id": "peterborough",
+      "room_name": "Couple and two witnesses ceremony room",
+      "building_name": "Peterborough Register Office",
+      "address": "33 Thorpe Road, Peterborough",
+      "postcode": "PE3 6AB",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This ceremony type allows for only the couple and two witnesses aged over 18.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/lawns-ceremonies",
+      "source_snippet": "The Lawns ceremony can take place at Peterborough Register Office on Mondays, Fridays and Saturdays (excluding bank holidays).",
+      "fetched_at": "2026-12-23T19:25:45.816072Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-lawns-room",
+      "authority_id": "peterborough",
+      "room_name": "Lawns Room",
+      "building_name": "Peterborough Register Office",
+      "address": "33 Thorpe Road, Peterborough",
+      "postcode": "PE3 6AB",
+      "nearest_station": null,
+      "capacity_total": 32,
+      "capacity_source_snippet": "The two witnesses are included within your 30 guests.",
+      "capacity_includes": "30 guests (including the two witnesses) plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "Mondays - 2026/27 = £160",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-thorpe-ceremony-room-mondays-5ae65c4a",
+      "room_id": "peterborough-room-thorpe-ceremony-room",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "160",
+      "time_band": null,
+      "includes": "the ceremony, room, registrar and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "Fridays and Saturdays - 2026/27 = £210",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-thorpe-ceremony-room-fridays-and-saturdays-b747bf24",
+      "room_id": "peterborough-room-thorpe-ceremony-room",
+      "day_type": "Fridays and Saturdays",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "210",
+      "time_band": null,
+      "includes": "the ceremony, room, registrar and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "Mondays - 2027/28 = £170",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-thorpe-ceremony-room-mondays-3facd0a5",
+      "room_id": "peterborough-room-thorpe-ceremony-room",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "the ceremony, room, registrar and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "Fridays and Saturdays - 2027/28 = £220",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-thorpe-ceremony-room-fridays-and-saturdays-12e7f9f6",
+      "room_id": "peterborough-room-thorpe-ceremony-room",
+      "day_type": "Fridays and Saturdays",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "the ceremony, room, registrar and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/couple-and-two-witnesses-ceremonies",
+      "source_snippet": "This ceremony costs £62.",
+      "fetched_at": "2026-12-23T19:25:43.442057Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-couple-and-two-witnesses-ceremony-room-mondays-and-fridays-d02e6226",
+      "room_id": "peterborough-room-couple-and-two-witnesses-ceremony-room",
+      "day_type": "Mondays and Fridays",
+      "day_type_normalised": [
+        "monday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "the ceremony room, registrars and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/lawns-ceremonies",
+      "source_snippet": "Mondays - 2026/27 = £315",
+      "fetched_at": "2026-12-23T19:25:45.816072Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-lawns-room-mondays-ddf5bef8",
+      "room_id": "peterborough-room-lawns-room",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "315",
+      "time_band": null,
+      "includes": "the ceremony, room, registrars and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/lawns-ceremonies",
+      "source_snippet": "Fridays and Saturdays - 2026/27 = £430",
+      "fetched_at": "2026-12-23T19:25:45.816072Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-lawns-room-fridays-and-saturdays-f331bfde",
+      "room_id": "peterborough-room-lawns-room",
+      "day_type": "Fridays and Saturdays",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "430",
+      "time_band": null,
+      "includes": "the ceremony, room, registrars and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/lawns-ceremonies",
+      "source_snippet": "Mondays - 2027/28 = £330",
+      "fetched_at": "2026-12-23T19:25:45.816072Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-lawns-room-mondays-aad6b06b",
+      "room_id": "peterborough-room-lawns-room",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "the ceremony, room, registrars and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/lawns-ceremonies",
+      "source_snippet": "Fridays and Saturdays - 2027/28 = £450",
+      "fetched_at": "2026-12-23T19:25:45.816072Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-room-lawns-room-fridays-and-saturdays-d23d4a44",
+      "room_id": "peterborough-room-lawns-room",
+      "day_type": "Fridays and Saturdays",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "the ceremony, room, registrars and use of the garden for photography; excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies",
+      "source_snippet": "In the event that you need to make any changes to your ceremony a £30 administration fee will be payable.",
+      "fetched_at": "2026-12-23T19:25:41.424855Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-booking-terms",
+      "authority_id": "peterborough",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "30",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Mondays to Fridays - 2026/27 = £600",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-mondays-to-fridays-55671f53",
+      "authority_id": "peterborough",
+      "day_type": "Mondays to Fridays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Saturdays - 2026/27 = £675",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-saturdays-9285e84b",
+      "authority_id": "peterborough",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Sundays - 2026/27 = £730",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-sundays-7aa9b1f9",
+      "authority_id": "peterborough",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "730",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Mondays to Fridays - 2027/28 = £625",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-mondays-to-fridays-8f4b774a",
+      "authority_id": "peterborough",
+      "day_type": "Mondays to Fridays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Saturdays - 2027/28 = £700",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-saturdays-d895b14d",
+      "authority_id": "peterborough",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars",
+      "source_snippet": "Sundays - 2027/28 = £755",
+      "fetched_at": "2026-12-23T19:25:39.507501Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:51.779184Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "peterborough-approved-venue-sundays-881c9254",
+      "authority_id": "peterborough",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "755",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

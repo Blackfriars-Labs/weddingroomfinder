@@ -1,0 +1,545 @@
+{
+  "authority_id": "west-berkshire",
+  "rooms": [
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "West Berkshire Register Office\nFees paid at the time of notice £62",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-west-berkshire-register-office",
+      "authority_id": "west-berkshire",
+      "room_name": "West Berkshire Register Office",
+      "building_name": "West Berkshire Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "The Newbury Room - up to six guests (available from October 2026)",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-newbury-room",
+      "authority_id": "west-berkshire",
+      "room_name": "The Newbury Room",
+      "building_name": "Shaw House, Newbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "up to six guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "The Ceremony Room - up to 46 guests",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-ceremony-room",
+      "authority_id": "west-berkshire",
+      "room_name": "The Ceremony Room",
+      "building_name": "Shaw House, Newbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 46,
+      "capacity_source_snippet": "up to 46 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "The Great Hall - up to 100 guests",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-great-hall",
+      "authority_id": "west-berkshire",
+      "room_name": "The Great Hall",
+      "building_name": "Shaw House, Newbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "up to 100 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Fees paid at the time of notice £62",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-west-berkshire-register-office-register-office-3a7c4b70",
+      "room_id": "west-berkshire-room-west-berkshire-register-office",
+      "day_type": "Register office",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Wednesday £170",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-newbury-room-wednesday-1fe3ea9a",
+      "room_id": "west-berkshire-room-the-newbury-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Monday to Thursday £386",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-ceremony-room-monday-to-thursday-877f6224",
+      "room_id": "west-berkshire-room-the-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "386",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Friday £408",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-ceremony-room-friday-f97a7444",
+      "room_id": "west-berkshire-room-the-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "408",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Saturday £428",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-ceremony-room-saturday-d72d1c31",
+      "room_id": "west-berkshire-room-the-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "428",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Sunday and Bank Holidays (subject to availability) £533",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-ceremony-room-sunday-and-bank-holidays-subject-to-availability-06266cc1",
+      "room_id": "west-berkshire-room-the-ceremony-room",
+      "day_type": "Sunday and Bank Holidays (subject to availability)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "533",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Monday to Thursday £532",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-great-hall-monday-to-thursday-e64b3be4",
+      "room_id": "west-berkshire-room-the-great-hall",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "532",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Friday £556",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-great-hall-friday-2b6a6ea3",
+      "room_id": "west-berkshire-room-the-great-hall",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "556",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Saturday £585",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-great-hall-saturday-28b1caa8",
+      "room_id": "west-berkshire-room-the-great-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "585",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Sunday and Bank Holidays (subject to availability) £690",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-room-the-great-hall-sunday-and-bank-holidays-subject-to-availability-7ddcdcda",
+      "room_id": "west-berkshire-room-the-great-hall",
+      "day_type": "Sunday and Bank Holidays (subject to availability)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Non-refundable ceremony booking fee\n(payable at time of booking) £50",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-booking-terms",
+      "authority_id": "west-berkshire",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "40",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Monday to Thursday £675",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-approved-venue-monday-to-thursday-a23690b6",
+      "authority_id": "west-berkshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Friday £696",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-approved-venue-friday-69c011c5",
+      "authority_id": "west-berkshire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "696",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Saturday £717",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-approved-venue-saturday-30cee566",
+      "authority_id": "west-berkshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "717",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://westberks.gov.uk/price-list",
+      "source_snippet": "Sunday and bank holidays £820",
+      "fetched_at": "2026-12-23T19:15:17.931858Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:09.968742Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-berkshire-approved-venue-sunday-and-bank-holidays-dc85e9dd",
+      "authority_id": "west-berkshire",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "820",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

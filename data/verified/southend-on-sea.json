@@ -1,0 +1,357 @@
+{
+  "authority_id": "southend-on-sea",
+  "rooms": [
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-register-room",
+      "source_snippet": "Are you a couple who want a small and intimate ceremony for just yourselves, your two witnesses and a further 2 guests? Then the register office may be of interest to you.",
+      "fetched_at": "2026-12-23T19:04:26.519208Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-register-office-room",
+      "authority_id": "southend-on-sea",
+      "room_name": "Register Office room",
+      "building_name": "Civic Centre, Southend-on-Sea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "just yourselves, your two witnesses and a further 2 guests",
+      "capacity_includes": "the couple, two witnesses and 2 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Victoria Room fees details (includes attendance of Superintendent and Registrar)",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-victoria-room",
+      "authority_id": "southend-on-sea",
+      "room_name": "Victoria Room",
+      "building_name": "Civic Centre, Southend-on-Sea",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room",
+      "source_snippet": "This venue is suitable for the couple, their 2 witnesses and up to 68 guests.",
+      "fetched_at": "2026-12-23T19:04:30.690633Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-jubilee-room",
+      "authority_id": "southend-on-sea",
+      "room_name": "Jubilee Room",
+      "building_name": "Civic Centre, Southend-on-Sea",
+      "address": "Victoria Avenue, Southend-on-Sea",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 72,
+      "capacity_source_snippet": "suitable for the couple, their 2 witnesses and up to 68 guests",
+      "capacity_includes": "the couple, 2 witnesses and up to 68 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-register-room",
+      "source_snippet": "register office £62 plus 2 certificates at £12.50 each. Total cost £87",
+      "fetched_at": "2026-12-23T19:04:26.519208Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-register-office-room-limited-availability-d5efe571",
+      "room_id": "southend-on-sea-room-register-office-room",
+      "day_type": "Limited availability",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes two certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Monday to Thursday - £340",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-victoria-room-monday-to-thursday-16927bf3",
+      "room_id": "southend-on-sea-room-victoria-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "excludes two certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Friday and Saturday - £475",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-victoria-room-friday-and-saturday-36c166d6",
+      "room_id": "southend-on-sea-room-victoria-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "excludes two certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room",
+      "source_snippet": "Monday to Thursday £700",
+      "fetched_at": "2026-12-23T19:04:30.690633Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-jubilee-room-monday-to-thursday-c44d6e81",
+      "room_id": "southend-on-sea-room-jubilee-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": "excludes two certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room",
+      "source_snippet": "Friday and Saturday £900",
+      "fetched_at": "2026-12-23T19:04:30.690633Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-room-jubilee-room-friday-and-saturday-e45d0e83",
+      "room_id": "southend-on-sea-room-jubilee-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "900",
+      "time_band": null,
+      "includes": "excludes two certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room",
+      "source_snippet": "On completion of this form, you will be asked for a deposit of £100.00. The rest of the fee will be taken at a later date.",
+      "fetched_at": "2026-12-23T19:04:30.690633Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-booking-terms",
+      "authority_id": "southend-on-sea",
+      "deposit_gbp_or_pct": "£100 non-refundable deposit (part of the fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Monday to Thursday - £725",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-approved-venue-monday-to-thursday-3e509a89",
+      "authority_id": "southend-on-sea",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Friday and Saturday - £800",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-approved-venue-friday-and-saturday-3eae2841",
+      "authority_id": "southend-on-sea",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services",
+      "source_snippet": "Sunday or Bank Holiday - £880",
+      "fetched_at": "2026-12-23T19:04:28.711968Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:01.949771Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "southend-on-sea-approved-venue-sunday-or-bank-holiday-f52b6255",
+      "authority_id": "southend-on-sea",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "880",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

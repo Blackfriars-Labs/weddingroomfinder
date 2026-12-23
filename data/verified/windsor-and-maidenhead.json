@@ -1,0 +1,540 @@
+{
+  "authority_id": "windsor-and-maidenhead",
+  "rooms": [
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "For wedding or civil partnerships taking place in the Maidenhead ceremony room:",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "authority_id": "windsor-and-maidenhead",
+      "room_name": "Maidenhead ceremony room",
+      "building_name": "Maidenhead Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (up to/including 3.30pm)\t£329\t£340",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-monday-to-thursday-up-to-including-3-30pm-fe8013a3",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Monday to Thursday (up to/including 3.30pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "329",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (up to/including 3.30pm)\t£329\t£340",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-monday-to-thursday-up-to-including-3-30pm-c49d96ba",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Monday to Thursday (up to/including 3.30pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (after 3.30pm if available)\t£399\t£410",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-monday-to-thursday-after-3-30pm-if-available-3057fc55",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Monday to Thursday (after 3.30pm if available)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "399",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (after 3.30pm if available)\t£399\t£410",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-monday-to-thursday-after-3-30pm-if-available-baa972c1",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Monday to Thursday (after 3.30pm if available)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "410",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday (up to/including 3.30pm) and Saturday (up to/including 12pm)\t£399\t£410",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-friday-up-to-including-3-30pm-and-satu-e1675301-f38f604e",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Friday (up to/including 3.30pm) and Saturday (up to/including 12pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "399",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday (up to/including 3.30pm) and Saturday (up to/including 12pm)\t£399\t£410",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-friday-up-to-including-3-30pm-and-satu-e1675301-3bcf0650",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Friday (up to/including 3.30pm) and Saturday (up to/including 12pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday (after 3.30pm if available) and Saturday (after 12pm if available)\t£510\t£528",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-friday-after-3-30pm-if-available-and-s-1ae45183-3cef40ac",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Friday (after 3.30pm if available) and Saturday (after 12pm if available)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "510",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday (after 3.30pm if available) and Saturday (after 12pm if available)\t£510\t£528",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-friday-after-3-30pm-if-available-and-s-1ae45183-6e0f2c8a",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Friday (after 3.30pm if available) and Saturday (after 12pm if available)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "528",
+      "time_band": "afternoon",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Sunday\t£599\t£618",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-sunday-06737ad3",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "599",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Sunday\t£599\t£618",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-sunday-e4fae7ff",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "618",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Bank Holiday\t£699\t£722",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-bank-holiday-e1c7886c",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "699",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Bank Holiday\t£699\t£722",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-room-maidenhead-ceremony-room-bank-holiday-df778880",
+      "room_id": "windsor-and-maidenhead-room-maidenhead-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "722",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (up to/including 5pm)\t£665\t£680",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-monday-to-thursday-up-to-including-5pm-5c54032f",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Monday to Thursday (up to/including 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "665",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Monday to Thursday (up to/including 5pm)\t£665\t£680",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-monday-to-thursday-up-to-including-5pm-863c7fbd",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Monday to Thursday (up to/including 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday and Saturday (up to/including 5pm)\t£735\t£755",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-friday-and-saturday-up-to-including-5pm-a80f884f",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Friday and Saturday (up to/including 5pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "735",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Friday and Saturday (up to/including 5pm)\t£735\t£755",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-friday-and-saturday-up-to-including-5pm-e76ecdbf",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Friday and Saturday (up to/including 5pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "755",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Sunday and Bank holiday (up to/including 5pm)\t£799\t£820",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-sunday-and-bank-holiday-up-to-including-5pm-c0ffa30e",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Sunday and Bank holiday (up to/including 5pm)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "799",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1.4.2026-31.3.2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rbwm.gov.uk/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs",
+      "source_snippet": "Sunday and Bank holiday (up to/including 5pm)\t£799\t£820",
+      "fetched_at": "2026-12-23T19:04:57.062928Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:13.994462Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "windsor-and-maidenhead-approved-venue-sunday-and-bank-holiday-up-to-including-5pm-059ef643",
+      "authority_id": "windsor-and-maidenhead",
+      "day_type": "Sunday and Bank holiday (up to/including 5pm)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "820",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1.4.2027-31.3.2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
