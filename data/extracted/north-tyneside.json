@@ -1,0 +1,313 @@
+{
+  "authority_id": "north-tyneside",
+  "extracted_at": "2026-12-23T16:48:08.862450+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/register-office",
+      "final_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/register-office",
+      "fetched_at": "2026-12-23T16:44:28.815410+00:00",
+      "relative_path": "north-tyneside/2026-12-23/fees_page-getting-married-maritime-chambers-register-office-7f191363.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0e973163a0190a1579a453bd0362d944fa6ce826f954a3eefd19873d7b44c09f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers",
+      "final_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers",
+      "fetched_at": "2026-12-23T16:44:28.864552+00:00",
+      "relative_path": "north-tyneside/2026-12-23/fees_page-getting-married-maritime-chambers-river-suite-maritime-chamb-0c928b16.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ab4c6441f67a47190d23eece6ddfc3538b85fae359986ab6ea9206496a2d11cf"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers",
+      "final_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers",
+      "fetched_at": "2026-12-23T16:44:28.914460+00:00",
+      "relative_path": "north-tyneside/2026-12-23/fees_page-getting-married-maritime-chambers-tyne-view-room-maritime-ch-9b3671c2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "93d413f914ee0f36738ab705af04f1680752f0329d7ad83e87f53cbe85ebab67"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers",
+      "final_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers",
+      "fetched_at": "2026-12-23T16:44:28.767612+00:00",
+      "relative_path": "north-tyneside/2026-12-23/info_page-getting-married-maritime-chambers-8d855baa.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "5c0e73db2b1c9bfdf6b894e6309ad06c950438cc3f7d4fa7816b4d8ef8f8fc8b"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/register-office",
+      "source_snippet": "Register office room | Wednesday am only | £74.50 | Parties to the marriage and one witness each",
+      "fetched_at": "2026-12-23T16:44:28.815410Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-register-office",
+      "authority_id": "north-tyneside",
+      "room_name": "Register Office",
+      "building_name": "Maritime Chambers, North Shields",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Parties to the marriage and one witness each",
+      "capacity_includes": "the couple and one witness each",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday am only"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers",
+      "source_snippet": "River Suite | Monday to Wednesday | £358 | 16 Guests",
+      "fetched_at": "2026-12-23T16:44:28.864552Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-river-suite",
+      "authority_id": "north-tyneside",
+      "room_name": "River Suite",
+      "building_name": "Maritime Chambers, North Shields",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "16 Guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Wednesday",
+        "Thursday, Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers",
+      "source_snippet": "Tyne View 1st floor room | Monday to Wednesday | £463 | 70 guests",
+      "fetched_at": "2026-12-23T16:44:28.914460Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-tyne-view-room",
+      "authority_id": "north-tyneside",
+      "room_name": "Tyne View Room",
+      "building_name": "Maritime Chambers, North Shields",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "70 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Wednesday",
+        "Thursday, Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/register-office",
+      "source_snippet": "Register office room | Wednesday am only | £74.50. A non-refundable booking fee of £50 is required for every ceremony booked.",
+      "fetched_at": "2026-12-23T16:44:28.815410Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-register-office-wednesday-am-only-e3e5435e",
+      "room_id": "north-tyneside-room-register-office",
+      "day_type": "Wednesday am only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "plus a £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers",
+      "source_snippet": "River Suite | Monday to Wednesday | £358 | 16 Guests. A non-refundable booking fee of £50 is required for every ceremony booked.",
+      "fetched_at": "2026-12-23T16:44:28.864552Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-river-suite-monday-to-wednesday-ee37fd52",
+      "room_id": "north-tyneside-room-river-suite",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "358",
+      "time_band": null,
+      "includes": "plus a £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers",
+      "source_snippet": "River Suite | Thursday, Friday and Saturday | £370 | 16 Guests. A non-refundable booking fee of £50 is required for every ceremony booked.",
+      "fetched_at": "2026-12-23T16:44:28.864552Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-river-suite-thursday-friday-and-saturday-6888ce47",
+      "room_id": "north-tyneside-room-river-suite",
+      "day_type": "Thursday, Friday and Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "plus a £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers",
+      "source_snippet": "Tyne View 1st floor room | Monday to Wednesday | £463 | 70 guests. A non-refundable booking fee of £50 is required for every ceremony booked.",
+      "fetched_at": "2026-12-23T16:44:28.914460Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-tyne-view-room-monday-to-wednesday-e5d25bab",
+      "room_id": "north-tyneside-room-tyne-view-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "463",
+      "time_band": null,
+      "includes": "plus a £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers",
+      "source_snippet": "Tyne View 1st floor room | Thursday, Friday and Saturday | £500 | 70 guests. A non-refundable booking fee of £50 is required for every ceremony booked.",
+      "fetched_at": "2026-12-23T16:44:28.914460Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-tyneside-room-tyne-view-room-thursday-friday-and-saturday-efd58992",
+      "room_id": "north-tyneside-room-tyne-view-room",
+      "day_type": "Thursday, Friday and Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "plus a £50 non-refundable booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "no snapshot for https://www.northtyneside.gov.uk/weddings-and-civil-partnerships",
+    "fee 'Wednesday am only' for 'Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Wednesday' for 'River Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday, Friday and Saturday' for 'River Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Wednesday' for 'Tyne View Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday, Friday and Saturday' for 'Tyne View Room': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

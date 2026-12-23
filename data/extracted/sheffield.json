@@ -1,0 +1,493 @@
+{
+  "authority_id": "sheffield",
+  "extracted_at": "2026-12-23T17:01:21.350472+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.sheffield.gov.uk/births-deaths-marriages/weddings-register-office",
+      "final_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking",
+      "fetched_at": "2026-12-23T16:34:14.128741+00:00",
+      "relative_path": "sheffield/2026-12-23/registration_service-births-deaths-marriages-weddings-register-office-2042b919.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ef65e0e559b8c733ac5cd601d30cce9d1cc3fac32a8baeca7ffd84910eb084a5"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "final_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "fetched_at": "2026-12-23T17:00:28.412750+00:00",
+      "relative_path": "sheffield/2026-12-23/fees_page-births-deaths-marriages-marriage-civil-partnerships-ceremony-ef406ca4.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "937c2d8312b1746838b06c658a67527b94f10a2f53b924a3e99a4f1f295d3f8c"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.sheffield.gov.uk/births-deaths-marriages/about-register-office",
+      "final_url": "https://www.sheffield.gov.uk/births-deaths-marriages/sheffield-register-office/about-register-office",
+      "fetched_at": "2026-12-23T16:34:18.811544+00:00",
+      "relative_path": "sheffield/2026-12-23/info_page-births-deaths-marriages-about-register-office-2af1a44b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "642bd759ed2763db9705cf77eb76fee8f4148871fa7a218311f8d1019513539f"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "This is a small ceremony room for up to 16 guests and children under 2 years of age sitting on an appropriate adult's knee. It is available Monday to Saturday for £211 ... You can either provide your own vows ... we cannot allow personal readings in the Loxley Room.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-loxley-room",
+      "authority_id": "sheffield",
+      "room_name": "Loxley Room",
+      "building_name": "Sheffield Town Hall",
+      "address": null,
+      "postcode": "S1 2HH",
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "a small ceremony room for up to 16 guests",
+      "capacity_includes": "guests (not the couple or registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": false,
+      "personal_vows_allowed": true,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "The Arundel and Norfolk rooms are dressed and hold up to 45 guests. The guest capacity numbers do not include the couple or registrars. They do include a photographer, and children over 2 years old.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-arundel-room",
+      "authority_id": "sheffield",
+      "room_name": "Arundel Room",
+      "building_name": "Sheffield Town Hall",
+      "address": null,
+      "postcode": "S1 2HH",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "The Arundel and Norfolk rooms are dressed and hold up to 45 guests.",
+      "capacity_includes": "guests including a photographer and children over 2 (not the couple or registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "The Arundel and Norfolk rooms are dressed and hold up to 45 guests. The guest capacity numbers do not include the couple or registrars. They do include a photographer, and children over 2 years old.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-norfolk-room",
+      "authority_id": "sheffield",
+      "room_name": "Norfolk Room",
+      "building_name": "Sheffield Town Hall",
+      "address": null,
+      "postcode": "S1 2HH",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "The Arundel and Norfolk rooms are dressed and hold up to 45 guests.",
+      "capacity_includes": "guests including a photographer and children over 2 (not the couple or registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "The Hallam room is dressed and holds up to 56 guests. The guest capacity numbers do not include the couple or registrars. They do include a photographer, and children over 2 years old.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-hallam-room",
+      "authority_id": "sheffield",
+      "room_name": "Hallam Room",
+      "building_name": "Sheffield Town Hall",
+      "address": null,
+      "postcode": "S1 2HH",
+      "nearest_station": null,
+      "capacity_total": 56,
+      "capacity_source_snippet": "The Hallam room is dressed and holds up to 56 guests.",
+      "capacity_includes": "guests including a photographer and children over 2 (not the couple or registrars)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "Statutory Register Office: The ceremony will be held in our designated Register Office Ceremony Room. The Register Office is available on the third Wednesday of each month for couples attending with only their two witnesses.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-register-office-ceremony-room",
+      "authority_id": "sheffield",
+      "room_name": "Register Office Ceremony Room",
+      "building_name": "Sheffield Town Hall",
+      "address": null,
+      "postcode": "S1 2HH",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "couples attending with only their two witnesses",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "third Wednesday of each month"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "It is available Monday to Saturday for £211 (including registrars and one marriage or civil partnership certificate)",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-loxley-room-monday-to-saturday-a8381923",
+      "room_id": "sheffield-room-loxley-room",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "211",
+      "time_band": null,
+      "includes": "registrars and one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "Arundel, Norfolk and Hallam Rooms: These rooms are available Monday to Saturday for £324 (including registrars and one marriage or civil partnership certificate).",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-arundel-room-monday-to-saturday-6bc8c0fe",
+      "room_id": "sheffield-room-arundel-room",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "324",
+      "time_band": null,
+      "includes": "registrars and one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "Arundel, Norfolk and Hallam Rooms: These rooms are available Monday to Saturday for £324 (including registrars and one marriage or civil partnership certificate).",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-norfolk-room-monday-to-saturday-78b74486",
+      "room_id": "sheffield-room-norfolk-room",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "324",
+      "time_band": null,
+      "includes": "registrars and one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "Arundel, Norfolk and Hallam Rooms: These rooms are available Monday to Saturday for £324 (including registrars and one marriage or civil partnership certificate).",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-hallam-room-monday-to-saturday-2c564092",
+      "room_id": "sheffield-room-hallam-room",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "324",
+      "time_band": null,
+      "includes": "registrars and one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices",
+      "source_snippet": "The Register Office is available on the third Wednesday of each month ... This costs a statutory fee of £62.00 paid in full.",
+      "fetched_at": "2026-12-23T17:00:28.412750Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-room-register-office-ceremony-room-third-wednesday-of-each-month-ee7a4ad6",
+      "room_id": "sheffield-room-register-office-ceremony-room",
+      "day_type": "third Wednesday of each month",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking",
+      "source_snippet": "Town Hall Ceremonies - £30. External Sheffield Venues - £60 (for the reservation of registrars for your ceremony)",
+      "fetched_at": "2026-12-23T16:34:14.128741Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-booking-terms",
+      "authority_id": "sheffield",
+      "deposit_gbp_or_pct": "£30 non-refundable provisional booking fee for Town Hall ceremonies",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking",
+      "source_snippet": "External Sheffield Venues: Monday to Friday – £514",
+      "fetched_at": "2026-12-23T16:34:14.128741Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-approved-venue-monday-to-friday-f51da96c",
+      "authority_id": "sheffield",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "514",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking",
+      "source_snippet": "External Sheffield Venues: Saturday and Sunday – £590",
+      "fetched_at": "2026-12-23T16:34:14.128741Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-approved-venue-saturday-and-sunday-f3c43f46",
+      "authority_id": "sheffield",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "590",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking",
+      "source_snippet": "External Sheffield Venues: Bank Holiday – £736",
+      "fetched_at": "2026-12-23T16:34:14.128741Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sheffield-approved-venue-bank-holiday-52be2168",
+      "authority_id": "sheffield",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "736",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday and Sunday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Bank Holiday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Saturday' for 'Loxley Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Saturday' for 'Arundel Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Saturday' for 'Norfolk Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Saturday' for 'Hallam Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'third Wednesday of each month' for 'Register Office Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

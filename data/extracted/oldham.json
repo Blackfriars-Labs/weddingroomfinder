@@ -1,0 +1,39 @@
+{
+  "authority_id": "oldham",
+  "extracted_at": "2026-12-23T16:54:27.300318+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.oldham.gov.uk/marriages",
+      "final_url": "https://www.oldham.gov.uk/marriages",
+      "fetched_at": "2026-12-23T16:30:23.363287+00:00",
+      "relative_path": "oldham/2026-12-23/registration_service-marriages-41b4d82c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "54f836b56b030ac8c7218566adeca2b2711e954b784f21e66260c3b76a230409"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships",
+      "final_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships",
+      "fetched_at": "2026-12-23T16:30:26.006591+00:00",
+      "relative_path": "oldham/2026-12-23/info_page-info-200130-marriages-and-civil-partnerships-fc8304a3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "38e14c50759eb16013b475ea8d2a47e55c1d2c40f9dd42f31511430de864f8b9"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

@@ -1,0 +1,575 @@
+{
+  "authority_id": "calderdale",
+  "extracted_at": "2026-12-23T16:57:40.622502+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership",
+      "final_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership",
+      "fetched_at": "2026-12-23T16:31:56.245195+00:00",
+      "relative_path": "calderdale/2026-12-23/registration_service-births-marriages-and-deaths-marriage-and-civil-partnership-a5701618.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7629d1a25029e2bc4161fd79297d930dfb36ca524a0b7cffb3c2edf5697baa57"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "final_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "fetched_at": "2026-12-23T16:31:58.624143+00:00",
+      "relative_path": "calderdale/2026-12-23/fees_page-births-marriages-and-deaths-certificate-and-ceremony-fees-5cb9abfc.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "afe28ec756bdcc2e92dc9998d0d6df0f53e7d035c7deccf692946ccb1f7321b4"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/ceremony-suite-and-register-office",
+      "final_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/spring-hall-mansion",
+      "fetched_at": "2026-12-23T16:32:00.774384+00:00",
+      "relative_path": "calderdale/2026-12-23/info_page-births-marriages-and-deaths-ceremony-suite-and-register-offi-15789512.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b947c1438011cf883f114358cdddf9b592ec9a669fabc8f1d4552d5abe3f1f70"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Calderdale Register Office / .\t£68.50 / .\t£124.50\t£124.50",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-register-office",
+      "authority_id": "calderdale",
+      "room_name": "Register Office",
+      "building_name": "Spring Hall Mansion",
+      "address": "Spring Hall Mansion, Huddersfield Road",
+      "postcode": "HX3 0AQ",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Guest capacity*: 10. (number of guests who can attend includes anyone you invite ... and witnesses)",
+      "capacity_includes": "guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room / .\tMonday to Thursday: / £248 ...",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room",
+      "authority_id": "calderdale",
+      "room_name": "Ceremony Room",
+      "building_name": "Spring Hall Mansion",
+      "address": "Spring Hall Mansion, Huddersfield Road",
+      "postcode": "HX3 0AQ",
+      "nearest_station": null,
+      "capacity_total": 48,
+      "capacity_source_snippet": "Guest capacity*: 48. (number of guests who can attend includes anyone you invite ... and witnesses)",
+      "capacity_includes": "guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Calderdale Register Office / .\t£68.50 (fee up to 31st March 2026) / .\t£124.50 (from 1st April 2026, October to April)\t£124.50 (from 1st April 2026, May to September). Our ceremony fees include: The cost of one marriage or partnership certificate. A non-refundable £50 booking fee.",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-register-office-fee-34051523",
+      "room_id": "calderdale-room-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "124.5",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for October to April: Monday to Wednesday: £260",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-monday-to-wednesday-5d2e0d48",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for October to April: Thursday and Friday: £340",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-thursday-and-friday-a0916dfe",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Thursday and Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for October to April: Saturday: £400",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-saturday-c70ddbc1",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for May to September: Monday to Wednesday: £280",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-monday-to-wednesday-cb27afc8",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for May to September: Thursday and Friday: £370",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-thursday-and-friday-4f553592",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Thursday and Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Spring Hall Ceremony Room: Fee from 1st April 2026 for May to September: Saturday: £450",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-room-ceremony-room-saturday-23bc15ae",
+      "room_id": "calderdale-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "The booking fee must be paid upfront when you book and cannot be refunded. The full balance must be paid no later than one month before the date of the ceremony.",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-booking-terms",
+      "authority_id": "calderdale",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee (included in the ceremony fee)",
+      "balance_due_rule": "full balance no later than one month before the ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for October to April: Monday to Wednesday: £570",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-monday-to-wednesday-d8f9e347",
+      "authority_id": "calderdale",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "570",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for October to April: Thursday and Friday: £625",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-thursday-and-friday-6a003e28",
+      "authority_id": "calderdale",
+      "day_type": "Thursday and Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for October to April: Saturday: £700",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-saturday-3b6c5db6",
+      "authority_id": "calderdale",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for October to April: Sundays and Bank Holidays: £750",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-sundays-and-bank-holidays-6327d75d",
+      "authority_id": "calderdale",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for October to April: Christmas Eve, New Year's Eve and Valentine's Day: £750",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-christmas-eve-new-year-s-eve-and-valentine-s-day-a6d3a4d5",
+      "authority_id": "calderdale",
+      "day_type": "Christmas Eve, New Year's Eve and Valentine's Day",
+      "day_type_normalised": null,
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for October to April",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for May to September: Monday to Wednesday: £600",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-monday-to-wednesday-de39f677",
+      "authority_id": "calderdale",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for May to September: Thursday and Friday: £650",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-thursday-and-friday-e9a8486b",
+      "authority_id": "calderdale",
+      "day_type": "Thursday and Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for May to September: Saturday: £725",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-saturday-4708ad61",
+      "authority_id": "calderdale",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees",
+      "source_snippet": "Approved venues (such as a hotel). Fee from 1st April 2026 for May to September: Sundays and Bank Holidays: £800",
+      "fetched_at": "2026-12-23T16:31:58.624143Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "calderdale-approved-venue-sundays-and-bank-holidays-a943f16f",
+      "authority_id": "calderdale",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": "one marriage or partnership certificate and a non-refundable £50 booking fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee from 1st April 2026 for May to September",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Register Office' enriched with fields from https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/spring-hall-mansion",
+    "room 'Ceremony Room' enriched with fields from https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/spring-hall-mansion"
+  ]
+}

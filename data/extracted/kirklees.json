@@ -1,0 +1,578 @@
+{
+  "authority_id": "kirklees",
+  "extracted_at": "2026-12-23T16:59:07.458506+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 6,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.kirklees.gov.uk/registeroffices",
+      "final_url": "https://www.kirklees.gov.uk/beta/register-offices/register-offices.aspx",
+      "fetched_at": "2026-12-23T16:32:22.598317+00:00",
+      "relative_path": "kirklees/2026-12-23/registration_service-registeroffices-5887e51a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6f22cf1feea27e72851c117024f0f4a52f7ae722120c1cf36e8d59a970c5cc0f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "final_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "fetched_at": "2026-12-23T16:32:25.443292+00:00",
+      "relative_path": "kirklees/2026-12-23/fees_page-beta-register-offices-registrars-fees-aspx-0d090474.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e579dd7bc15d24641f62e21168e78f410e49ee8a6efc8a690f7683ac0b481711"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx",
+      "final_url": "https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx",
+      "fetched_at": "2026-12-23T16:32:27.465650+00:00",
+      "relative_path": "kirklees/2026-12-23/fees_page-beta-weddings-fees-how-to-pay-aspx-924ea285.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2903b993c2cb3aced09b0521b591c221a4e9bc0e017ae0aaaa0c3c6fa8be2252"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx",
+      "final_url": "https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx",
+      "fetched_at": "2026-12-23T16:32:30.487502+00:00",
+      "relative_path": "kirklees/2026-12-23/info_page-beta-weddings-town-halls-aspx-50355e17.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "463b47ef0a240a8fadc6c4af61f051f4e43126e7d7d7495cb7e66b1be6ffbfb6"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.kirklees.gov.uk/beta/weddings/simple-ceremony.aspx",
+      "final_url": "https://www.kirklees.gov.uk/beta/weddings/simple-ceremony.aspx",
+      "fetched_at": "2026-12-23T16:32:31.786513+00:00",
+      "relative_path": "kirklees/2026-12-23/info_page-beta-weddings-simple-ceremony-aspx-455be040.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "aa0a5ebf0f130e2381aa213cdcbb540755989c837d1a920ce70936a49de2ef4f"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx",
+      "final_url": "https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx",
+      "fetched_at": "2026-12-23T16:32:33.543900+00:00",
+      "relative_path": "kirklees/2026-12-23/info_page-beta-weddings-express-ceremony-aspx-37b8f7ba.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b7d48a17bd2827352e4537a73465db8769cb3ec9fba388c1f8d2b9cd916f3e58"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-huddersfield-town-hall",
+      "authority_id": "kirklees",
+      "room_name": "Ceremony Room, Huddersfield Town Hall",
+      "building_name": "Huddersfield Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "The Ceremony Room (holds up to 30 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-dewsbury-town-hall",
+      "authority_id": "kirklees",
+      "room_name": "Ceremony Room, Dewsbury Town Hall",
+      "building_name": "Dewsbury Town Hall",
+      "address": null,
+      "postcode": "WF12 8DG",
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "The Ceremony Room (holds up to 30 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Dewsbury Town Hall: limited availability during restoration work after flooding and roof damage; ceremonies may move to another room in the Town Hall."
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx",
+      "source_snippet": "Express ceremonies take place in the register office, a working office within the Civic Centre. They are available from Tuesday to Friday, and attendance is restricted to the couple and their witnesses. You may choose to exchange rings; however, readings, music, photography, and other personalised elements are not permitted.",
+      "fetched_at": "2026-12-23T16:32:33.543900Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-register-office-express-ceremony",
+      "authority_id": "kirklees",
+      "room_name": "Register Office (express ceremony)",
+      "building_name": "Kirklees Register Office, Civic Centre",
+      "address": null,
+      "postcode": "HD1 2NF",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "attendance is restricted to the couple and their witnesses",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday to Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Monday (Morning with 2 witnesses only and no guests)\t£62.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-huddersfield-town-hall-monday-morning-with-2-witnesses-only-and-de1b5bca-1936f6cf",
+      "room_id": "kirklees-room-ceremony-room-huddersfield-town-hall",
+      "day_type": "Monday (Morning with 2 witnesses only and no guests)",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "simple ceremony, 2 witnesses only and no guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Monday (Afternoon) and Thursday\t£240.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-huddersfield-town-hall-monday-afternoon-and-thursday-981fc190",
+      "room_id": "kirklees-room-ceremony-room-huddersfield-town-hall",
+      "day_type": "Monday (Afternoon) and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Friday and Saturday\t£385.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-huddersfield-town-hall-friday-and-saturday-5dad5577",
+      "room_id": "kirklees-room-ceremony-room-huddersfield-town-hall",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Monday (Morning with 2 witnesses only and no guests)\t£62.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-dewsbury-town-hall-monday-morning-with-2-witnesses-only-and-no-guests-7a1d3dd1",
+      "room_id": "kirklees-room-ceremony-room-dewsbury-town-hall",
+      "day_type": "Monday (Morning with 2 witnesses only and no guests)",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": "simple ceremony, 2 witnesses only and no guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Monday (Afternoon) and Thursday\t£240.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-dewsbury-town-hall-monday-afternoon-and-thursday-fe5170c0",
+      "room_id": "kirklees-room-ceremony-room-dewsbury-town-hall",
+      "day_type": "Monday (Afternoon) and Thursday",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "The Ceremony Room (holds up to 30 guests) at Dewsbury and Huddersfield Town Halls: Friday and Saturday\t£385.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-dewsbury-town-hall-friday-and-saturday-bc2494cb",
+      "room_id": "kirklees-room-ceremony-room-dewsbury-town-hall",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/weddings/simple-ceremony.aspx",
+      "source_snippet": "Our simple ceremonies take place in our ceremony room at Huddersfield Town Hall on Monday mornings, excluding bank holidays, with ceremonies at 10am and 11am. The cost for these ceremonies is currently £62",
+      "fetched_at": "2026-12-23T16:32:31.786513Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-ceremony-room-huddersfield-town-hall-monday-mornings-excluding-bank-holidays-c8a1c3f1",
+      "room_id": "kirklees-room-ceremony-room-huddersfield-town-hall",
+      "day_type": "Monday mornings, excluding bank holidays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "10am and 11am",
+      "includes": "simple ceremony, 2 witnesses only and no guests",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx",
+      "source_snippet": "The cost for these ceremonies is: Tuesday to Thursday: £240",
+      "fetched_at": "2026-12-23T16:32:33.543900Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-register-office-express-ceremony-tuesday-to-thursday-2b21c8e7",
+      "room_id": "kirklees-room-register-office-express-ceremony",
+      "day_type": "Tuesday to Thursday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx",
+      "source_snippet": "The cost for these ceremonies is: Friday: £385",
+      "fetched_at": "2026-12-23T16:32:33.543900Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-room-register-office-express-ceremony-friday-99210659",
+      "room_id": "kirklees-room-register-office-express-ceremony",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "To make a booking for a ceremony in Kirklees there is a non-refundable fee of £60.00. Any changes to a booking incur a £60.00 administration fee.",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-booking-terms",
+      "authority_id": "kirklees",
+      "deposit_gbp_or_pct": "£60 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "60",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "Monday to Thursday 10am to 6pm\t£525.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-approved-venue-monday-to-thursday-10am-to-6pm-be0ac4fa",
+      "authority_id": "kirklees",
+      "day_type": "Monday to Thursday 10am to 6pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "525",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "Friday 10am-6pm\t£575.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-approved-venue-friday-10am-6pm-ad3486e3",
+      "authority_id": "kirklees",
+      "day_type": "Friday 10am-6pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "575",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx",
+      "source_snippet": "Saturday, Sunday and Bank Holidays 10am-6pm\t£600.00",
+      "fetched_at": "2026-12-23T16:32:25.443292Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "kirklees-approved-venue-saturday-sunday-and-bank-holidays-10am-6pm-65927e44",
+      "authority_id": "kirklees",
+      "day_type": "Saturday, Sunday and Bank Holidays 10am-6pm",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "600",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday (Morning with 2 witnesses only and no guests)' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday (Afternoon) and Thursday' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday (Morning with 2 witnesses only and no guests)' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday (Afternoon) and Thursday' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday and Saturday' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday 10am to 6pm': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday 10am-6pm': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday, Sunday and Bank Holidays 10am-6pm': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "room 'Ceremony Room, Huddersfield Town Hall': 'capacity_source_snippet' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('The Ceremony Room (holds up to 30 guests)') and https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx ('Holds up to 30 guests for standard ceremonies'); kept the first value",
+    "room 'Ceremony Room, Dewsbury Town Hall': 'capacity_source_snippet' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('The Ceremony Room (holds up to 30 guests)') and https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx ('Holds up to 30 guests for standard ceremonies'); kept the first value",
+    "fee 'Monday (Morning with 2 witnesses only and no guests)' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-huddersfield-town-hall-monday-morning-with-2-witnesses-only-and-de1b5bca-1936f6cf skipped",
+    "fee 'Monday (Afternoon) and Thursday' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-huddersfield-town-hall-monday-afternoon-and-thursday-981fc190 skipped",
+    "fee 'Friday and Saturday' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-huddersfield-town-hall-friday-and-saturday-5dad5577 skipped",
+    "fee 'Monday (Morning with 2 witnesses only and no guests)' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-dewsbury-town-hall-monday-morning-with-2-witnesses-only-and-no-guests-7a1d3dd1 skipped",
+    "fee 'Monday (Afternoon) and Thursday' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-dewsbury-town-hall-monday-afternoon-and-thursday-fe5170c0 skipped",
+    "fee 'Friday and Saturday' for 'Ceremony Room, Dewsbury Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee kirklees-room-ceremony-room-dewsbury-town-hall-friday-and-saturday-bc2494cb skipped",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate booking terms from https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx; kept the existing record",
+    "room 'Ceremony Room, Huddersfield Town Hall': 'capacity_total' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx (30) and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx (32); kept the first value",
+    "room 'Ceremony Room, Huddersfield Town Hall': 'capacity_source_snippet' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('The Ceremony Room (holds up to 30 guests)') and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx ('spacious enough to seat 30 guests as well as the wedding couple'); kept the first value",
+    "room 'Ceremony Room, Huddersfield Town Hall': 'capacity_includes' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('guests') and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx ('30 guests and the couple'); kept the first value",
+    "room 'Ceremony Room, Huddersfield Town Hall' enriched with fields from https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx",
+    "room 'Ceremony Room, Dewsbury Town Hall': 'capacity_total' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx (30) and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx (32); kept the first value",
+    "room 'Ceremony Room, Dewsbury Town Hall': 'capacity_source_snippet' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('The Ceremony Room (holds up to 30 guests)') and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx ('spacious enough to seat 30 guests as well as the wedding couple'); kept the first value",
+    "room 'Ceremony Room, Dewsbury Town Hall': 'capacity_includes' differs between https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx ('guests') and https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx ('30 guests and the couple'); kept the first value",
+    "room 'Ceremony Room, Dewsbury Town Hall' enriched with fields from https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx",
+    "fee 'Monday mornings, excluding bank holidays' for 'Ceremony Room, Huddersfield Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Tuesday to Thursday' for 'Register Office (express ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Register Office (express ceremony)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

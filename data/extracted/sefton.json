@@ -1,0 +1,659 @@
+{
+  "authority_id": "sefton",
+  "extracted_at": "2026-12-23T16:55:55.520712+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.sefton.gov.uk/births-marriages-and-deaths/register-offices-in-sefton/",
+      "final_url": "https://www.sefton.gov.uk/births-marriages-and-deaths/register-offices-in-sefton/",
+      "fetched_at": "2026-12-23T16:30:51.009271+00:00",
+      "relative_path": "sefton/2026-12-23/registration_service-births-marriages-and-deaths-register-offices-in-sefton-a88d7981.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "27bddab2afdd52d5e4dec95965e9e1ea8fbf0424b4577af69afd08f3dc3a4397"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "final_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "fetched_at": "2026-12-23T16:30:53.192029+00:00",
+      "relative_path": "sefton/2026-12-23/fees_page-births-marriages-and-deaths-getting-married-4587c519.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2918a2a229452b3f54c985d9486254078d533c85ee0108f352300e8eed81e424"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Southport Town Hall has two classically decorated rooms which are licensed for civil ceremonies. The Council Chamber holds up to 64 people and the Ante Room holds up to 20 people.",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-southport",
+      "authority_id": "sefton",
+      "room_name": "Council Chamber, Southport",
+      "building_name": "Southport Town Hall",
+      "address": "Town Hall, Corporation Street, Southport",
+      "postcode": "PR8 1DA",
+      "nearest_station": null,
+      "capacity_total": 64,
+      "capacity_source_snippet": "The Council Chamber holds up to 64 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "The Council Chamber holds up to 64 people and the Ante Room holds up to 20 people. Basic statutory ceremony – Monday to Friday at 9:30am only in the Ante Room at Southport Town Hall",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-ante-room-southport",
+      "authority_id": "sefton",
+      "room_name": "Ante Room, Southport",
+      "building_name": "Southport Town Hall",
+      "address": "Town Hall, Corporation Street, Southport",
+      "postcode": "PR8 1DA",
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "the Ante Room holds up to 20 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Waterloo Town Hall has two tastefully decorated rooms which are licenced for civil ceremonies. The Council Chamber holds up to 64 people and the Mayor's Parlour holds up to 20 people. Crosby Town Hall – Council Chamber (62 guests) or Mayors Parlour (18 guests)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-crosby",
+      "authority_id": "sefton",
+      "room_name": "Council Chamber, Crosby",
+      "building_name": "Crosby Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 64,
+      "capacity_source_snippet": "The Council Chamber holds up to 64 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "The Council Chamber holds up to 64 people and the Mayor's Parlour holds up to 20 people. Crosby Town Hall – Council Chamber (62 guests) or Mayors Parlour (18 guests)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-mayor-s-parlour-crosby",
+      "authority_id": "sefton",
+      "room_name": "Mayor's Parlour, Crosby",
+      "building_name": "Crosby Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "the Mayor's Parlour holds up to 20 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Basic statutory ceremony – Monday to Friday at 9:30am only in the Ante Room at Southport Town Hall or Monday, Wednesday, Friday at 9:30am in the Mayors Parlour at Crosby Town Hall (8 guests)\t£74.50 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-ante-room-southport-monday-to-friday-at-9-30am-only-f74f008d",
+      "room_id": "sefton-room-ante-room-southport",
+      "day_type": "Monday to Friday at 9:30am only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9:30am",
+      "includes": "Basic statutory ceremony; includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Basic statutory ceremony – Monday to Friday at 9:30am only in the Ante Room at Southport Town Hall or Monday, Wednesday, Friday at 9:30am in the Mayors Parlour at Crosby Town Hall (8 guests)\t£74.50 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-mayor-s-parlour-crosby-monday-wednesday-friday-at-9-30am-024b505e",
+      "room_id": "sefton-room-mayor-s-parlour-crosby",
+      "day_type": "Monday, Wednesday, Friday at 9:30am",
+      "day_type_normalised": [
+        "monday",
+        "wednesday",
+        "friday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "9:30am",
+      "includes": "Basic statutory ceremony; includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Southport Town Hall – Council Chamber (62 guests) or Ante Room (18 guests) / Monday to Thursday between 10am and 3:30pm\t£280.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-southport-monday-to-thursday-between-10am-and-3-30pm-21cbc928",
+      "room_id": "sefton-room-council-chamber-southport",
+      "day_type": "Monday to Thursday between 10am and 3:30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "280",
+      "time_band": "between 10am and 3:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Southport Town Hall – Council Chamber (62 guests) or Ante Room (18 guests) / Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon\t£320.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-southport-friday-between-10am-and-3-30pm-saturday-9am-10am-11am-12noon-36f459bf",
+      "room_id": "sefton-room-council-chamber-southport",
+      "day_type": "Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Southport Town Hall – Council Chamber (62 guests) or Ante Room (18 guests) / Monday to Thursday between 10am and 3:30pm\t£280.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-ante-room-southport-monday-to-thursday-between-10am-and-3-30pm-753468d0",
+      "room_id": "sefton-room-ante-room-southport",
+      "day_type": "Monday to Thursday between 10am and 3:30pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "280",
+      "time_band": "between 10am and 3:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Southport Town Hall – Council Chamber (62 guests) or Ante Room (18 guests) / Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon\t£320.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-ante-room-southport-friday-between-10am-and-3-30pm-saturday-9am-10am-11am-12noon-c78ce6fb",
+      "room_id": "sefton-room-ante-room-southport",
+      "day_type": "Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Crosby Town Hall – Council Chamber or Mayors Parlour / Monday and Wednesday between 10am and 3:30pm\t£280.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-crosby-monday-and-wednesday-between-10am-and-3-30pm-9a508e31",
+      "room_id": "sefton-room-council-chamber-crosby",
+      "day_type": "Monday and Wednesday between 10am and 3:30pm",
+      "day_type_normalised": [
+        "monday",
+        "wednesday"
+      ],
+      "amount_gbp": "280",
+      "time_band": "between 10am and 3:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Crosby Town Hall – Council Chamber (62 guests) or Mayors Parlour (18 guests) / Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon\t£320.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-council-chamber-crosby-friday-between-10am-and-3-30pm-saturday-9am-10am-11am-12noon-726d08a9",
+      "room_id": "sefton-room-council-chamber-crosby",
+      "day_type": "Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Crosby Town Hall – Council Chamber or Mayors Parlour / Monday and Wednesday between 10am and 3:30pm\t£280.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-mayor-s-parlour-crosby-monday-and-wednesday-between-10am-and-3-30pm-b4a53c13",
+      "room_id": "sefton-room-mayor-s-parlour-crosby",
+      "day_type": "Monday and Wednesday between 10am and 3:30pm",
+      "day_type_normalised": [
+        "monday",
+        "wednesday"
+      ],
+      "amount_gbp": "280",
+      "time_band": "between 10am and 3:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Crosby Town Hall – Council Chamber (62 guests) or Mayors Parlour (18 guests) / Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon\t£320.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-room-mayor-s-parlour-crosby-friday-between-10am-and-3-30pm-saturday-9am-10am-11am-12noon-2245303f",
+      "room_id": "sefton-room-mayor-s-parlour-crosby",
+      "day_type": "Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Ceremony booking fee (payable for all civil ceremonies in Sefton, in addition to notice and ceremony fees). Payable at the time of booking (one change allowed or additional booking fee paid)\t£57.00",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-booking-terms",
+      "authority_id": "sefton",
+      "deposit_gbp_or_pct": "£57 ceremony booking fee, in addition to the ceremony fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Monday to Thursday (up to 4.30pm)\t£450.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-monday-to-thursday-up-to-4-30pm-2df3db6f",
+      "authority_id": "sefton",
+      "day_type": "Monday to Thursday (up to 4.30pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "up to 4.30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Monday to Thursday (17:00 to 18:30pm)\t£530.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-monday-to-thursday-17-00-to-18-30pm-316c8e1c",
+      "authority_id": "sefton",
+      "day_type": "Monday to Thursday (17:00 to 18:30pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "530",
+      "time_band": "17:00 to 18:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Friday and Saturday (up to 4.30pm)\t£530.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-friday-and-saturday-up-to-4-30pm-8005653e",
+      "authority_id": "sefton",
+      "day_type": "Friday and Saturday (up to 4.30pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "530",
+      "time_band": "up to 4.30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Friday and Saturday (17:00 to 18:30pm)\t£650.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-friday-and-saturday-17-00-to-18-30pm-aa142594",
+      "authority_id": "sefton",
+      "day_type": "Friday and Saturday (17:00 to 18:30pm)",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": "17:00 to 18:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Sunday and Bank Holidays (up to 4.30pm)\t£650.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-sunday-and-bank-holidays-up-to-4-30pm-4364a808",
+      "authority_id": "sefton",
+      "day_type": "Sunday and Bank Holidays (up to 4.30pm)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "650",
+      "time_band": "up to 4.30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/",
+      "source_snippet": "Sunday and Bank Holidays (17:00 to 18:30pm)\t£760.00 (includes one certificate)",
+      "fetched_at": "2026-12-23T16:30:53.192029Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sefton-approved-venue-sunday-and-bank-holidays-17-00-to-18-30pm-05c9fbd6",
+      "authority_id": "sefton",
+      "day_type": "Sunday and Bank Holidays (17:00 to 18:30pm)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "760",
+      "time_band": "17:00 to 18:30pm",
+      "includes": "includes one certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Friday at 9:30am only' for 'Ante Room, Southport': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday, Wednesday, Friday at 9:30am' for 'Mayor's Parlour, Crosby': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday between 10am and 3:30pm' for 'Council Chamber, Southport': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon' for 'Council Chamber, Southport': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday between 10am and 3:30pm' for 'Ante Room, Southport': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon' for 'Ante Room, Southport': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday and Wednesday between 10am and 3:30pm' for 'Council Chamber, Crosby': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon' for 'Council Chamber, Crosby': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday and Wednesday between 10am and 3:30pm' for 'Mayor's Parlour, Crosby': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday – between 10am and 3:30pm / Saturday – 9am; 10am; 11am; 12noon' for 'Mayor's Parlour, Crosby': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday (up to 4.30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday (17:00 to 18:30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday and Saturday (up to 4.30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday and Saturday (17:00 to 18:30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and Bank Holidays (up to 4.30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and Bank Holidays (17:00 to 18:30pm)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

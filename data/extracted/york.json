@@ -1,0 +1,357 @@
+{
+  "authority_id": "york",
+  "extracted_at": "2026-12-23T17:01:21.350472+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages",
+      "final_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages",
+      "fetched_at": "2026-12-23T16:34:27.354363+00:00",
+      "relative_path": "york/2026-12-23/registration_service-civil-partnerships-marriages-cece4947.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "228124687e22b46057a69cf779db23d650509c7eb6149168b942ace37ec09ade"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "final_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "fetched_at": "2026-12-23T16:34:29.559086+00:00",
+      "relative_path": "york/2026-12-23/fees_page-civil-partnerships-marriages-ceremony-fees-6e069c1b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "eac81be93906ce57a454b79df8a787076a34af0c8bd5f80d0927d5d2c159e90f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://york.gov.uk/RegisterOfficeFees",
+      "final_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "fetched_at": "2026-12-23T16:34:31.536609+00:00",
+      "relative_path": "york/2026-12-23/fees_page-registerofficefees-964f2f95.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "eac81be93906ce57a454b79df8a787076a34af0c8bd5f80d0927d5d2c159e90f"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in York Register Office - 2 witnesses only / (limited availability)\t£62.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-york-register-office",
+      "authority_id": "york",
+      "room_name": "York Register Office",
+      "building_name": "York Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "2 witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in the Bootham Suite - up to 50 guests",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-bootham-suite",
+      "authority_id": "york",
+      "room_name": "Bootham Suite",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "the Bootham Suite - up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in York Register Office - 2 witnesses only / (limited availability)\t£62.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-york-register-office-limited-availability-c5dd8ace",
+      "room_id": "york-room-york-register-office",
+      "day_type": "limited availability",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in the Bootham Suite - up to 50 guests / (Monday to Wednesday)\t£345.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-bootham-suite-monday-to-wednesday-8930e34c",
+      "room_id": "york-room-bootham-suite",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in the Bootham Suite - up to 50 guests / (Thursday to Saturday)\t£468.50",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-bootham-suite-thursday-to-saturday-5ae5d6e4",
+      "room_id": "york-room-bootham-suite",
+      "day_type": "Thursday to Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "468.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony in the Bootham Suite - up to 50 guests / (Sundays and Bank Holidays)\t£515.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-room-bootham-suite-sundays-and-bank-holidays-b330a570",
+      "room_id": "york-room-bootham-suite",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "515",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "a non-refundable deposit of £50. The £50 deposit is deductible from your final balance. If you decide to move your ceremony date the deposit can move to your new date. £46.00 per change",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-booking-terms",
+      "authority_id": "york",
+      "deposit_gbp_or_pct": "£50 non-refundable deposit, deducted from the final balance",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "46",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony at an approved venue / (Monday to Wednesday)\t£710.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-approved-venue-monday-to-wednesday-3aa9583e",
+      "authority_id": "york",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "710",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony at an approved venue / (Thursday to Saturday)\t£807.50",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-approved-venue-thursday-to-saturday-48236e7d",
+      "authority_id": "york",
+      "day_type": "Thursday to Saturday",
+      "day_type_normalised": [
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "807.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees",
+      "source_snippet": "Marriage or civil partnership ceremony at an approved venue / (Sundays and Bank Holidays)\t£868.00",
+      "fetched_at": "2026-12-23T16:34:29.559086Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "york-approved-venue-sundays-and-bank-holidays-a507e226",
+      "authority_id": "york",
+      "day_type": "Sundays and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "868",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'limited availability' for 'York Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Wednesday' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Thursday to Saturday' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sundays and Bank Holidays' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Wednesday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Thursday to Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sundays and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'limited availability' for 'York Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee york-room-york-register-office-limited-availability-c5dd8ace skipped",
+    "fee 'Monday to Wednesday' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee york-room-bootham-suite-monday-to-wednesday-8930e34c skipped",
+    "fee 'Thursday to Saturday' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee york-room-bootham-suite-thursday-to-saturday-5ae5d6e4 skipped",
+    "fee 'Sundays and Bank Holidays' for 'Bootham Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee york-room-bootham-suite-sundays-and-bank-holidays-b330a570 skipped",
+    "approved-venue registrar fee 'Monday to Wednesday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate approved-venue fee york-approved-venue-monday-to-wednesday-3aa9583e skipped",
+    "approved-venue registrar fee 'Thursday to Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate approved-venue fee york-approved-venue-thursday-to-saturday-48236e7d skipped",
+    "approved-venue registrar fee 'Sundays and Bank Holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate approved-venue fee york-approved-venue-sundays-and-bank-holidays-a507e226 skipped",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate booking terms from https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees; kept the existing record"
+  ]
+}

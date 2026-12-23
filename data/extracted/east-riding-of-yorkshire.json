@@ -1,0 +1,1072 @@
+{
+  "authority_id": "east-riding-of-yorkshire",
+  "extracted_at": "2026-12-23T16:58:45.795809+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.eastriding.gov.uk/living/marriage-and-civil-partnerships/marriages/",
+      "final_url": "https://www.eastriding.gov.uk/living/marriage-and-civil-partnerships/marriages/",
+      "fetched_at": "2026-12-23T16:32:02.682863+00:00",
+      "relative_path": "east-riding-of-yorkshire/2026-12-23/registration_service-living-marriage-and-civil-partnerships-marriages-cb0d8ad3.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "63f287df8502abaac9599c9dc12f08d1fb963481e0a36edfed2a8d0f03e8f7a2"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees",
+      "final_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "fetched_at": "2026-12-23T16:32:05.111982+00:00",
+      "relative_path": "east-riding-of-yorkshire/2026-12-23/fees_page-all-ceremonies-fees-4e1d4aab.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6f83a9fc7af285563d7e3ccc432be41fe5cbd92e159e25a13c665ba8b7be2084"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.eastridingceremonies.co.uk/weddings-and-civil-partnerships/wedding-ceremonies",
+      "final_url": "https://www.eastridingceremonies.co.uk/weddings-and-civil-partnerships/wedding-ceremonies/",
+      "fetched_at": "2026-12-23T16:32:07.605990+00:00",
+      "relative_path": "east-riding-of-yorkshire/2026-12-23/info_page-weddings-and-civil-partnerships-wedding-ceremonies-d528c586.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "713c2d974a1fa3b4980feda0e47001682b1090fb580dda4cf323d11ca4e325d0"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week: Local authority venue. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Beverley Registration Office ceremony room",
+      "building_name": "Beverley Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week: Local authority venue. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Bridlington Registration Office ceremony room",
+      "building_name": "Bridlington Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week: Local authority venue. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Cottingham Registration Office ceremony room",
+      "building_name": "Cottingham Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week: Local authority venue. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Goole Registration Office ceremony room",
+      "building_name": "Goole Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week: The Old Library, Champney Treasure House",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "The Old Library, Champney Treasure House",
+      "building_name": "Treasure House, Beverley",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "East Riding of Yorkshire Register Office, Beverley (One Wednesday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-register-office-statutory-ceremony",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Beverley Register Office statutory ceremony",
+      "building_name": "East Riding of Yorkshire Register Office, Beverley",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "One Wednesday morning per month"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Register Office Style Ceremony, Bridlington (One Monday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Bridlington register office style ceremony",
+      "building_name": "Bridlington Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "One Monday morning per month"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Register Office Style Ceremony, Goole, (One Tuesday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-register-office-style-ceremony",
+      "authority_id": "east-riding-of-yorkshire",
+      "room_name": "Goole register office style ceremony",
+      "building_name": "Goole Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "One Tuesday morning per month"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Monday - Thursday\t£238. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room-monday-thursday-626c0196",
+      "room_id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "238",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Friday\t£311. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room-friday-e3445b0a",
+      "room_id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "311",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Saturday\t£383. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room-saturday-20745182",
+      "room_id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "383",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Sunday/Bank holiday\t£492. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room-sunday-bank-holiday-562dfcff",
+      "room_id": "east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "492",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Monday - Thursday\t£238. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room-monday-thursday-577cc581",
+      "room_id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "238",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Friday\t£311. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room-friday-e77d29ce",
+      "room_id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "311",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Saturday\t£383. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room-saturday-ef76f084",
+      "room_id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "383",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Sunday/Bank holiday\t£492. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room-sunday-bank-holiday-04863b11",
+      "room_id": "east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "492",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Monday - Thursday\t£238. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room-monday-thursday-92e88bd6",
+      "room_id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "238",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Friday\t£311. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room-friday-100e2fa9",
+      "room_id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "311",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Saturday\t£383. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room-saturday-01b0c633",
+      "room_id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "383",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Sunday/Bank holiday\t£492. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room-sunday-bank-holiday-11f3e5ec",
+      "room_id": "east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "492",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Monday - Thursday\t£238. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room-monday-thursday-03723327",
+      "room_id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "238",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Friday\t£311. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room-friday-088cf508",
+      "room_id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "311",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Saturday\t£383. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room-saturday-7fd23b76",
+      "room_id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "383",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Local authority venue: Sunday/Bank holiday\t£492. Local authority venues are our registration offices, located in Beverley, Bridlington, Cottingham and Goole.",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room-sunday-bank-holiday-1d513a13",
+      "room_id": "east-riding-of-yorkshire-room-goole-registration-office-ceremony-room",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "492",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / The Old Library, Champney Treasure House: Monday - Thursday\t£300",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house-monday-thursday-357e40c7",
+      "room_id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / The Old Library, Champney Treasure House: Friday\t£367",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house-friday-7dbe91f0",
+      "room_id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "367",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / The Old Library, Champney Treasure House: Saturday\t£476",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house-saturday-6cad4f47",
+      "room_id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "476",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / The Old Library, Champney Treasure House: Sunday/Bank holiday\t£523",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house-sunday-bank-holiday-ac650230",
+      "room_id": "east-riding-of-yorkshire-room-the-old-library-champney-treasure-house",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "523",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "East Riding of Yorkshire Register Office, Beverley (One Wednesday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-beverley-register-office-statutory-ceremony-one-wednesday-mor-5dc9893d-889a7718",
+      "room_id": "east-riding-of-yorkshire-room-beverley-register-office-statutory-ceremony",
+      "day_type": "One Wednesday morning per month",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Register Office Style Ceremony, Bridlington (One Monday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony-one-monday-morning-ff0f0e75-5f3c0328",
+      "room_id": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony",
+      "day_type": "One Monday morning per month",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Register Office Style Ceremony, Goole, (One Tuesday morning per month)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-room-goole-register-office-style-ceremony-one-tuesday-morning-per-month-77ed4692",
+      "room_id": "east-riding-of-yorkshire-room-goole-register-office-style-ceremony",
+      "day_type": "One Tuesday morning per month",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Booking deposit - local authority venue / £25 refundable if cancelled\t£100. Ceremony amendment fee (charged per change)\t£62",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-booking-terms",
+      "authority_id": "east-riding-of-yorkshire",
+      "deposit_gbp_or_pct": "£100 booking deposit for a council venue (£25 refundable if cancelled)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "62",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Approved venue (e.g. hotel): Monday - Thursday\t£512",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-approved-venue-monday-thursday-53a0aaea",
+      "authority_id": "east-riding-of-yorkshire",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "512",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Approved venue (e.g. hotel): Friday\t£564",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-approved-venue-friday-2cd770da",
+      "authority_id": "east-riding-of-yorkshire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "564",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Approved venue (e.g. hotel): Saturday\t£637",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-approved-venue-saturday-68162813",
+      "authority_id": "east-riding-of-yorkshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "637",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.eastridingceremonies.co.uk/all-ceremonies/fees/",
+      "source_snippet": "Ceremony venues – fee by day of week. Day / Approved venue (e.g. hotel): Sunday/Bank holiday\t£693",
+      "fetched_at": "2026-12-23T16:32:05.111982Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-riding-of-yorkshire-approved-venue-sunday-bank-holiday-cc6f4386",
+      "authority_id": "east-riding-of-yorkshire",
+      "day_type": "Sunday/Bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "693",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fee / from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

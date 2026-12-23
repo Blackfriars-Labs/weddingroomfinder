@@ -1,0 +1,39 @@
+{
+  "authority_id": "halton",
+  "extracted_at": "2026-12-23T16:54:27.300318+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.halton.gov.uk/births-marriages-deaths-and-citizenship",
+      "final_url": "https://www.halton.gov.uk/births-marriages-deaths-and-citizenship",
+      "fetched_at": "2026-12-23T16:30:02.757407+00:00",
+      "relative_path": "halton/2026-12-23/registration_service-births-marriages-deaths-and-citizenship-3961fb5e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ded14053a1f719742eb5808dca96e6cacc7640137602641f27cca3fa976ad13c"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.halton.gov.uk/births-marriages-deaths-and-citizenship/halton-registration-service-service-standards",
+      "final_url": "https://www.halton.gov.uk/births-marriages-deaths-and-citizenship/halton-registration-service-service-standards",
+      "fetched_at": "2026-12-23T16:30:05.425332+00:00",
+      "relative_path": "halton/2026-12-23/info_page-births-marriages-deaths-and-citizenship-halton-registration--dca1f88e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8b3662f95ed4edc058dbb98e36629150962310a897a13f577a206479183e7e59"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

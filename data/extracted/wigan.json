@@ -1,0 +1,1205 @@
+{
+  "authority_id": "wigan",
+  "extracted_at": "2026-12-23T16:56:50.901708+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Plan-your-ceremony.aspx",
+      "final_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Plan-your-ceremony.aspx",
+      "fetched_at": "2026-12-23T16:31:29.524420+00:00",
+      "relative_path": "wigan/2026-12-23/registration_service-resident-births-marriage-deaths-marriages-and-civil-partners-f7945ac1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8a76cb76e8d716ae0dd05fe4e390e4c507ddd44d5bfb128f50eb4f2801918849"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "final_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "fetched_at": "2026-12-23T16:31:31.736233+00:00",
+      "relative_path": "wigan/2026-12-23/fees_page-resident-births-marriage-deaths-marriages-and-civil-partners-81acaf36.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "d5e30a41146c1dab86f11379aa48c9782404f30d105bf00650d84d32be0330a5"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Booking-and-paying-for-your-ceremony.aspx",
+      "final_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Booking-and-paying-for-your-ceremony.aspx",
+      "fetched_at": "2026-12-23T16:31:33.655477+00:00",
+      "relative_path": "wigan/2026-12-23/booking_page-resident-births-marriage-deaths-marriages-and-civil-partners-f16e0bfb.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "158255ed468ad7d36c7be09700f48bb90a9d7cbae71e27f7d0fc1279c17a4b2a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The Cotton Room, Tyldesley Library (max 25 guests)",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-cotton-room",
+      "authority_id": "wigan",
+      "room_name": "Cotton Room",
+      "building_name": "Tyldesley Library",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "(max 25 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The Colliery Suite, Tyldesley Library (max 60 guests)",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-colliery-suite",
+      "authority_id": "wigan",
+      "room_name": "Colliery Suite",
+      "building_name": "Tyldesley Library",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "(max 60 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The Lodge, Mesnes Park (max 50 guests)",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge",
+      "authority_id": "wigan",
+      "room_name": "The Lodge",
+      "building_name": "Mesnes Park",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "(max 50 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The Atrium, Wigan Town Hall (max 60 guests)",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-atrium",
+      "authority_id": "wigan",
+      "room_name": "The Atrium",
+      "building_name": "Wigan Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "(max 60 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Wigan Life Centre (max 8 guests)",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-wigan-life-centre",
+      "authority_id": "wigan",
+      "room_name": "Wigan Life Centre",
+      "building_name": "Wigan Life Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "(max 8 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Leigh Town Hall - The Mayors Parlour",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour",
+      "authority_id": "wigan",
+      "room_name": "The Mayors Parlour",
+      "building_name": "Leigh Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Leigh Town Hall - The Council Chamber",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-council-chamber",
+      "authority_id": "wigan",
+      "room_name": "The Council Chamber",
+      "building_name": "Leigh Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Cotton Room, Tyldesley Library (max 25 guests): Monday, Tuesday, Wednesday, Thursday\t£260",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-cotton-room-monday-tuesday-wednesday-thursday-940123f6",
+      "room_id": "wigan-room-cotton-room",
+      "day_type": "Monday, Tuesday, Wednesday, Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "260",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Cotton Room, Tyldesley Library (max 25 guests): Friday\t£280",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-cotton-room-friday-b05b8add",
+      "room_id": "wigan-room-cotton-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Cotton Room, Tyldesley Library (max 25 guests): Saturday\t£280",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-cotton-room-saturday-8e0899ca",
+      "room_id": "wigan-room-cotton-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Cotton Room, Tyldesley Library (max 25 guests): Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend\t£315",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-cotton-room-bank-holiday-weekends-including-the-saturday-sunday-and-monday-of-th-720a5b42-d347772c",
+      "room_id": "wigan-room-cotton-room",
+      "day_type": "Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "315",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Colliery Suite, Tyldesley Library (max 60 guests): Friday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-colliery-suite-friday-cae183e4",
+      "room_id": "wigan-room-colliery-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Colliery Suite, Tyldesley Library (max 60 guests): Saturday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-colliery-suite-saturday-0a3c8008",
+      "room_id": "wigan-room-colliery-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Colliery Suite, Tyldesley Library (max 60 guests): Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend\t£420",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-colliery-suite-bank-holiday-weekends-including-the-saturday-sunday-and-monday-of-72092b1f-6912117e",
+      "room_id": "wigan-room-colliery-suite",
+      "day_type": "Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Lodge, Mesnes Park (max 50 guests): Monday, Wednesday, Thursday\t£420",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge-monday-wednesday-thursday-a64118e8",
+      "room_id": "wigan-room-the-lodge",
+      "day_type": "Monday, Wednesday, Thursday",
+      "day_type_normalised": [
+        "monday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Lodge, Mesnes Park (max 50 guests): Friday\t£475",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge-friday-21fad16c",
+      "room_id": "wigan-room-the-lodge",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Lodge, Mesnes Park (max 50 guests): Saturday\t£475",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge-saturday-0e8bd90d",
+      "room_id": "wigan-room-the-lodge",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Lodge, Mesnes Park (max 50 guests): Sunday\t£520",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge-sunday-156c46de",
+      "room_id": "wigan-room-the-lodge",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Lodge, Mesnes Park (max 50 guests): Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend\t£550",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-lodge-bank-holiday-weekends-including-the-saturday-sunday-and-monday-of-the-1a430ce3-3fd54afd",
+      "room_id": "wigan-room-the-lodge",
+      "day_type": "Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Atrium, Wigan Town Hall (max 60 guests): Friday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-atrium-friday-6c8c5d48",
+      "room_id": "wigan-room-the-atrium",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Atrium, Wigan Town Hall (max 60 guests): Saturday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-atrium-saturday-54497ebb",
+      "room_id": "wigan-room-the-atrium",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. The Atrium, Wigan Town Hall (max 60 guests): Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend\t£415",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-atrium-bank-holiday-weekends-including-the-saturday-of-the-bank-holiday-weekend-0b660aa8",
+      "room_id": "wigan-room-the-atrium",
+      "day_type": "Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Wigan Life Centre (max 8 guests): Monday all day, Wednesday (afternoon)\t£145",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-wigan-life-centre-monday-all-day-wednesday-afternoon-3753e931",
+      "room_id": "wigan-room-wigan-life-centre",
+      "day_type": "Monday all day, Wednesday (afternoon)",
+      "day_type_normalised": [
+        "monday",
+        "wednesday"
+      ],
+      "amount_gbp": "145",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Wigan Life Centre (max 8 guests): Friday\t£170",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-wigan-life-centre-friday-6494214f",
+      "room_id": "wigan-room-wigan-life-centre",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Mayors Parlour: Monday to Thursday\t£315",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour-monday-to-thursday-0ba8176a",
+      "room_id": "wigan-room-the-mayors-parlour",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "315",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Mayors Parlour: Friday\t£330",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour-friday-cc1a79be",
+      "room_id": "wigan-room-the-mayors-parlour",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Mayors Parlour: Saturday\t£330",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour-saturday-64fc228a",
+      "room_id": "wigan-room-the-mayors-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "330",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Mayors Parlour: Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend\t£365",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour-bank-holiday-weekends-including-the-saturday-of-the-bank-holi-5d5d469a-a74bddf4",
+      "room_id": "wigan-room-the-mayors-parlour",
+      "day_type": "Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Mayors Parlour: Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve\t£365",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-mayors-parlour-premium-days-valentines-day-st-patrick-s-day-halloween-bonfir-ce14758f-b734144d",
+      "room_id": "wigan-room-the-mayors-parlour",
+      "day_type": "Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve",
+      "day_type_normalised": null,
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Council Chamber: Friday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-council-chamber-friday-eef9ef43",
+      "room_id": "wigan-room-the-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Council Chamber: Saturday\t£395",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-council-chamber-saturday-36987848",
+      "room_id": "wigan-room-the-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Council Chamber: Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend\t£415",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-council-chamber-bank-holiday-weekends-including-the-saturday-of-the-bank-hol-2d6962b3-06d5ab04",
+      "room_id": "wigan-room-the-council-chamber",
+      "day_type": "Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "The fees below is for the use of the Council venue room and registrars to attend your ceremony. Leigh Town Hall - The Council Chamber: Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve\t£415",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-the-council-chamber-premium-days-valentines-day-st-patrick-s-day-halloween-bonfi-fac53094-4347e694",
+      "room_id": "wigan-room-the-council-chamber",
+      "day_type": "Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve",
+      "day_type_normalised": null,
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "use of the Council venue room and registrars; £50 booking fee is extra",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Wigan Life Centre (max 8 guests): Wednesday (morning only)\t£56 increasing to £62 from 6th April 2026",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-room-wigan-life-centre-wednesday-morning-only-a24bb030",
+      "room_id": "wigan-room-wigan-life-centre",
+      "day_type": "Wednesday (morning only)",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning only",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": null,
+      "validity_text": "£56 increasing to £62 from 6th April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Wedding ceremony booking fee\t£50 booking fee (non-refundable) to secure your date and time. Booking amendment fee\t£35 per change. Late payment fee\t£35 (automatically applied to your outstanding balance 3 calendar months before your ceremony date",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-booking-terms",
+      "authority_id": "wigan",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee",
+      "balance_due_rule": "balance paid 3 calendar months before the ceremony (late payment fee £35)",
+      "amendment_fee_gbp": "35",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Monday to Thursday\t£520",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-monday-to-thursday-820a1131",
+      "authority_id": "wigan",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "520",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Friday\t£585",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-friday-5fa1f8ce",
+      "authority_id": "wigan",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "585",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Saturday\t£585",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-saturday-406bf4d9",
+      "authority_id": "wigan",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "585",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Sunday\t£625",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-sunday-02da3558",
+      "authority_id": "wigan",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend\t£650",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-bank-holiday-weekends-including-the-saturday-of-the-bank-holiday-weekend-8f6dc77c",
+      "authority_id": "wigan",
+      "day_type": "Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx",
+      "source_snippet": "Approved venues - fees. The following fees are for the Registrars to attend your ceremony. Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve\t£650",
+      "fetched_at": "2026-12-23T16:31:31.736233Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wigan-approved-venue-premium-days-valentines-day-st-patrick-s-day-halloween-bonfire-night-c-4e1aa20a-8062f842",
+      "authority_id": "wigan",
+      "day_type": "Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve",
+      "day_type_normalised": null,
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday, Tuesday, Wednesday, Thursday' for 'Cotton Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Cotton Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Cotton Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend' for 'Cotton Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Colliery Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Colliery Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend' for 'Colliery Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday, Wednesday, Thursday' for 'The Lodge': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'The Lodge': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'The Lodge': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday' for 'The Lodge': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday, Sunday and Monday of the Bank Holiday Weekend' for 'The Lodge': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'The Atrium': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'The Atrium': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend' for 'The Atrium': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday all day, Wednesday (afternoon)' for 'Wigan Life Centre': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Wigan Life Centre': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'The Mayors Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'The Mayors Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'The Mayors Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend' for 'The Mayors Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve' for 'The Mayors Parlour': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'The Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'The Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend' for 'The Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve' for 'The Council Chamber': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Bank Holiday Weekends including the Saturday of the Bank Holiday Weekend': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Premium Days - Valentines Day, St Patrick's Day, Halloween, Bonfire Night, Christmas Eve': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

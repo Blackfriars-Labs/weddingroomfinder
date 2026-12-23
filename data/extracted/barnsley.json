@@ -1,0 +1,1044 @@
+{
+  "authority_id": "barnsley",
+  "extracted_at": "2026-12-23T16:57:40.622502+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.barnsley.gov.uk/book-registrar",
+      "final_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/book-a-registrar-for-your-wedding-or-civil-partnership/",
+      "fetched_at": "2026-12-23T16:31:41.872560+00:00",
+      "relative_path": "barnsley/2026-12-23/registration_service-book-registrar-f91e05e1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "06958c88b3bd85a7834b08dc2f8522e1732142950a412c654ff5b9ab3d3f8a9f"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "final_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "fetched_at": "2026-12-23T16:31:44.130670+00:00",
+      "relative_path": "barnsley/2026-12-23/fees_page-services-births-deaths-and-marriages-registration-charges-268cfe2d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8e53858ecc0ec163b9756a862e89e42c48a476772ecd6b54d2027fe943221e2e"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/",
+      "final_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/",
+      "fetched_at": "2026-12-23T16:31:46.069646+00:00",
+      "relative_path": "barnsley/2026-12-23/info_page-services-births-deaths-and-marriages-marriages-and-civil-par-d9350492.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9aa6083ab9df2b7964a5e0094997245bc633df16a51c6df19950004012da3690"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/book-a-registrar-for-your-wedding-or-civil-partnership/",
+      "source_snippet": "At the register office, attendance is restricted to the couple and two witnesses only. Online bookings for the register office at Barnsley Town Hall are temporarily unavailable.",
+      "fetched_at": "2026-12-23T16:31:41.872560Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-register-office",
+      "authority_id": "barnsley",
+      "room_name": "Register Office",
+      "building_name": "Barnsley Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "attendance is restricted to the couple and two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "every other Tuesday morning"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Monday to Thursday\t£251.50\t£259\t£267",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite",
+      "authority_id": "barnsley",
+      "room_name": "Town Hall Ceremony Suite",
+      "building_name": "Barnsley Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Register Office ceremony (two witnesses) - every other Tuesday morning\t£74.50\t£74.50\t£74.50 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-register-office-every-other-tuesday-morning-97203c2a",
+      "room_id": "barnsley-room-register-office",
+      "day_type": "every other Tuesday morning",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Register Office ceremony (two witnesses) - every other Tuesday morning\t£74.50\t£74.50\t£74.50 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-register-office-every-other-tuesday-morning-b6b0d6cd",
+      "room_id": "barnsley-room-register-office",
+      "day_type": "every other Tuesday morning",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Register Office ceremony (two witnesses) - every other Tuesday morning\t£74.50\t£74.50\t£74.50 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-register-office-every-other-tuesday-morning-459220db",
+      "room_id": "barnsley-room-register-office",
+      "day_type": "every other Tuesday morning",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Monday to Thursday\t£251.50\t£259\t£267 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-monday-to-thursday-5f5f00cc",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "251.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Monday to Thursday\t£251.50\t£259\t£267 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-monday-to-thursday-2d9f0d2f",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "259",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Monday to Thursday\t£251.50\t£259\t£267 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-monday-to-thursday-9977bd7f",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "267",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Friday\t£274.50\t£282.50\t£291 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-friday-1ac2caf2",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "274.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Friday\t£274.50\t£282.50\t£291 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-friday-abc78081",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "282.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Friday\t£274.50\t£282.50\t£291 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-friday-b611df7d",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "291",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday morning\t£292.50\t£301\t£310 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-morning-96603282",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "292.5",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday morning\t£292.50\t£301\t£310 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-morning-5f4c069c",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "301",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday morning\t£292.50\t£301\t£310 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-morning-a78f6f17",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "310",
+      "time_band": "morning",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday afternoon\t£328.50\t£338\t£348 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-afternoon-a3395612",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "328.5",
+      "time_band": "afternoon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday afternoon\t£328.50\t£338\t£348 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-afternoon-5c2f527b",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "338",
+      "time_band": "afternoon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Town Hall Ceremony Suite - Saturday afternoon\t£328.50\t£338\t£348 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-room-town-hall-ceremony-suite-saturday-afternoon-10eb75fd",
+      "room_id": "barnsley-room-town-hall-ceremony-suite",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "348",
+      "time_band": "afternoon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Provisional ceremony booking fee (non-refundable)\t£42\t£44\t£46. Ceremony amendment fee\t£45\t£47\t£49",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-booking-terms",
+      "authority_id": "barnsley",
+      "deposit_gbp_or_pct": "£42 non-refundable provisional booking fee (2026-27)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Thursday before 5pm\t£447.50\t£461\t£475 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-thursday-before-5pm-ca35c578",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Thursday before 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "447.5",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Thursday before 5pm\t£447.50\t£461\t£475 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-thursday-before-5pm-376222f1",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Thursday before 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "461",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Thursday before 5pm\t£447.50\t£461\t£475 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-thursday-before-5pm-eb50192d",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Thursday before 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "475",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Friday before 5pm\t£577.50\t£595\t£613 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-friday-before-5pm-bc389133",
+      "authority_id": "barnsley",
+      "day_type": "Friday before 5pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "577.5",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Friday before 5pm\t£577.50\t£595\t£613 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-friday-before-5pm-3a22f50b",
+      "authority_id": "barnsley",
+      "day_type": "Friday before 5pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "595",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Friday before 5pm\t£577.50\t£595\t£613 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-friday-before-5pm-3bf5b115",
+      "authority_id": "barnsley",
+      "day_type": "Friday before 5pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "613",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Saturday before 5pm\t£631.50\t£650\t£670 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-saturday-before-5pm-335ab088",
+      "authority_id": "barnsley",
+      "day_type": "Saturday before 5pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "631.5",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Saturday before 5pm\t£631.50\t£650\t£670 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-saturday-before-5pm-bc6d5e54",
+      "authority_id": "barnsley",
+      "day_type": "Saturday before 5pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Saturday before 5pm\t£631.50\t£650\t£670 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-saturday-before-5pm-21379b80",
+      "authority_id": "barnsley",
+      "day_type": "Saturday before 5pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "670",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Saturday at 5pm twilight\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-saturday-at-5pm-twilight-dd12cf6c",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Saturday at 5pm twilight",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "667.5",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Saturday at 5pm twilight\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-saturday-at-5pm-twilight-717996af",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Saturday at 5pm twilight",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "687",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Monday to Saturday at 5pm twilight\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-monday-to-saturday-at-5pm-twilight-35c8f3c7",
+      "authority_id": "barnsley",
+      "day_type": "Monday to Saturday at 5pm twilight",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "708",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays before 5pm\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-before-5pm-b4fcbeeb",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays before 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "667.5",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays before 5pm\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-before-5pm-b279509a",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays before 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "687",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays before 5pm\t£667.50\t£687\t£708 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-before-5pm-55bf0f93",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays before 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "708",
+      "time_band": "before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays at 5pm twilight\t£700.50\t£721\t£743 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-at-5pm-twilight-5e84a744",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays at 5pm twilight",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700.5",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays at 5pm twilight\t£700.50\t£721\t£743 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-at-5pm-twilight-838e1cb1",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays at 5pm twilight",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "721",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges",
+      "source_snippet": "Approved premises ceremony - Sundays and bank holidays at 5pm twilight\t£700.50\t£721\t£743 (1 April 2026 to 31 March 2027; 2027 to 2028; 2028 to 2029)",
+      "fetched_at": "2026-12-23T16:31:44.130670Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "barnsley-approved-venue-sundays-and-bank-holidays-at-5pm-twilight-83a9a5c4",
+      "authority_id": "barnsley",
+      "day_type": "Sundays and bank holidays at 5pm twilight",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "743",
+      "time_band": "5pm twilight",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Register Office': 'capacity_source_snippet' differs between https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/book-a-registrar-for-your-wedding-or-civil-partnership/ ('attendance is restricted to the couple and two witnesses only') and https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges ('(two witnesses)'); kept the first value",
+    "room 'Register Office' enriched with fields from https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges"
+  ]
+}
