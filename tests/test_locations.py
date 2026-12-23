@@ -166,6 +166,9 @@ def _postcodes_io(request: httpx.Request) -> httpx.Response:
     if request.url.path == "/postcodes/EX11AA":
         body = {"status": 200, "result": {"latitude": 51.5, "longitude": -0.1}}
         return httpx.Response(200, json=body, request=request)
+    if request.url.path == "/terminated_postcodes/DN358LN":
+        body = {"status": 200, "result": {"latitude": 53.558, "longitude": -0.027}}
+        return httpx.Response(200, json=body, request=request)
     return httpx.Response(404, json={"status": 404, "error": "Invalid postcode"}, request=request)
 
 
@@ -191,3 +194,12 @@ def test_geocode_fills_and_reuses_the_cache(settings: Settings, tmp_path: Path) 
     with PoliteClient(settings, transport=httpx.MockTransport(fail)) as client:
         again = geocode_postcodes({"EX1 1AA", "ZZ9 9ZZ"}, reloaded, client)
     assert again.cached == 2 and not again.looked_up
+
+
+def test_geocode_places_a_retired_postcode_at_its_last_known_spot(settings: Settings) -> None:
+    cache = GeocodeCache()
+    with PoliteClient(settings, transport=httpx.MockTransport(_postcodes_io)) as client:
+        report = geocode_postcodes({"DN35 8LN", "ZZ9 9ZZ"}, cache, client)
+    assert report.retired == ["DN35 8LN"]
+    assert report.not_found == ["ZZ9 9ZZ"]
+    assert cache.get("DN35 8LN") == GeoPoint(53.558, -0.027)

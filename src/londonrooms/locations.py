@@ -33,6 +33,9 @@ from londonrooms.fetching import PoliteClient
 from londonrooms.models import Room
 
 POSTCODES_IO_URL = "https://api.postcodes.io/postcodes/{postcode}"
+# Royal Mail retires postcodes, but council pages keep printing them;
+# postcodes.io still knows where a retired postcode was.
+POSTCODES_IO_TERMINATED_URL = "https://api.postcodes.io/terminated_postcodes/{postcode}"
 
 # A full UK postcode (outward + inward code). Partial ones such as "London W5"
 # are not enough to place a pin and are ignored.
@@ -235,6 +238,7 @@ class GeocodeCache:
 class GeocodeReport:
     looked_up: list[str] = field(default_factory=list)
     not_found: list[str] = field(default_factory=list)
+    retired: list[str] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
     cached: int = 0
 
@@ -254,8 +258,12 @@ def geocode_postcodes(
         if postcode in cache.points and not force:
             report.cached += 1
             continue
-        url = POSTCODES_IO_URL.format(postcode=postcode.replace(" ", ""))
-        result = client.get(url)
+        compact = postcode.replace(" ", "")
+        result = client.get(POSTCODES_IO_URL.format(postcode=compact))
+        retired = False
+        if result.status_code == 404:
+            result = client.get(POSTCODES_IO_TERMINATED_URL.format(postcode=compact))
+            retired = True
         if result.status_code == 404:
             cache.points[postcode] = None
             cache.fetched_at[postcode] = stamp
@@ -272,7 +280,7 @@ def geocode_postcodes(
             continue
         cache.points[postcode] = point
         cache.fetched_at[postcode] = stamp
-        report.looked_up.append(postcode)
+        (report.retired if retired else report.looked_up).append(postcode)
     return report
 
 

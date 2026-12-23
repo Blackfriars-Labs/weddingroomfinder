@@ -1550,10 +1550,9 @@ def build_site(
             return f"{prefix}/{folder}/{local_photos[room_id]}"
         return None if original is None else str(original)
 
-    credits = {
-        room_id: str(source.page_url)
-        for room_id, source in approved_photo_sources(photo_sources or []).items()
-    }
+    sources = approved_photo_sources(photo_sources or [])
+    credits = {room_id: str(source.page_url) for room_id, source in sources.items()}
+    attributions = {room_id: source.credit for room_id, source in sources.items() if source.credit}
 
     def photo_credit(room_id: str, original: object) -> tuple[str, str]:
         """Where the photo came from: the page it was found on, else the image
@@ -1562,8 +1561,13 @@ def build_site(
         host = urlsplit(url).netloc.removeprefix("www.")
         return url, host
 
+    def photo_attribution(room_id: str) -> str | None:
+        """The author and licence an openly licensed photo must show, if any."""
+        return attributions.get(room_id)
+
     env.globals["photo_src"] = photo_src
     env.globals["photo_credit"] = photo_credit
+    env.globals["photo_attribution"] = photo_attribution
     env.globals["fee_note"] = approved_fee_notes(fee_notes or []).get
     env.globals["photo_file"] = local_photos.get
     env.globals["home_structured_data"] = home_structured_data
