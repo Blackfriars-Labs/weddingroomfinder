@@ -1,6 +1,6 @@
 {
   "authority_id": "hammersmith-and-fulham",
-  "extracted_at": "2026-11-14T11:07:56.008937+00:00",
+  "extracted_at": "2026-12-23T12:21:05.420421+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -12,49 +12,52 @@
       "kind": "registration_service",
       "url": "https://www.lbhf.gov.uk/births-deaths-and-marriages",
       "final_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages",
-      "fetched_at": "2026-11-07T12:30:26.070336+00:00",
-      "relative_path": "hammersmith-and-fulham/2026-11-07/registration_service-births-deaths-and-marriages-e5d0e6cd.html",
-      "status_code": 200,
+      "fetched_at": "2026-12-23T11:26:58.909729+00:00",
+      "relative_path": "hammersmith-and-fulham/2026-12-23/registration_service-births-deaths-and-marriages-e5d0e6cd.html",
+      "status_code": 404,
       "content_type": "text/html",
-      "sha256": "54f32b25b74457eaab225639d57933d3dd5626f12f779db1c4341708ae86561a"
+      "sha256": "9f9c32d93632cf9d6e4487597c5d0710e7ba4a50477d0fb328c4393983b97a7c"
     },
     {
       "kind": "fees_page",
       "url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "final_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
-      "fetched_at": "2026-11-07T12:30:28.982522+00:00",
-      "relative_path": "hammersmith-and-fulham/2026-11-07/fees_page-births-deaths-and-marriages-civic-campus-weddings-131ac0e0.html",
+      "fetched_at": "2026-12-23T12:14:08.878097+00:00",
+      "relative_path": "hammersmith-and-fulham/2026-12-23/fees_page-births-deaths-and-marriages-civic-campus-weddings-131ac0e0.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "b382fabd377a77e757b0cb72579650a86ae581e2b3618ab462ab70632689fdd6"
+      "sha256": "0b3767a9905b49142396796819a673854ff3e536455d04d00465d5391a43c884"
     },
     {
       "kind": "fees_page",
       "url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/venues-ceremonies-and-celebrations",
       "final_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/venues-ceremonies-and-celebrations",
-      "fetched_at": "2026-11-07T12:30:30.663828+00:00",
-      "relative_path": "hammersmith-and-fulham/2026-11-07/fees_page-births-deaths-and-marriages-ceremonies-and-venues-venues-cer-357d37b3.html",
+      "fetched_at": "2026-12-23T12:13:38.082111+00:00",
+      "relative_path": "hammersmith-and-fulham/2026-12-23/fees_page-births-deaths-and-marriages-ceremonies-and-venues-venues-cer-357d37b3.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "623c3dc6edb2555cb3073f26e4e3b1ea56f03e298c08c6b1afe026209302d88a"
+      "sha256": "984f0904a05ddbeb3bf3fa7063d67b21c23c0a6ab1cd4e38ef550a02f6ce5914"
     },
     {
       "kind": "booking_page",
       "url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies",
       "final_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies",
-      "fetched_at": "2026-11-07T12:30:32.783547+00:00",
-      "relative_path": "hammersmith-and-fulham/2026-11-07/booking_page-births-deaths-and-marriages-ceremonies-and-venues-marriage-c-a8795b66.html",
-      "status_code": 200,
+      "fetched_at": "2026-12-23T11:27:04.978446+00:00",
+      "relative_path": "hammersmith-and-fulham/2026-12-23/booking_page-births-deaths-and-marriages-ceremonies-and-venues-marriage-c-a8795b66.html",
+      "status_code": 404,
       "content_type": "text/html",
-      "sha256": "8b8df0fd20966d032e74704452851caaf5a329ec27cd7b731fadfae4267a8ff9"
+      "sha256": "9f9c32d93632cf9d6e4487597c5d0710e7ba4a50477d0fb328c4393983b97a7c"
     }
   ],
-  "failed_pages": [],
+  "failed_pages": [
+    "https://www.lbhf.gov.uk/births-deaths-and-marriages/marriage/giving-notice-marriage",
+    "https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office"
+  ],
   "rooms": [
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "A warm and contemporary setting ideal for smaller, heartfelt celebrations.",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -72,7 +75,7 @@
       "capacity_total": 11,
       "capacity_source_snippet": "Capacity : 11 people (including the couple)",
       "capacity_includes": "including the couple",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -89,7 +92,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "A romantic space inspired by the nearby river, offering a serene and graceful atmosphere.",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -107,7 +110,7 @@
       "capacity_total": 23,
       "capacity_source_snippet": "Capacity : 23 people, including the couple",
       "capacity_includes": "including the couple",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -124,7 +127,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "The Mayor's Parlour is an elegant, light filled ceremony space featuring classic wood panelled walls, large arched mirrors and expansive windows.",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -142,7 +145,7 @@
       "capacity_total": 40,
       "capacity_source_snippet": "Capacity : 40 people (including the couple)",
       "capacity_includes": "including the couple",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -159,7 +162,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "A bright and striking ceremony space with a soaring glass ceiling, marble walls and regal architectural detailing. The Mayor's Foyer is ideal for larger ceremonies.",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -177,7 +180,7 @@
       "capacity_total": 150,
       "capacity_source_snippet": "Capacity : 150 people (including the couple)",
       "capacity_includes": "including the couple",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hammersmith_Town_Hall_-_geograph.org.uk_-_4374498.jpg",
+      "image_url": null,
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -194,7 +197,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Monday to Thursday\t£295\t£345",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -223,7 +226,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Monday to Thursday\t£295\t£345",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -252,7 +255,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£335\t£367",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -278,7 +281,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£335\t£367",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -304,7 +307,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£435\t£435",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -330,7 +333,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£435\t£435",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -356,7 +359,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£435\t£477",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -382,7 +385,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£435\t£477",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -408,7 +411,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£465\t£510",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -434,7 +437,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£465\t£510",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -460,7 +463,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Monday to Thursday\t£385\t£435",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -489,7 +492,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Monday to Thursday\t£385\t£435",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -518,7 +521,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£415\t£495",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -544,7 +547,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£415\t£495",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -570,7 +573,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£465\t£545",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -596,7 +599,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£465\t£545",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -622,7 +625,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£560\t£578",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -648,7 +651,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£560\t£578",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -674,7 +677,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£605\t£625",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -700,7 +703,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£605\t£625",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -726,7 +729,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays\t£705\t£728",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -753,7 +756,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays\t£705\t£728",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -780,7 +783,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Thursday\t£435\t£625",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -806,7 +809,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Thursday\t£435\t£625",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -832,7 +835,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£530\t£645",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -858,7 +861,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday\t£530\t£645",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -884,7 +887,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£635\t£785",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -910,7 +913,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday\t£635\t£785",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -936,7 +939,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays\t£785\t£849",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -963,7 +966,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays\t£785\t£849",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -990,7 +993,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£735\t£795",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1016,7 +1019,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Friday at 5pm, 6pm or 7pm\t£735\t£795",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1042,7 +1045,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£785\t£849",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1068,7 +1071,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Saturday at 5pm, 6pm or 7pm\t£785\t£849",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1094,7 +1097,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays at 5pm, 6pm or 7pm\t£885\t£957",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1121,7 +1124,7 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
       "source_snippet": "Sunday and bank holidays at 5pm, 6pm or 7pm\t£885\t£957",
-      "fetched_at": "2026-11-07T12:30:28.982522Z",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1150,7 +1153,33 @@
     {
       "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies",
       "source_snippet": "A ceremony can be provisionally booked and a non-refundable deposit of £150 is required.",
-      "fetched_at": "2026-11-07T12:30:32.783547Z",
+      "fetched_at": "2026-12-23T11:27:04.978446Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "low"
+      },
+      "id": "hammersmith-and-fulham-booking-terms",
+      "authority_id": "hammersmith-and-fulham",
+      "deposit_gbp_or_pct": "£150 (non-refundable)",
+      "balance_due_rule": "The deposit will be deducted from the final balance which is owed.",
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": "If a ceremony is cancelled within one month of the scheduled date, 50% of the outstanding balance will be retained by the register office. The remaining balance will be refunded within 5-10 business days.",
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Monday to Thursday, before 5pm £556 £556",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
       "meta": {
         "status": "unverified",
         "verified_by": null,
@@ -1158,20 +1187,428 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "hammersmith-and-fulham-booking-terms",
+      "id": "hammersmith-and-fulham-approved-venue-monday-to-thursday-before-5pm-4a67af6f",
       "authority_id": "hammersmith-and-fulham",
-      "deposit_gbp_or_pct": "£150 (non-refundable)",
-      "balance_due_rule": "The deposit will be deducted from the final balance which is owed.",
-      "amendment_fee_gbp": null,
-      "cancellation_rules": "If a ceremony is cancelled within one month of the scheduled date, 50% of the outstanding balance will be retained by the register office. The remaining balance will be refunded within 5-10 business days.",
-      "discount_schemes": null,
-      "valid_from": null,
-      "valid_to": null,
-      "validity_text": null,
-      "validity_basis": null
+      "day_type": "Monday to Thursday, before 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "556",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Monday to Thursday, before 5pm £556 £556",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-monday-to-thursday-before-5pm-c333161e",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Monday to Thursday, before 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "556",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Friday, before 5pm £616 £640",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-friday-before-5pm-4a044097",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Friday, before 5pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "616",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Friday, before 5pm £616 £640",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-friday-before-5pm-c368d7bf",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Friday, before 5pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "640",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Saturday, before 5pm £686 £705",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-saturday-before-5pm-359f5148",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Saturday, before 5pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "686",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Saturday, before 5pm £686 £705",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-saturday-before-5pm-8c4d482a",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Saturday, before 5pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "705",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Sunday and bank holidays, before 5pm £806 £845",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-sunday-and-bank-holidays-before-5pm-1dd0b4ef",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Sunday and bank holidays, before 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "806",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Sunday and bank holidays, before 5pm £806 £845",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-sunday-and-bank-holidays-before-5pm-b6cd68b1",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Sunday and bank holidays, before 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "845",
+      "time_band": "before 5pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Monday to Thursday, 5pm to 9pm £771 £789",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-monday-to-thursday-5pm-to-9pm-0ff16bcc",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Monday to Thursday, 5pm to 9pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "771",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Monday to Thursday, 5pm to 9pm £771 £789",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-monday-to-thursday-5pm-to-9pm-2a553d61",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Monday to Thursday, 5pm to 9pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "789",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Friday, 5pm to 9pm £834 £859",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-friday-5pm-to-9pm-b12d3527",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Friday, 5pm to 9pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "834",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Friday, 5pm to 9pm £834 £859",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-friday-5pm-to-9pm-99069777",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Friday, 5pm to 9pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "859",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Saturday, 5pm to 9pm £897 £925",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-saturday-5pm-to-9pm-77f99324",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Saturday, 5pm to 9pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "897",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Saturday, 5pm to 9pm £897 £925",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-saturday-5pm-to-9pm-bb509ac0",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Saturday, 5pm to 9pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "925",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Sunday and bank holidays, 5pm to 9pm £1,028 £1,028",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-sunday-and-bank-holidays-5pm-to-9pm-d8f6d77b",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Sunday and bank holidays, 5pm to 9pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1028",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lbhf.gov.uk/births-deaths-and-marriages/civic-campus-weddings",
+      "source_snippet": "Registrar attendance at external venues fees Ceremony day and time 2026/27 fee 2027/28 fee ... Sunday and bank holidays, 5pm to 9pm £1,028 £1,028",
+      "fetched_at": "2026-12-23T12:14:08.878097Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "hammersmith-and-fulham-approved-venue-sunday-and-bank-holidays-5pm-to-9pm-4f086ec7",
+      "authority_id": "hammersmith-and-fulham",
+      "day_type": "Sunday and bank holidays, 5pm to 9pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1028",
+      "time_band": "5pm to 9pm",
+      "includes": "Registrars' attendance to conduct and register the ceremony; venue hire, certificates, postage and confetti not included",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "fee_year"
     }
   ],
-  "notice_guidance": [],
   "warnings": [
     "fee 'Monday to Thursday' for 'The Broadway Room': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "fee 'Monday to Thursday' for 'The Broadway Room': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
@@ -1209,11 +1646,30 @@
     "fee 'Saturday' for 'The Mayor's Parlour': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
     "fee 'Sunday and bank holidays' for 'The Mayor's Parlour': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
     "fee 'Sunday and bank holidays' for 'The Mayor's Parlour': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
-    "booking terms amendment fee omitted: no explicit valid_from",
-    "booking terms amendment fee omitted: no explicit valid_from",
+    "approved-venue registrar fee 'Monday to Thursday, before 5pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday, before 5pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Friday, before 5pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday, before 5pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Saturday, before 5pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday, before 5pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Sunday and bank holidays, before 5pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Sunday and bank holidays, before 5pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday, 5pm to 9pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday, 5pm to 9pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Friday, 5pm to 9pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday, 5pm to 9pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Saturday, 5pm to 9pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Saturday, 5pm to 9pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Sunday and bank holidays, 5pm to 9pm': validity derived from fee year wording '2026/27' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Sunday and bank holidays, 5pm to 9pm': validity derived from fee year wording '2027/28' (2027-04-01 to 2028-03-31)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
     "duplicate booking terms from https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/venues-ceremonies-and-celebrations; kept the existing record",
-    "booking terms amendment fee omitted: no explicit valid_from",
-    "replaced booking terms with a more complete record from https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies"
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "hammersmith-and-fulham-booking-terms: source snippet not found on the page; confidence downgraded to low",
+    "replaced booking terms with a more complete record from https://www.lbhf.gov.uk/births-deaths-and-marriages/ceremonies-and-venues/marriage-ceremonies",
+    "failed https://www.lbhf.gov.uk/births-deaths-and-marriages/marriage/giving-notice-marriage: no extract-inbox response yet for https://www.lbhf.gov.uk/births-deaths-and-marriages/marriage/giving-notice-marriage; run `londonrooms extract-prepare`, answer hammersmith-and-fulham-84eb00b068c6.request.json with Claude Code, then re-run extract",
+    "failed https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office: no extract-inbox response yet for https://www.lbhf.gov.uk/births-deaths-and-marriages/contact-register-office; run `londonrooms extract-prepare`, answer hammersmith-and-fulham-3542c8d1c135.request.json with Claude Code, then re-run extract"
   ],
   "council_facts": [
     {
@@ -1289,6 +1745,5 @@
       "value": true,
       "condition": "Secular music only"
     }
-  ],
-  "facts_recorded_at": "2026-12-18T23:31:24.766865+00:00"
+  ]
 }
