@@ -1,0 +1,181 @@
+{
+  "authority_id": "south-gloucestershire",
+  "rooms": [
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "A registration includes you and your partner, 2 guests who act as legal witnesses, and 2 registrars to conduct the legalities.\nThe registration takes place in a designated room at the register office in\nKingswood Civic Centre",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-room-register-office-statutory-registration",
+      "authority_id": "south-gloucestershire",
+      "room_name": "Register office statutory registration",
+      "building_name": "Kingswood Civic Centre",
+      "address": null,
+      "postcode": "BS15 9TR",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "you and your partner, 2 guests who act as legal witnesses",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "Tuesdays 9.30am to 11.30am, £62 plus £60 booking fee until 31 March 2027",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-room-register-office-statutory-registration-tuesdays-9-30am-to-11-30am-dd7c4715",
+      "room_id": "south-gloucestershire-room-register-office-statutory-registration",
+      "day_type": "Tuesdays 9.30am to 11.30am",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "plus £60 non-refundable booking fee; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "until 31 March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "A non-refundable deposit of £60 must be paid when booking our registrars for your ceremony. The remaining balance is due 8 weeks before the ceremony.",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-booking-terms",
+      "authority_id": "south-gloucestershire",
+      "deposit_gbp_or_pct": "£60 non-refundable deposit",
+      "balance_due_rule": "8 weeks before the ceremony",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "Monday to Thursday £665 until 31 March 2027",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-approved-venue-monday-to-thursday-76b7c75f",
+      "authority_id": "south-gloucestershire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "665",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "Friday and Saturday £725 until 31 March 2027",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-approved-venue-friday-and-saturday-24ef50d7",
+      "authority_id": "south-gloucestershire",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "until 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/civil-marriages-partnerships",
+      "source_snippet": "Sunday and bank holidays £850 until 31 March 2027",
+      "fetched_at": "2026-12-23T21:52:32.292530Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:36:24.116689Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-gloucestershire-approved-venue-sunday-and-bank-holidays-2114728c",
+      "authority_id": "south-gloucestershire",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "850",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "until 31 March 2027",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

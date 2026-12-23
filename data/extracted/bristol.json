@@ -1,6 +1,6 @@
 {
   "authority_id": "bristol",
-  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "extracted_at": "2026-12-23T22:34:20.386824+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -236,17 +236,17 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-bristol-room-monday-or-tuesday-397bf36c",
+      "id": "bristol-room-the-bristol-room-monday-or-tuesday-1d1d74f6",
       "room_id": "bristol-room-the-bristol-room",
       "day_type": "Monday or Tuesday",
       "day_type_normalised": [
         "monday",
         "tuesday"
       ],
-      "amount_gbp": "200",
+      "amount_gbp": "187.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -263,7 +263,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-grand-council-chamber-monday-to-friday-4dc0672d",
+      "id": "bristol-room-the-grand-council-chamber-monday-to-friday-9f93be38",
       "room_id": "bristol-room-the-grand-council-chamber",
       "day_type": "Monday to Friday",
       "day_type_normalised": [
@@ -273,10 +273,10 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "1125",
+      "amount_gbp": "1112.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -293,16 +293,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-grand-council-chamber-saturday-03399733",
+      "id": "bristol-room-the-grand-council-chamber-saturday-7f18e6c0",
       "room_id": "bristol-room-the-grand-council-chamber",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "1220",
+      "amount_gbp": "1207.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -319,16 +319,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-grand-council-chamber-sunday-b1f83c08",
+      "id": "bristol-room-the-grand-council-chamber-sunday-374825f0",
       "room_id": "bristol-room-the-grand-council-chamber",
       "day_type": "Sunday",
       "day_type_normalised": [
         "sunday"
       ],
-      "amount_gbp": "1410",
+      "amount_gbp": "1397.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -345,16 +345,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-grand-council-chamber-bank-holiday-d8188dce",
+      "id": "bristol-room-the-grand-council-chamber-bank-holiday-92d4fc28",
       "room_id": "bristol-room-the-grand-council-chamber",
       "day_type": "Bank Holiday",
       "day_type_normalised": [
         "bank_holiday"
       ],
-      "amount_gbp": "1420",
+      "amount_gbp": "1407.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -371,7 +371,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-mayoral-room-monday-to-friday-a0c2d93c",
+      "id": "bristol-room-the-mayoral-room-monday-to-friday-fed7170a",
       "room_id": "bristol-room-the-mayoral-room",
       "day_type": "Monday to Friday",
       "day_type_normalised": [
@@ -381,10 +381,10 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "355",
+      "amount_gbp": "342.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -401,16 +401,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-mayoral-room-saturday-95d4caf0",
+      "id": "bristol-room-the-mayoral-room-saturday-570936d6",
       "room_id": "bristol-room-the-mayoral-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "390",
+      "amount_gbp": "377.5",
       "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -427,7 +427,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-lantern-room-monday-to-friday-66ba8d6c",
+      "id": "bristol-room-the-lantern-room-monday-to-friday-3b79c784",
       "room_id": "bristol-room-the-lantern-room",
       "day_type": "Monday to Friday",
       "day_type_normalised": [
@@ -437,10 +437,10 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "945",
+      "amount_gbp": "932.5",
       "time_band": null,
-      "includes": "use of the room, two registrars and a marriage certificate",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -457,16 +457,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-lantern-room-saturday-d32b55e2",
+      "id": "bristol-room-the-lantern-room-saturday-da703eda",
       "room_id": "bristol-room-the-lantern-room",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "1040",
+      "amount_gbp": "1027.5",
       "time_band": null,
-      "includes": "use of the room, two registrars and a marriage certificate",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -483,16 +483,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-lantern-room-sunday-46cb49b4",
+      "id": "bristol-room-the-lantern-room-sunday-44d362f2",
       "room_id": "bristol-room-the-lantern-room",
       "day_type": "Sunday",
       "day_type_normalised": [
         "sunday"
       ],
-      "amount_gbp": "1195",
+      "amount_gbp": "1182.5",
       "time_band": null,
-      "includes": "use of the room, two registrars and a marriage certificate",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -509,16 +509,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-room-the-lantern-room-bank-holiday-1d86dfd7",
+      "id": "bristol-room-the-lantern-room-bank-holiday-50c55ea8",
       "room_id": "bristol-room-the-lantern-room",
       "day_type": "Bank Holiday",
       "day_type_normalised": [
         "bank_holiday"
       ],
-      "amount_gbp": "1210",
+      "amount_gbp": "1197.5",
       "time_band": null,
-      "includes": "use of the room, two registrars and a marriage certificate",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "From 1 April 2026 to 31 March 2027",
@@ -563,7 +563,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-approved-venue-monday-to-saturday-932c4dcc",
+      "id": "bristol-approved-venue-monday-to-saturday-eb9fa0d4",
       "authority_id": "bristol",
       "day_type": "Monday to Saturday",
       "day_type_normalised": [
@@ -576,7 +576,7 @@
       ],
       "amount_gbp": "700",
       "time_band": null,
-      "includes": "registrar fee including one certificate",
+      "includes": null,
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -594,7 +594,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-approved-venue-sunday-5d2d7705",
+      "id": "bristol-approved-venue-sunday-8fcd4986",
       "authority_id": "bristol",
       "day_type": "Sunday",
       "day_type_normalised": [
@@ -602,7 +602,7 @@
       ],
       "amount_gbp": "725",
       "time_band": null,
-      "includes": "registrar fee including one certificate",
+      "includes": null,
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -620,7 +620,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "bristol-approved-venue-bank-holiday-f7da955d",
+      "id": "bristol-approved-venue-bank-holiday-1508ea3e",
       "authority_id": "bristol",
       "day_type": "Bank holiday",
       "day_type_normalised": [
@@ -628,7 +628,7 @@
       ],
       "amount_gbp": "815",
       "time_band": null,
-      "includes": "registrar fee including one certificate",
+      "includes": null,
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -637,10 +637,10 @@
     }
   ],
   "warnings": [
-    "duplicate approved-venue fee bristol-approved-venue-monday-to-saturday-932c4dcc skipped",
-    "duplicate approved-venue fee bristol-approved-venue-sunday-5d2d7705 skipped",
-    "duplicate approved-venue fee bristol-approved-venue-bank-holiday-f7da955d skipped",
+    "duplicate approved-venue fee bristol-approved-venue-monday-to-saturday-eb9fa0d4 skipped",
+    "duplicate approved-venue fee bristol-approved-venue-sunday-8fcd4986 skipped",
+    "duplicate approved-venue fee bristol-approved-venue-bank-holiday-1508ea3e skipped",
     "duplicate booking terms from https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony; kept the existing record",
-    "duplicate fee bristol-room-the-bristol-room-monday-or-tuesday-397bf36c skipped"
+    "duplicate fee bristol-room-the-bristol-room-monday-or-tuesday-1d1d74f6 skipped"
   ]
 }

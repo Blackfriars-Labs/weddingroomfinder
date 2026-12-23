@@ -1,0 +1,1341 @@
+{
+  "authority_id": "cornwall",
+  "rooms": [
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Wedding Elements | Distinctive | Classic | Simple\nBespoke ceremony wording | Yes | No | No",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "authority_id": "cornwall",
+      "room_name": "Distinctive ceremony (registration office ceremony room)",
+      "building_name": "Cornwall registration office ceremony rooms (Bodmin, Bude, Camborne, Falmouth, Helston, Launceston, Liskeard, Penzance, St Austell, Truro)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Celebrant-led bespoke ceremony; guest numbers up to the capacity of the room."
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Wedding Elements | Distinctive | Classic | Simple ... Readings | Yes, up to three | Yes, one reading chosen by us | No",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "authority_id": "cornwall",
+      "room_name": "Classic ceremony (registration office ceremony room)",
+      "building_name": "Cornwall registration office ceremony rooms (Bodmin, Bude, Camborne, Falmouth, Helston, Launceston, Liskeard, Penzance, St Austell, Truro)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Music chosen by the registration service; one reading chosen by them; guest numbers up to the capacity of the room."
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Guest Numbers | Up to capacity of room | Up to capacity of room | Eight guests (including witnesses/ children/ photographer)",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "authority_id": "cornwall",
+      "room_name": "Simple ceremony (registration office ceremony room)",
+      "building_name": "Cornwall registration office ceremony rooms (Bodmin, Bude, Camborne, Falmouth, Helston, Launceston, Liskeard, Penzance, St Austell, Truro)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Eight guests (including witnesses/ children/ photographer)",
+      "capacity_includes": "couple plus eight guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/legal-weddings/statutory-marriage-appointment/",
+      "source_snippet": "The appointment takes place in a working registration office.\nYou must bring two witnesses. No other guests can attend.",
+      "fetched_at": "2026-12-23T22:06:45.593002Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-statutory-marriage-appointment",
+      "authority_id": "cornwall",
+      "room_name": "Statutory marriage appointment",
+      "building_name": "Selected Cornwall registration offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "You must bring two witnesses. No other guests can attend.",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Monday to Friday - £668",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-monday-to-friday-11bd2b82",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "668",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Saturday - £668",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-saturday-547b165b",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "668",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Sunday - £746",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-sunday-587a386a",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "746",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Bank Holiday - £980",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-bank-holiday-928cc649",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "980",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Monday to Friday - £701",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-monday-to-friday-78379bad",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "701",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Saturday - £701",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-saturday-4cc9b097",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "701",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Sunday - £783",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-sunday-d38bffaf",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "783",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Bank Holiday - £1029",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-bank-holiday-1933f01e",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1029",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Monday to Friday - £736",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-monday-to-friday-4ac5ef9e",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "736",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Saturday - £736",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-saturday-3c98d5fc",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "736",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Sunday - £822",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-sunday-0acc598e",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "822",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Distinctive: ... Bank Holiday - £1080",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room-bank-holiday-8879ecbc",
+      "room_id": "cornwall-room-distinctive-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1080",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Monday to Friday - £549",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-monday-to-friday-31baebde",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "549",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Saturday - £633",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-saturday-ec44770d",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "633",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Sunday - £657",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-sunday-379ca5c9",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "657",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Bank Holiday - £838",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-bank-holiday-571edbad",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "838",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Monday to Friday - £576",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-monday-to-friday-be77a9fa",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "576",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Saturday - £665",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-saturday-d5f39bbd",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Sunday - £690",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-sunday-768b2014",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "690",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Bank Holiday - £880",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-bank-holiday-c50ae4f1",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "880",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Monday to Friday - £605",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-monday-to-friday-a7579ad1",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "605",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Saturday - £698",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-saturday-ab6d601f",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "698",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Sunday - £724",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-sunday-ed5e4e93",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "724",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Classic: ... Bank Holiday - £924",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-classic-ceremony-registration-office-ceremony-room-bank-holiday-4d1d4fcd",
+      "room_id": "cornwall-room-classic-ceremony-registration-office-ceremony-room",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "924",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Monday to Friday - £361",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-monday-to-friday-83193dbf",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "361",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Saturday - £548",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-saturday-6758ee73",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "548",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees * 1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Monday to Friday - £379",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-monday-to-friday-12f1461a",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "379",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Saturday - £575",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-saturday-7c1bdbce",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "575",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees * 1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Monday to Friday - £398",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-monday-to-friday-7ca27a0b",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "398",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Simple: ... Saturday - £604",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-simple-ceremony-registration-office-ceremony-room-saturday-505afe0d",
+      "room_id": "cornwall-room-simple-ceremony-registration-office-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "604",
+      "time_band": "between 8:00am - 5:30pm",
+      "includes": "includes a non-refundable deposit of £88; excludes certificate (£12.50)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees * 1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/legal-weddings/statutory-marriage-appointment/",
+      "source_snippet": "Held in a working office without a ceremony: Monday to Wednesday £62.00",
+      "fetched_at": "2026-12-23T22:06:45.593002Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-room-statutory-marriage-appointment-monday-to-wednesday-57b5d46d",
+      "room_id": "cornwall-room-statutory-marriage-appointment",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "*(Includes a non-refundable deposit of £88)",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-booking-terms",
+      "authority_id": "cornwall",
+      "deposit_gbp_or_pct": "£88 non-refundable deposit (part of the fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Weekday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-weekday-3c1e8842",
+      "authority_id": "cornwall",
+      "day_type": "Weekday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Weekday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-weekday-710de292",
+      "authority_id": "cornwall",
+      "day_type": "Weekday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "830",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Weekday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-weekday-c6ec8c7c",
+      "authority_id": "cornwall",
+      "day_type": "Weekday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "871",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Saturday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-saturday-cb719ea7",
+      "authority_id": "cornwall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Saturday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-saturday-03e90393",
+      "authority_id": "cornwall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "830",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Saturday | £790.00 | £830.00 | £871.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-saturday-6d05453f",
+      "authority_id": "cornwall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "871",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Sunday | £892.00 | £937.00 | £983.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-sunday-1cd51f7a",
+      "authority_id": "cornwall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "892",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Sunday | £892.00 | £937.00 | £983.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-sunday-f2bfd3fb",
+      "authority_id": "cornwall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "937",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Sunday | £892.00 | £937.00 | £983.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-sunday-332fcacf",
+      "authority_id": "cornwall",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "983",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Bank Holiday | £1198.00 | £1258.00 | £1321.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-bank-holiday-25c39204",
+      "authority_id": "cornwall",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1198",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 – 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Bank Holiday | £1198.00 | £1258.00 | £1321.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-bank-holiday-ee0ad588",
+      "authority_id": "cornwall",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1258",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1st April 2027 – 31st March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies",
+      "source_snippet": "Bank Holiday | £1198.00 | £1258.00 | £1321.00",
+      "fetched_at": "2026-12-23T22:06:10.638823Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:35:37.361101Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cornwall-approved-venue-bank-holiday-d0ad474b",
+      "authority_id": "cornwall",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1321",
+      "time_band": null,
+      "includes": "Distinctive ceremony fee; includes a non-refundable deposit of £88",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1st April 2028 – 31st March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

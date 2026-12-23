@@ -1,6 +1,6 @@
 {
   "authority_id": "bath-and-north-east-somerset",
-  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "extracted_at": "2026-12-23T22:34:20.386824+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -1123,61 +1123,6 @@
       "valid_from": "2025-04-01",
       "valid_to": "2026-03-31",
       "validity_text": "2025/2026 Fees (couple plus two witnesses only)",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
-      "source_snippet": "Saturday | £280",
-      "fetched_at": "2026-12-23T22:08:03.587322Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "bath-and-north-east-somerset-room-blue-room-saturday-f304866f",
-      "room_id": "bath-and-north-east-somerset-room-blue-room",
-      "day_type": "Saturday",
-      "day_type_normalised": [
-        "saturday"
-      ],
-      "amount_gbp": "280",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.bathnes.gov.uk/registration-service-fees",
-      "source_snippet": "Monday to Thursday | £279",
-      "fetched_at": "2026-12-23T22:08:03.587322Z",
-      "meta": {
-        "status": "unverified",
-        "verified_by": null,
-        "verified_at": null,
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony-monday-to-thursday-7937f154",
-      "room_id": "bath-and-north-east-somerset-room-small-jane-austen-ceremony",
-      "day_type": "Monday to Thursday",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday"
-      ],
-      "amount_gbp": "279",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "2026/2027 Fees 1 April 2026 - 31 March 2027",
       "validity_basis": "stated_date"
     },
     {

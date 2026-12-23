@@ -1,0 +1,420 @@
+{
+  "authority_id": "pembrokeshire",
+  "rooms": [
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships",
+      "source_snippet": "in a registration office in front of two witnesses (Tuesdays only).",
+      "fetched_at": "2026-12-23T21:54:26.306611Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-statutory-register-office-2-witnesses",
+      "authority_id": "pembrokeshire",
+      "room_name": "Statutory Register Office (2 witnesses)",
+      "building_name": "Pembrokeshire Archives, Haverfordwest",
+      "address": null,
+      "postcode": "SA61 2PE",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(with 2 witnesses)",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Ceremony room marriage/civil partnerships with up to 8 guests",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-up-to-8-guests",
+      "authority_id": "pembrokeshire",
+      "room_name": "Ceremony Room (up to 8 guests)",
+      "building_name": "Pembrokeshire Archives, Haverfordwest",
+      "address": null,
+      "postcode": "SA61 2PE",
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "with up to 8 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Ceremony room marriage/civil partnerships 9-30 guests",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-9-30-guests",
+      "authority_id": "pembrokeshire",
+      "room_name": "Ceremony Room (9-30 guests)",
+      "building_name": "Pembrokeshire Archives, Haverfordwest",
+      "address": null,
+      "postcode": "SA61 2PE",
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "9-30 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Ceremony room marriage/civil partnerships 31-60 guests",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-31-60-guests",
+      "authority_id": "pembrokeshire",
+      "room_name": "Ceremony Room (31-60 guests)",
+      "building_name": "Pembrokeshire Archives, Haverfordwest",
+      "address": null,
+      "postcode": "SA61 2PE",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "31-60 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Marriage/Civil Partnerships with up to 8 guests\nWednesday and Thursday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £137.50 (inclusive of deposit)",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-up-to-8-guests-wednesday-and-thursday-b627e12b",
+      "room_id": "pembrokeshire-room-ceremony-room-up-to-8-guests",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "137.5",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Friday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £254.50",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-up-to-8-guests-friday-ad0148bf",
+      "room_id": "pembrokeshire-room-ceremony-room-up-to-8-guests",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "254.5",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Marriage/Civil Partnerships 9-30 guests\nWednesday and Thursday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £243.50",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-9-30-guests-wednesday-and-thursday-e15a5f82",
+      "room_id": "pembrokeshire-room-ceremony-room-9-30-guests",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "243.5",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Friday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £359.50",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-9-30-guests-friday-4b6f7557",
+      "room_id": "pembrokeshire-room-ceremony-room-9-30-guests",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "359.5",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Marriage/Civil Partnerships 31-60 guests\nSaturday only\nSave the date £34.00\nFee for marriage ceremony/civil partnership £465.00",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-ceremony-room-31-60-guests-saturday-only-caec060a",
+      "room_id": "pembrokeshire-room-ceremony-room-31-60-guests",
+      "day_type": "Saturday only",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "465",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Statutory ceremony fee set by the General Register Office\nAdvanced booking fee £34.00\nFee for registrars attendance £62.00",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-room-statutory-register-office-2-witnesses-statutory-ceremony-817f25c8",
+      "room_id": "pembrokeshire-room-statutory-register-office-2-witnesses",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "certificate (£12.50) and £34 save-the-date fee extra",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Save the date £34.00",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-booking-terms",
+      "authority_id": "pembrokeshire",
+      "deposit_gbp_or_pct": "£34 save-the-date fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Monday to Thursday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £598.00",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-approved-venue-monday-to-thursday-63030b6f",
+      "authority_id": "pembrokeshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "598",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Friday and Saturday\nSave the date £34.00\nFee for marriage ceremony/civil partnership £666.50",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-approved-venue-friday-and-saturday-fdba995f",
+      "authority_id": "pembrokeshire",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "666.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost",
+      "source_snippet": "Sunday and Bank\nSave the date £34.00\nFee for marriage ceremony/civil partnership £868.00",
+      "fetched_at": "2026-12-23T21:54:28.732462Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:07.531158Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "pembrokeshire-approved-venue-sunday-and-bank-e86e0c03",
+      "authority_id": "pembrokeshire",
+      "day_type": "Sunday and Bank",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "868",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremonies fees 1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

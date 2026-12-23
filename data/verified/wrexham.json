@@ -1,0 +1,305 @@
+{
+  "authority_id": "wrexham",
+  "rooms": [
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/civil-marriage-ceremonies-wrexham-register-office",
+      "source_snippet": "The register office\nThis is a small room where we can fit the couple and two witnesses.",
+      "fetched_at": "2026-12-23T21:54:58.033232Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-room-register-office",
+      "authority_id": "wrexham",
+      "room_name": "Register office",
+      "building_name": "The Guildhall, Wrexham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "we can fit the couple and two witnesses",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/civil-marriage-ceremonies-wrexham-register-office",
+      "source_snippet": "The Ceremony Room\nThis is our larger room where we can fit up to 50 seated guests.",
+      "fetched_at": "2026-12-23T21:54:58.033232Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-room-the-ceremony-room",
+      "authority_id": "wrexham",
+      "room_name": "The Ceremony Room",
+      "building_name": "The Guildhall, Wrexham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "we can fit up to 50 seated guests",
+      "capacity_includes": "seated guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Register office\nTuesday and Wednesday - £62 (from April 6)",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-room-register-office-tuesday-and-wednesday-dff8c59a",
+      "room_id": "wrexham-room-register-office",
+      "day_type": "Tuesday and Wednesday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": "from April 6",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "The Ceremony Room\nMonday to Thursday - £235",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-room-the-ceremony-room-monday-to-thursday-b720a188",
+      "room_id": "wrexham-room-the-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "235",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-room-the-ceremony-room-friday-and-saturday-7e1e009d",
+      "room_id": "wrexham-room-the-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "275",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275\nMonday to Thursday - £540\nFriday - £580\nSaturday - £595\nSunday - £675\nBank holiday - £695",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-approved-venue-monday-to-thursday-36ca3a3e",
+      "authority_id": "wrexham",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275\nMonday to Thursday - £540\nFriday - £580\nSaturday - £595\nSunday - £675\nBank holiday - £695",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-approved-venue-friday-b7d96516",
+      "authority_id": "wrexham",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275\nMonday to Thursday - £540\nFriday - £580\nSaturday - £595\nSunday - £675\nBank holiday - £695",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-approved-venue-saturday-f5840d13",
+      "authority_id": "wrexham",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275\nMonday to Thursday - £540\nFriday - £580\nSaturday - £595\nSunday - £675\nBank holiday - £695",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-approved-venue-sunday-13f9bfd6",
+      "authority_id": "wrexham",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony",
+      "source_snippet": "Friday and Saturday - £275\nMonday to Thursday - £540\nFriday - £580\nSaturday - £595\nSunday - £675\nBank holiday - £695",
+      "fetched_at": "2026-12-23T21:55:00.105719Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:52.831860Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wrexham-approved-venue-bank-holiday-2fcb5324",
+      "authority_id": "wrexham",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From April 1, 2026 – March 31, 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

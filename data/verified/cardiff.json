@@ -1,0 +1,317 @@
+{
+  "authority_id": "cardiff",
+  "rooms": [
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office",
+      "source_snippet": "For couples wishing to exchange their legal vows and rings in a small, heartfelt ceremony witnessed by just two guests, The Register Office at Glamorgan Archives is the ideal choice.\nAvailable Mondays",
+      "fetched_at": "2026-12-23T22:01:38.000717Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-the-register-office-at-glamorgan-archives",
+      "authority_id": "cardiff",
+      "room_name": "The Register Office at Glamorgan Archives",
+      "building_name": "Glamorgan Archives, Leckwith, Cardiff",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "witnessed by just two guests",
+      "capacity_includes": "couple and two guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "The Cedar Room\nSeats up to 22 guests",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-cedar-room-llandaff-suite",
+      "authority_id": "cardiff",
+      "room_name": "Cedar Room, Llandaff Suite",
+      "building_name": "Insole Court, Llandaff, Cardiff",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 22,
+      "capacity_source_snippet": "Seats up to 22 guests",
+      "capacity_includes": "guests (1 photographer allowed in addition)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "The Walnut Room\nSeats up to 40 guests",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-walnut-room-llandaff-suite",
+      "authority_id": "cardiff",
+      "room_name": "Walnut Room, Llandaff Suite",
+      "building_name": "Insole Court, Llandaff, Cardiff",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Seats up to 40 guests",
+      "capacity_includes": "guests (1 photographer allowed in addition)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office",
+      "source_snippet": "Available Mondays\nFee: £74.50 (includes one certificate)",
+      "fetched_at": "2026-12-23T22:01:38.000717Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-the-register-office-at-glamorgan-archives-mondays-1d10abc6",
+      "room_id": "cardiff-room-the-register-office-at-glamorgan-archives",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Cedar Room | 22 guests** | £345 | £395 | £450",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-cedar-room-llandaff-suite-tuesday-to-friday-909e177e",
+      "room_id": "cardiff-room-cedar-room-llandaff-suite",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Cedar Room | 22 guests** | £345 | £395 | £450",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-cedar-room-llandaff-suite-saturday-sunday-913e1db9",
+      "room_id": "cardiff-room-cedar-room-llandaff-suite",
+      "day_type": "Saturday / Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Cedar Room | 22 guests** | £345 | £395 | £450",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-cedar-room-llandaff-suite-bank-holiday-b61596ac",
+      "room_id": "cardiff-room-cedar-room-llandaff-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Walnut Room | 40 guests** | £445 | £495 | £550",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-walnut-room-llandaff-suite-tuesday-to-friday-45e1bf84",
+      "room_id": "cardiff-room-walnut-room-llandaff-suite",
+      "day_type": "Tuesday to Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "445",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Walnut Room | 40 guests** | £445 | £495 | £550",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-walnut-room-llandaff-suite-saturday-sunday-42cb42b5",
+      "room_id": "cardiff-room-walnut-room-llandaff-suite",
+      "day_type": "Saturday / Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "495",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite",
+      "source_snippet": "Walnut Room | 40 guests** | £445 | £495 | £550",
+      "fetched_at": "2026-12-23T22:01:51.077422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:39:21.360189Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cardiff-room-walnut-room-llandaff-suite-bank-holiday-6e7031ab",
+      "room_id": "cardiff-room-walnut-room-llandaff-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "excludes marriage certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1st April 2026 to 31st March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [],
+  "room_facts": []
+}

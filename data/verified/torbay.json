@@ -1,0 +1,908 @@
+{
+  "authority_id": "torbay",
+  "rooms": [
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Torbay Register Office, / Paignton Library (2 guests only)\tWednesday\tUp to 12:30\t£62.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-torbay-register-office-paignton-library",
+      "authority_id": "torbay",
+      "room_name": "Torbay Register Office, Paignton Library",
+      "building_name": "Paignton Library",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "(2 guests only)",
+      "capacity_includes": "couple and two guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Cockington Court Ceremony Room",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room",
+      "authority_id": "torbay",
+      "room_name": "Cockington Court Ceremony Room",
+      "building_name": "Cockington Court",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Torbay Register Office, / Paignton Library (2 guests only)\tWednesday\tUp to 12:30\t£62.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-torbay-register-office-paignton-library-wednesday-a971bb93",
+      "room_id": "torbay-room-torbay-register-office-paignton-library",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "Up to 12:30",
+      "includes": "use of the room, the registrars attendance and one marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t£400.00\t£415.00\t£430.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-monday-to-thursday-7dc9ca2d",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "387.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t£400.00\t£415.00\t£430.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-monday-to-thursday-c66204bc",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "402.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t£400.00\t£415.00\t£430.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-monday-to-thursday-6c1d3630",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "417.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday and Saturday\t£450.00\t£465.00\t£480.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-friday-and-saturday-159ca2f1",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "437.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday and Saturday\t£450.00\t£465.00\t£480.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-friday-and-saturday-ffa7ce44",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "452.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday and Saturday\t£450.00\t£465.00\t£480.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-friday-and-saturday-792c7b87",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "467.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday and Bank Holiday\t£600.00\t£625.00\t£655.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-sunday-and-bank-holiday-fcadbef2",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "587.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday and Bank Holiday\t£600.00\t£625.00\t£655.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-sunday-and-bank-holiday-60294bad",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "612.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday and Bank Holiday\t£600.00\t£625.00\t£655.00",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-cockington-court-ceremony-room-sunday-and-bank-holiday-c00b7daf",
+      "room_id": "torbay-room-cockington-court-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "642.5",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/register-office",
+      "source_snippet": "The statutory fee is £74.50 and includes the use of the room, the registrar's attendance and one marriage certificate .",
+      "fetched_at": "2026-12-23T21:52:49.450498Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-room-torbay-register-office-paignton-library-statutory-ceremony-6a94b8c1",
+      "room_id": "torbay-room-torbay-register-office-paignton-library",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Ceremony Booking fee (non-refundable)\t£30\t£30\t£30",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-booking-terms",
+      "authority_id": "torbay",
+      "deposit_gbp_or_pct": "£30 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tup to 6pm\t£645\t£665\t£665",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-90766f1b",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "645",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tup to 6pm\t£645\t£665\t£665",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-2b437b2f",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tup to 6pm\t£645\t£665\t£665",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-def99e58",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t6pm to 8pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-05486e70",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "6pm to 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t6pm to 8pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-03e81b94",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "670",
+      "time_band": "6pm to 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\t6pm to 8pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-9852be8e",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "670",
+      "time_band": "6pm to 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tfrom 8pm\t£745\t£750\t£750",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-f8ebb343",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "745",
+      "time_band": "from 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tfrom 8pm\t£745\t£750\t£750",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-af65a564",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "750",
+      "time_band": "from 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Monday to Thursday\tfrom 8pm\t£745\t£750\t£750",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-monday-to-thursday-5151ac55",
+      "authority_id": "torbay",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "750",
+      "time_band": "from 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tup to 6pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-57d3b9db",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "665",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tup to 6pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-fcffc020",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "670",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tup to 6pm\t£665\t£670\t£670",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-cdbc2153",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "670",
+      "time_band": "up to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tafter 6pm\t£680\t£710\t£710",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-d311d2a2",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "680",
+      "time_band": "after 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tafter 6pm\t£680\t£710\t£710",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-da4ec323",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "710",
+      "time_band": "after 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Friday or Saturday\tafter 6pm\t£680\t£710\t£710",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-friday-or-saturday-f88763bc",
+      "authority_id": "torbay",
+      "day_type": "Friday or Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "710",
+      "time_band": "after 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday or Bank Holiday\t£750\t£780\t£780",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-sunday-or-bank-holiday-70b96a68",
+      "authority_id": "torbay",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday or Bank Holiday\t£750\t£780\t£780",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-sunday-or-bank-holiday-36a7e065",
+      "authority_id": "torbay",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "780",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027/28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.torbay.gov.uk/registrars/marriages/marriage-fees",
+      "source_snippet": "Sunday or Bank Holiday\t£750\t£780\t£780",
+      "fetched_at": "2026-12-23T21:52:46.947473Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:37:18.100738Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "torbay-approved-venue-sunday-or-bank-holiday-a2c470c7",
+      "authority_id": "torbay",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "780",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028/29",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
