@@ -1,0 +1,601 @@
+{
+  "authority_id": "knowsley",
+  "extracted_at": "2026-12-23T16:54:27.300318+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "final_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "fetched_at": "2026-12-23T16:30:08.724018+00:00",
+      "relative_path": "knowsley/2026-12-23/registration_service-births-deaths-marriages-and-ceremonies-marriages-and-civil-p-d6f76834.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1751f8da00eade2628d1126dada64b9b92fc5e6023612e492b8126d001506104"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "final_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "fetched_at": "2026-12-23T16:30:12.440226+00:00",
+      "relative_path": "knowsley/2026-12-23/fees_page-births-deaths-marriages-and-ceremonies-marriages-and-civil-p-5403c868.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "abd4dea352b56e788cf590a8cc61c4da276586bb8d9b60a0ff0a9a3684156b06"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "source_snippet": "The Priestcote Room: An elegant and spacious ceremony room featuring stunning wood panelling, capable of seating 50 guests.",
+      "fetched_at": "2026-12-23T16:30:08.724018Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-priestcote-room",
+      "authority_id": "knowsley",
+      "room_name": "Priestcote Room",
+      "building_name": "Knowsley Register Office",
+      "address": "High Street, Prescot",
+      "postcode": "L34 3LD",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "capable of seating 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "source_snippet": "A picturesque outdoor setting with a beautiful gazebo, ideal for ceremonies accommodating 50 guests.",
+      "fetched_at": "2026-12-23T16:30:08.724018Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-garden-gazebo",
+      "authority_id": "knowsley",
+      "room_name": "Garden Gazebo",
+      "building_name": "Knowsley Register Office",
+      "address": "High Street, Prescot",
+      "postcode": "L34 3LD",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "ideal for ceremonies accommodating 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The Garden Gazebo is available for ceremonies April through to October."
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "source_snippet": "The Watch Room: A more intimate space perfect for close gatherings, accommodating 10 guests.",
+      "fetched_at": "2026-12-23T16:30:08.724018Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-watch-room",
+      "authority_id": "knowsley",
+      "room_name": "Watch Room",
+      "building_name": "Knowsley Register Office",
+      "address": "High Street, Prescot",
+      "postcode": "L34 3LD",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "accommodating 10 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil",
+      "source_snippet": "Statutory Room: These ceremonies are available on a Monday to Thursday at 9:30am. Strictly two witnesses only.",
+      "fetched_at": "2026-12-23T16:30:08.724018Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-statutory-room",
+      "authority_id": "knowsley",
+      "room_name": "Statutory Room",
+      "building_name": "Knowsley Register Office",
+      "address": "High Street, Prescot",
+      "postcode": "L34 3LD",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Strictly 2 witnesses only",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday at 9:30am"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Priestcote Room / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£321.00 / £342.50 / £381.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-priestcote-room-monday-to-thursday-8e0f5224",
+      "room_id": "knowsley-room-priestcote-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "321",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Priestcote Room / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£321.00 / £342.50 / £381.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-priestcote-room-friday-eec711c0",
+      "room_id": "knowsley-room-priestcote-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "342.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Priestcote Room / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£321.00 / £342.50 / £381.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-priestcote-room-saturday-831cecbb",
+      "room_id": "knowsley-room-priestcote-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "381",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Garden Gazebo / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£354.00 / £375.50 / £425.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-garden-gazebo-monday-to-thursday-472c51e0",
+      "room_id": "knowsley-room-garden-gazebo",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "354",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Garden Gazebo / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£354.00 / £375.50 / £425.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-garden-gazebo-friday-6182f435",
+      "room_id": "knowsley-room-garden-gazebo",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Garden Gazebo / (Up to 50 guests)\tMonday to Thursday / Friday / Saturday\t£354.00 / £375.50 / £425.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-garden-gazebo-saturday-9e04517f",
+      "room_id": "knowsley-room-garden-gazebo",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Watch Room / (Up to 10 guests)\tMonday to Thursday / Friday / Saturday\t£166.00 / £189.00 / £237.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-watch-room-monday-to-thursday-ba9cfd37",
+      "room_id": "knowsley-room-watch-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "166",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Watch Room / (Up to 10 guests)\tMonday to Thursday / Friday / Saturday\t£166.00 / £189.00 / £237.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-watch-room-friday-d5a5068e",
+      "room_id": "knowsley-room-watch-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "189",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Marriage and Civil Partnership: Watch Room / (Up to 10 guests)\tMonday to Thursday / Friday / Saturday\t£166.00 / £189.00 / £237.50",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-watch-room-saturday-db8e0a6f",
+      "room_id": "knowsley-room-watch-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "237.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "The Register Office (Statutory Room) / (Strictly 2 witnesses only)\tMonday to Thursday\t£62.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-room-statutory-room-monday-to-thursday-288950e7",
+      "room_id": "knowsley-room-statutory-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "A reservation fee of £55 is payable at the time of booking. This fee is non-refundable and does not form part of the ceremony fee. Subsequent changes in date, time or venue will be subject to a further £55 charge.",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-booking-terms",
+      "authority_id": "knowsley",
+      "deposit_gbp_or_pct": "£55 non-refundable reservation fee (not part of the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "55",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved Premises\tMonday to Thursday / Friday / Saturday / Sunday / Bank Holiday\t£552.50 / £601.00 / £651.00 / £722.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-approved-venue-monday-to-thursday-a4c02213",
+      "authority_id": "knowsley",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "552.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved Premises\tMonday to Thursday / Friday / Saturday / Sunday / Bank Holiday\t£552.50 / £601.00 / £651.00 / £722.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-approved-venue-friday-1736e878",
+      "authority_id": "knowsley",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "601",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved Premises\tMonday to Thursday / Friday / Saturday / Sunday / Bank Holiday\t£552.50 / £601.00 / £651.00 / £722.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-approved-venue-saturday-3c07d0cf",
+      "authority_id": "knowsley",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "651",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Approved Premises\tMonday to Thursday / Friday / Saturday / Sunday / Bank Holiday\t£552.50 / £601.00 / £651.00 / £722.00",
+      "fetched_at": "2026-12-23T16:30:12.440226Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "knowsley-approved-venue-sunday-bank-holiday-25e5eec6",
+      "authority_id": "knowsley",
+      "day_type": "Sunday / Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "722",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "room 'Priestcote Room': 'capacity_source_snippet' differs between https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil ('capable of seating 50 guests') and https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees ('(Up to 50 guests)'); kept the first value",
+    "room 'Garden Gazebo': 'capacity_source_snippet' differs between https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil ('ideal for ceremonies accommodating 50 guests') and https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees ('(Up to 50 guests)'); kept the first value",
+    "room 'Garden Gazebo' enriched with fields from https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+    "room 'Watch Room': 'capacity_source_snippet' differs between https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil ('accommodating 10 guests') and https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees ('(Up to 10 guests)'); kept the first value",
+    "room 'Statutory Room' enriched with fields from https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees",
+    "fee 'Monday to Thursday' for 'Priestcote Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Priestcote Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Priestcote Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'Garden Gazebo': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Garden Gazebo': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Garden Gazebo': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'Watch Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Watch Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Watch Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Thursday' for 'Statutory Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday / Bank Holiday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

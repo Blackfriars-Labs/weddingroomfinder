@@ -1,4 +1,4 @@
-"""The regions the site covers: London, and the Midlands to come.
+"""The regions the site covers: London, and the Midlands and the North to come.
 
 Each authority in ``data/authorities.yaml`` belongs to one region (London when
 it does not say). A region lists every council it must cover, so a council left
@@ -143,7 +143,76 @@ MIDLANDS = Region(
     possessive="the Midlands'",
 )
 
-REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS)}
+#: The North West, North East and Yorkshire and the Humber regions (ONS), as one
+#: site region. Cumbria's registration service is split between Cumberland and
+#: Westmorland and Furness since the 2023 reorganisation.
+NORTH = Region(
+    id="north",
+    name="the North of England",
+    authority_ids=frozenset(
+        {
+            # North East.
+            "county-durham",
+            "darlington",
+            "gateshead",
+            "hartlepool",
+            "middlesbrough",
+            "newcastle-upon-tyne",
+            "north-tyneside",
+            "northumberland",
+            "redcar-and-cleveland",
+            "south-tyneside",
+            "stockton-on-tees",
+            "sunderland",
+            # North West.
+            "blackburn-with-darwen",
+            "blackpool",
+            "bolton",
+            "bury",
+            "cheshire-east",
+            "cheshire-west-and-chester",
+            "cumberland",
+            "halton",
+            "knowsley",
+            "lancashire",
+            "liverpool",
+            "manchester",
+            "oldham",
+            "rochdale",
+            "salford",
+            "sefton",
+            "st-helens",
+            "stockport",
+            "tameside",
+            "trafford",
+            "warrington",
+            "westmorland-and-furness",
+            "wigan",
+            "wirral",
+            # Yorkshire and the Humber.
+            "barnsley",
+            "bradford",
+            "calderdale",
+            "doncaster",
+            "east-riding-of-yorkshire",
+            "kingston-upon-hull",
+            "kirklees",
+            "leeds",
+            "north-east-lincolnshire",
+            "north-lincolnshire",
+            "north-yorkshire",
+            "rotherham",
+            "sheffield",
+            "wakefield",
+            "york",
+        }
+    ),
+    map_centre=(54.2, -1.9, 7),
+    adjective="North of England",
+    possessive="the North of England's",
+)
+
+REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS, NORTH)}
 
 #: Regions the live site publishes beside London. A region is added here on
 #: launch day; until then `londonrooms site build --region <id>` previews it.

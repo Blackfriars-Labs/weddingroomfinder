@@ -1,0 +1,815 @@
+{
+  "authority_id": "st-helens",
+  "extracted_at": "2026-12-23T16:55:55.520712+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://sthelens.gov.uk/weddings",
+      "final_url": "https://sthelens.gov.uk/article/4236/Plan-your-ceremony",
+      "fetched_at": "2026-12-23T16:30:55.350486+00:00",
+      "relative_path": "st-helens/2026-12-23/registration_service-weddings-d5e2585b.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6ad9e97e7c452f865e3b74418013880d092c0223624575860afc914b5e31a63d"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "final_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "fetched_at": "2026-12-23T16:30:57.593064+00:00",
+      "relative_path": "st-helens/2026-12-23/fees_page-article-4239-ceremony-and-venue-fees-e8ed1063.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4453650470ec8f17583c08af9dac0b91d8807e81b11d595612173734a4d04630"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.sthelens.gov.uk/townhallweddings",
+      "final_url": "https://www.sthelens.gov.uk/townhallweddings",
+      "fetched_at": "2026-12-23T16:31:00.400083+00:00",
+      "relative_path": "st-helens/2026-12-23/info_page-townhallweddings-ee28832a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0196091708c985441e181c53d7ebecab10818fb7bf48c0e3968ba7c95e72d590"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony",
+      "final_url": "https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony",
+      "fetched_at": "2026-12-23T16:31:02.086114+00:00",
+      "relative_path": "st-helens/2026-12-23/info_page-article-4236-plan-your-ceremony-437a3576.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "59f0f6a5bd83a52d069a8b1846984ac37826c0bd0cb5767526aaac59c43605d7"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room - room holds up to 60 people and parking for one car on the square",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room",
+      "authority_id": "st-helens",
+      "room_name": "Ceremony Room",
+      "building_name": "St Helens Town Hall",
+      "address": "Town Hall, Victoria Square, St Helens",
+      "postcode": "WA10 1HP",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "room holds up to 60 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Council Chamber - room holds up to 100 people and parking for one car on the square",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-council-chamber",
+      "authority_id": "st-helens",
+      "room_name": "Council Chamber",
+      "building_name": "St Helens Town Hall",
+      "address": "Town Hall, Victoria Square, St Helens",
+      "postcode": "WA10 1HP",
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "room holds up to 100 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Main Hall - room holds up to 165 people and parking for one car on the square",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-main-hall",
+      "authority_id": "st-helens",
+      "room_name": "Main Hall",
+      "building_name": "St Helens Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 165,
+      "capacity_source_snippet": "room holds up to 165 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Register Office - room holds up to 4 people only (no enhancements or parking). Available Wednesday 9.30am only",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-register-office",
+      "authority_id": "st-helens",
+      "room_name": "Register Office",
+      "building_name": "St Helens Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "room holds up to 4 people only",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday 9.30am only"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Legh Room - room holds up to 8 people (no enhancements or parking). Monday &Tuesday 10.00 am only / (Couple, 2 witnesses and up to 4 guests)\t£200.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-legh-room",
+      "authority_id": "st-helens",
+      "room_name": "Legh Room",
+      "building_name": "St Helens Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 8,
+      "capacity_source_snippet": "room holds up to 8 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room ... From 1 April 2026 until 31 March 2027 ... Monday - Thursday up to 4.00 pm\t£360.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room-monday-thursday-up-to-4-00-pm-70ded012",
+      "room_id": "st-helens-room-ceremony-room",
+      "day_type": "Monday - Thursday up to 4.00 pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room ... From 1 April 2026 until 31 March 2027 ... Friday up to 4.00 pm\t£400.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room-friday-up-to-4-00-pm-cd81ce93",
+      "room_id": "st-helens-room-ceremony-room",
+      "day_type": "Friday up to 4.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room ... From 1 April 2026 until 31 March 2027 ... Saturday up to 4.00 pm\t£450.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room-saturday-up-to-4-00-pm-3de3004e",
+      "room_id": "st-helens-room-ceremony-room",
+      "day_type": "Saturday up to 4.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room ... From 1 April 2026 until 31 March 2027 ... Friday from 4.30 pm up to 6.00 pm\t£500.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room-friday-from-4-30-pm-up-to-6-00-pm-f125d3b9",
+      "room_id": "st-helens-room-ceremony-room",
+      "day_type": "Friday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "Twilight, 4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Ceremony Room ... From 1 April 2026 until 31 March 2027 ... Saturday from 4.30 pm up to 6.00 pm\t£550.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-ceremony-room-saturday-from-4-30-pm-up-to-6-00-pm-24467c94",
+      "room_id": "st-helens-room-ceremony-room",
+      "day_type": "Saturday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "Twilight, 4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Council Chamber ... From 1 April 2026 until 31 March 2027 ... Friday up to 4.00 pm\t£580.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-council-chamber-friday-up-to-4-00-pm-1569ae52",
+      "room_id": "st-helens-room-council-chamber",
+      "day_type": "Friday up to 4.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Council Chamber ... From 1 April 2026 until 31 March 2027 ... Saturday up to 4.00 pm\t£630.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-council-chamber-saturday-up-to-4-00-pm-d73d7d69",
+      "room_id": "st-helens-room-council-chamber",
+      "day_type": "Saturday up to 4.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "630",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Council Chamber ... From 1 April 2026 until 31 March 2027 ... Friday from 4.30 pm up to 6.00 pm\t£680.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-council-chamber-friday-from-4-30-pm-up-to-6-00-pm-ae778bb2",
+      "room_id": "st-helens-room-council-chamber",
+      "day_type": "Friday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "680",
+      "time_band": "Twilight, 4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Council Chamber ... From 1 April 2026 until 31 March 2027 ... Saturday from 4.30 pm up to 6.00 pm\t£730.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-council-chamber-saturday-from-4-30-pm-up-to-6-00-pm-7e3c7341",
+      "room_id": "st-helens-room-council-chamber",
+      "day_type": "Saturday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "Twilight, 4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Main Hall ... From 1 April 2026 until 31 March 2027 ... Saturday up to 4.00 pm\t£630.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-main-hall-saturday-up-to-4-00-pm-f2cc4bce",
+      "room_id": "st-helens-room-main-hall",
+      "day_type": "Saturday up to 4.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "630",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "St Helens Town Hall Main Hall ... From 1 April 2026 until 31 March 2027 ... Saturday from 4.30 pm up to 6.00 pm\t£730.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-main-hall-saturday-from-4-30-pm-up-to-6-00-pm-6a3c2501",
+      "room_id": "st-helens-room-main-hall",
+      "day_type": "Saturday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "Twilight, 4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Register Office ... Available Wednesday 9.30am only. From 6 April 2026 until 31 March 2027. Statutory fee / (Couple and 2 witnesses only)\t£62.00. Certificate fee\t£12.50 per certificate",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-register-office-wednesday-9-30am-only-47d23dae",
+      "room_id": "st-helens-room-register-office",
+      "day_type": "Wednesday 9.30am only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "9.30am",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-06",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 6 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Legh Room ... From 1 April 2026 until 31 March 2027. Monday &Tuesday 10.00 am only / (Couple, 2 witnesses and up to 4 guests)\t£200.00. Certificate Fee\t£12.50",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-room-legh-room-monday-tuesday-10-00-am-only-cab8db1a",
+      "room_id": "st-helens-room-legh-room",
+      "day_type": "Monday &Tuesday 10.00 am only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "200",
+      "time_band": "10.00 am",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Payable at the time of booking / (non-refundable)\t£55.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-booking-terms",
+      "authority_id": "st-helens",
+      "deposit_gbp_or_pct": "£55 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Monday - Thursday up to 4.00 pm\t£550.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-monday-thursday-up-to-4-00-pm-d739faa0",
+      "authority_id": "st-helens",
+      "day_type": "Monday - Thursday up to 4.00 pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Friday up to 4.00 pm\t£580.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-friday-up-to-4-00-pm-681ef2df",
+      "authority_id": "st-helens",
+      "day_type": "Friday up to 4.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "580",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Saturday up to 4.00 pm\t£630.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-saturday-up-to-4-00-pm-2e805c70",
+      "authority_id": "st-helens",
+      "day_type": "Saturday up to 4.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "630",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Sunday up to 4.00 pm\t£700.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-sunday-up-to-4-00-pm-84417fae",
+      "authority_id": "st-helens",
+      "day_type": "Sunday up to 4.00 pm",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "700",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Bank Holidays up to 4.00 pm\t£780.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-bank-holidays-up-to-4-00-pm-9acacc91",
+      "authority_id": "st-helens",
+      "day_type": "Bank Holidays up to 4.00 pm",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "780",
+      "time_band": "up to 4.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Friday from 4.30 pm up to 6.00 pm\t£680.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-friday-from-4-30-pm-up-to-6-00-pm-617e1431",
+      "authority_id": "st-helens",
+      "day_type": "Friday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "680",
+      "time_band": "4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Saturday from 4.30 pm up to 6.00 pm\t£730.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-saturday-from-4-30-pm-up-to-6-00-pm-5b8a8bd0",
+      "authority_id": "st-helens",
+      "day_type": "Saturday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "730",
+      "time_band": "4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees",
+      "source_snippet": "Approved venues within St Helens Registration District fee for the attendance of the registrars. From 1 April 2026 until 31 March 2027. Sunday from 4.30 pm up to 6.00 pm\t£800.00",
+      "fetched_at": "2026-12-23T16:30:57.593064Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "st-helens-approved-venue-sunday-from-4-30-pm-up-to-6-00-pm-036bf7b0",
+      "authority_id": "st-helens",
+      "day_type": "Sunday from 4.30 pm up to 6.00 pm",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "800",
+      "time_band": "4.30 pm to 6.00 pm",
+      "includes": "excludes the certificate (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "From 1 April 2026 until 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Register Office': 'capacity_source_snippet' differs between https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees ('room holds up to 4 people only') and https://www.sthelens.gov.uk/townhallweddings ('suitable for the couple and two witnesses only'); kept the first value",
+    "room 'Register Office': 'capacity_includes' differs between https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees ('people') and https://www.sthelens.gov.uk/townhallweddings ('the couple and two witnesses'); kept the first value",
+    "room 'Ceremony Room' enriched with fields from https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony",
+    "room 'Council Chamber' enriched with fields from https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony",
+    "room 'Register Office': 'bookable_days' differs between https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees (['Wednesday 9.30am only']) and https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony (['Wednesday 9.30am']); kept the first value"
+  ]
+}

@@ -1,0 +1,1261 @@
+{
+  "authority_id": "cheshire-west-and-chester",
+  "extracted_at": "2026-12-23T16:53:25.327645+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/how-to-book-your-marriage",
+      "final_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/how-to-book-your-marriage",
+      "fetched_at": "2026-12-23T16:29:35.783772+00:00",
+      "relative_path": "cheshire-west-and-chester/2026-12-23/registration_service-residents-births-deaths-and-marriage-marriage-and-civil-part-35d1158a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "53bb4a3350dc41ef223b8ba17401ffa2253982b7d656182d77febce1002ccfaf"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "final_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "fetched_at": "2026-12-23T16:29:46.133102+00:00",
+      "relative_path": "cheshire-west-and-chester/2026-12-23/fees_page-residents-births-deaths-and-marriage-marriage-and-civil-part-6abcc5d4.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ef6d1f2012776a4fb0c202698f40ddd0dbd502e44b655ca968ea648d9139f060"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms",
+      "final_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms",
+      "fetched_at": "2026-12-23T16:29:51.615800+00:00",
+      "relative_path": "cheshire-west-and-chester/2026-12-23/info_page-residents-births-deaths-and-marriage-marriage-and-civil-part-43924410.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f58c90a3e1efae1fa95a8a6232b19985dd0bfbb30c23787aaa9169fa8ab86a88"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Statutory marriage/civil partnership (Chester Register Office)\t£62",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-chester-register-office",
+      "authority_id": "cheshire-west-and-chester",
+      "room_name": "Chester Register Office",
+      "building_name": "Merchants House",
+      "address": null,
+      "postcode": "CH1 2BE",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "holds the couple and two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Wednesday mornings only (excluding bank holidays)"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Enhanced ceremony (Merchants Suite, Chester), Monday - Thursday\t£192",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite",
+      "authority_id": "cheshire-west-and-chester",
+      "room_name": "Merchants Suite",
+      "building_name": "Merchants House",
+      "address": "Merchants House, Crook Street, Chester",
+      "postcode": "CH1 2BE",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "holds up to 38 guests (40 in total including the couple)",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday (excluding bank holidays)"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms",
+      "source_snippet": "(Enhanced) Wyvern House, The Drumber, Winsford, CW7 1AH. This room is available for Marriages, Civil Partnerships, Renewal of Vows and Naming ceremonies.",
+      "fetched_at": "2026-12-23T16:29:51.615800Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-wyvern-house",
+      "authority_id": "cheshire-west-and-chester",
+      "room_name": "Wyvern House",
+      "building_name": "Wyvern House",
+      "address": "Wyvern House, The Drumber, Winsford",
+      "postcode": "CW7 1AH",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office up to 31 March 2027: Statutory marriage/civil partnership (Chester Register Office)\t£62",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-chester-register-office-fee-b2744092",
+      "room_id": "cheshire-west-and-chester-room-chester-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "up to 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office up to 31 March 2027: Enhanced ceremony (Merchants Suite, Chester), Monday - Thursday\t£192",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-monday-thursday-570776fe",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "192",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "up to 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office up to 31 March 2027: Enhanced ceremony (Merchants Suite, Chester), Friday\t£240",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-friday-b4af797b",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "up to 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office up to 31 March 2027: Enhanced ceremony (Merchants Suite, Chester), Saturday\t£298",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-saturday-d28001a7",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "298",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": "2027-03-31",
+      "validity_text": "up to 31 March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office from 1 April 2027 to 31 March 2028: Statutory marriage/civil partnership (Chester Register Office)\t£62",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-chester-register-office-fee-570e3ef7",
+      "room_id": "cheshire-west-and-chester-room-chester-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office from 1 April 2027 to 31 March 2028: Enhanced ceremony (Merchants Suite, Chester), Monday - Thursday\t£199",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-monday-thursday-98e58974",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "199",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office from 1 April 2027 to 31 March 2028: Enhanced ceremony (Merchants Suite, Chester), Friday\t£249",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-friday-db18ee0b",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "249",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for a marriage or civil partnership that takes place in the Register Office from 1 April 2027 to 31 March 2028: Enhanced ceremony (Merchants Suite, Chester), Saturday\t£309",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-room-merchants-suite-saturday-557ce2cb",
+      "room_id": "cheshire-west-and-chester-room-merchants-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "309",
+      "time_band": null,
+      "includes": "Enhanced ceremony; excludes the marriage certificate fee (£12.50 per certificate)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "There is a non-refundable fee of £100 when the ceremony is booked. A £25 (rising to £26 in April 2027) administrative fee may be applicable for any changes made after booking.",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-booking-terms",
+      "authority_id": "cheshire-west-and-chester",
+      "deposit_gbp_or_pct": "£100 non-refundable fee at booking (deducted from the final amount)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "25",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Monday - Thursday\t£414\t£466\t£480\t£503 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-b235b783",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "414",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Monday - Thursday\t£414\t£466\t£480\t£503 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-b9c02126",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "466",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Monday - Thursday\t£414\t£466\t£480\t£503 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-833a648a",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "480",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Monday - Thursday\t£414\t£466\t£480\t£503 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-e9545dfa",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "503",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Friday\t£470\t£519\t£534\t£556 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-f4ec999c",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "470",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Friday\t£470\t£519\t£534\t£556 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-e91c7547",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "519",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Friday\t£470\t£519\t£534\t£556 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-abdbc6bb",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "534",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Friday\t£470\t£519\t£534\t£556 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-eb1b9634",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "556",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Saturday\t£536\t£588\t£603\t£624 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-974be1b1",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "536",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Saturday\t£536\t£588\t£603\t£624 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-fee5d5f1",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "588",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Saturday\t£536\t£588\t£603\t£624 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-2a5ab36a",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "603",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Saturday\t£536\t£588\t£603\t£624 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-6568a25b",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "624",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Sunday and bank holidays\t£549\t£602\t£615\t£638 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-9be773e1",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "549",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Sunday and bank holidays\t£549\t£602\t£615\t£638 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-b03b6ad2",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "602",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Sunday and bank holidays\t£549\t£602\t£615\t£638 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-07697f06",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "615",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2026 to 31 March 2027: Sunday and bank holidays\t£549\t£602\t£615\t£638 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-b2e1aff4",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "638",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "from 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Monday - Thursday\t£429\t£482\t£497\t£521 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-cef19291",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "429",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Monday - Thursday\t£429\t£482\t£497\t£521 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-52d6154c",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "482",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Monday - Thursday\t£429\t£482\t£497\t£521 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-717eaff5",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "497",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Monday - Thursday\t£429\t£482\t£497\t£521 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-monday-thursday-eb334b77",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "521",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Friday\t£487\t£537\t£553\t£576 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-53144cfe",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "487",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Friday\t£487\t£537\t£553\t£576 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-bc632ba1",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "537",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Friday\t£487\t£537\t£553\t£576 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-650d4e7d",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "553",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Friday\t£487\t£537\t£553\t£576 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-friday-28b28296",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "576",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Saturday\t£555\t£609\t£624\t£646 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-b79052da",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "555",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Saturday\t£555\t£609\t£624\t£646 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-51902f27",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "609",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Saturday\t£555\t£609\t£624\t£646 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-9f3f83a1",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "624",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Saturday\t£555\t£609\t£624\t£646 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-saturday-48baa232",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "646",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Sunday and bank holidays\t£568\t£623\t£637\t£661 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-afcde5b0",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "568",
+      "time_band": "8am - 6pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Sunday and bank holidays\t£568\t£623\t£637\t£661 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-f9129233",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "623",
+      "time_band": "6pm - 7pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Sunday and bank holidays\t£568\t£623\t£637\t£661 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-836f6cab",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "637",
+      "time_band": "7pm - 10pm",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership",
+      "source_snippet": "Fees for ceremonies at Approved Premises from 1 April 2027 to 31 March 2028: Sunday and bank holidays\t£568\t£623\t£637\t£661 (8am - 6pm, 6pm - 7pm, 7pm - 10pm, 10pm - 8am)",
+      "fetched_at": "2026-12-23T16:29:46.133102Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cheshire-west-and-chester-approved-venue-sunday-and-bank-holidays-5a9408b4",
+      "authority_id": "cheshire-west-and-chester",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "661",
+      "time_band": "10pm - 8am",
+      "includes": "excludes room hire and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "from 1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "fee 'unknown' for 'Chester Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday - Thursday' for 'Merchants Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Friday' for 'Merchants Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Merchants Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "room 'Merchants Suite' enriched with fields from https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms",
+    "room 'Chester Register Office' enriched with fields from https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms"
+  ]
+}

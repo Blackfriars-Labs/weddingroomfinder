@@ -1,0 +1,22 @@
+{
+  "authority_id": "kingston-upon-hull",
+  "extracted_at": "2026-12-23T16:45:52.851045+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 0,
+  "snapshots": [],
+  "failed_pages": [
+    "https://www.hull.gov.uk/WeddingsandCeremoniesinHull/marriages-civil-partnerships/fees-marriage-civil-partnerships"
+  ],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "failed https://www.hull.gov.uk/WeddingsandCeremoniesinHull/marriages-civil-partnerships/fees-marriage-civil-partnerships: no snapshot body for https://www.hull.gov.uk/WeddingsandCeremoniesinHull/marriages-civil-partnerships/fees-marriage-civil-partnerships"
+  ]
+}

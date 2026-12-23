@@ -1,0 +1,812 @@
+{
+  "authority_id": "cumberland",
+  "extracted_at": "2026-12-23T16:54:27.300318+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service",
+      "final_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service",
+      "fetched_at": "2026-12-23T16:29:54.039107+00:00",
+      "relative_path": "cumberland/2026-12-23/registration_service-births-deaths-marriages-and-ceremonies-cumberland-registrati-8f6edb49.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "43a19528ec89ea60f2b69355415bd6beaef50e0e06a179715f5818fd67a64d80"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "final_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "fetched_at": "2026-12-23T16:29:56.770058+00:00",
+      "relative_path": "cumberland/2026-12-23/fees_page-births-deaths-marriages-and-ceremonies-cumberland-registrati-d4bb57a5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0acbc7161978f571dca2b37b0ffad0827b7cff8c978fe4ff884d2fb8dfd1638c"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees",
+      "final_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees",
+      "fetched_at": "2026-12-23T16:29:59.997470+00:00",
+      "relative_path": "cumberland/2026-12-23/fees_page-births-deaths-marriages-and-ceremonies-cumberland-registrati-ad594eab.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "67d848f1e03023b5adae902dc0de487db735252a52d76a8b523457d134b8c222"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office",
+      "final_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office",
+      "fetched_at": "2026-12-23T16:30:01.125414+00:00",
+      "relative_path": "cumberland/2026-12-23/info_page-births-deaths-marriages-and-ceremonies-cumberland-registrati-eeea15b9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "244481a0690aad31b7debbf4a6d825232a227c967e7793d49cde2f27e274ad5d"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "register office ceremony rooms: Cockermouth Town Hall and Whitehaven Civic Hall",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-cockermouth-town-hall",
+      "authority_id": "cumberland",
+      "room_name": "Cockermouth Town Hall",
+      "building_name": "Cockermouth Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "register office ceremony rooms: Cockermouth Town Hall and Whitehaven Civic Hall",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-whitehaven-civic-hall",
+      "authority_id": "cumberland",
+      "room_name": "Whitehaven Civic Hall",
+      "building_name": "Whitehaven Civic Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Carlisle Register Office: Ceremony fee, Monday to Friday, Carlisle, traditional ceremony\t£288",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-carlisle-register-office",
+      "authority_id": "cumberland",
+      "room_name": "Carlisle Register Office",
+      "building_name": "Lady Gillford's House, Carlisle",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The fees page does not say which Carlisle room each traditional-ceremony price is for."
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Ceremony fee, Saturday and Sunday, Garden Gazebo, traditional ceremony\t£500",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-garden-gazebo",
+      "authority_id": "cumberland",
+      "room_name": "Garden Gazebo",
+      "building_name": "Lady Gillford's House, Carlisle",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Statutory ceremonies (excludes booking fee £45, restricted days/times apply)\t£62",
+      "fetched_at": "2026-12-23T16:29:59.997470Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-statutory-ceremony-room",
+      "authority_id": "cumberland",
+      "room_name": "Statutory ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The page does not name the room for statutory ceremonies."
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office",
+      "source_snippet": "Ceremony room: A beautiful panelled former billiard room, with a fireplace and stained glass windows ... is available Monday to Sunday, holds a maximum of 60 people",
+      "fetched_at": "2026-12-23T16:30:01.125414Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-ceremony-room",
+      "authority_id": "cumberland",
+      "room_name": "Ceremony room",
+      "building_name": "Lady Gillford's House, Carlisle",
+      "address": null,
+      "postcode": "CA1 3AJ",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "holds a maximum of 60 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office",
+      "source_snippet": "The Theodosia Room: is available Monday to Thursday before midday, permits 2 guests who will act as witnesses; is available Saturday and Sunday, holds a maximum of 28 people",
+      "fetched_at": "2026-12-23T16:30:01.125414Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-theodosia-room",
+      "authority_id": "cumberland",
+      "room_name": "Theodosia Room",
+      "building_name": "Lady Gillford's House, Carlisle",
+      "address": null,
+      "postcode": "CA1 3AJ",
+      "nearest_station": null,
+      "capacity_total": 28,
+      "capacity_source_snippet": "holds a maximum of 28 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Thursday before midday (2 witnesses only)",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Monday to Friday, traditional ceremony\t£408",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-cockermouth-town-hall-monday-to-friday-a1b2c83e",
+      "room_id": "cumberland-room-cockermouth-town-hall",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "408",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Saturday, traditional ceremony\t£507",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-cockermouth-town-hall-saturday-b0e29cd7",
+      "room_id": "cumberland-room-cockermouth-town-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "507",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Sunday and bank holiday, traditional ceremony\t£622",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-cockermouth-town-hall-sunday-and-bank-holiday-f37bb783",
+      "room_id": "cumberland-room-cockermouth-town-hall",
+      "day_type": "Sunday and bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "622",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Monday to Friday, traditional ceremony\t£408",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-whitehaven-civic-hall-monday-to-friday-7f60b7bc",
+      "room_id": "cumberland-room-whitehaven-civic-hall",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "408",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Saturday, traditional ceremony\t£507",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-whitehaven-civic-hall-saturday-c3b16d9d",
+      "room_id": "cumberland-room-whitehaven-civic-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "507",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Cockermouth Town Hall and Whitehaven Civic Hall: Ceremony fee, Sunday and bank holiday, traditional ceremony\t£622",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-whitehaven-civic-hall-sunday-and-bank-holiday-cbb7b5f5",
+      "room_id": "cumberland-room-whitehaven-civic-hall",
+      "day_type": "Sunday and bank holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "622",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Carlisle Register Office: Ceremony fee, Monday to Friday, Carlisle, traditional ceremony\t£288",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-carlisle-register-office-monday-to-friday-3aa6829a",
+      "room_id": "cumberland-room-carlisle-register-office",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "288",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Carlisle Register Office: Ceremony fee, Saturday, Carlisle, traditional ceremony\t£434",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-carlisle-register-office-saturday-d9f8d292",
+      "room_id": "cumberland-room-carlisle-register-office",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "434",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Carlisle Register Office: Ceremony fee, Sunday, Carlisle, traditional ceremony\t£523",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-carlisle-register-office-sunday-e9d1eb4c",
+      "room_id": "cumberland-room-carlisle-register-office",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "523",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Ceremony fee, Saturday and Sunday, Garden Gazebo, traditional ceremony\t£500",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-garden-gazebo-saturday-and-sunday-0f266eaf",
+      "room_id": "cumberland-room-garden-gazebo",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "500",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Statutory ceremonies (excludes booking fee £45, restricted days/times apply)\t£62",
+      "fetched_at": "2026-12-23T16:29:59.997470Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-room-statutory-ceremony-room-restricted-days-times-apply-95014ee0",
+      "room_id": "cumberland-room-statutory-ceremony-room",
+      "day_type": "restricted days/times apply",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes booking fee £45",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees",
+      "source_snippet": "Booking fee for statutory/church ceremonies\t£45. Amendments\t£48. Late payment fee - if fees are not paid 12 weeks prior to the ceremony\t£37",
+      "fetched_at": "2026-12-23T16:29:59.997470Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-booking-terms",
+      "authority_id": "cumberland",
+      "deposit_gbp_or_pct": "£45 booking fee for statutory ceremonies",
+      "balance_due_rule": "fees paid 12 weeks prior to the ceremony (late payment fee £37)",
+      "amendment_fee_gbp": "48",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for traditional ceremony, Monday to Friday\t£654",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-monday-to-friday-21eff4da",
+      "authority_id": "cumberland",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "654",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for traditional ceremony, Saturday\t£769",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-saturday-7214e94d",
+      "authority_id": "cumberland",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "769",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for traditional ceremony, Sunday and bank holidays\t£827",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-sunday-and-bank-holidays-89746f3d",
+      "authority_id": "cumberland",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "827",
+      "time_band": null,
+      "includes": "traditional ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for bespoke ceremony, Monday to Friday\t£725",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-monday-to-friday-98508d45",
+      "authority_id": "cumberland",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": "Bespoke ceremony (including VAT)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for bespoke ceremony, Saturday\t£825",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-saturday-791cd655",
+      "authority_id": "cumberland",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "825",
+      "time_band": null,
+      "includes": "Bespoke ceremony (including VAT)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees",
+      "source_snippet": "Approved premises: Ceremony Fee for bespoke ceremony, Sunday and bank holidays\t£930",
+      "fetched_at": "2026-12-23T16:29:56.770058Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cumberland-approved-venue-sunday-and-bank-holidays-bee14464",
+      "authority_id": "cumberland",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "930",
+      "time_band": null,
+      "includes": "Bespoke ceremony (including VAT)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Friday' for 'Cockermouth Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Cockermouth Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and bank holiday' for 'Cockermouth Town Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday' for 'Whitehaven Civic Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Whitehaven Civic Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and bank holiday' for 'Whitehaven Civic Hall': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday' for 'Carlisle Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'Carlisle Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday' for 'Carlisle Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday and Sunday' for 'Garden Gazebo': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and bank holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday and bank holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'restricted days/times apply' for 'Statutory ceremony room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "replaced booking terms with a more complete record from https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees"
+  ]
+}

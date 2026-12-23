@@ -1,0 +1,380 @@
+{
+  "authority_id": "sunderland",
+  "extracted_at": "2026-12-23T16:48:08.862450+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "final_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "fetched_at": "2026-12-23T16:44:29.214631+00:00",
+      "relative_path": "sunderland/2026-12-23/fees_page-article-41598-fees-and-charges-402d44b5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "13ff73a9aa65aeee4857b8c5c8bd357fc0fccc722a5089e1023c9907471a2202"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall",
+      "final_url": "https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall",
+      "fetched_at": "2026-12-23T16:44:29.165849+00:00",
+      "relative_path": "sunderland/2026-12-23/info_page-article-29974-ceremonies-in-city-hall-eb10442c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b65e3506f9c4be25db87851df84b30c03d825b4ab9a40078c7912fcc94cfc5e7"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Register Office - Couple plus 2 witnesses (including certified certificate) | Wednesday | £74.50",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-register-office",
+      "authority_id": "sunderland",
+      "room_name": "Register Office",
+      "building_name": "City Hall, Sunderland",
+      "address": "City Hall, Plater Way, Sunderland",
+      "postcode": "SR1 3AA",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Register Office - Couple plus 2 witnesses",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Keel Room - Couple plus up to 10 guests (including certified certificate) | Wednesday | £185",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-keel-room",
+      "authority_id": "sunderland",
+      "room_name": "Keel Room",
+      "building_name": "City Hall, Sunderland",
+      "address": "City Hall, Plater Way, Sunderland",
+      "postcode": "SR1 3AA",
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "Keel Room - Couple plus up to 10 guests",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Riverside Room - Couple plus up to 40 guests (including certified certificate) | Monday to Saturday | £370",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-riverside-room",
+      "authority_id": "sunderland",
+      "room_name": "Riverside Room",
+      "building_name": "City Hall, Sunderland",
+      "address": "City Hall, Plater Way, Sunderland",
+      "postcode": "SR1 3AA",
+      "nearest_station": null,
+      "capacity_total": 42,
+      "capacity_source_snippet": "Riverside Room - Couple plus up to 40 guests",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Mayor's Parlour - Couple plus up to 80 guests (including certified certificate) | Friday and Saturday | £595",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-mayor-s-parlour",
+      "authority_id": "sunderland",
+      "room_name": "Mayor's Parlour",
+      "building_name": "City Hall, Sunderland",
+      "address": "City Hall, Plater Way, Sunderland",
+      "postcode": "SR1 3AA",
+      "nearest_station": null,
+      "capacity_total": 82,
+      "capacity_source_snippet": "Mayor's Parlour - Couple plus up to 80 guests",
+      "capacity_includes": "including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Register Office - Couple plus 2 witnesses (including certified certificate) | Wednesday | £74.50",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-register-office-wednesday-3a7218f7",
+      "room_id": "sunderland-room-register-office",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "includes the Registrar writing your script, performing and registering the ceremony, room hire and a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Keel Room - Couple plus up to 10 guests (including certified certificate) | Wednesday | £185",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-keel-room-wednesday-0089c76f",
+      "room_id": "sunderland-room-keel-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "185",
+      "time_band": null,
+      "includes": "includes the Registrar writing your script, performing and registering the ceremony, room hire and a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Riverside Room - Couple plus up to 40 guests (including certified certificate) | Monday to Saturday | £370",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-riverside-room-monday-to-saturday-85c1e21a",
+      "room_id": "sunderland-room-riverside-room",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "includes the Registrar writing your script, performing and registering the ceremony, room hire and a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Mayor's Parlour - Couple plus up to 80 guests (including certified certificate) | Friday and Saturday | £595",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-room-mayor-s-parlour-friday-and-saturday-34948732",
+      "room_id": "sunderland-room-mayor-s-parlour",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "595",
+      "time_band": null,
+      "includes": "includes the Registrar writing your script, performing and registering the ceremony, room hire and a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Non-refundable booking fee for all ceremonies except the statutory Register Office £45. Administration fee to change the time or date of ceremony £45",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-booking-terms",
+      "authority_id": "sunderland",
+      "deposit_gbp_or_pct": "£45 non-refundable booking fee (not for the statutory Register Office)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Marriage ceremony at approved licensed venues ... Monday to Saturday (including certified certificate) £615",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-approved-venue-monday-to-saturday-19f3aaa3",
+      "authority_id": "sunderland",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "615",
+      "time_band": null,
+      "includes": "includes a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.sunderland.gov.uk/article/41598/Fees-and-charges",
+      "source_snippet": "Sunday and Bank Holiday Monday *subject to availability (including certified certificate) £699",
+      "fetched_at": "2026-12-23T16:44:29.214631Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "sunderland-approved-venue-sunday-and-bank-holiday-monday-8a706eea",
+      "authority_id": "sunderland",
+      "day_type": "Sunday and Bank Holiday Monday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "699",
+      "time_band": null,
+      "includes": "includes a certified certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-10-01",
+      "valid_to": null,
+      "validity_text": "fees for all ceremonies taking place from 1 October 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "no snapshot for https://www.sunderland.gov.uk/ceremonies",
+    "room 'Register Office' enriched with fields from https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall",
+    "room 'Keel Room' enriched with fields from https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall",
+    "room 'Riverside Room' enriched with fields from https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall",
+    "room 'Mayor's Parlour' enriched with fields from https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall"
+  ]
+}

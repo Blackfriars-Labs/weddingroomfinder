@@ -1,0 +1,29 @@
+{
+  "authority_id": "north-lincolnshire",
+  "extracted_at": "2026-12-23T16:59:48.175761+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "final_url": "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies",
+      "fetched_at": "2026-12-23T16:32:47.167915+00:00",
+      "relative_path": "north-lincolnshire/2026-12-23/registration_service-community-advice-and-support-ceremonies-ec09d3c9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "da2ad4fed6e88769bba54750a5db81d7befe46d91ccd9f011e7700f813655d6a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

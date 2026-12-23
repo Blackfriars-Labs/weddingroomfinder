@@ -1,0 +1,39 @@
+{
+  "authority_id": "redcar-and-cleveland",
+  "extracted_at": "2026-12-23T16:51:17.033293+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/ceremonies/getting-married-or-forming-a-civil-partnership",
+      "final_url": "https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/ceremonies/getting-married-or-forming-a-civil-partnership",
+      "fetched_at": "2026-12-23T16:26:36.748476+00:00",
+      "relative_path": "redcar-and-cleveland/2026-12-23/registration_service-births-deaths-and-ceremonies-ceremonies-getting-married-or-f-117ffc9c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0f1bb32f9c4348c4259d60ceebc351be4711c3fea2cefb77678a0fea53ccdbf2"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/getting-married",
+      "final_url": "https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/getting-married",
+      "fetched_at": "2026-12-23T16:26:40.286565+00:00",
+      "relative_path": "redcar-and-cleveland/2026-12-23/info_page-births-deaths-and-ceremonies-getting-married-bc2c4fd8.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "15f7dc7a7a816c5f7a625189393d462d7468630149d4fd5b1d0bf1f1e393d12b"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

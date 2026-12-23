@@ -1,0 +1,116 @@
+{
+  "authority_id": "bury",
+  "extracted_at": "2026-12-23T16:53:25.327645+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies",
+      "final_url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies",
+      "fetched_at": "2026-12-23T16:29:16.814211+00:00",
+      "relative_path": "bury/2026-12-23/registration_service-births-deaths-and-ceremonies-ceremonies-cede1a08.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a9e7e399a5cf4a686566f3acf771dca23c70e28a689017c72ee9b6f1ade6fd0b"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies/licensed-venues",
+      "final_url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies/licensed-venues",
+      "fetched_at": "2026-12-23T16:29:20.237530+00:00",
+      "relative_path": "bury/2026-12-23/info_page-births-deaths-and-ceremonies-ceremonies-licensed-venues-dd683878.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "5481ea3d8936b84b2240b4d0b454283e70ebd32e5c102395feb6aeeb705d53cf"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/register-office",
+      "final_url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/register-office",
+      "fetched_at": "2026-12-23T16:29:21.609402+00:00",
+      "relative_path": "bury/2026-12-23/info_page-births-deaths-and-ceremonies-register-office-f624bdde.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "04e6db1d886815a5209aeab83722d2feaa6f56cb5351ce52a75d01dee93a29d2"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies/licensed-venues",
+      "source_snippet": "Ceremony Suite at Bury Town Hall",
+      "fetched_at": "2026-12-23T16:29:20.237530Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bury-room-ceremony-suite",
+      "authority_id": "bury",
+      "room_name": "Ceremony Suite",
+      "building_name": "Bury Town Hall",
+      "address": "Town Hall, Knowsley Street, Bury",
+      "postcode": "BL9 0SW",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies/licensed-venues",
+      "source_snippet": "Elizabethan Suite at Bury Town Hall",
+      "fetched_at": "2026-12-23T16:29:20.237530Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bury-room-elizabethan-suite",
+      "authority_id": "bury",
+      "room_name": "Elizabethan Suite",
+      "building_name": "Bury Town Hall",
+      "address": "Town Hall, Knowsley Street, Bury",
+      "postcode": "BL9 0SW",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

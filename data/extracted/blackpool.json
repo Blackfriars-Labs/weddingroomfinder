@@ -1,0 +1,28 @@
+{
+  "authority_id": "blackpool",
+  "extracted_at": "2026-12-23T16:45:52.851045+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 0,
+  "snapshots": [],
+  "failed_pages": [
+    "https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies",
+    "https://www.blackpool.gov.uk/Residents/Life-events/Getting-married/Marriage-and-Civil-Partnership-fees.aspx",
+    "https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies/making-a-booking",
+    "https://www.blackpool.gov.uk/residents/life-events/getting-married/the-wedding-chapel"
+  ],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "failed https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies: no snapshot body for https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies",
+    "failed https://www.blackpool.gov.uk/Residents/Life-events/Getting-married/Marriage-and-Civil-Partnership-fees.aspx: no snapshot body for https://www.blackpool.gov.uk/Residents/Life-events/Getting-married/Marriage-and-Civil-Partnership-fees.aspx",
+    "failed https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies/making-a-booking: no snapshot body for https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies/making-a-booking",
+    "failed https://www.blackpool.gov.uk/residents/life-events/getting-married/the-wedding-chapel: no snapshot body for https://www.blackpool.gov.uk/residents/life-events/getting-married/the-wedding-chapel"
+  ]
+}

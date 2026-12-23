@@ -1,0 +1,671 @@
+{
+  "authority_id": "warrington",
+  "extracted_at": "2026-12-23T16:56:50.901708+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.warrington.gov.uk/ceremonies-warrington-register-office",
+      "final_url": "https://www.warrington.gov.uk/ceremonies-warrington-register-office",
+      "fetched_at": "2026-12-23T16:31:14.070969+00:00",
+      "relative_path": "warrington/2026-12-23/registration_service-ceremonies-warrington-register-office-0a31422f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f9dc44fdfcda90d76bd6c53a27835a28e375389d03325e8b275c057c3b0e0c48"
+    },
+    {
+      "kind": "booking_page",
+      "url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "final_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "fetched_at": "2026-12-23T16:31:18.189793+00:00",
+      "relative_path": "warrington/2026-12-23/booking_page-book-your-ceremony-04e5c79c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "79cb010edb2a1c85a68c75422636325dae9b3b0223da109df632ef548feb86f0"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.warrington.gov.uk/ceremonies-warrington-register-office",
+      "source_snippet": "Ceremonies in the ceremony room: Up to 80 guests. Entrance procession into the ceremony room",
+      "fetched_at": "2026-12-23T16:31:14.070969Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room",
+      "authority_id": "warrington",
+      "room_name": "Ceremony room",
+      "building_name": "1 Time Square, Warrington",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "Up to 80 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/ceremonies-warrington-register-office",
+      "source_snippet": "Ceremonies in the register office: No more than two guests, who must also act as witnesses",
+      "fetched_at": "2026-12-23T16:31:14.070969Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-register-office",
+      "authority_id": "warrington",
+      "room_name": "Register office",
+      "building_name": "1 Time Square, Warrington",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "No more than two guests, who must also act as witnesses",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2026-2027: Monday to Friday £250. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-monday-to-friday-ea4ea449",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2026-2027: Saturday £280. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-saturday-72c1380e",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2027-2028: Monday to Friday £290. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-monday-to-friday-671bcd85",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "290",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2027-2028: Saturday £325. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-saturday-6eb099bb",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2028-2029: Monday to Friday £335. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-monday-to-friday-422c6e5d",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "335",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships in the ceremony room, 1 Time Square. Fees for 2028-2029: Saturday £375. Sunday and Bank Holidays: Unavailable",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-ceremony-room-saturday-7b145b3b",
+      "room_id": "warrington-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Statutory weddings and civil partnerships at the register office, 1 Time Square £62. This is for a small, simple ceremony with no more than two guests. £12.50",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-room-register-office-fee-7932de21",
+      "room_id": "warrington-room-register-office",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "booking fee of £70. This is a standalone fee & is not deducted from the final fee for your ceremony ... any change to the date, time or venue of a ceremony will incur a further non-refundable payment of £50.",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-booking-terms",
+      "authority_id": "warrington",
+      "deposit_gbp_or_pct": "£70 non-refundable booking fee (not deducted from the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2026-2027: Monday to Thursday £610",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-monday-to-thursday-9ee2c177",
+      "authority_id": "warrington",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "610",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2026-2027: Friday and Saturday £690",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-friday-and-saturday-cc583809",
+      "authority_id": "warrington",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2026-2027: Sunday £770",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-sunday-4b174932",
+      "authority_id": "warrington",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "770",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2026-2027: Bank Holidays £830",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-bank-holidays-88db4cca",
+      "authority_id": "warrington",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "830",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fees for 2026-2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2027-2028: Monday to Thursday £700",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-monday-to-thursday-40d4c4e0",
+      "authority_id": "warrington",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2027-2028: Friday and Saturday £790",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-friday-and-saturday-351d41b8",
+      "authority_id": "warrington",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2027-2028: Sunday £885",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-sunday-a28e5a86",
+      "authority_id": "warrington",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "885",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2027-2028: Bank Holidays £955",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-bank-holidays-e8f26c10",
+      "authority_id": "warrington",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "955",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Fees for 2027-2028",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2028-2029: Monday to Thursday £700",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-monday-to-thursday-1822a8bd",
+      "authority_id": "warrington",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2028-2029: Friday and Saturday £790",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-friday-and-saturday-05801b60",
+      "authority_id": "warrington",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2028-2029: Sunday £885",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-sunday-00590ff2",
+      "authority_id": "warrington",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "885",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.warrington.gov.uk/book-your-ceremony",
+      "source_snippet": "Weddings and civil partnerships at an approved venue. Fees for 2028-2029: Bank Holidays £955",
+      "fetched_at": "2026-12-23T16:31:18.189793Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "warrington-approved-venue-bank-holidays-e8dc6479",
+      "authority_id": "warrington",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "955",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "Fees for 2028-2029",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "warnings": [
+    "room 'Register office': 'capacity_source_snippet' differs between https://www.warrington.gov.uk/ceremonies-warrington-register-office ('No more than two guests, who must also act as witnesses') and https://www.warrington.gov.uk/book-your-ceremony ('no more than two guests'); kept the first value",
+    "room 'Register office': 'capacity_includes' differs between https://www.warrington.gov.uk/ceremonies-warrington-register-office ('the couple and two witnesses') and https://www.warrington.gov.uk/book-your-ceremony ('the couple and two guests'); kept the first value",
+    "fee 'Monday to Friday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "fee 'Saturday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "fee 'Monday to Friday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "fee 'Saturday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "fee 'Monday to Friday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "fee 'Saturday' for 'Ceremony room': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "fee 'unknown' for 'Register office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Thursday': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Friday and Saturday': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Sunday': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Bank Holidays': validity derived from fee year wording 'Fees for 2026-2027' (2026-04-01 to 2027-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Friday and Saturday': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Sunday': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Bank Holidays': validity derived from fee year wording 'Fees for 2027-2028' (2027-04-01 to 2028-03-31)",
+    "approved-venue registrar fee 'Monday to Thursday': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "approved-venue registrar fee 'Friday and Saturday': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "approved-venue registrar fee 'Sunday': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "approved-venue registrar fee 'Bank Holidays': validity derived from fee year wording 'Fees for 2028-2029' (2028-04-01 to 2029-03-31)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}
