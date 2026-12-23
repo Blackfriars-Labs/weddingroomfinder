@@ -7,6 +7,7 @@ from londonrooms.regions import (
     DEFAULT_REGION_ID,
     LONDON,
     MIDLANDS,
+    NORTH,
     OTHER_AREA,
     REGIONS,
     region_of_authority,
@@ -29,7 +30,9 @@ def _london() -> list[Authority]:
 
 def test_regions_do_not_share_councils() -> None:
     assert not LONDON.authority_ids & MIDLANDS.authority_ids
-    assert set(REGIONS) == {"london", "midlands"}
+    assert not LONDON.authority_ids & NORTH.authority_ids
+    assert not MIDLANDS.authority_ids & NORTH.authority_ids
+    assert set(REGIONS) == {"london", "midlands", "north"}
 
 
 def test_london_is_the_33_councils_and_the_default() -> None:
@@ -49,6 +52,16 @@ def test_the_midlands_is_the_west_and_east_midlands_councils() -> None:
     assert region_of_authority("birmingham") is MIDLANDS
     assert region_of_authority("camden") is LONDON
     assert region_of_authority("not-a-council") is None
+
+
+def test_the_north_is_the_north_west_north_east_and_yorkshire_councils() -> None:
+    assert len(NORTH.authority_ids) == 51
+    assert {"manchester", "liverpool", "leeds", "newcastle-upon-tyne", "cumberland"} < (
+        NORTH.authority_ids
+    )
+    assert region_of_authority("sheffield") is NORTH
+    assert NORTH.name == "the North of England"
+    assert NORTH.spatial_name == "North of England, United Kingdom"
 
 
 def test_every_london_area_council_is_a_london_council() -> None:
