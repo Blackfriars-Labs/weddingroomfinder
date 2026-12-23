@@ -889,11 +889,12 @@ locations:
   building: Registration Services Building, Oakham
   rooms:
   - rutland-room-register-office
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: LE15 6HP
+  source_url: https://www.rutland.gov.uk/births-deaths-ceremonies/rutland-register-office
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register office page: "The Register Office, Rutland County Council, Catmose, Oakham,
+    Rutland LE15 6HP. You''ll find us on the corner of Catmos Street and South Street". Checked 2026-12-23.'
 - id: shropshire-registrars-office-shrewsbury
   authority_id: shropshire
   building: Registrars office, Shrewsbury
@@ -942,11 +943,14 @@ locations:
   building: County Buildings
   rooms:
   - staffordshire-room-county-buildings
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: ST16 2LA
+  source_url: https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices/stafford-registration-office
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: Sources disagree on County Buildings' own postcode (ST16 2LE on an old council page, ST16 2LH,
+    ST16 2LP). The council's Stafford Registration Office page gives "Judges Chambers St Martins Place
+    Stafford ST16 2LA", and the council said in 2022 that the registrars moved into the Judge's Chambers
+    in the historic County Buildings on Martin Street, so this pins the same block. Checked 2026-12-23.
 - id: staffordshire-statutory-ceremony-room-stafford
   authority_id: staffordshire
   building: Statutory ceremony room, Stafford
@@ -1019,11 +1023,12 @@ locations:
   building: Judges' House, Warwick
   rooms:
   - warwickshire-room-judges-house
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: CV34 4SP
+  source_url: https://apps.warwickshire.gov.uk/ApprovedVenue/venues/160
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s approved venue listing: "The Judges'' House Northgate Street Warwick CV34 4SP".
+    Checked 2026-12-23.'
 - id: warwickshire-warwickshire-register-office
   authority_id: warwickshire
   building: Warwickshire Register Office

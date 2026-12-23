@@ -353,6 +353,39 @@
       "resized_to": null
     },
     {
+      "room_id": "derbyshire-room-council-chamber",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matlock_-_County_Offices_frontage.jpg",
+      "file": "derbyshire-room-council-chamber.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "92f5896b66ead19e58e207808ed0455bba28fe9912bc1cd08be4c4485ae69e31",
+      "bytes": 728355,
+      "fetched_at": "2026-12-23T14:45:41.133000Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "derbyshire-room-large-ceremony-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matlock_-_County_Offices_frontage.jpg",
+      "file": "derbyshire-room-large-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "92f5896b66ead19e58e207808ed0455bba28fe9912bc1cd08be4c4485ae69e31",
+      "bytes": 728355,
+      "fetched_at": "2026-12-23T14:45:39.160828Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "derbyshire-room-small-ceremony-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Matlock_-_County_Offices_frontage.jpg",
+      "file": "derbyshire-room-small-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "92f5896b66ead19e58e207808ed0455bba28fe9912bc1cd08be4c4485ae69e31",
+      "bytes": 728355,
+      "fetched_at": "2026-12-23T14:45:37.378428Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "dudley-room-castle-suite",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/06/dudley-registry-office-photo.png",
       "file": "dudley-room-castle-suite.jpg",
@@ -899,6 +932,17 @@
       "sha256": "58908e0c1cb65bd5e70f0a22406c33b008175c9d2ce8cfe6bf1c420a35c879a4",
       "bytes": 81892,
       "fetched_at": "2026-12-18T22:23:28.490537Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "lincolnshire-room-gallery-one",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Usher_Gallery%2C_Lincoln_%28115764971%29.jpg",
+      "file": "lincolnshire-room-gallery-one.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "70c269318fb3b7d819b90485fb704929b04f4672b05d31a72e7962e0bccf0502",
+      "bytes": 114556,
+      "fetched_at": "2026-12-23T14:45:47.185021Z",
       "note": null,
       "resized_to": null
     },
@@ -1464,6 +1508,17 @@
       "resized_to": 1600
     },
     {
+      "room_id": "shropshire-room-castle-view",
+      "source_url": "https://t0.geograph.org.uk/stamped/4172623_145cd499.jpg",
+      "file": "shropshire-room-castle-view.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "aa2e74eecbac37af9076371ed6da1f5f219c45480382696fa110458c0ee8b5cd",
+      "bytes": 74752,
+      "fetched_at": "2026-12-23T14:45:49.581459Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
       "room_id": "shropshire-room-registrars-office-shrewsbury",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/shrewsbury-registry-office-photo.png",
       "file": "shropshire-room-registrars-office-shrewsbury.jpg",
@@ -1508,6 +1563,17 @@
       "resized_to": null
     },
     {
+      "room_id": "staffordshire-room-county-buildings",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/County_Buildings_Stafford_Guy_Cockin.JPG",
+      "file": "staffordshire-room-county-buildings.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "207b1fae7b39e3a74a59e3cedb9753823bba92a3f8ef8c65158a53d3bcc58e6e",
+      "bytes": 2053120,
+      "fetched_at": "2026-12-23T14:45:59.325732Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "staffordshire-room-statutory-ceremony-room-stafford",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/stafford-registry-office-photo.png",
       "file": "staffordshire-room-statutory-ceremony-room-stafford.jpg",
@@ -1515,6 +1581,17 @@
       "sha256": "e4b591f222548ec3a6e60f3ad5500d07801b7a28dd2721415c2bc882591beae8",
       "bytes": 1518425,
       "fetched_at": "2026-12-23T13:40:03.090137Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "stoke-on-trent-room-queen-elizabeth-ii-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Stoke_Town_Hall_%281%29.JPG",
+      "file": "stoke-on-trent-room-queen-elizabeth-ii-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "7d362b1d727c73ea6fc51d400cb716640d5c94a137b15469b4f9ae8bf5bdaa49",
+      "bytes": 3585881,
+      "fetched_at": "2026-12-23T14:46:04.224995Z",
       "note": null,
       "resized_to": 1600
     },
@@ -1838,6 +1915,17 @@
       "resized_to": null
     },
     {
+      "room_id": "warwickshire-room-warwickshire-register-office",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shire_Hall%2C_Northgate_Street%2C_Warwick.jpg",
+      "file": "warwickshire-room-warwickshire-register-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "a4ecc9e6135fb3f17c3c22441cae0d94a6908dd4e9c482a8dcbd55ef23dc4471",
+      "bytes": 873130,
+      "fetched_at": "2026-12-23T14:46:05.680095Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/towcester-registry-office-photo.png",
       "file": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies.jpg",
@@ -2043,6 +2131,17 @@
       "sha256": "002d17f0d0f00519f1ff3e1886f6d60de0b84744566a8e158f3555db3396eb04",
       "bytes": 596358,
       "fetched_at": "2026-12-23T13:40:24.629945Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "worcestershire-room-statutory-ceremony-office-worcester",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Hive%2C_Public_Library%2C_Worcester%2C_UK.JPG",
+      "file": "worcestershire-room-statutory-ceremony-office-worcester.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "92495541b4d7276355faa523816da333542c4d8632215ea85cf4e3e81cdb12e6",
+      "bytes": 2638781,
+      "fetched_at": "2026-12-23T14:46:10.678502Z",
       "note": null,
       "resized_to": 1600
     },
