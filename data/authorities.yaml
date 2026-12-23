@@ -881,9 +881,13 @@
   registration_service_url: https://www.nottinghamcity.gov.uk/registrar
   fees_page_urls:
     - https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/
+    - https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx
   notes: >-
-    The register office holds ceremonies at the Council House. The full fee
-    list for 2026-28 is also a Word document linked from the registrar page.
+    The register office holds ceremonies at the Council House. The current
+    fee list (2026-28) is a Word document linked from the registrar page; it
+    is saved as a PDF by hand and imported with fetch-import, because the
+    extractor cannot read Word files. The Council House web page still shows
+    2024-25 prices.
 
 - id: nottinghamshire
   name: Nottinghamshire County Council
