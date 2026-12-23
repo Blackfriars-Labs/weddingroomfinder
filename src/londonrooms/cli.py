@@ -1388,6 +1388,25 @@ def photos_fetch(
         )
 
 
+@photos_app.command("shrink")
+def photos_shrink() -> None:
+    """Shrink saved photos larger than the site needs to JPEGs of at most
+    1600 px (the photo list keeps the original download's fingerprint)."""
+    from londonrooms.photos import shrink_saved_photos
+
+    settings = get_settings()
+    try:
+        store = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+    except PhotoError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    shrunk = shrink_saved_photos(store)
+    store.save(settings.photos_manifest_path)
+    before = sum(b for _, b, _ in shrunk)
+    after = sum(a for _, _, a in shrunk)
+    console.print(f"shrank {len(shrunk)} photo(s): {before / 1e6:.1f} MB -> {after / 1e6:.1f} MB")
+
+
 @photos_app.command("approve")
 def photos_approve(
     by: Annotated[str, typer.Option("--by", help="Reviewer name.")],

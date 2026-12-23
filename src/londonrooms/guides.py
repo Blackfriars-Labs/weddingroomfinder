@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import TYPE_CHECKING
 
-from londonrooms.fee_view import excludes_hire
+from londonrooms.fee_view import excludes_hire, is_surcharge
 from londonrooms.regions import LONDON, Region
 
 if TYPE_CHECKING:
@@ -147,13 +147,15 @@ def _valid_on(fee: FeeEntry, on: date) -> bool:
 
 def qualifying_fees(fees: list[FeeEntry], on: date, day: str | None = None) -> list[FeeEntry]:
     """Priced fees valid on ``on`` (for ``day`` when given), without the ones
-    that leave out a venue's own hire charge."""
+    that leave out a venue's own hire charge or are a charge on top of the
+    ceremony fee (e.g. a bank holiday supplement)."""
     return [
         fee
         for fee in fees
         if fee.amount_gbp is not None
         and _valid_on(fee, on)
         and not excludes_hire(fee)
+        and not is_surcharge(fee)
         and (day is None or day in (fee.day_type_normalised or []))
     ]
 
