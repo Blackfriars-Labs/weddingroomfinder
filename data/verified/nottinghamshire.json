@@ -1,0 +1,898 @@
+{
+  "authority_id": "nottinghamshire",
+  "rooms": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Standard ceremonies ... take place at registration offices: Monday to Thursday: £175 ... Nottinghamshire Register Office, Worksop – mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-worksop-register-office-ceremony-room",
+      "authority_id": "nottinghamshire",
+      "room_name": "Worksop Register Office ceremony room",
+      "building_name": "Nottinghamshire Register Office, Worksop",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Standard ceremonies: mornings only. Not all ceremonies are available every day at each office."
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Standard ceremonies ... take place at registration offices: Monday to Thursday: £175 ... Mansfield Registration Office - mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-mansfield-registration-office-ceremony-room",
+      "authority_id": "nottinghamshire",
+      "room_name": "Mansfield Registration Office ceremony room",
+      "building_name": "Mansfield Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Standard ceremonies: mornings only. Not all ceremonies are available every day at each office."
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Standard ceremonies ... take place at registration offices: Monday to Thursday: £175 ... Newark Registration Office - Monday and Thursday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-newark-registration-office-ceremony-room",
+      "authority_id": "nottinghamshire",
+      "room_name": "Newark Registration Office ceremony room",
+      "building_name": "Newark Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Standard ceremonies: Monday and Thursday mornings only. Not all ceremonies are available every day at each office."
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Standard ceremonies ... take place at registration offices: Monday to Thursday: £175 ... West Bridgford Registration Office - Tuesday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room",
+      "authority_id": "nottinghamshire",
+      "room_name": "West Bridgford Registration Office ceremony room",
+      "building_name": "West Bridgford Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Standard ceremonies: Tuesday mornings only. Not all ceremonies are available every day at each office."
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Standard ceremonies ... take place at registration offices: Monday to Thursday: £175 ... Arnold Registration Office - Thursday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-arnold-registration-office-ceremony-room",
+      "authority_id": "nottinghamshire",
+      "room_name": "Arnold Registration Office ceremony room",
+      "building_name": "Arnold Registration Office (Arnot Hill)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Standard ceremonies: Thursday mornings only. Not all ceremonies are available every day at each office."
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Statutory ceremonies ... These take place at Nottinghamshire Register Office, Worksop: Wednesday only: £62",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-statutory-ceremony-worksop",
+      "authority_id": "nottinghamshire",
+      "room_name": "Statutory ceremony, Worksop",
+      "building_name": "Nottinghamshire Register Office, Worksop",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday only"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Standard ceremonies ... Monday to Thursday: £175 ... Nottinghamshire Register Office, Worksop – mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-worksop-register-office-ceremony-room-monday-to-thursday-nottinghamshi-9fe08677-715633dd",
+      "room_id": "nottinghamshire-room-worksop-register-office-ceremony-room",
+      "day_type": "Monday to Thursday: Nottinghamshire Register Office, Worksop – mornings only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "175",
+      "time_band": "mornings",
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-worksop-register-office-ceremony-room-monday-to-thursday-822fb452",
+      "room_id": "nottinghamshire-room-worksop-register-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "265",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-worksop-register-office-ceremony-room-friday-and-saturday-79a13aec",
+      "room_id": "nottinghamshire-room-worksop-register-office-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-worksop-register-office-ceremony-room-sunday-and-bank-holiday-f7134b8e",
+      "room_id": "nottinghamshire-room-worksop-register-office-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Standard ceremonies ... Monday to Thursday: £175 ... Mansfield Registration Office - mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-mansfield-registration-office-ceremony-room-monday-to-thursday-mansfie-00e6b7bb-9eb989bd",
+      "room_id": "nottinghamshire-room-mansfield-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday: Mansfield Registration Office - mornings only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "175",
+      "time_band": "mornings",
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-mansfield-registration-office-ceremony-room-monday-to-thursday-fe14bf8c",
+      "room_id": "nottinghamshire-room-mansfield-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "265",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-mansfield-registration-office-ceremony-room-friday-and-saturday-b0b632bc",
+      "room_id": "nottinghamshire-room-mansfield-registration-office-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Worksop and Mansfield registration offices: Monday to Thursday: £265 Friday and Saturday: £385 Sunday and Bank Holiday: £505",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-mansfield-registration-office-ceremony-room-sunday-and-bank-holiday-8fbb758a",
+      "room_id": "nottinghamshire-room-mansfield-registration-office-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Standard ceremonies ... Monday to Thursday: £175 ... Newark Registration Office - Monday and Thursday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-newark-registration-office-ceremony-room-monday-to-thursday-newark-reg-207b5a13-8d952703",
+      "room_id": "nottinghamshire-room-newark-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday: Newark Registration Office - Monday and Thursday mornings only",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "175",
+      "time_band": "mornings",
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-newark-registration-office-ceremony-room-monday-to-thursday-8f9df26c",
+      "room_id": "nottinghamshire-room-newark-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-newark-registration-office-ceremony-room-friday-and-saturday-d5923160",
+      "room_id": "nottinghamshire-room-newark-registration-office-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-newark-registration-office-ceremony-room-sunday-and-bank-holiday-40fcc1ba",
+      "room_id": "nottinghamshire-room-newark-registration-office-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Standard ceremonies ... Monday to Thursday: £175 ... West Bridgford Registration Office - Tuesday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room-monday-to-thursday-we-0a8550ea-21bc96ac",
+      "room_id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday: West Bridgford Registration Office - Tuesday mornings only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "175",
+      "time_band": "mornings",
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room-monday-to-thursday-6f0349b4",
+      "room_id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room-friday-and-saturday-476cb4ba",
+      "room_id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room-sunday-and-bank-holiday-696200cb",
+      "room_id": "nottinghamshire-room-west-bridgford-registration-office-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Standard ceremonies ... Monday to Thursday: £175 ... Arnold Registration Office - Thursday mornings only",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-arnold-registration-office-ceremony-room-monday-to-thursday-arnold-reg-a50b0fd5-e322423f",
+      "room_id": "nottinghamshire-room-arnold-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday: Arnold Registration Office - Thursday mornings only",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "175",
+      "time_band": "mornings",
+      "includes": "Standard ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-arnold-registration-office-ceremony-room-monday-to-thursday-1490a4ee",
+      "room_id": "nottinghamshire-room-arnold-registration-office-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-arnold-registration-office-ceremony-room-friday-and-saturday-a0885757",
+      "room_id": "nottinghamshire-room-arnold-registration-office-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Enhanced ceremonies at Newark, West Bridgford and Arnot Hill registration offices: Monday to Thursday: £305 Friday and Saturday: £415 Sunday and Bank Holiday: £540",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-arnold-registration-office-ceremony-room-sunday-and-bank-holiday-f15f60d1",
+      "room_id": "nottinghamshire-room-arnold-registration-office-ceremony-room",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "540",
+      "time_band": null,
+      "includes": "Enhanced ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Registrar and ceremony service fees 2026 - 2027 ... Statutory ceremonies ... Nottinghamshire Register Office, Worksop: Wednesday only: £62",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-room-statutory-ceremony-worksop-wednesday-only-3905b19c",
+      "room_id": "nottinghamshire-room-statutory-ceremony-worksop",
+      "day_type": "Wednesday only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "A booking deposit or full payment is required for all ceremonies and formations. Please note that any change to the date or time of an existing booking will incur an administration fee. ... Ceremony administration fee: £40",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-booking-terms",
+      "authority_id": "nottinghamshire",
+      "deposit_gbp_or_pct": "A booking deposit or full payment is required for all ceremonies",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "40",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Enhanced ceremonies at approved premises (licensed venues): Monday to Thursday: £515 Friday and Saturday: £575 Sunday and Bank Holiday: £695",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-approved-venue-monday-to-thursday-a16a2de9",
+      "authority_id": "nottinghamshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "515",
+      "time_band": null,
+      "includes": "Enhanced ceremony; attendance of registration officers only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Enhanced ceremonies at approved premises (licensed venues): Monday to Thursday: £515 Friday and Saturday: £575 Sunday and Bank Holiday: £695",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-approved-venue-friday-and-saturday-e14f1c4a",
+      "authority_id": "nottinghamshire",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "Enhanced ceremony; attendance of registration officers only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Enhanced ceremonies at approved premises (licensed venues): Monday to Thursday: £515 Friday and Saturday: £575 Sunday and Bank Holiday: £695",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:38.505188Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "nottinghamshire-approved-venue-sunday-and-bank-holiday-26fc3dbc",
+      "authority_id": "nottinghamshire",
+      "day_type": "Sunday and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "695",
+      "time_band": null,
+      "includes": "Enhanced ceremony; attendance of registration officers only",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 - 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

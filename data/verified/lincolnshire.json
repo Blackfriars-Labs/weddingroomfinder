@@ -1,0 +1,1532 @@
+{
+  "authority_id": "lincolnshire",
+  "rooms": [
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/homepage/191/ceremony-types",
+      "source_snippet": "A 'you plus two' ceremony is our most simple legal ceremony featuring: ceremonies that take place on a Monday at Lincoln Register Office or select Mondays at Boston and Grantham office. ceremonies limited to just the couple and two witnesses only",
+      "fetched_at": "2026-12-23T11:48:47.941066Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-ceremony-office",
+      "authority_id": "lincolnshire",
+      "room_name": "You plus two ceremony office",
+      "building_name": "Lincoln Register Office",
+      "address": "Orchard House, Orchard Street, Lincoln",
+      "postcode": "LN1 1BA",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "ceremonies limited to just the couple and two witnesses only",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Untitled_design__2_.jpg",
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 15,
+      "bookable_days": [
+        "Mondays (Lincoln Register Office; select Mondays at Boston and Grantham)"
+      ],
+      "booking_method": null,
+      "notes": "Takes place in an office rather than a ceremony room, with no personalisation options."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/homepage/191/ceremony-types",
+      "source_snippet": "The Usher Gallery acts as a premium register office with up to 80 of your nearest and dearest guests ... ceremonies taking place in Gallery One located on the ground floor",
+      "fetched_at": "2026-12-23T11:48:47.941066Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-gallery-one",
+      "authority_id": "lincolnshire",
+      "room_name": "Gallery One",
+      "building_name": "The Usher Gallery",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 80,
+      "capacity_source_snippet": "The Usher Gallery acts as a premium register office with up to 80 of your nearest and dearest guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ceremonies in Gallery One on the ground floor; the fee covers venue hire and registrars, with a two-hour slot; open selected dates through the year."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "The Council Chamber (Boston) ... can be booked to take place Friday and Saturdays only and can accommodate up to 50 guests. All Ceremonies at Boston Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-council-chamber-boston",
+      "authority_id": "lincolnshire",
+      "room_name": "The Council Chamber (Boston)",
+      "building_name": "Boston Registration Office",
+      "address": "Municipal Buildings, West Street, Boston",
+      "postcode": "PE21 8QR",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Ceremonies in the Council Chamber can be booked to take place Friday and Saturdays only and can accommodate up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Friday and Saturdays only"
+      ],
+      "booking_method": null,
+      "notes": "The Council Chamber dates to 1904, with oak panelling, marble pillars and stained-glass windows. On the first floor of the municipal buildings, with a staircase and a lift. Pay-and-display parking nearby."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "You Plus Two Ceremony - select Monday mornings - just you, your partner and two witnesses only",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-office-boston-registration-office",
+      "authority_id": "lincolnshire",
+      "room_name": "You Plus Two office, Boston Registration Office",
+      "building_name": "Boston Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to just the couple and two witnesses only. There is no option to invite more than the two witnesses into the ceremony, this includes children and babies.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Select Mondays (mornings)"
+      ],
+      "booking_method": null,
+      "notes": "Takes place in an office rather than a ceremony room, with no personalisation options."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80656/gainsborough-registration-office-richmond-house",
+      "source_snippet": "Richmond House ceremony room ... can be booked to take place Tuesday, Thursday, Friday and Saturday and can accommodate up to 42 guests. All Ceremonies at Richmond House include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:48:52.121036Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-richmond-house-ceremony-room",
+      "authority_id": "lincolnshire",
+      "room_name": "Richmond House ceremony room",
+      "building_name": "Richmond House",
+      "address": "Richmond Park, Morton Terrace, Gainsborough",
+      "postcode": "DN21 2RJ",
+      "nearest_station": null,
+      "capacity_total": 42,
+      "capacity_source_snippet": "Ceremonies at Richmond House can be booked to take place Tuesday, Thursday, Friday and Saturday and can accommodate up to 42 guests ... this does not include the couple or photographer",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Gainsborough_RO_2.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday, Thursday, Friday and Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Gainsborough Registration Office, a Grade II listed building in parkland. Ground-floor room reached by the front steps or an accessible rear entrance. Parking for one ceremony car on the driveway."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "The Oak Suite ... can be booked to take place Monday to Saturday and can accommodate up to 50 guests. All Ceremonies at Totemic House include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-oak-suite",
+      "authority_id": "lincolnshire",
+      "room_name": "The Oak Suite",
+      "building_name": "Totemic House",
+      "address": "Caunt Road (off Springfield Road), Grantham, Lincolnshire",
+      "postcode": "NG31 7FZ",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Ceremonies in the Oak Suite can be booked to take place Monday to Saturdays and can accommodate up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Grantham_Ceremony_Room_1.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Grantham Registration Office, on the outskirts of Grantham. Music capability via CD and Bluetooth connectivity; couples provide their own music. On-site parking; courtyard and garden for photos."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "You Plus Two Ceremony - select Monday mornings - just you, your partner and two witnesses only",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-office-totemic-house",
+      "authority_id": "lincolnshire",
+      "room_name": "You Plus Two office, Totemic House",
+      "building_name": "Totemic House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "The ceremony is limited to just the couple and two witnesses only. There is no option to invite more than the two witnesses into the ceremony, this includes children and babies.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Select Mondays (mornings)"
+      ],
+      "booking_method": null,
+      "notes": "Takes place in an office rather than a ceremony room, with no personalisation options."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80658/holmeleigh-horncastle-registration-office",
+      "source_snippet": "Holmeleigh ceremony room ... can be booked to take place Thursday and Fridays (select Saturdays from April 2026) and can accommodate up to 25 guests. All Ceremonies at Horncastle Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:48:57.553498Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-holmeleigh-ceremony-room",
+      "authority_id": "lincolnshire",
+      "room_name": "Holmeleigh ceremony room",
+      "building_name": "Horncastle Registration Office",
+      "address": "Holmeleigh, Foundry Street, Horncastle",
+      "postcode": "LN9 6AQ",
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "The Homeleigh ceremony room can be booked Thursday and Fridays and can accommodate up to 25 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/1_2.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday and Fridays (select Saturdays from April 2026)"
+      ],
+      "booking_method": null,
+      "notes": "The ceremony room is on the first floor. Music capability via CD and Bluetooth connectivity; couples provide their own music. Free on-site parking (access via Foundry Street)."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "The Witham Suite - Monday to Saturday with up to 60 guests. All Ceremonies at Lincoln Orchard House include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-witham-suite",
+      "authority_id": "lincolnshire",
+      "room_name": "The Witham Suite",
+      "building_name": "Lincoln Register Office",
+      "address": "Orchard House, Orchard Street, Lincoln",
+      "postcode": "LN1 1BA",
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "ceremonies in the Witham Suite can be booked to take place Monday to Saturday and can accommodate up to 60 guests ... this does not include the couple or photographer",
+      "capacity_includes": "guests; does not include the couple or photographer",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Witham_Suite_1.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Music supplied by you via Bluetooth (preferred) or CD; non-religious only. Reserved space for a wedding car; ramped accessible entrance and disabled toilets."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "The Newport Room - Monday to Friday with up to 10 guests ... a lower cost, smaller and more intimate ceremony",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-newport-room",
+      "authority_id": "lincolnshire",
+      "room_name": "The Newport Room",
+      "building_name": "Lincoln Register Office",
+      "address": "Orchard House, Orchard Street, Lincoln",
+      "postcode": "LN1 1BA",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Can accommodate up to 10 guests this does not include the couple or photographer",
+      "capacity_includes": "guests; does not include the couple or photographer",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Newport_Room_1.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Friday"
+      ],
+      "booking_method": null,
+      "notes": "Music supplied by you via Bluetooth (preferred) or CD; non-religious only. Reserved space for a wedding car; ramped accessible entrance and disabled toilets."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80660/long-sutton-registration-office-trafalgar-suite",
+      "source_snippet": "The Trafalgar Suite is available on Saturdays only with up to 25 guests. All Ceremonies at Long Sutton Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:00.157755Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-trafalgar-suite",
+      "authority_id": "lincolnshire",
+      "room_name": "The Trafalgar Suite",
+      "building_name": "Long Sutton Registration Office",
+      "address": "Swap Coat Lane, Long Sutton, Lincolnshire",
+      "postcode": "PE12 9HB",
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "The Trafalgar Suite can be booked to take place on a Saturday only and can accommodate up to 25 guests.",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/LongSuttonCeremonies.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturdays only"
+      ],
+      "booking_method": null,
+      "notes": "A former courthouse, now part of the Library building. Music via CD and Bluetooth (couples provide their own); on-site parking; courtyard garden for photos."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80661/the-william-wilson-suite-louth-register-office",
+      "source_snippet": "The William Wilson Suite ... can be booked to take place Monday to Saturday and can accommodate up to 40 guests. All Ceremonies at Louth Town Hall include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:02.416142Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-william-wilson-suite",
+      "authority_id": "lincolnshire",
+      "room_name": "The William Wilson Suite",
+      "building_name": "Louth Town Hall",
+      "address": "Town Hall, Eastgate, Louth",
+      "postcode": "LN11 9NH",
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Ceremonies at Louth Town Hall can be booked to take place Monday to Saturday and can accommodate up to 40 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "On the ground floor of Louth Town Hall (Louth Registration Office). Music capability via CD and Bluetooth connectivity; couples provide their own music. One car parking space per ceremony; confetti allowed on the front steps."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80662/the-handsley-room-skegness-registration-office",
+      "source_snippet": "The Handsley Room ... can be booked to take place Tuesday, Thursday, Friday or Saturday and can accommodate up to 25 guests. All Ceremonies at Skegness Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:04.226562Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-handsley-room",
+      "authority_id": "lincolnshire",
+      "room_name": "The Handsley Room",
+      "building_name": "Skegness Registration Office",
+      "address": "Aura Skegness Business Centre, Heath Road, Skegness",
+      "postcode": "PE25 3SJ",
+      "nearest_station": null,
+      "capacity_total": 25,
+      "capacity_source_snippet": "The Handsley Room can be booked Tuesday, Thursday, Friday or Saturday and can accommodate up to 25 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday, Thursday, Friday or Saturday"
+      ],
+      "booking_method": null,
+      "notes": "On the ground floor of Skegness Business Centre; free parking on site and on adjoining roads; lawn area for photographs."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80663/council-chamber-sleaford-registration-office",
+      "source_snippet": "The Council Chamber ... can be booked to take place Saturday only and can accommodate up to 50 guests. All Ceremonies at Sleaford Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:06.082240Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-council-chamber",
+      "authority_id": "lincolnshire",
+      "room_name": "The Council Chamber",
+      "building_name": "Sleaford Registration Office",
+      "address": "North Kesteven District Council Offices, Kesteven Street, Sleaford",
+      "postcode": "NG34 7EF",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Ceremonies in the Council Chamber at Sleaford Registration Office Hall can be booked to take place on a Saturday only and can accommodate up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/The_Council_Chamber___Sleaford_Registration_Office.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday only"
+      ],
+      "booking_method": null,
+      "notes": "Inside North Kesteven District Council Offices. Music capability via CD and Bluetooth connectivity; couples provide their own music. No confetti in the ceremony room or courtyard."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80664/the-tulip-room-spalding-registration-office",
+      "source_snippet": "The Tulip Room ... can be booked to take place Monday to Saturday and can accommodate up to 50 guests. All Ceremonies at Spalding Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:08.320935Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-tulip-room",
+      "authority_id": "lincolnshire",
+      "room_name": "The Tulip Room",
+      "building_name": "Spalding Registration Office",
+      "address": "Priory Road, Spalding, Lincolnshire",
+      "postcode": "PE11 2XE",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Tulip Room can be booked to take place Monday to Saturday and can accommodate up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Untitled_design__2__1.png",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "At the South Holland District Council Offices; ground floor. Music capability via CD and Bluetooth connectivity; couples provide their own music. Pay and display parking nearby off Vine Street."
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80665/the-new-welland-room-stamford-registration-office",
+      "source_snippet": "The New Welland Room ... can be booked to take place Monday to Saturday and can accommodate up to 50 guests. All Ceremonies at Stamford Registration Office include the hire of the room and the registrars to conduct the ceremony.",
+      "fetched_at": "2026-12-23T11:49:12.645535Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-new-welland-room",
+      "authority_id": "lincolnshire",
+      "room_name": "The New Welland Room",
+      "building_name": "Stamford Registration Office",
+      "address": "33 Ryhall Road (Access from St George's Avenue), Stamford, Lincolnshire",
+      "postcode": "PE9 1UF",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The New Welland Room can be booked to take place Monday to Saturday and can accommodate up to 50 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.lincolnshire.gov.uk/images/Stamford_Ceremony_Room_2.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Not the same venue as Stamford Town Hall. Music capability via CD and Bluetooth connectivity; couples provide their own music. On-site parking (access via St George's Avenue); garden with a gazebo for photos."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Friday and Saturday only £415",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-council-chamber-boston-friday-and-saturday-only-01428b39",
+      "room_id": "lincolnshire-room-the-council-chamber-boston",
+      "day_type": "Friday and Saturday only",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office",
+      "source_snippet": "Total fee of £74.50 includes the ceremony fee (£62) + 1 certificate (£12.50) Ceremony fees Availability Current Fee Select Mondays only £74.50",
+      "fetched_at": "2026-12-23T11:48:49.986269Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-office-boston-registration-office-select-mondays-only-6ebe703d",
+      "room_id": "lincolnshire-room-you-plus-two-office-boston-registration-office",
+      "day_type": "Select Mondays only",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "the ceremony fee (£62) + 1 certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "Current Fee",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80656/gainsborough-registration-office-richmond-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £230 Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:52.121036Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-richmond-house-ceremony-room-tuesday-d43bf350",
+      "room_id": "lincolnshire-room-richmond-house-ceremony-room",
+      "day_type": "Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80656/gainsborough-registration-office-richmond-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £230 Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:52.121036Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-richmond-house-ceremony-room-thursday-201ca98d",
+      "room_id": "lincolnshire-room-richmond-house-ceremony-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80656/gainsborough-registration-office-richmond-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £230 Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:52.121036Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-richmond-house-ceremony-room-friday-and-saturday-07c9c922",
+      "room_id": "lincolnshire-room-richmond-house-ceremony-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-oak-suite-monday-and-tuesday-57298d1c",
+      "room_id": "lincolnshire-room-the-oak-suite",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-oak-suite-wednesday-and-thursday-1c47e8ad",
+      "room_id": "lincolnshire-room-the-oak-suite",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-oak-suite-friday-and-saturday-cb3ee975",
+      "room_id": "lincolnshire-room-the-oak-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house",
+      "source_snippet": "Total fee of £74.50 includes the ceremony fee (£62) + 1 certificate (£12.50) Ceremony fees Availability Current Fee Select Mondays only £74.50",
+      "fetched_at": "2026-12-23T11:48:54.145259Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-office-totemic-house-select-mondays-only-a11c70c0",
+      "room_id": "lincolnshire-room-you-plus-two-office-totemic-house",
+      "day_type": "Select Mondays only",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "the ceremony fee (£62) + 1 certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "Current Fee",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80658/holmeleigh-horncastle-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Thursday £252 Friday £309 Saturday £309",
+      "fetched_at": "2026-12-23T11:48:57.553498Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-holmeleigh-ceremony-room-thursday-d28a3efd",
+      "room_id": "lincolnshire-room-holmeleigh-ceremony-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80658/holmeleigh-horncastle-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Thursday £252 Friday £309 Saturday £309",
+      "fetched_at": "2026-12-23T11:48:57.553498Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-holmeleigh-ceremony-room-friday-2c849f1f",
+      "room_id": "lincolnshire-room-holmeleigh-ceremony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "309",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80658/holmeleigh-horncastle-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Thursday £252 Friday £309 Saturday £309",
+      "fetched_at": "2026-12-23T11:48:57.553498Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-holmeleigh-ceremony-room-saturday-731cf282",
+      "room_id": "lincolnshire-room-holmeleigh-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "309",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £290 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-witham-suite-monday-and-tuesday-9601aceb",
+      "room_id": "lincolnshire-room-the-witham-suite",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "290",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £290 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-witham-suite-wednesday-and-thursday-d507040d",
+      "room_id": "lincolnshire-room-the-witham-suite",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £290 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-witham-suite-friday-and-saturday-77eeb700",
+      "room_id": "lincolnshire-room-the-witham-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £170 Wednesday and Thursday £205 Friday £235",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-newport-room-monday-and-tuesday-75b8128b",
+      "room_id": "lincolnshire-room-the-newport-room",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £170 Wednesday and Thursday £205 Friday £235",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-newport-room-wednesday-and-thursday-5286d1e6",
+      "room_id": "lincolnshire-room-the-newport-room",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "205",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £170 Wednesday and Thursday £205 Friday £235",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-newport-room-friday-4c0a9b80",
+      "room_id": "lincolnshire-room-the-newport-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "235",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80659/lincoln-register-office-orchard-house",
+      "source_snippet": "Total fee of £74.50 includes the ceremony fee (£62) + 1 certificate (£12.50) Ceremony fees Availability Current Fee Monday £74.50",
+      "fetched_at": "2026-12-23T11:48:58.713519Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-you-plus-two-ceremony-office-monday-7bf1145f",
+      "room_id": "lincolnshire-room-you-plus-two-ceremony-office",
+      "day_type": "Monday",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "the ceremony fee (£62) + 1 certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "Current Fee",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80660/long-sutton-registration-office-trafalgar-suite",
+      "source_snippet": "Ceremony fees Availability April 2026 to March 2027 Saturday £309",
+      "fetched_at": "2026-12-23T11:49:00.157755Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-trafalgar-suite-saturday-38c8649f",
+      "room_id": "lincolnshire-room-the-trafalgar-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "309",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": "April 2026 to March 2027",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80661/the-william-wilson-suite-louth-register-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:02.416142Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-william-wilson-suite-monday-and-tuesday-af572d7a",
+      "room_id": "lincolnshire-room-the-william-wilson-suite",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80661/the-william-wilson-suite-louth-register-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:02.416142Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-william-wilson-suite-wednesday-and-thursday-b86c657c",
+      "room_id": "lincolnshire-room-the-william-wilson-suite",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80661/the-william-wilson-suite-louth-register-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:02.416142Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-william-wilson-suite-friday-and-saturday-0e3d5824",
+      "room_id": "lincolnshire-room-the-william-wilson-suite",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80662/the-handsley-room-skegness-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £170 Thursday £252 Friday and Saturday £309",
+      "fetched_at": "2026-12-23T11:49:04.226562Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-handsley-room-tuesday-65242d64",
+      "room_id": "lincolnshire-room-the-handsley-room",
+      "day_type": "Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80662/the-handsley-room-skegness-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £170 Thursday £252 Friday and Saturday £309",
+      "fetched_at": "2026-12-23T11:49:04.226562Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-handsley-room-thursday-de31e14e",
+      "room_id": "lincolnshire-room-the-handsley-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "252",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80662/the-handsley-room-skegness-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Tuesday £170 Thursday £252 Friday and Saturday £309",
+      "fetched_at": "2026-12-23T11:49:04.226562Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-handsley-room-friday-and-saturday-98e2a970",
+      "room_id": "lincolnshire-room-the-handsley-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "309",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80663/council-chamber-sleaford-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Saturday £415",
+      "fetched_at": "2026-12-23T11:49:06.082240Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-council-chamber-saturday-4098df13",
+      "room_id": "lincolnshire-room-the-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80664/the-tulip-room-spalding-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:08.320935Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-tulip-room-monday-and-tuesday-f6c805f4",
+      "room_id": "lincolnshire-room-the-tulip-room",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80664/the-tulip-room-spalding-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:08.320935Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-tulip-room-wednesday-and-thursday-5343ce1d",
+      "room_id": "lincolnshire-room-the-tulip-room",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80664/the-tulip-room-spalding-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:08.320935Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-tulip-room-friday-and-saturday-659ecfdb",
+      "room_id": "lincolnshire-room-the-tulip-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80665/the-new-welland-room-stamford-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:12.645535Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-new-welland-room-monday-and-tuesday-b1076d96",
+      "room_id": "lincolnshire-room-the-new-welland-room",
+      "day_type": "Monday and Tuesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80665/the-new-welland-room-stamford-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:12.645535Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-new-welland-room-wednesday-and-thursday-70852ac5",
+      "room_id": "lincolnshire-room-the-new-welland-room",
+      "day_type": "Wednesday and Thursday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/directory-record/80665/the-new-welland-room-stamford-registration-office",
+      "source_snippet": "Ceremony fees Availability 2026 to 2027 Monday and Tuesday £230 Wednesday and Thursday £390 Friday and Saturday £415",
+      "fetched_at": "2026-12-23T11:49:12.645535Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-room-the-new-welland-room-friday-and-saturday-5b3a0d69",
+      "room_id": "lincolnshire-room-the-new-welland-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "the hire of the room and the registrars to conduct the ceremony",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/homepage/191/ceremony-types",
+      "source_snippet": "Ceremony fees Availability 2025 to 2026 2026 to 2027 2027 to 2028 2028 to 2029 Monday to Thursday £550 £565 £580 £599 Friday to Saturday £600 £620 £640 £659 Sunday or public holiday £665 £685 £705 £725",
+      "fetched_at": "2026-12-23T11:48:47.941066Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-approved-venue-monday-to-thursday-66e8c851",
+      "authority_id": "lincolnshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "565",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/homepage/191/ceremony-types",
+      "source_snippet": "Ceremony fees Availability 2025 to 2026 2026 to 2027 2027 to 2028 2028 to 2029 Monday to Thursday £550 £565 £580 £599 Friday to Saturday £600 £620 £640 £659 Sunday or public holiday £665 £685 £705 £725",
+      "fetched_at": "2026-12-23T11:48:47.941066Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-approved-venue-friday-to-saturday-4aaa39c0",
+      "authority_id": "lincolnshire",
+      "day_type": "Friday to Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "620",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    },
+    {
+      "source_url": "https://www.lincolnshire.gov.uk/homepage/191/ceremony-types",
+      "source_snippet": "Ceremony fees Availability 2025 to 2026 2026 to 2027 2027 to 2028 2028 to 2029 Monday to Thursday £550 £565 £580 £599 Friday to Saturday £600 £620 £640 £659 Sunday or public holiday £665 £685 £705 £725",
+      "fetched_at": "2026-12-23T11:48:47.941066Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:32.176130Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lincolnshire-approved-venue-sunday-or-public-holiday-443d4483",
+      "authority_id": "lincolnshire",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "685",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026 to 2027",
+      "validity_basis": "fee_year"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

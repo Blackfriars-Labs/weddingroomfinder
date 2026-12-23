@@ -1,0 +1,365 @@
+{
+  "authority_id": "derby",
+  "rooms": [
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Statutory Marriage or Civil Partnership fee at Registration Room, Riverside Chambers (includes one copy certificate) - Maximum four guests. Available Monday to Wednesday (AM only) £74.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-registration-room",
+      "authority_id": "derby",
+      "room_name": "Registration Room",
+      "building_name": "Riverside Chambers",
+      "address": "Derby Register Office, Riverside Chambers, Full Street, Derby",
+      "postcode": "DE1 3AF",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Maximum four guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 30,
+      "bookable_days": [
+        "Monday to Wednesday (AM only)"
+      ],
+      "booking_method": null,
+      "notes": "Ceremonies at Riverside Chambers last around 30 minutes on average; one bridal car may park outside the front door."
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Marriage or Civil Partnership fee at Exeter Room, Riverside Chambers (includes one copy certificate) - Monday to Friday. Seating for 22 guests £162.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-exeter-room",
+      "authority_id": "derby",
+      "room_name": "Exeter Room",
+      "building_name": "Riverside Chambers",
+      "address": "Derby Register Office, Riverside Chambers, Full Street, Derby",
+      "postcode": "DE1 3AF",
+      "nearest_station": null,
+      "capacity_total": 22,
+      "capacity_source_snippet": "Seating for 22 guests",
+      "capacity_includes": "guests (seating)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 30,
+      "bookable_days": [
+        "Monday to Friday; Saturday mornings"
+      ],
+      "booking_method": null,
+      "notes": "Ceremonies at Riverside Chambers last around 30 minutes on average; one bridal car may park outside the front door."
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Marriage or Civil Partnership fee at Register Office, Derwent Room, Riverside Chambers (includes one copy certificate) - Monday to Friday. Seating for 86 guests £237.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-derwent-room",
+      "authority_id": "derby",
+      "room_name": "Derwent Room",
+      "building_name": "Riverside Chambers",
+      "address": "Derby Register Office, Riverside Chambers, Full Street, Derby",
+      "postcode": "DE1 3AF",
+      "nearest_station": null,
+      "capacity_total": 86,
+      "capacity_source_snippet": "Seating for 86 guests",
+      "capacity_includes": "guests (seating)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": 30,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": "Ceremonies at Riverside Chambers last around 30 minutes on average; one bridal car may park outside the front door."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Statutory Marriage or Civil Partnership fee at Registration Room, Riverside Chambers (includes one copy certificate) - Maximum four guests. Available Monday to Wednesday (AM only) £74.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-registration-room-monday-to-wednesday-am-only-2be102b0",
+      "room_id": "derby-room-registration-room",
+      "day_type": "Monday to Wednesday (AM only)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": "AM only",
+      "includes": "Statutory ceremony; includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Marriage or Civil Partnership fee at Exeter Room, Riverside Chambers (includes one copy certificate) - Monday to Friday. Seating for 22 guests £162.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-exeter-room-monday-to-friday-bce938d9",
+      "room_id": "derby-room-exeter-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "162.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Marriage or Civil Partnership fee at Exeter Room, Riverside Chambers (includes one copy certificate) - Saturday mornings. Seating for 22 guests £187.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-exeter-room-saturday-mornings-99aeb72f",
+      "room_id": "derby-room-exeter-room",
+      "day_type": "Saturday mornings",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "187.5",
+      "time_band": "mornings",
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Marriage or Civil Partnership fee at Register Office, Derwent Room, Riverside Chambers (includes one copy certificate) - Monday to Friday. Seating for 86 guests £237.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-derwent-room-monday-to-friday-1aa45ead",
+      "room_id": "derby-room-derwent-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "237.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Marriage or Civil Partnership fee at Register Office, Derwent Room, Riverside Chambers (includes one copy certificate) - Saturday. Seating for 86 guests £287.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-room-derwent-room-saturday-dd269840",
+      "room_id": "derby-room-derwent-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "287.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "A non-refundable booking fee is payable upon booking any marriage or civil partnership. This is deducted from the ceremony fee you are required to pay as long as the marriage takes place in the city of Derby £50 A fee to rearrange the date or time of your marriage after notice of marriage is given £20",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-booking-terms",
+      "authority_id": "derby",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee, deducted from the ceremony fee if the marriage takes place in the city of Derby",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "20",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Attendance for marriage or civil partnership at approved premises - Monday to Thursday (includes one copy certificate) £392.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-approved-venue-monday-to-thursday-225a8d30",
+      "authority_id": "derby",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "392.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Attendance for marriage or civil partnership at approved premises - Friday to Saturday (includes one copy certificate) £422.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-approved-venue-friday-to-saturday-005519ab",
+      "authority_id": "derby",
+      "day_type": "Friday to Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "422.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.derby.gov.uk/community-and-living/marriages/civil-partnerships/",
+      "source_snippet": "Fees listed apply from 1 April 2026: Attendance for marriage or civil partnership at approved premises - Sunday or Bank Holiday (includes one copy certificate) £502.50",
+      "fetched_at": "2026-12-23T11:48:20.046538Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T12:28:25.938644Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derby-approved-venue-sunday-or-bank-holiday-b0cdb5a6",
+      "authority_id": "derby",
+      "day_type": "Sunday or Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "502.5",
+      "time_band": null,
+      "includes": "includes one copy certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
