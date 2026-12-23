@@ -1452,3 +1452,263 @@
   fees_page_urls:
     - https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees
     - https://york.gov.uk/RegisterOfficeFees
+
+# The South East and East of England (not yet live). URLs found by web search on 2026-12-23.
+
+- id: bedford
+  name: Bedford Borough Council
+  region: south-east
+  registration_service_url: https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost
+  fees_page_urls:
+    - https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost
+
+- id: bracknell-forest
+  name: Bracknell Forest Council
+  region: south-east
+  registration_service_url: https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships
+  fees_page_urls:
+    - https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships
+  info_page_urls:
+    - https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/ceremonies-room
+
+- id: brighton-and-hove
+  name: Brighton & Hove City Council
+  region: south-east
+  registration_service_url: https://www.brighton-hove.gov.uk/births-deaths-marriages-civil-partnership-and-citizenship/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies
+  fees_page_urls:
+    - https://www.brighton-hove.gov.uk/births-deaths-marriages-civil-partnership-and-citizenship/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies
+
+- id: buckinghamshire
+  name: Buckinghamshire Council
+  region: south-east
+  registration_service_url: https://ceremonies.buckinghamshire.gov.uk/plan-my-ceremony/our-ceremony-rooms
+  fees_page_urls:
+    - https://ceremonies.buckinghamshire.gov.uk/plan-my-ceremony/fees/fees-2026-2027
+    - https://ceremonies.buckinghamshire.gov.uk/plan-my-ceremony/fees/fees-2027-2028
+
+- id: cambridgeshire
+  name: Cambridgeshire County Council
+  region: south-east
+  registration_service_url: https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/table-of-fees
+  fees_page_urls:
+    - https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/table-of-fees
+
+- id: central-bedfordshire
+  name: Central Bedfordshire Council
+  region: south-east
+  registration_service_url: https://www.centralbedfordshire.gov.uk/marriages-and-civil-partnerships/terms-and-conditions-marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://www.centralbedfordshire.gov.uk/info/125/marriages_and_civil_partnerships/1531/fees_for_notices_and_ceremonies
+  info_page_urls:
+    - https://www.centralbedfordshire.gov.uk/ampthill-court-house
+
+- id: east-sussex
+  name: East Sussex County Council
+  region: south-east
+  registration_service_url: https://www.eastsussex.gov.uk/registration/ceremonies/register-office-ceremonies/weddings-and-civil-partnerships
+  fees_page_urls:
+    - https://www.eastsussex.gov.uk/registration/ceremonies/fees
+    - https://www.eastsussex.gov.uk/registration/ceremonies/fees/lewes-register-office-fees
+    - https://www.eastsussex.gov.uk/registration/ceremonies/fees/eastbourne-register-office-fees
+    - https://www.eastsussex.gov.uk/registration/ceremonies/fees/hastings-register-office-fees
+    - https://www.eastsussex.gov.uk/registration/ceremonies/fees/crowborough-register-office-fees
+  info_page_urls:
+    - https://www.eastsussex.gov.uk/registration/ceremonies/register-office-ceremonies/weddings-and-civil-partnerships/statutory-ceremonies
+
+- id: essex
+  name: Essex County Council
+  region: south-east
+  registration_service_url: https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/book-and-pay-registrar
+  info_page_urls:
+    - https://essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/essex-register-office
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
+
+- id: hampshire
+  name: Hampshire County Council
+  region: south-east
+  registration_service_url: https://www.hants.gov.uk/birthsdeathsandceremonies/hampshireceremonies
+  info_page_urls:
+    - https://www.hants.gov.uk/birthsdeathsandceremonies/hampshireceremonies/weddings
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
+
+- id: hertfordshire
+  name: Hertfordshire County Council
+  region: south-east
+  registration_service_url: https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx
+  info_page_urls:
+    - https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
+
+- id: isle-of-wight
+  name: Isle of Wight Council
+  region: south-east
+  registration_service_url: https://www.iow.gov.uk/births-deaths-and-ceremonies/registrar-fees-and-charges/
+  fees_page_urls:
+    - https://www.iow.gov.uk/births-deaths-and-ceremonies/registrar-fees-and-charges/
+
+- id: kent
+  name: Kent County Council
+  region: south-east
+  registration_service_url: https://www.kent.gov.uk/births-ceremonies-and-deaths/ceremony-services/weddings-and-civil-partnerships/weddings
+  fees_page_urls:
+    - https://www.akentishceremony.com/weddings/fees-and-conditions/
+
+- id: luton
+  name: Luton Borough Council
+  region: south-east
+  registration_service_url: https://www.luton.gov.uk/births-deaths-marriages-ceremonies/marriages-civil-partnerships-ceremonies/step-by-step/get-married-or-form-civil-partnership-step-step/luton-registration-service-fees
+  fees_page_urls:
+    - https://www.luton.gov.uk/births-deaths-marriages-ceremonies/marriages-civil-partnerships-ceremonies/step-by-step/get-married-or-form-civil-partnership-step-step/luton-registration-service-fees
+
+- id: medway
+  name: Medway Council
+  region: south-east
+  registration_service_url: https://www.medway.gov.uk/info/200275/medway_register_office
+  fees_page_urls:
+    - https://medway.gov.uk/info/200135/births_ceremonies_deaths/34/fees_and_charges/2
+  info_page_urls:
+    - https://www.medway.gov.uk/weddings
+    - https://www.medway.gov.uk/info/200156/ceremonies/24/get_married_or_form_a_civil_partnership_step_by_step/2
+
+- id: milton-keynes
+  name: Milton Keynes City Council
+  region: south-east
+  registration_service_url: https://www.milton-keynes.gov.uk/births-marriages-and-deaths/marriage-civil-partnerships-and-other-ceremonies/ceremony-rooms
+  fees_page_urls:
+    - https://www.milton-keynes.gov.uk/births-marriages-and-deaths/milton-keynes-register-office-fees
+
+- id: norfolk
+  name: Norfolk County Council
+  region: south-east
+  registration_service_url: https://www.norfolk.gov.uk/article/42572/Book-the-registrar-for-your-marriage-or-civil-partnership-ceremony
+  fees_page_urls:
+    - https://www.norfolk.gov.uk/article/42568/Fees
+
+- id: oxfordshire
+  name: Oxfordshire County Council
+  region: south-east
+  registration_service_url: https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/fees
+  fees_page_urls:
+    - https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/fees
+  info_page_urls:
+    - https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/oxford-ceremony-room
+    - https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/abingdon-ceremony-room
+    - https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/banbury-ceremony-room
+    - https://oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/witney-ceremony-room
+    - https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/didcot-ceremony-room
+    - https://www.oxfordshire.gov.uk/residents/communities/births-deaths-and-ceremonies/ceremony-rooms/bicester-ceremony-room
+
+- id: peterborough
+  name: Peterborough City Council
+  region: south-east
+  registration_service_url: https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies
+  info_page_urls:
+    - https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars
+    - https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/choose-a-ceremony-venue/register-office-ceremonies/thorpe-ceremonies
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
+
+- id: portsmouth
+  name: Portsmouth City Council
+  region: south-east
+  registration_service_url: https://www.portsmouth.gov.uk/services/register-office/marriages-civil-partnerships
+  fees_page_urls:
+    - https://www.portsmouth.gov.uk/?p=53290
+  info_page_urls:
+    - https://www.portsmouth.gov.uk/services/register-office/marriages-civil-partnerships/civil-ceremonies-venues
+
+- id: reading
+  name: Reading Borough Council
+  region: south-east
+  registration_service_url: https://www.reading.gov.uk/life-events/ceremonies/register-office-ceremony-room
+  fees_page_urls:
+    - https://www.reading.gov.uk/life-events/register-office-fees-and-charges/
+  info_page_urls:
+    - https://www.reading.gov.uk/life-events/ceremonies/marriages-civil-partnerships
+
+- id: slough
+  name: Slough Borough Council
+  region: south-east
+  registration_service_url: https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships
+  info_page_urls:
+    - https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/4
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
+
+- id: southampton
+  name: Southampton City Council
+  region: south-east
+  registration_service_url: https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices
+  fees_page_urls:
+    - https://www.southampton.gov.uk/weddings-and-ceremonies/contact-us-ceremonies/prices
+
+- id: southend-on-sea
+  name: Southend-on-Sea City Council
+  region: south-east
+  registration_service_url: https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-register-room
+  fees_page_urls:
+    - https://www.southend.gov.uk/registration-service-0/fees-charges-registration-services
+  info_page_urls:
+    - https://www.southend.gov.uk/marriage-civil-partnerships/weddings-sea-jubilee-room
+
+- id: suffolk
+  name: Suffolk County Council
+  region: south-east
+  registration_service_url: https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds
+  fees_page_urls:
+    - https://suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service
+
+- id: surrey
+  name: Surrey County Council
+  region: south-east
+  registration_service_url: https://www.surreycc.gov.uk/birth-death-and-ceremonies/ceremonies/your-wedding/step-4
+  fees_page_urls:
+    - https://www.surreycc.gov.uk/birth-death-and-ceremonies/ceremonies/your-wedding/step-3
+
+- id: thurrock
+  name: Thurrock Council
+  region: south-east
+  registration_service_url: https://www.thurrock.gov.uk/ceremonies-and-venues
+  fees_page_urls:
+    - https://www.thurrock.gov.uk/ceremonies-and-venues/fees-and-charges
+
+- id: west-berkshire
+  name: West Berkshire Council
+  region: south-east
+  registration_service_url: https://westberks.gov.uk/shaw-house-west-berkshire-register-office
+  fees_page_urls:
+    - https://westberks.gov.uk/price-list
+
+- id: west-sussex
+  name: West Sussex County Council
+  region: south-east
+  registration_service_url: https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/
+  fees_page_urls:
+    - https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/
+  info_page_urls:
+    - https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/west-sussex-register-office/
+
+- id: windsor-and-maidenhead
+  name: Royal Borough of Windsor and Maidenhead
+  region: south-east
+  registration_service_url: https://www.rbwm.gov.uk/home/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs
+  fees_page_urls:
+    - https://www.rbwm.gov.uk/home/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs
+
+- id: wokingham
+  name: Wokingham Borough Council
+  region: south-east
+  registration_service_url: https://wokingham.gov.uk/births-deaths-and-ceremonies/marriages-and-civil-partnerships/book-civil-ceremony/booking-our-ceremony-room
+  info_page_urls:
+    - https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-3-book-your-ceremony
+  notes: >-
+    A separate ceremony fees page was not found by web search (2026-12-23);
+    the pages listed are checked for prices.
