@@ -1736,3 +1736,320 @@
   notes: >-
     A separate ceremony fees page was not found by web search (2026-12-23);
     the pages listed are checked for prices.
+
+# The South West and Wales (not yet live). URLs found by web search on 2026-12-23.
+
+- id: bath-and-north-east-somerset
+  name: Bath & North East Somerset Council
+  region: south-west
+  registration_service_url: https://www.bathnes.gov.uk/get-married-or-form-civil-partnership
+  fees_page_urls:
+    - https://www.bathnes.gov.uk/registration-service-fees
+  info_page_urls:
+    - https://bathnes.gov.uk/approved-wedding-venues/register-office
+    - https://bathnes.gov.uk/approved-wedding-venues/georgian-room-guildhall
+    - https://bathnes.gov.uk/approved-wedding-venues/jane-austen-room-guildhall
+    - https://bathnes.gov.uk/approved-wedding-venues/alkmaar-room-guildhall
+    - https://bathnes.gov.uk/approved-wedding-venues/abbey-view-room-guildhall
+
+- id: bournemouth-christchurch-and-poole
+  name: Bournemouth, Christchurch and Poole Council
+  region: south-west
+  registration_service_url: https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/ceremonies-at-bcp-civic-centre-town-hall-and-the-guildhall
+  fees_page_urls:
+    - https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall
+
+- id: bristol
+  name: Bristol City Council
+  region: south-west
+  registration_service_url: https://www.bristol.gov.uk/births-deaths-marriages/planning-your-ceremony
+  fees_page_urls:
+    - https://www.bristol.gov.uk/residents/births-deaths-marriages/marriages-and-civil-partnerships/guide-to-planning-your-ceremony
+  info_page_urls:
+    - https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-statutory-room
+    - https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-bristol-room
+    - https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-grand-council-chamber
+    - https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-mayoral-room
+    - https://www.bristol.gov.uk/the-old-council-house/wedding-and-civil-ceremonies/the-lantern-room
+
+- id: cornwall
+  name: Cornwall Council
+  region: south-west
+  registration_service_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/
+  fees_page_urls:
+    - https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies
+
+- id: devon
+  name: Devon County Council
+  region: south-west
+  registration_service_url: https://www.devon.gov.uk/registrationservice/registrationoffices/devon-register-office
+  fees_page_urls:
+    - https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/
+
+- id: dorset
+  name: Dorset Council
+  region: south-west
+  registration_service_url: https://www.dorsetcouncil.gov.uk/getting-married-in-dorset
+  fees_page_urls:
+    - https://www.dorsetcouncil.gov.uk/births-deaths-marriages/weddings-marriages-and-civil-partnerships/marriage-and-civil-partnership-ceremony-fees
+
+- id: gloucestershire
+  name: Gloucestershire County Council
+  region: south-west
+  registration_service_url: https://www.gloucestershire.gov.uk/celebrate-with-us/our-register-offices-in-gloucestershire/
+  fees_page_urls:
+    - https://www.gloucestershire.gov.uk/celebrate-with-us/planning-your-ceremony/ceremony-fees
+
+- id: isles-of-scilly
+  name: Council of the Isles of Scilly
+  region: south-west
+  registration_service_url: https://www.scilly.gov.uk/node/72
+  fees_page_urls:
+    - https://www.scilly.gov.uk/ceremonies-registration/registration-fees
+  info_page_urls:
+    - https://www.scilly.gov.uk/node/74
+
+- id: north-somerset
+  name: North Somerset Council
+  region: south-west
+  registration_service_url: https://n-somerset.gov.uk/my-services/births-marriages-deaths/marriages-civil-partnerships/types-ceremony
+  fees_page_urls:
+    - https://n-somerset.gov.uk/my-services/births-marriages-deaths/registrar-fees-charges/registrar-register-office-fees
+  info_page_urls:
+    - https://n-somerset.gov.uk/my-services/births-marriages-deaths/marriages-civil-partnerships/register-office-ceremony-rooms
+
+- id: plymouth
+  name: Plymouth City Council
+  region: south-west
+  registration_service_url: https://www.plymouth.gov.uk/ceremony-venues
+  fees_page_urls:
+    - https://www.plymouth.gov.uk/ceremony-fees
+
+- id: somerset
+  name: Somerset Council
+  region: south-west
+  registration_service_url: https://www.somerset.gov.uk/births-ceremonies-and-deaths/registration-contacts/registration-offices
+  info_page_urls:
+    - https://www.somerset.gov.uk/births-ceremonies-and-deaths/registration-contacts
+  notes: >-
+    A wedding fees page was not found on the council's site by web search
+    (2026-12-23). Its ceremony guide is a flipbook
+    (https://online.flippingbook.com/view/265362918) and its wedding site is
+    somersetweddingservice.org.uk; both are checked by hand for prices.
+
+- id: south-gloucestershire
+  name: South Gloucestershire Council
+  region: south-west
+  registration_service_url: https://www.southglos.gov.uk/community-and-living/marriages/plan-wedding-civil-partnership
+  fees_page_urls:
+    - https://www.southglos.gov.uk/community-and-living/marriages/plan-wedding-civil-partnership
+  info_page_urls:
+    - https://www.southglos.gov.uk/community-and-living/marriages/poole-court/
+
+- id: swindon
+  name: Swindon Borough Council
+  region: south-west
+  registration_service_url: https://www.swindon.gov.uk/info/20052/marriages_and_civil_partnerships
+  fees_page_urls:
+    - https://www.swindon.gov.uk/marriagefees
+  info_page_urls:
+    - https://www.swindon.gov.uk/ceremonyrooms
+
+- id: torbay
+  name: Torbay Council
+  region: south-west
+  registration_service_url: https://www.torbay.gov.uk/registrars/marriages/
+  fees_page_urls:
+    - https://www.torbay.gov.uk/registrars/marriages/marriage-fees
+  info_page_urls:
+    - https://www.torbay.gov.uk/registrars/marriages/register-office
+
+- id: wiltshire
+  name: Wiltshire Council
+  region: south-west
+  registration_service_url: https://www.wiltshire.gov.uk/registrations-service-fees
+  fees_page_urls:
+    - https://www.wiltshire.gov.uk/registrations-service-fees
+
+- id: blaenau-gwent
+  name: Blaenau Gwent County Borough Council
+  region: south-west
+  registration_service_url: https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/
+  fees_page_urls:
+    - https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/
+  info_page_urls:
+    - https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/weddingscivil-partnerships-ceremonies/
+
+- id: bridgend
+  name: Bridgend County Borough Council
+  region: south-west
+  registration_service_url: https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/bridgend-register-office
+  fees_page_urls:
+    - https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/
+  info_page_urls:
+    - https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/weddings/
+
+- id: caerphilly
+  name: Caerphilly County Borough Council
+  region: south-west
+  registration_service_url: https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/about-the-registration-service
+  fees_page_urls:
+    - https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/charges-and-fees/marriage-fees
+  info_page_urls:
+    - https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/marriages-and-civil-partnerships/ceremonies-at-penallta-house
+
+- id: cardiff
+  name: Cardiff Council
+  region: south-west
+  registration_service_url: https://www.cardiff.gov.uk/marriages
+  fees_page_urls:
+    - https://www.cardiffregisteroffice.co.uk/register-office
+    - https://www.cardiffregisteroffice.co.uk/register-office/llandaffsuite
+
+- id: carmarthenshire
+  name: Carmarthenshire County Council
+  region: south-west
+  registration_service_url: https://www.carmarthenshire.gov.wales/council-services/births-deaths-marriages-and-civil-partnerships/ceremony-venues/
+  fees_page_urls:
+    - https://www.carmarthenshire.gov.wales/council-services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/
+  info_page_urls:
+    - https://www.carmarthenshire.gov.wales/theoldschool
+    - https://www.carmarthenshire.gov.wales/thetownhall
+
+- id: ceredigion
+  name: Ceredigion County Council
+  region: south-west
+  registration_service_url: https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership
+  fees_page_urls:
+    - https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/registration-service-fees-and-charges
+    - https://www.ceredigion.gov.uk/media/btejqs2y/fees-and-charges-2026-2027.pdf
+  info_page_urls:
+    - https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/where-to-get-married-form-a-civil-partnership/our-ceremony-rooms
+
+- id: conwy
+  name: Conwy County Borough Council
+  region: south-west
+  registration_service_url: https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Marriage-and-Civil-Partnerships/Marriage-and-Civil-Partnerships.aspx
+  fees_page_urls:
+    - https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Birth-Marriages-Deaths-Fees/Registration-Fees.aspx
+
+- id: denbighshire
+  name: Denbighshire County Council
+  region: south-west
+  registration_service_url: https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/marriages-and-civil-partnerships.aspx
+  fees_page_urls:
+    - https://www.denbighshire.gov.uk/en/births-marriages-and-deaths/marriages-and-civil-partnerships/booking-and-fees.aspx
+
+- id: flintshire
+  name: Flintshire County Council
+  region: south-west
+  registration_service_url: https://www.flintshire.gov.uk/en/Resident/Registration-Service/Marriages.aspx
+  fees_page_urls:
+    - https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx
+  info_page_urls:
+    - https://www.flintshire.gov.uk/en/Resident/Registration-Service/Ceremonies.aspx
+
+- id: gwynedd
+  name: Gwynedd Council
+  region: south-west
+  registration_service_url: https://www.gwynedd.llyw.cymru/en/Residents/Births-marriages-deaths/Marriages-and-civil-partnerships/Weddings-civil-partnerships.aspx
+  fees_page_urls:
+    - https://www.gwynedd.llyw.cymru/en/Residents/Documents-Residents/Births-marriages-deaths-documents/Weddingcivil-partnership-costs.pdf
+  info_page_urls:
+    - https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/ceremony-rooms
+
+- id: isle-of-anglesey
+  name: Isle of Anglesey County Council
+  region: south-west
+  registration_service_url: https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Marriage-and-civil-partnerships.aspx
+  info_page_urls:
+    - https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Council-approved-wedding-premises-at-Llangefni.aspx
+  notes: >-
+    The council's fees and charges page was not found by web search
+    (2026-12-23); the ceremony room page links to it and is checked for
+    prices.
+
+- id: merthyr-tydfil
+  name: Merthyr Tydfil County Borough Council
+  region: south-west
+  registration_service_url: https://www.merthyr.gov.uk/resident/births-deaths-marriages/marriages-and-civil-partnerships/marriage-arrangement-and-ceremonies
+  fees_page_urls:
+    - https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees
+
+- id: monmouthshire
+  name: Monmouthshire County Council
+  region: south-west
+  registration_service_url: https://www.monmouthshire.gov.uk/services/the-register-office
+  fees_page_urls:
+    - https://www.monmouthshire.gov.uk/?p=626
+  info_page_urls:
+    - https://www.monmouthshire.gov.uk/services/the-register-office/weddings-civil/wedding-venues
+
+- id: neath-port-talbot
+  name: Neath Port Talbot Council
+  region: south-west
+  registration_service_url: https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/marriages
+  fees_page_urls:
+    - https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms
+  info_page_urls:
+    - https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/the-old-court-room-suite
+
+- id: newport
+  name: Newport City Council
+  region: south-west
+  registration_service_url: https://www.newport.gov.uk/en/Council-Democracy/Registrar-service/Marriage-and-civil-partnership/Wedding-venues.aspx
+  fees_page_urls:
+    - https://www.newport.gov.uk/en/Council-Democracy/Registrar-service/Fees/Marriage-and-civil-partnership-fees.aspx
+
+- id: pembrokeshire
+  name: Pembrokeshire County Council
+  region: south-west
+  registration_service_url: https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships/marriage-civil-partnership-how-much-will-it-cost
+    - https://www.pembrokeshire.gov.uk/finance-and-business/fees-and-charge-births-deaths-and-marriages
+
+- id: powys
+  name: Powys County Council
+  region: south-west
+  registration_service_url: https://en.powys.gov.uk/article/2548/Registration-service-fees
+  fees_page_urls:
+    - https://en.powys.gov.uk/article/2555/Marriage-and-Civil-Ceremonies-fees
+
+- id: rhondda-cynon-taf
+  name: Rhondda Cynon Taf County Borough Council
+  region: south-west
+  registration_service_url: https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Marriagearrangementsandceremony.aspx
+  fees_page_urls:
+    - https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx
+    - https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx
+
+- id: swansea
+  name: Swansea Council
+  region: south-west
+  registration_service_url: https://www.swansea.gov.uk/weddingsinswansea
+  fees_page_urls:
+    - https://www.swansea.gov.uk/registrationfees
+  info_page_urls:
+    - https://www.swansea.gov.uk/celebrationsuite
+
+- id: torfaen
+  name: Torfaen County Borough Council
+  region: south-west
+  registration_service_url: https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees
+  fees_page_urls:
+    - https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees
+
+- id: vale-of-glamorgan
+  name: Vale of Glamorgan Council
+  region: south-west
+  registration_service_url: https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships
+  fees_page_urls:
+    - https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships/Fees.aspx
+
+- id: wrexham
+  name: Wrexham County Borough Council
+  region: south-west
+  registration_service_url: https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/civil-marriage-ceremonies-wrexham-register-office
+  fees_page_urls:
+    - https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony
