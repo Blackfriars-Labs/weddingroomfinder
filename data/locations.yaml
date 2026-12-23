@@ -1088,3 +1088,671 @@ locations:
   approved_at: '2026-12-23'
   note: The council's ceremony suites page gives Worcester's address as "The Hive Sawmill Walk The Butts
     Worcester WR1 3PD". Checked 2026-12-23.
+- id: barnsley-barnsley-town-hall
+  authority_id: barnsley
+  building: Barnsley Town Hall
+  rooms:
+  - barnsley-room-register-office
+  - barnsley-room-town-hall-ceremony-suite
+  postcode: S70 2TA
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Barnsley Town Hall, Church Street, Barnsley S70 2TA. Postcode from non-council directory listings.
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: bolton-bolton-town-hall
+  authority_id: bolton
+  building: Bolton Town Hall
+  rooms:
+  - bolton-room-register-office
+  - bolton-room-queen-elizabeth-ii-room
+  postcode: BL1 1RU
+  source_url: https://www.bolton.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: Bolton Town Hall, Victoria Square, Bolton BL1 1RU (bolton.gov.uk). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: bradford-bradford-city-hall
+  authority_id: bradford
+  building: Bradford City Hall
+  rooms:
+  - bradford-room-ceremony-suite
+  - bradford-room-priestley-suite
+  postcode: BD1 1HY
+  source_url: https://www.bradford.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: City Hall, Centenary Square, Bradford BD1 1HY (bradford.gov.uk). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: bradford-keighley-town-hall
+  authority_id: bradford
+  building: Keighley Town Hall
+  rooms:
+  - bradford-room-keighley-town-hall
+  postcode: BD21 3PA
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Keighley Town Hall, Bow Street, Keighley BD21 3PA. Postcode from an access guide and listed-building
+    records. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: cheshire-east-municipal-buildings-crewe
+  authority_id: cheshire-east
+  building: Municipal Buildings, Crewe
+  rooms:
+  - cheshire-east-room-council-chamber
+  - cheshire-east-room-mayor-s-reception-room
+  - cheshire-east-room-mayor-s-parlour
+  postcode: CW1 2BJ
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Municipal Buildings, Earle Street, Crewe CW1 2BJ, as given on Cheshire East's fees page.
+- id: cheshire-east-macclesfield-town-hall
+  authority_id: cheshire-east
+  building: Macclesfield Town Hall
+  rooms:
+  - cheshire-east-room-silk-room
+  postcode: SK10 1EA
+  source_url: https://www.cheshireeast.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: Macclesfield Town Hall, Market Place, Macclesfield SK10 1EA (Cheshire East contact page). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: cheshire-east-fitzgerald-house-macclesfield-town-hall-annex
+  authority_id: cheshire-east
+  building: Fitzgerald House, Macclesfield Town Hall Annex
+  rooms:
+  - cheshire-east-room-macclesfield-room
+  postcode: SK10 1EA
+  source_url: https://www.cheshireeast.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: Annex of Macclesfield Town Hall; pinned at the Town Hall's postcode SK10 1EA. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: county-durham-the-story-durham
+  authority_id: county-durham
+  building: The Story, Durham
+  rooms:
+  - county-durham-room-register-office-the-story
+  - county-durham-room-manor-room-the-story
+  - county-durham-room-grand-staircase-the-story
+  - county-durham-room-durham-room-the-story
+  - county-durham-room-oswald-room-the-story
+  postcode: DH1 3TQ
+  source_url: https://www.durham.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: The Story, Mount Oswald, South Road, Durham DH1 3TQ (durham.gov.uk). Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: county-durham-galgate-barnard-castle
+  authority_id: county-durham
+  building: Galgate, Barnard Castle
+  rooms:
+  - county-durham-room-galgate-barnard-castle
+  postcode: DL12 8BH
+  source_url: https://www.guidesforbrides.co.uk/wedding-venues/county-durham/barnard-castle-register-office/11233
+  approved_by: null
+  approved_at: null
+  note: 30 Galgate, Barnard Castle DL12 8BH, from a wedding directory only. A local news report says the
+    Barnard Castle register office may close. Found by a web search on 2026-12-23 (not on the council's
+    saved pages); check before approving.
+- id: cumberland-cockermouth-town-hall
+  authority_id: cumberland
+  building: Cockermouth Town Hall
+  rooms:
+  - cumberland-room-cockermouth-town-hall
+  postcode: CA13 9NP
+  source_url: https://www.cumberland.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: Cockermouth Town Hall, Market Street, Cockermouth CA13 9NP (Cumberland Council premises notice).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: cumberland-whitehaven-civic-hall
+  authority_id: cumberland
+  building: Whitehaven Civic Hall
+  rooms:
+  - cumberland-room-whitehaven-civic-hall
+  postcode: CA28 7SH
+  source_url: https://database.theatrestrust.org.uk/resources/theatres/show/3203-civic-hall
+  approved_by: null
+  approved_at: null
+  note: Whitehaven Civic Hall, Lowther Street, Whitehaven CA28 7SH (Theatres Trust database and event
+    listings). The council closed it for safety work in May 2026 and later reported it reopened. Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: cumberland-lady-gillford-s-house-carlisle
+  authority_id: cumberland
+  building: Lady Gillford's House, Carlisle
+  rooms:
+  - cumberland-room-carlisle-register-office
+  - cumberland-room-garden-gazebo
+  postcode: CA1 3AJ
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Lady Gillford's House, Petteril Bank Road, Carlisle CA1 3AJ, as given on the council's page.
+- id: cumberland-statutory-ceremony-room
+  authority_id: cumberland
+  building: Statutory ceremony room
+  rooms:
+  - cumberland-room-statutory-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: darlington-darlington-town-hall
+  authority_id: darlington
+  building: Darlington Town Hall
+  rooms:
+  - darlington-room-statutory-marriage-room
+  - darlington-room-council-chamber-foyer
+  - darlington-room-oak-room
+  postcode: DL1 5QT
+  source_url: https://www.darlington.gov.uk/
+  approved_by: null
+  approved_at: null
+  note: Darlington Town Hall, Feethams, Darlington DL1 5QT (darlington.gov.uk). Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: doncaster-cusworth-hall
+  authority_id: doncaster
+  building: Cusworth Hall
+  rooms:
+  - doncaster-room-standard-plus-ceremony-room-cusworth-hall
+  - doncaster-room-grand-salon
+  postcode: DN5 7TU
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Cusworth Hall, Cusworth Lane, Doncaster DN5 7TU. Postcode from several venue directories. Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-beverley-registration-office
+  authority_id: east-riding-of-yorkshire
+  building: Beverley Registration Office
+  rooms:
+  - east-riding-of-yorkshire-room-beverley-registration-office-ceremony-room
+  postcode: HU17 9BP
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Walkergate House, Walkergate, Beverley HU17 9BP, from a directory and an older council document;
+    the register office now also uses the Treasure House. Found by a web search on 2026-12-23 (not on
+    the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-bridlington-registration-office
+  authority_id: east-riding-of-yorkshire
+  building: Bridlington Registration Office
+  rooms:
+  - east-riding-of-yorkshire-room-bridlington-registration-office-ceremony-room
+  - east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony
+  postcode: YO16 4LP
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Town Hall, Quay Road, Bridlington YO16 4LP, from a directory listing. Found by a web search on
+    2026-12-23 (not on the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-cottingham-registration-office
+  authority_id: east-riding-of-yorkshire
+  building: Cottingham Registration Office
+  rooms:
+  - east-riding-of-yorkshire-room-cottingham-registration-office-ceremony-room
+  postcode: HU16 5QG
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Civic Centre, Market Green, Cottingham HU16 5QG, from a directory listing. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-goole-registration-office
+  authority_id: east-riding-of-yorkshire
+  building: Goole Registration Office
+  rooms:
+  - east-riding-of-yorkshire-room-goole-registration-office-ceremony-room
+  - east-riding-of-yorkshire-room-goole-register-office-style-ceremony
+  postcode: DN14 5BG
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Council Offices, Church Street, Goole DN14 5BG, from a directory listing. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-treasure-house-beverley
+  authority_id: east-riding-of-yorkshire
+  building: Treasure House, Beverley
+  rooms:
+  - east-riding-of-yorkshire-room-the-old-library-champney-treasure-house
+  postcode: HU17 8HE
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: The Old Library, Champney Treasure House, Champney Road, Beverley HU17 8HE. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: east-riding-of-yorkshire-east-riding-of-yorkshire-register-office-beverley
+  authority_id: east-riding-of-yorkshire
+  building: East Riding of Yorkshire Register Office, Beverley
+  rooms:
+  - east-riding-of-yorkshire-room-beverley-register-office-statutory-ceremony
+  postcode: HU17 8HE
+  source_url: https://ico.org.uk/ESDWebPages/Entry/ZA517076
+  approved_by: null
+  approved_at: null
+  note: The register office's data-protection entry gives The Old Library, Champney Treasure House, Champney
+    Road, Beverley HU17 8HE. Found by a web search on 2026-12-23 (not on the council's saved pages); check
+    before approving.
+- id: hartlepool-civic-centre-hartlepool
+  authority_id: hartlepool
+  building: Civic Centre, Hartlepool
+  rooms:
+  - hartlepool-room-civic-suite
+  postcode: TS24 8AY
+  source_url: https://www.hartlepool.gov.uk/info/20002/births_marriages_and_deaths/457/register_office_information
+  approved_by: null
+  approved_at: null
+  note: Register office at the Civic Centre, Victoria Road, Hartlepool TS24 8AY (council page). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: hartlepool-borough-hall-hartlepool
+  authority_id: hartlepool
+  building: Borough Hall, Hartlepool
+  rooms:
+  - hartlepool-room-middlegate-room
+  postcode: TS24 0JD
+  source_url: https://www.hartlepool.gov.uk/download/downloads/id/9794/approved_premises_-_additional_information.pdf
+  approved_by: null
+  approved_at: null
+  note: Borough Hall, Middlegate, The Headland, Hartlepool TS24 0JD (council approved-premises list, March
+    2025). Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: kirklees-huddersfield-town-hall
+  authority_id: kirklees
+  building: Huddersfield Town Hall
+  rooms:
+  - kirklees-room-ceremony-room-huddersfield-town-hall
+  postcode: HD1 2TA
+  source_url: https://www.kirklees.gov.uk/beta/town-halls/huddersfield-town-hall.aspx
+  approved_by: null
+  approved_at: null
+  note: Huddersfield Town Hall, Ramsden Street, Huddersfield HD1 2TA (Kirklees town halls page). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: lancashire-registration-office-ceremony-room
+  authority_id: lancashire
+  building: Registration office ceremony room
+  rooms:
+  - lancashire-room-registration-office-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: leeds-leeds-civic-hall
+  authority_id: leeds
+  building: Leeds Civic Hall
+  rooms:
+  - leeds-room-west-room
+  - leeds-room-banquet-hall
+  - leeds-room-conference-room
+  postcode: LS1 1UR
+  source_url: https://democracy.leeds.gov.uk/mgLocationDetails.aspx?RID=1
+  approved_by: null
+  approved_at: null
+  note: Civic Hall, Calverley Street, Leeds LS1 1UR (Leeds council pages). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: liverpool-st-george-s-hall
+  authority_id: liverpool
+  building: St George's Hall
+  rooms:
+  - liverpool-room-rose-room
+  - liverpool-room-grand-jury-room
+  - liverpool-room-sefton-room
+  - liverpool-room-concert-room
+  postcode: L1 1JJ
+  source_url: https://liverpool.gov.uk/births-marriage-deaths/how-to-find-us
+  approved_by: null
+  approved_at: null
+  note: Liverpool Register Office, St George's Hall, St George's Place, Liverpool L1 1JJ (council page).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: manchester-heron-house
+  authority_id: manchester
+  building: Heron House
+  rooms:
+  - manchester-room-pankhurst-suite
+  postcode: M2 5LE
+  source_url: https://www.manchester.gov.uk/info/200067/marriages_and_civil_partnerships/1186/manchester_registration_service-contact_and_location_details
+  approved_by: null
+  approved_at: null
+  note: Pankhurst Suite, Heron House, 47 Lloyd Street, Manchester M2 5LE (council page). Found by a web
+    search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: manchester-manchester-town-hall
+  authority_id: manchester
+  building: Manchester Town Hall
+  rooms:
+  - manchester-room-manchester-town-hall
+  postcode: M2 5DB
+  source_url: https://www.manchester.gov.uk/contact-us/location
+  approved_by: null
+  approved_at: null
+  note: Manchester Town Hall, Albert Square. The council gives M2 5DB for sat navs (its postal code M60
+    2LA is a large-user code). Found by a web search on 2026-12-23 (not on the council's saved pages);
+    check before approving.
+- id: middlesbrough-middlesbrough-register-office
+  authority_id: middlesbrough
+  building: Middlesbrough Register Office
+  rooms:
+  - middlesbrough-room-victoria-room
+  - middlesbrough-room-erimus-room
+  postcode: TS1 2PA
+  source_url: https://www.middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office
+  approved_by: null
+  approved_at: null
+  note: Register office in Middlesbrough Town Hall, entrance on Dunning Street, TS1 2PA (council page).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: north-tyneside-maritime-chambers-north-shields
+  authority_id: north-tyneside
+  building: Maritime Chambers, North Shields
+  rooms:
+  - north-tyneside-room-register-office
+  - north-tyneside-room-river-suite
+  - north-tyneside-room-tyne-view-room
+  postcode: NE30 1LZ
+  source_url: https://www.northtyneside.gov.uk/culture-and-tourism/heritage/blue-plaque-sites/maritime-chambers
+  approved_by: null
+  approved_at: null
+  note: Maritime Chambers, Howard Street, North Shields NE30 1LZ (council page). Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: north-yorkshire-registration-office-ceremony-room
+  authority_id: north-yorkshire
+  building: Registration office ceremony room
+  rooms:
+  - north-yorkshire-room-registration-office-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: north-yorkshire-standard-ceremony-registration-office
+  authority_id: north-yorkshire
+  building: Standard ceremony (registration office)
+  rooms:
+  - north-yorkshire-room-standard-ceremony-registration-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: rotherham-clifton-park-museum
+  authority_id: rotherham
+  building: Clifton Park Museum
+  rooms:
+  - rotherham-room-clifton-park-museum
+  postcode: S65 2AA
+  source_url: https://www.rotherham.gov.uk/community-living/premium-ceremonies
+  approved_by: null
+  approved_at: null
+  note: Clifton Park Museum, Clifton Lane, Rotherham S65 2AA. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: salford-buile-hill-mansion-buile-hill-park
+  authority_id: salford
+  building: Buile Hill Mansion, Buile Hill Park
+  rooms:
+  - salford-room-kingslea-suite
+  postcode: M6 8GL
+  source_url: https://www.salford.gov.uk/births-marriages-and-deaths/buile-hill-mansion
+  approved_by: null
+  approved_at: null
+  note: Salford Register Office, Buile Hill Mansion, Eccles Old Road, Salford M6 8GL (council page). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: salford-salford-register-office
+  authority_id: salford
+  building: Salford Register Office
+  rooms:
+  - salford-room-salford-register-office-statutory-room
+  postcode: M6 8GL
+  source_url: https://www.salford.gov.uk/births-marriages-and-deaths/buile-hill-mansion
+  approved_by: null
+  approved_at: null
+  note: The register office moved to Buile Hill Mansion, Eccles Old Road, Salford M6 8GL (council page);
+    the Swinton Town Hall room is no longer used. Found by a web search on 2026-12-23 (not on the council's
+    saved pages); check before approving.
+- id: sefton-crosby-town-hall
+  authority_id: sefton
+  building: Crosby Town Hall
+  rooms:
+  - sefton-room-council-chamber-crosby
+  - sefton-room-mayor-s-parlour-crosby
+  postcode: L22 1RB
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Crosby Town Hall, Great Georges Road, Waterloo L22 1RB, as given on the council's page.
+- id: st-helens-st-helens-town-hall
+  authority_id: st-helens
+  building: St Helens Town Hall
+  rooms:
+  - st-helens-room-main-hall
+  - st-helens-room-register-office
+  - st-helens-room-legh-room
+  postcode: WA10 1HP
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: St Helens Town Hall, Victoria Square, St Helens WA10 1HP, as given on the council's page.
+- id: stockport-stockport-town-hall
+  authority_id: stockport
+  building: Stockport Town Hall
+  rooms:
+  - stockport-room-henry-bell-room
+  - stockport-room-robert-hyde-room
+  - stockport-room-sir-a-brumwell-thomas-room
+  postcode: SK1 3XE
+  source_url: https://www.stockport.gov.uk/info-for-getting-married/registrars-contact-us
+  approved_by: null
+  approved_at: null
+  note: Stockport Town Hall, Edward Street, Stockport SK1 3XE (council page; register office entrance
+    on John Street). Found by a web search on 2026-12-23 (not on the council's saved pages); check before
+    approving.
+- id: stockton-on-tees-stockton-register-office
+  authority_id: stockton-on-tees
+  building: Stockton Register Office
+  rooms:
+  - stockton-on-tees-room-statutory-room
+  - stockton-on-tees-room-nightingale-suite
+  postcode: TS18 2AL
+  source_url: https://stockton.gov.uk/citizenship-ceremonies
+  approved_by: null
+  approved_at: null
+  note: Nightingale House, Balaclava Street, Stockton-on-Tees TS18 2AL (council page). Found by a web
+    search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: trafford-sale-town-hall
+  authority_id: trafford
+  building: Sale Town Hall
+  rooms:
+  - trafford-room-trafford-register-office
+  - trafford-room-sale-town-hall
+  - trafford-room-mayor-s-parlour
+  postcode: M33 7ZF
+  source_url: https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-or-civil-partnership-ceremony-terms-and-conditions
+  approved_by: null
+  approved_at: null
+  note: Trafford Register Office, Sale Town Hall, Sale Waterside, Sale M33 7ZF (council terms and conditions).
+    Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: trafford-council-chambers
+  authority_id: trafford
+  building: Council Chambers
+  rooms:
+  - trafford-room-council-chambers
+  postcode: M33 7ZF
+  source_url: https://watersidearts.org/about/hire/special-occasions/ceremonies/
+  approved_by: null
+  approved_at: null
+  note: Trafford's fee table groups 'Council Chambers and Waterside Arts Centre'; Waterside's 'The Chambers'
+    is next to the register office in the Sale Waterside building, M33 7ZF. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: trafford-waterside-arts-centre
+  authority_id: trafford
+  building: Waterside Arts Centre
+  rooms:
+  - trafford-room-waterside-arts-centre
+  postcode: M33 7ZF
+  source_url: https://watersidearts.org/visit/getting-here/
+  approved_by: null
+  approved_at: null
+  note: Waterside Arts, 1 Waterside Plaza, Sale M33 7ZF, next to Sale Town Hall. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: wakefield-wakefield-town-hall
+  authority_id: wakefield
+  building: Wakefield Town Hall
+  rooms:
+  - wakefield-room-register-office-wakefield-town-hall
+  - wakefield-room-piano-room
+  - wakefield-room-room-one
+  - wakefield-room-lofthouse-suite
+  postcode: WF1 2HQ
+  source_url: https://www.wakefield.gov.uk/births-marriages-and-deaths/contact-our-register-offices
+  approved_by: null
+  approved_at: null
+  note: Wakefield Town Hall, Wood Street, Wakefield WF1 2HQ (council page). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: wakefield-pontefract-town-hall
+  authority_id: wakefield
+  building: Pontefract Town Hall
+  rooms:
+  - wakefield-room-registration-office-pontefract-town-hall
+  - wakefield-room-the-hartley-suite
+  - wakefield-room-the-nelson-room
+  postcode: WF8 1PG
+  source_url: https://www.wakefield.gov.uk/births-marriages-and-deaths/contact-our-register-offices
+  approved_by: null
+  approved_at: null
+  note: Pontefract Town Hall, Bridge Street, Pontefract WF8 1PG (council pages). Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: warrington-1-time-square-warrington
+  authority_id: warrington
+  building: 1 Time Square, Warrington
+  rooms:
+  - warrington-room-ceremony-room
+  - warrington-room-register-office
+  postcode: WA1 2NT
+  source_url: https://www.warrington.gov.uk/ceremonies-warrington-register-office
+  approved_by: null
+  approved_at: null
+  note: Warrington Register Office, 1 Time Square, Warrington WA1 2NT. Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: westmorland-and-furness-kendal-register-office
+  authority_id: westmorland-and-furness
+  building: Kendal Register Office
+  rooms:
+  - westmorland-and-furness-room-kendal-register-office-ceremony-room
+  postcode: LA9 4DL
+  source_url: https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-offices/kendal-register-office
+  approved_by: null
+  approved_at: null
+  note: The ceremony rooms are in Kendal Town Hall, Highgate (LA9 4DL in a council notice; other council
+    pages give LA9 4DA). The register office desk is at South Lakeland House, LA9 4DQ. Found by a web
+    search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: westmorland-and-furness-penrith-registration-office
+  authority_id: westmorland-and-furness
+  building: Penrith Registration Office
+  rooms:
+  - westmorland-and-furness-room-penrith-register-office-ceremony-room
+  postcode: CA11 7YA
+  source_url: https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-offices/penrith-registration-office
+  approved_by: null
+  approved_at: null
+  note: Penrith Library, St Andrews Churchyard, Penrith CA11 7YA (council page). Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: westmorland-and-furness-dock-museum-barrow-in-furness
+  authority_id: westmorland-and-furness
+  building: Dock Museum, Barrow-in-Furness
+  rooms:
+  - westmorland-and-furness-room-dock-museum
+  postcode: LA14 2PW
+  source_url: https://dockmuseum.org.uk/visit-us
+  approved_by: null
+  approved_at: null
+  note: The Dock Museum, North Road, Barrow-in-Furness LA14 2PW. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: westmorland-and-furness-statutory-ceremony-room
+  authority_id: westmorland-and-furness
+  building: Statutory ceremony room
+  rooms:
+  - westmorland-and-furness-room-statutory-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: wigan-tyldesley-library
+  authority_id: wigan
+  building: Tyldesley Library
+  rooms:
+  - wigan-room-cotton-room
+  - wigan-room-colliery-suite
+  postcode: M29 8AE
+  source_url: https://www.wigan.gov.uk/Resident/Libraries/Tyldesley-Library.aspx
+  approved_by: null
+  approved_at: null
+  note: Tyldesley Library, Stanley Street, Tyldesley. The council gives M29 8AH, which Royal Mail retired
+    in May 2025, so the pin uses M29 8AE at the same spot. Found by a web search on 2026-12-23 (not on
+    the council's saved pages); check before approving.
+- id: wigan-mesnes-park
+  authority_id: wigan
+  building: Mesnes Park
+  rooms:
+  - wigan-room-the-lodge
+  postcode: WN1 1TU
+  source_url: https://wigan.gov.uk/Resident/Leisure/Parks/Locations/Mesnes-Park.aspx
+  approved_by: null
+  approved_at: null
+  note: The Lodge, Mesnes Park. The council gives the park's address as Mesnes Park Terrace, Wigan WN1
+    1TU; the lodge has no postcode of its own that we found. Found by a web search on 2026-12-23 (not
+    on the council's saved pages); check before approving.
+- id: wigan-wigan-town-hall
+  authority_id: wigan
+  building: Wigan Town Hall
+  rooms:
+  - wigan-room-the-atrium
+  postcode: WN1 1YN
+  source_url: https://www.wigan.gov.uk/Docs/PDF/Council/Voting-and-Elections/GM-Mayoral/Situation-of-Polling-Station-Notice.pdf
+  approved_by: null
+  approved_at: null
+  note: Wigan Town Hall, Library Street, Wigan WN1 1YN (council notice). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: wigan-wigan-life-centre
+  authority_id: wigan
+  building: Wigan Life Centre
+  rooms:
+  - wigan-room-wigan-life-centre
+  postcode: WN1 1NH
+  source_url: https://www.wigan.gov.uk/Council/Contact-us/Life-Centres/Wigan.aspx
+  approved_by: null
+  approved_at: null
+  note: Wigan Life Centre, The Wiend, Wigan WN1 1NH (council page). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: wigan-leigh-town-hall
+  authority_id: wigan
+  building: Leigh Town Hall
+  rooms:
+  - wigan-room-the-mayors-parlour
+  - wigan-room-the-council-chamber
+  postcode: WN7 1DY
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: Leigh Town Hall, Civic Square, Leigh WN7 1DY, from event and venue listings. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: york-york-register-office
+  authority_id: york
+  building: York Register Office
+  rooms:
+  - york-room-york-register-office
+  postcode: YO30 7DA
+  source_url: https://ceremonies.york.gov.uk/directory-record/370/the-bootham-suite
+  approved_by: null
+  approved_at: null
+  note: York Register Office, 56 Bootham, York YO30 7DA (council pages). Found by a web search on 2026-12-23
+    (not on the council's saved pages); check before approving.
+- id: york-bootham-suite
+  authority_id: york
+  building: Bootham Suite
+  rooms:
+  - york-room-bootham-suite
+  postcode: YO30 7DA
+  source_url: https://ceremonies.york.gov.uk/directory-record/370/the-bootham-suite
+  approved_by: null
+  approved_at: null
+  note: The Bootham Suite, 56 Bootham, York YO30 7DA (council register of approved venues). Found by a
+    web search on 2026-12-23 (not on the council's saved pages); check before approving.
