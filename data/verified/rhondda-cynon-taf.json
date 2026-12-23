@@ -1,0 +1,223 @@
+{
+  "authority_id": "rhondda-cynon-taf",
+  "rooms": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Rhondda Cynon Taff Register Office / (10 Guest)\t£56.00\t£62.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office",
+      "authority_id": "rhondda-cynon-taf",
+      "room_name": "Rhondda Cynon Taf Register Office",
+      "building_name": "Municipal Buildings, Gelliwastad Road, Pontypridd",
+      "address": null,
+      "postcode": "CF37 2DP",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "(10 Guest)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Evan James Suite & Civic Chamber / (45 Guests)\t£184.00\t£193.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-evan-james-suite",
+      "authority_id": "rhondda-cynon-taf",
+      "room_name": "Evan James Suite",
+      "building_name": "Municipal Buildings, Gelliwastad Road, Pontypridd",
+      "address": null,
+      "postcode": "CF37 2DP",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "(45 Guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Rhondda Cynon Taff Register Office / (10 Guest)\t£56.00\t£62.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office-monday-saturday-7f8677d5",
+      "room_id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Evan James Suite & Civic Chamber / (45 Guests)\t£184.00\t£193.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-evan-james-suite-monday-saturday-139292b4",
+      "room_id": "rhondda-cynon-taf-room-evan-james-suite",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "193",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Fees for booking a wedding / Civil Partnership\tNon refundable booking fee\t£34.00\t£36.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-booking-terms",
+      "authority_id": "rhondda-cynon-taf",
+      "deposit_gbp_or_pct": "£36 non-refundable booking fee (2026/27)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Aproved Venues (Monday to Saturday)\t£481.00\t£505.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-approved-venue-monday-to-saturday-978ea226",
+      "authority_id": "rhondda-cynon-taf",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Aproved Venues / (Sundays & Bank Holidays)\t£572.00\t£601.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:41:27.150307Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-approved-venue-sundays-bank-holidays-fbab437d",
+      "authority_id": "rhondda-cynon-taf",
+      "day_type": "Sundays & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "601",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

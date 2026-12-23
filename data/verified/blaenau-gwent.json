@@ -1,0 +1,180 @@
+{
+  "authority_id": "blaenau-gwent",
+  "rooms": [
+    {
+      "source_url": "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/",
+      "source_snippet": "Marriage/civil partnership in The Register Office Mon-Fri\n... Fee for marriage ceremony/civil partnership\t£62.00",
+      "fetched_at": "2026-12-23T21:52:58.631683Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:36.955541Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "blaenau-gwent-room-the-register-office",
+      "authority_id": "blaenau-gwent",
+      "room_name": "The Register Office",
+      "building_name": "Blaenau Gwent Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "With the couple and two witnesses in an intimate setting.",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/",
+      "source_snippet": "Marriage/civil partnership in The Homfray Room Monday -Saturday / (Sundays & Bank Holidays - call for details)",
+      "fetched_at": "2026-12-23T21:52:58.631683Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:36.955541Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "blaenau-gwent-room-homfray-room",
+      "authority_id": "blaenau-gwent",
+      "room_name": "Homfray Room",
+      "building_name": "Bedwellty House, Tredegar",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 22,
+      "capacity_source_snippet": "up to 20 guests (excluding the happy couple)",
+      "capacity_includes": "20 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/",
+      "source_snippet": "Marriage/civil partnership in The Register Office Mon-Fri\nNotice of marriage/civil partnership\t£93.00 (£46.50 per notice)\nFee for marriage ceremony/civil partnership\t£62.00",
+      "fetched_at": "2026-12-23T21:52:58.631683Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:36.955541Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "blaenau-gwent-room-the-register-office-mon-fri-d78c77ad",
+      "room_id": "blaenau-gwent-room-the-register-office",
+      "day_type": "Mon-Fri",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/",
+      "source_snippet": "Marriage/civil partnership in The Homfray Room Monday -Saturday ... Fee for marriage ceremony/civil partnership\t£545.00",
+      "fetched_at": "2026-12-23T21:52:58.631683Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:36.955541Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "blaenau-gwent-room-homfray-room-monday-saturday-10874c69",
+      "room_id": "blaenau-gwent-room-homfray-room",
+      "day_type": "Monday -Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": "excludes certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/fees-charges/",
+      "source_snippet": "Marriage/civil partnership in Tredegar Arms, Hotel - Monday -Saturday ... Plus Venue Costs ... Fee for marriage ceremony/civil partnership\t£545.00",
+      "fetched_at": "2026-12-23T21:52:58.631683Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:36.955541Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "blaenau-gwent-approved-venue-monday-saturday-a1d84abb",
+      "authority_id": "blaenau-gwent",
+      "day_type": "Monday -Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "545",
+      "time_band": null,
+      "includes": "registrars' fee; plus venue costs; Sundays and bank holidays on request",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,6 +1,6 @@
 {
   "authority_id": "cardiff",
-  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "extracted_at": "2026-12-23T22:34:20.386824+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -159,16 +159,16 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "cardiff-room-the-register-office-at-glamorgan-archives-mondays-26281fa9",
+      "id": "cardiff-room-the-register-office-at-glamorgan-archives-mondays-1d10abc6",
       "room_id": "cardiff-room-the-register-office-at-glamorgan-archives",
       "day_type": "Mondays",
       "day_type_normalised": [
         "monday"
       ],
-      "amount_gbp": "74.5",
+      "amount_gbp": "62",
       "time_band": null,
-      "includes": "includes one certificate",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-12-23",
       "valid_to": null,
       "validity_text": null,

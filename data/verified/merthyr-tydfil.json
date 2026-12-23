@@ -1,0 +1,280 @@
+{
+  "authority_id": "merthyr-tydfil",
+  "rooms": [
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/marriages-and-civil-partnerships/marriage-arrangement-and-ceremonies",
+      "source_snippet": "The register office holds the couple getting married and two witnesses and is available at the statutory fee, Monday to Thursday (normal office hours)",
+      "fetched_at": "2026-12-23T21:54:03.936771Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-register-office",
+      "authority_id": "merthyr-tydfil",
+      "room_name": "Register Office",
+      "building_name": "Ty Penderyn, 26 High Street, Merthyr Tydfil",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "holds the couple getting married and two witnesses",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/marriages-and-civil-partnerships/marriage-arrangement-and-ceremonies",
+      "source_snippet": "The Fountain Room at Merthyr Tydfil is situated in the same building and holds a maximum of 62.",
+      "fetched_at": "2026-12-23T21:54:03.936771Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-the-fountain-room",
+      "authority_id": "merthyr-tydfil",
+      "room_name": "The Fountain Room",
+      "building_name": "Ty Penderyn, 26 High Street, Merthyr Tydfil",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "holds a maximum of 62.   The 62 will consist of The Couple, The Superintendent Registrar, Registrar and an allowance for 1 Photographer/Videographer followed by\n57 guests.",
+      "capacity_includes": "couple, two registrars, one photographer and 57 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "£74.50 (£62 for the Statutory Marriage and £12.50 for the Marriage Certificate)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-register-office-statutory-marriage-fd01d15b",
+      "room_id": "merthyr-tydfil-room-register-office",
+      "day_type": "Statutory marriage",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fountain Room:\nMonday - Friday: £254.36, Saturday: £291.46, Sunday: £317.96 (marriage certificate : £12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-the-fountain-room-monday-friday-ef7e60df",
+      "room_id": "merthyr-tydfil-room-the-fountain-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "254.36",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fountain Room:\nMonday - Friday: £254.36, Saturday: £291.46, Sunday: £317.96 (marriage certificate : £12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-the-fountain-room-saturday-99888c76",
+      "room_id": "merthyr-tydfil-room-the-fountain-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "291.46",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fountain Room:\nMonday - Friday: £254.36, Saturday: £291.46, Sunday: £317.96 (marriage certificate : £12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-room-the-fountain-room-sunday-e16fd6c9",
+      "room_id": "merthyr-tydfil-room-the-fountain-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "317.96",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fees for Cyfarthfa Castle, Guest Club and Bessemer Hotel ceremonies:\nMonday - Friday: £464.63, Saturday: £513.26, Sunday: £582.92 (marriage certificate :£12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-approved-venue-monday-friday-f8bcf476",
+      "authority_id": "merthyr-tydfil",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "464.63",
+      "time_band": null,
+      "includes": "Cyfarthfa Castle, Guest Club and Bessemer Hotel",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fees for Cyfarthfa Castle, Guest Club and Bessemer Hotel ceremonies:\nMonday - Friday: £464.63, Saturday: £513.26, Sunday: £582.92 (marriage certificate :£12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-approved-venue-saturday-5a3c172d",
+      "authority_id": "merthyr-tydfil",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "513.26",
+      "time_band": null,
+      "includes": "Cyfarthfa Castle, Guest Club and Bessemer Hotel",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.merthyr.gov.uk/resident/births-deaths-marriages/registrar-fees",
+      "source_snippet": "Fees for Cyfarthfa Castle, Guest Club and Bessemer Hotel ceremonies:\nMonday - Friday: £464.63, Saturday: £513.26, Sunday: £582.92 (marriage certificate :£12.50)",
+      "fetched_at": "2026-12-23T21:54:06.619592Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:40:26.952187Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "merthyr-tydfil-approved-venue-sunday-3ad422aa",
+      "authority_id": "merthyr-tydfil",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "582.92",
+      "time_band": null,
+      "includes": "Cyfarthfa Castle, Guest Club and Bessemer Hotel",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

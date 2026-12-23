@@ -1,0 +1,989 @@
+{
+  "authority_id": "wiltshire",
+  "rooms": [
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 6 guests. ... The Study, Bourne Hill, Salisbury",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-study",
+      "authority_id": "wiltshire",
+      "room_name": "The Study",
+      "building_name": "Bourne Hill, Salisbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "capacity for 6 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 6 guests. ... The Persimmon Room, 4 Timber Street, Chippenham",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-persimmon-room",
+      "authority_id": "wiltshire",
+      "room_name": "The Persimmon Room",
+      "building_name": "4 Timber Street, Chippenham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "capacity for 6 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "The Grand Staircase County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-grand-staircase",
+      "authority_id": "wiltshire",
+      "room_name": "The Grand Staircase",
+      "building_name": "County Hall, Trowbridge",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 18,
+      "capacity_source_snippet": "capacity for 18 Standing guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Thursday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 40 guests. ... Weavers Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-weavers-room",
+      "authority_id": "wiltshire",
+      "room_name": "Weavers Room",
+      "building_name": "County Hall, Trowbridge",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "capacity for 40 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 60 - 70 guests. ... Wessex Room, 4 Timber Street, Chippenham",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wessex-room",
+      "authority_id": "wiltshire",
+      "room_name": "Wessex Room",
+      "building_name": "4 Timber Street, Chippenham",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "capacity for 60 - 70 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 60 - 70 guests. ... The Library, Bourne Hill, Salisbury",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-library",
+      "authority_id": "wiltshire",
+      "room_name": "The Library",
+      "building_name": "Bourne Hill, Salisbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "capacity for 60 - 70 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 60 - 70 guests. ... Wyndham Room, Bourne Hill, Salisbury",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wyndham-room",
+      "authority_id": "wiltshire",
+      "room_name": "Wyndham Room",
+      "building_name": "Bourne Hill, Salisbury",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "capacity for 60 - 70 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership ceremony in a Registration Office Ceremony room with capacity for 60 - 70 guests. ... Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-members-room",
+      "authority_id": "wiltshire",
+      "room_name": "Members Room",
+      "building_name": "County Hall, Trowbridge",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "capacity for 60 - 70 guests",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Statutory marriage ceremony or Civil Partnership formation for couple and 2 witnesses only.",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wiltshire-register-office-statutory-ceremony",
+      "authority_id": "wiltshire",
+      "room_name": "Wiltshire Register Office (statutory ceremony)",
+      "building_name": "County Hall, Trowbridge",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "for couple and 2 witnesses only",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£250 | Limited availability: Mondays only",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-study-limited-availability-mondays-only-a6dda0b1",
+      "room_id": "wiltshire-room-the-study",
+      "day_type": "Limited availability: Mondays only",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£250 | Limited availability: Wednesdays only",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-persimmon-room-limited-availability-wednesdays-only-6bac4b36",
+      "room_id": "wiltshire-room-the-persimmon-room",
+      "day_type": "Limited availability: Wednesdays only",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£375 | Limited availability: Monday, Thursday and Friday evenings October to March only",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-grand-staircase-limited-availability-monday-thursday-and-friday-evenings-bc5ddd55-b52549a0",
+      "room_id": "wiltshire-room-the-grand-staircase",
+      "day_type": "Limited availability: Monday, Thursday and Friday evenings October to March only",
+      "day_type_normalised": [
+        "monday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£390 | Monday to Wednesday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-weavers-room-monday-to-wednesday-d4d8826b",
+      "room_id": "wiltshire-room-weavers-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£450 | Thursday to Friday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-weavers-room-thursday-to-friday-bde06fb6",
+      "room_id": "wiltshire-room-weavers-room",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£525 | Saturday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-weavers-room-saturday-cf5b59d4",
+      "room_id": "wiltshire-room-weavers-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£425 | Monday to Wednesday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wessex-room-monday-to-wednesday-1626de76",
+      "room_id": "wiltshire-room-wessex-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£525 | Thursday to Friday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wessex-room-thursday-to-friday-b0220ff4",
+      "room_id": "wiltshire-room-wessex-room",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£600 | Saturday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wessex-room-saturday-1b498173",
+      "room_id": "wiltshire-room-wessex-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£425 | Monday to Wednesday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-library-monday-to-wednesday-5536796c",
+      "room_id": "wiltshire-room-the-library",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£525 | Thursday to Friday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-library-thursday-to-friday-43555fbf",
+      "room_id": "wiltshire-room-the-library",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£600 | Saturday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-the-library-saturday-934036a9",
+      "room_id": "wiltshire-room-the-library",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£425 | Monday to Wednesday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wyndham-room-monday-to-wednesday-ac454cc2",
+      "room_id": "wiltshire-room-wyndham-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£525 | Thursday to Friday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wyndham-room-thursday-to-friday-2841c9b0",
+      "room_id": "wiltshire-room-wyndham-room",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£600 | Saturday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wyndham-room-saturday-68ac66e6",
+      "room_id": "wiltshire-room-wyndham-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£425 | Monday to Wednesday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-members-room-monday-to-wednesday-764397f6",
+      "room_id": "wiltshire-room-members-room",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£525 | Thursday to Friday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-members-room-thursday-to-friday-f23ab3ab",
+      "room_id": "wiltshire-room-members-room",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "525",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£600 | Saturday | Wessex Room, 4 Timber Street, Chippenham; The Library, Bourne Hill, Salisbury; Wyndham Room, Bourne Hill, Salisbury; Members Room, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-members-room-saturday-fdd20b21",
+      "room_id": "wiltshire-room-members-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "£62 | Limited availability: weekdays only | Wiltshire Register Office, County Hall, Trowbridge",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-room-wiltshire-register-office-statutory-ceremony-limited-availability-weekdays-only-144c45e4",
+      "room_id": "wiltshire-room-wiltshire-register-office-statutory-ceremony",
+      "day_type": "Limited availability: weekdays only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Non-refundable reservation fee for all types of ceremonies | £75 | To secure date and time of ceremony and administration of supporting documentation; this does not form part of the ceremony fee.",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-booking-terms",
+      "authority_id": "wiltshire",
+      "deposit_gbp_or_pct": "£75 non-refundable reservation fee (not part of the ceremony fee)",
+      "balance_due_rule": "payable in full at least three months before the date of your ceremony",
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership at an approved venue, ceremony fee: ... £625 Monday to Wednesday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-approved-venue-monday-to-wednesday-84f612c8",
+      "authority_id": "wiltshire",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership at an approved venue, ceremony fee: ... £675 Thursday to Friday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-approved-venue-thursday-to-friday-e8c74560",
+      "authority_id": "wiltshire",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership at an approved venue, ceremony fee: ... £725 Saturday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-approved-venue-saturday-92b0b26d",
+      "authority_id": "wiltshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "725",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership at an approved venue, ceremony fee: ... £775 After 5pm Monday to Saturday",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-approved-venue-after-5pm-monday-to-saturday-c513aa92",
+      "authority_id": "wiltshire",
+      "day_type": "After 5pm Monday to Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "775",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.wiltshire.gov.uk/registrations-service-fees",
+      "source_snippet": "Marriage or Civil Partnership at an approved venue, ceremony fee: ... £800 Sunday/Bank Holidays",
+      "fetched_at": "2026-12-23T21:58:40.446603Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T22:38:00.579559Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "wiltshire-approved-venue-sunday-bank-holidays-86c92f5a",
+      "authority_id": "wiltshire",
+      "day_type": "Sunday/Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Our registration and ceremonies service fees for 1 April 2026 to 31 March 2027.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
