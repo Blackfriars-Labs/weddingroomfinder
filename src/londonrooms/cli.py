@@ -1172,9 +1172,7 @@ def locations_geocode(
         f"-> {settings.geocode_cache_path}"
     )
     for postcode in report.retired:
-        console.print(
-            f"  [yellow]retired, pinned at last known spot[/yellow] {postcode}"
-        )
+        console.print(f"  [yellow]retired, pinned at last known spot[/yellow] {postcode}")
     for postcode in report.not_found:
         console.print(f"  [yellow]not found[/yellow] {postcode}")
     for error in report.errors:
