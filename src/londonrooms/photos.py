@@ -55,6 +55,10 @@ class PhotoEntry(BaseModel):
     #: How the photo was obtained when it was not fetched by us (for example,
     #: taken from a page the project owner saved from their browser).
     note: str | None = None
+    #: Set when ``file`` is a smaller JPEG copy (longest side at most this many
+    #: pixels) of the image as downloaded, which ``sha256`` and ``bytes``
+    #: still describe.
+    resized_to: int | None = None
 
 
 @dataclass
@@ -231,10 +235,11 @@ def fetch_photos(
         if len(result.content) > MAX_PHOTO_BYTES:
             report.skipped[room.id] = f"too large ({len(result.content):,} bytes)"
             continue
-        file_name = f"{room.id}.{extension}"
+        smaller = shrink_image(result.content)
+        file_name = f"{room.id}.{'jpg' if smaller is not None else extension}"
         for old in store.directory.glob(f"{room.id}.*"):
             old.unlink()
-        (store.directory / file_name).write_bytes(result.content)
+        (store.directory / file_name).write_bytes(smaller or result.content)
         store.entries[room.id] = PhotoEntry(
             room_id=room.id,
             source_url=url,
@@ -243,9 +248,67 @@ def fetch_photos(
             sha256=hashlib.sha256(result.content).hexdigest(),
             bytes=len(result.content),
             fetched_at=now or datetime.now(UTC),
+            resized_to=STORE_MAX_SIDE if smaller is not None else None,
         )
         report.saved.append(room.id)
     return report
+
+
+#: Saved photos are kept no larger than the biggest copy the site publishes
+#: (WEB_MAX_SIDE), as JPEG: a large download is shrunk before it is stored.
+STORE_MAX_SIDE = 1600
+STORE_QUALITY = 88
+#: Smaller files are kept exactly as downloaded.
+SHRINK_ABOVE_BYTES = 400 * 1024
+
+
+def shrink_image(content: bytes) -> bytes | None:
+    """A JPEG copy of an image, its longest side at most STORE_MAX_SIDE; None
+    when the image is already small enough (or cannot be read)."""
+    from io import BytesIO
+
+    from PIL import Image, ImageOps, UnidentifiedImageError
+
+    try:
+        with Image.open(BytesIO(content)) as image:
+            if max(image.size) <= STORE_MAX_SIDE and len(content) <= SHRINK_ABOVE_BYTES:
+                return None
+            frame = ImageOps.exif_transpose(image)
+            if frame.mode in ("RGBA", "LA", "P"):
+                rgba = frame.convert("RGBA")
+                flat = Image.new("RGB", rgba.size, (255, 255, 255))
+                flat.paste(rgba, mask=rgba.getchannel("A"))
+                frame = flat
+            frame = frame.convert("RGB")
+            frame.thumbnail((STORE_MAX_SIDE, STORE_MAX_SIDE), Image.Resampling.LANCZOS)
+            out = BytesIO()
+            frame.save(out, "JPEG", quality=STORE_QUALITY, optimize=True, progressive=True)
+    except (UnidentifiedImageError, OSError):
+        return None
+    smaller = out.getvalue()
+    return smaller if len(smaller) < len(content) else None
+
+
+def shrink_saved_photos(store: PhotoStore) -> list[tuple[str, int, int]]:
+    """Shrink the saved photos that are larger than needed (see shrink_image).
+    Returns (room id, bytes before, bytes after) for each one shrunk."""
+    shrunk = []
+    for room_id, entry in sorted(store.entries.items()):
+        path = store.directory / entry.file
+        if entry.resized_to is not None or not path.is_file():
+            continue
+        before = path.read_bytes()
+        smaller = shrink_image(before)
+        if smaller is None:
+            continue
+        new_path = path.with_suffix(".jpg")
+        path.unlink()
+        new_path.write_bytes(smaller)
+        store.entries[room_id] = entry.model_copy(
+            update={"file": new_path.name, "resized_to": STORE_MAX_SIDE}
+        )
+        shrunk.append((room_id, len(before), len(smaller)))
+    return shrunk
 
 
 #: Web copies: longest side and WebP quality.

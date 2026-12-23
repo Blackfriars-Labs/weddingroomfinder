@@ -42,6 +42,9 @@ def no_sleep(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("londonrooms.fetching.time.sleep", lambda _: None)
 
 
+SMALL = (800, 400)
+
+
 def _png(size: tuple[int, int] = (2400, 1200)) -> bytes:
     buffer = io.BytesIO()
     Image.new("RGB", size, (200, 120, 80)).save(buffer, "PNG")
@@ -56,6 +59,9 @@ def _host(request: httpx.Request) -> httpx.Response:
     if request.url.path == "/robots.txt":
         return httpx.Response(200, text="User-agent: *\nDisallow: /private/\n", request=request)
     if request.url.path == "/ok.png":
+        # Small enough to be stored as downloaded (large ones are shrunk).
+        return httpx.Response(200, content=_png(SMALL), headers={"content-type": "image/png"})
+    if request.url.path == "/big.png":
         return httpx.Response(200, content=_png(), headers={"content-type": "image/png"})
     if request.url.path == "/challenge.png":
         return httpx.Response(202, text="<html>checking your browser</html>", request=request)
@@ -85,7 +91,7 @@ def test_fetch_saves_images_and_skips_what_is_not_an_image(
     assert report.skipped["r-page"].startswith("not an image")
     assert report.skipped["r-robots"] == "robots.txt disallows it"
     entry = store.entries["r-ok"]
-    assert (store.directory / entry.file).read_bytes() == _png()
+    assert (store.directory / entry.file).read_bytes() == _png(SMALL)
     assert entry.source_url == "https://council.example/ok.png"
 
     manifest = tmp_path / "photos.json"
@@ -113,12 +119,12 @@ def test_web_copies_are_resized_webp_and_stale_ones_removed(
 ) -> None:
     store = PhotoStore(directory=tmp_path / "photos")
     with PoliteClient(settings, transport=httpx.MockTransport(_host)) as client:
-        fetch_photos([_with_image(room, "https://council.example/ok.png")], store, client, now=NOW)
+        fetch_photos([_with_image(room, "https://council.example/big.png")], store, client, now=NOW)
     out = tmp_path / "site-photos"
     out.mkdir()
     (out / "gone-room.webp").write_bytes(b"old")
     web = write_web_photos(
-        store, store.local_files([_with_image(room, "https://council.example/ok.png")]), out
+        store, store.local_files([_with_image(room, "https://council.example/big.png")]), out
     )
     assert web == {room.id: f"{room.id}.webp"}
     with Image.open(out / web[room.id]) as image:
@@ -172,3 +178,48 @@ def test_photo_sources_round_trip_and_approve(tmp_path: Path) -> None:
     assert states == {"a-room": False, "b-room": True}
     with pytest.raises(PhotoError):
         approve_photo_sources(path, by="Project owner", room_id="no-such-room")
+
+
+def _noisy_png(size: tuple[int, int]) -> bytes:
+    """A photo-like PNG: random pixels do not compress, so it is large."""
+    import os
+
+    buffer = io.BytesIO()
+    Image.frombytes("RGB", size, os.urandom(size[0] * size[1] * 3)).save(buffer, "PNG")
+    return buffer.getvalue()
+
+
+def test_a_large_photo_is_stored_as_a_smaller_jpeg() -> None:
+    from londonrooms.photos import STORE_MAX_SIDE, shrink_image
+
+    big = _noisy_png((2400, 1200))
+    smaller = shrink_image(big)
+    assert smaller is not None and len(smaller) < len(big)
+    with Image.open(io.BytesIO(smaller)) as image:
+        assert image.format == "JPEG"
+        assert image.size == (STORE_MAX_SIDE, STORE_MAX_SIDE // 2)
+    # A small photo is kept exactly as downloaded.
+    assert shrink_image(_noisy_png((300, 200))) is None
+    assert shrink_image(b"not an image") is None
+
+
+def test_shrinking_saved_photos_keeps_the_original_fingerprint(tmp_path: Path) -> None:
+    from londonrooms.photos import PhotoEntry, shrink_saved_photos
+
+    store = PhotoStore(directory=tmp_path)
+    (tmp_path / "r.png").write_bytes(_noisy_png((2000, 1000)))
+    store.entries["r"] = PhotoEntry(
+        room_id="r",
+        source_url="https://council.example/r.png",
+        file="r.png",
+        content_type="image/png",
+        sha256="abc",
+        bytes=123,
+        fetched_at=NOW,
+    )
+    [(room_id, before, after)] = shrink_saved_photos(store)
+    entry = store.entries["r"]
+    assert (room_id, entry.file, entry.resized_to) == ("r", "r.jpg", 1600)
+    assert (entry.sha256, entry.bytes) == ("abc", 123)
+    assert not (tmp_path / "r.png").exists() and after < before
+    assert shrink_saved_photos(store) == []  # already done

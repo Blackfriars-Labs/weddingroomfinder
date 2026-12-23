@@ -8,7 +8,8 @@
       "sha256": "7400d7fb76dc56e68b0b8c1e14f1d9e156851ff645dffed6ff12e108e4956b53",
       "bytes": 299575,
       "fetched_at": "2026-12-18T22:21:51.615321Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "barking-and-dagenham-room-woodlands-house-ceremony-suite",
@@ -18,7 +19,8 @@
       "sha256": "7400d7fb76dc56e68b0b8c1e14f1d9e156851ff645dffed6ff12e108e4956b53",
       "bytes": 299575,
       "fetched_at": "2026-12-18T22:21:53.617334Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "barnet-room-committee-rooms",
@@ -28,7 +30,8 @@
       "sha256": "5cfcb7afbf145c34723f3d59f747c14fa022920855b061f102a22191dd9d26da",
       "bytes": 28449,
       "fetched_at": "2026-12-20T00:12:49.552173Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "barnet-room-council-chamber",
@@ -38,7 +41,8 @@
       "sha256": "4c196c9cdd84813611876cf8ab192bb1bcbd5860e6933ded892bf50ecd14c272",
       "bytes": 36932,
       "fetched_at": "2026-12-20T00:12:47.540767Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "barnet-room-heritage-room",
@@ -48,7 +52,8 @@
       "sha256": "ec21e968851516d6e7f46486b0ef8fc513b34ff0b30cb729c38574794e6e0234",
       "bytes": 28964,
       "fetched_at": "2026-12-20T00:12:45.535492Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "bexley-room-sir-john-boyd-s-room",
@@ -58,7 +63,8 @@
       "sha256": "54e5f315043d56150ba9c630f4612f70cf9ee9e78c5a423d48e58cd8bc9b8dfd",
       "bytes": 81446,
       "fetched_at": "2026-12-20T11:20:13.205981Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "bexley-room-the-dining-room",
@@ -68,7 +74,8 @@
       "sha256": "e65079961fe823e7bbbce08f30906bdb1c51bd1a282c4be8af60a4f7ddda6adb",
       "bytes": 23645,
       "fetched_at": "2026-12-20T11:20:17.283445Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "bexley-room-the-johnston-room",
@@ -78,7 +85,8 @@
       "sha256": "784314da0eb98362a5fb504d4588743f10d6a5eb59ec9ccc609170e2873b5f25",
       "bytes": 24081,
       "fetched_at": "2026-12-20T11:20:11.184423Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "bexley-room-the-salon",
@@ -88,17 +96,19 @@
       "sha256": "96296325f860634c523268dc3319b14071fb235c85b6f66ea72d41cf04f6d3e8",
       "bytes": 86695,
       "fetched_at": "2026-12-20T11:20:15.263255Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "birmingham-room-statutory-ceremony",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/05/birmingham-registry-office-photo.png",
-      "file": "birmingham-room-statutory-ceremony.png",
+      "file": "birmingham-room-statutory-ceremony.jpg",
       "content_type": "image/png",
       "sha256": "c021b43c26d0c13f97a8720ecf78d5db4a6211db55162d205161d34c6a03db7a",
       "bytes": 647379,
       "fetched_at": "2026-12-22T23:30:49.693850Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "brent-room-amore-suite",
@@ -108,7 +118,8 @@
       "sha256": "ebe39fd5c893dc68559e64fae58edf66fc55858f5a9616f21bb97e8d0beb2905",
       "bytes": 91259,
       "fetched_at": "2026-12-18T22:21:59.736324Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "brent-room-blossom-suite",
@@ -118,7 +129,8 @@
       "sha256": "b80f4c5c402fd471d4a28a6463b08a4773e817f2aa9d895e359b1dd908e05bd1",
       "bytes": 50504,
       "fetched_at": "2026-12-18T22:22:01.747061Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "brent-room-ceremony-gardens",
@@ -128,7 +140,8 @@
       "sha256": "95886033eae46c2cf88707a38260b52216e7b28f65e03a60aafd265dc010e0e7",
       "bytes": 37730,
       "fetched_at": "2026-12-18T22:21:57.708525Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "brent-room-ceremony-suite",
@@ -138,7 +151,8 @@
       "sha256": "fd6681e129560f7ef0b5e938534964252bf56beee8728749005516ecf0a3af13",
       "bytes": 25020,
       "fetched_at": "2026-12-18T22:21:55.711169Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "bromley-room-the-ceremony-room",
@@ -148,17 +162,19 @@
       "sha256": "a2b552b5880a650020e31ada52d22a6a5398a54e2be30f1605799acfb9140113",
       "bytes": 66706,
       "fetched_at": "2026-12-18T22:22:03.790156Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "camden-room-council-chamber",
       "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/615917744/Council+Chamber+1.png/1f7c2cd6-f5e2-44c2-8592-815b2dee88da?t=1718977533641",
-      "file": "camden-room-council-chamber.png",
+      "file": "camden-room-council-chamber.jpg",
       "content_type": "image/png",
       "sha256": "d41d167c1c4fe99c3c70279016d6235f547d0f42948ec1c60af13367758121a5",
       "bytes": 797065,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": 1600
     },
     {
       "room_id": "camden-room-heath-suite",
@@ -168,7 +184,8 @@
       "sha256": "dc414dbfdad0433e0ba9feaf4a6d6dce49d9560e3b2fabf7d05edf38d14200e3",
       "bytes": 770419,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": 1600
     },
     {
       "room_id": "camden-room-heath-suite-combined",
@@ -178,7 +195,8 @@
       "sha256": "5bcad5fdf3adb92fc4930e60391a489d89d6cd533c7278f224c5c959b9e98282",
       "bytes": 472878,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": 1600
     },
     {
       "room_id": "camden-room-marble-staircase",
@@ -188,7 +206,8 @@
       "sha256": "7c90a06a1109e0ad9195c7570ff298c1a565aff2398b5c5ef7992675cc1d7b5b",
       "bytes": 290151,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": null
     },
     {
       "room_id": "camden-room-primrose-room-nearest-dearest",
@@ -198,27 +217,30 @@
       "sha256": "0c4671868eacd4503243c9781b2c62354c511b0c8e6c2f5dc461f61a6f057e52",
       "bytes": 264713,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": null
     },
     {
       "room_id": "camden-room-regent-s-room",
       "source_url": "https://tietheknot.camden.gov.uk/documents/349037822/598770932/Regent%27s+Room+Main+NEW.png/1fb059a2-c3cc-ad8a-4f65-3d7185321b5a?t=1730305471452",
-      "file": "camden-room-regent-s-room.png",
+      "file": "camden-room-regent-s-room.jpg",
       "content_type": "image/png",
       "sha256": "973eb36249927705133e5f51b23ef89544e171905e97f8043debfefeb8df6eb7",
       "bytes": 721511,
       "fetched_at": "2026-12-20T00:00:36.362650Z",
-      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching)."
+      "note": "Taken from the Safari web archive of the Camden Town Hall page that the project owner saved from their browser on 2026-12-20 (the photo host blocks automated fetching).",
+      "resized_to": 1600
     },
     {
       "room_id": "coventry-room-black-prince-room",
       "source_url": "https://www.ceremoniesinsidecoventry.co.uk/images/Black_Prince_Room_cropped.png",
-      "file": "coventry-room-black-prince-room.png",
+      "file": "coventry-room-black-prince-room.jpg",
       "content_type": "image/png",
       "sha256": "e2b7a606b83581922ec98ca599485c8aa7fe7879eb167217f89f2d2b1c4aa4d4",
       "bytes": 1675861,
       "fetched_at": "2026-12-22T23:02:49.217058Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "coventry-room-library-room",
@@ -228,7 +250,8 @@
       "sha256": "9139a9f761f99ffeaebc52f613513cfee10c620bff12b5a336de2c79d67b945d",
       "bytes": 133088,
       "fetched_at": "2026-12-22T23:02:52.069826Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "coventry-room-queen-isabella-room",
@@ -238,17 +261,19 @@
       "sha256": "b6d7a41d15bf2619ebf0eb011179d64e288e9d3a51ccfc2fd771c154b229f4c5",
       "bytes": 234933,
       "fetched_at": "2026-12-22T23:02:50.286862Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "coventry-room-register-office",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/06/coventry-registry-office-photo.png",
-      "file": "coventry-room-register-office.png",
+      "file": "coventry-room-register-office.jpg",
       "content_type": "image/png",
       "sha256": "db71e7831a539be4291d28dfefd949852a378475f9258f93f6e90970af6359ea",
       "bytes": 2749917,
       "fetched_at": "2026-12-22T23:31:14.462229Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "croydon-room-arnhem-room",
@@ -258,7 +283,8 @@
       "sha256": "63332473cfa5a031e01f60084d9bad9ea32310a354470a3904ed2eba25d1579d",
       "bytes": 49420,
       "fetched_at": "2026-12-18T22:22:07.916687Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "croydon-room-clocktower-room",
@@ -268,7 +294,8 @@
       "sha256": "c033ca00c2bf0fea975f3e9aaa2cb7d70939af92c9b11c74434cfb3cde4ac805",
       "bytes": 50050,
       "fetched_at": "2026-12-18T22:22:05.929742Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "croydon-room-register-office",
@@ -278,37 +305,41 @@
       "sha256": "713dc5820832f322407ce749d7bcf77f1886064a10b2ff9d4a93f225634f1bbd",
       "bytes": 72366,
       "fetched_at": "2026-12-18T22:22:09.978525Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "dudley-room-castle-suite",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/06/dudley-registry-office-photo.png",
-      "file": "dudley-room-castle-suite.png",
+      "file": "dudley-room-castle-suite.jpg",
       "content_type": "image/png",
       "sha256": "1628f1e210f3ae4b433081c7ead64c728a66a90f0b5ebe28318a508f3ca14084",
       "bytes": 1513197,
       "fetched_at": "2026-12-22T23:31:23.087810Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "dudley-room-dudley-register-office",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/06/dudley-registry-office-photo.png",
-      "file": "dudley-room-dudley-register-office.png",
+      "file": "dudley-room-dudley-register-office.jpg",
       "content_type": "image/png",
       "sha256": "1628f1e210f3ae4b433081c7ead64c728a66a90f0b5ebe28318a508f3ca14084",
       "bytes": 1513197,
       "fetched_at": "2026-12-22T23:31:28.479979Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hackney-room-abney-park-chapel",
       "source_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/5e61750e-e582-40e9-b65d-f009d80b6a90/STOKE-%C2%A9Edmund+Sumner+-028.jpg",
-      "file": "hackney-room-abney-park-chapel.webp",
+      "file": "hackney-room-abney-park-chapel.jpg",
       "content_type": "image/webp",
       "sha256": "925ec044a98153dfe99f1bb92ec3bd887723afb367a82f1fdbf8c2dbbccd1e91",
       "bytes": 1042502,
       "fetched_at": "2026-12-18T22:22:28.357661Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hackney-room-assembly-rooms",
@@ -318,7 +349,8 @@
       "sha256": "eced30aeffaf625bd1e62bea1e9d7cac8b16b51c7ceee75cfa86d2ce1b470c0e",
       "bytes": 181364,
       "fetched_at": "2026-12-18T22:22:20.243046Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-clissold-house",
@@ -328,7 +360,8 @@
       "sha256": "06abb667a2c6eaa3abe4d315bc21aa72a091dd62186fcd0135dc9a11a67c7008",
       "bytes": 68376,
       "fetched_at": "2026-12-18T22:22:26.217543Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-committee-rooms",
@@ -338,7 +371,8 @@
       "sha256": "77e6cfe51d50d8f73b32991c76ff54dcb3209c23d90f466b8c6534eb872f9837",
       "bytes": 157328,
       "fetched_at": "2026-12-18T22:22:18.228626Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-council-chamber",
@@ -348,7 +382,8 @@
       "sha256": "e62f91f88a2933522d9486b87b17809d001519fea180c892a62e3097e06e5a42",
       "bytes": 259258,
       "fetched_at": "2026-12-18T22:22:22.231856Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-lanchester-suite",
@@ -358,7 +393,8 @@
       "sha256": "a104b85753e67df002ccccbd8e8e21d5ca6cdd6604d46d000d85c6012cc898af",
       "bytes": 141548,
       "fetched_at": "2026-12-18T22:22:16.239631Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-lodge-suite",
@@ -368,7 +404,8 @@
       "sha256": "a97cec6e7a319494dd573eebf33b3db45a19519d3bf2e933f3c60afe3982ae69",
       "bytes": 170957,
       "fetched_at": "2026-12-18T22:22:14.178066Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-north-atria",
@@ -378,17 +415,19 @@
       "sha256": "2c734f4d496f5d96bd2b6abba7e68cf434541b4b905276d760a172d976aec875",
       "bytes": 346550,
       "fetched_at": "2026-12-18T22:22:24.365549Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hackney-room-the-glass-house",
       "source_url": "https://images.squarespace-cdn.com/content/v1/63987f22c8ab6f230b645791/4170ff64-648e-4d6e-b3fa-db5fb08295be/Glasshouse_header.jpg",
-      "file": "hackney-room-the-glass-house.webp",
+      "file": "hackney-room-the-glass-house.jpg",
       "content_type": "image/webp",
       "sha256": "1c1c0c8ebe6059eec8e621225c356a7fc098b1aaf15bd72f6bc3debe126e8e2c",
       "bytes": 827074,
       "fetched_at": "2026-12-18T22:22:30.337333Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hammersmith-and-fulham-room-the-broadway-room",
@@ -398,7 +437,8 @@
       "sha256": "a85050f3a8ad19fa8e134a23e8be0d8d53fcbf8cbc396fe68961c52eae21679c",
       "bytes": 2149504,
       "fetched_at": "2026-12-18T22:22:30.705262Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hammersmith-and-fulham-room-the-mayor-s-foyer",
@@ -408,7 +448,8 @@
       "sha256": "a85050f3a8ad19fa8e134a23e8be0d8d53fcbf8cbc396fe68961c52eae21679c",
       "bytes": 2149504,
       "fetched_at": "2026-12-18T22:22:36.628166Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hammersmith-and-fulham-room-the-mayor-s-parlour",
@@ -418,7 +459,8 @@
       "sha256": "a85050f3a8ad19fa8e134a23e8be0d8d53fcbf8cbc396fe68961c52eae21679c",
       "bytes": 2149504,
       "fetched_at": "2026-12-18T22:22:34.617005Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hammersmith-and-fulham-room-the-riverside-room",
@@ -428,7 +470,8 @@
       "sha256": "a85050f3a8ad19fa8e134a23e8be0d8d53fcbf8cbc396fe68961c52eae21679c",
       "bytes": 2149504,
       "fetched_at": "2026-12-18T22:22:32.705958Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "haringey-room-earlham-room",
@@ -438,7 +481,8 @@
       "sha256": "dc7552a7fa4d9dbed3d4380070f761dfd7fbaa12d7cccd26d79cc31c6afa4737",
       "bytes": 30844,
       "fetched_at": "2026-12-18T22:22:38.736615Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "haringey-room-westbury-room",
@@ -448,7 +492,8 @@
       "sha256": "56ce14af33fde7441a8576117f4ecb88db94fcc7e4f0ea0f1f6c5c42d400ab5d",
       "bytes": 28310,
       "fetched_at": "2026-12-18T22:22:40.764896Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "haringey-room-woodside-room",
@@ -458,7 +503,8 @@
       "sha256": "300ee82a0bc135e276df99ac9a6a36fd04b3068bbe8df26df73f4db27f7e055e",
       "bytes": 31764,
       "fetched_at": "2026-12-18T22:22:42.732744Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "harrow-room-harrow-register-office-statutory-ceremony",
@@ -468,7 +514,8 @@
       "sha256": "f1bf0a3220818d9f9bf8d0b81efa720197f18e7399c56696b5b30252068457e7",
       "bytes": 1612122,
       "fetched_at": "2026-12-18T22:22:45.152281Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "harrow-room-the-pavilion",
@@ -478,7 +525,8 @@
       "sha256": "20778252e2859739033d5cf5de1041bbdf62be55133b4dff417d7d6d612acc30",
       "bytes": 338511,
       "fetched_at": "2026-12-18T22:22:44.812462Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hillingdon-room-astra-suite",
@@ -488,7 +536,8 @@
       "sha256": "04661b5ac415f29b8be28015c4b378896a04ab64263fe84dee4161b67003202d",
       "bytes": 2433152,
       "fetched_at": "2026-12-18T22:22:53.309893Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hillingdon-room-battle-of-britain-bunker",
@@ -498,7 +547,8 @@
       "sha256": "724edfb5c225aa085dc1ee68b0028e4cdeee7e6379ea4b7d1d117957670cfbb4",
       "bytes": 750024,
       "fetched_at": "2026-12-18T22:22:53.628250Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hillingdon-room-hillingdon-register-office",
@@ -508,7 +558,8 @@
       "sha256": "1b00f83bf212263441084950c5c73d411e71820be097297a271ac2074b46719d",
       "bytes": 828966,
       "fetched_at": "2026-12-18T22:22:46.943631Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "hillingdon-room-nova-room",
@@ -518,7 +569,8 @@
       "sha256": "cbf9d5be47aed187d855b64f01540ffbd23b2d7bc3bdd009c1c1a2a69c4ab8e3",
       "bytes": 253733,
       "fetched_at": "2026-12-18T22:22:49.039223Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hillingdon-room-the-great-barn",
@@ -528,7 +580,8 @@
       "sha256": "a23d02b40e481342fcf4ad0bb7a5a9a9a56e603b0f1f4c009b6a800cb6374458",
       "bytes": 329203,
       "fetched_at": "2026-12-18T22:22:55.040641Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hillingdon-room-the-stables",
@@ -538,7 +591,8 @@
       "sha256": "24ba8e9cca55f6ed9310b865cb76712fb22741fb3fc85a3f0c51da916f8afeae",
       "bytes": 233183,
       "fetched_at": "2026-12-18T22:22:51.023918Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hounslow-room-garden-room",
@@ -548,7 +602,8 @@
       "sha256": "9893732974e0056660f90c0b31dbcef5772e2b0d3b37006e209d02f9dada5bb8",
       "bytes": 164584,
       "fetched_at": "2026-12-18T22:22:57.094649Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hounslow-room-jasmine-room",
@@ -558,7 +613,8 @@
       "sha256": "4189f10310791336540ca4a5e50ad67f006ba5e22dd592634f90458a3d6a9f9d",
       "bytes": 124808,
       "fetched_at": "2026-12-18T22:22:59.149599Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "hounslow-room-statutory-ceremony-room",
@@ -568,7 +624,8 @@
       "sha256": "246410e4455c759cc03d14e5f92424fae65f428d21b53a48eac478c5c4c05cd5",
       "bytes": 131695,
       "fetched_at": "2026-12-18T22:23:01.100341Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "islington-room-room-99",
@@ -578,7 +635,8 @@
       "sha256": "0a283f2f38f842f954bdcf9c6bc97761eea2ffab089adf5fd757ccdcfe8044b5",
       "bytes": 110008,
       "fetched_at": "2026-12-18T22:23:01.226525Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "islington-room-statutory-room",
@@ -588,7 +646,8 @@
       "sha256": "e56722a33aa119717ed8d27eb74291e9ada3fb3d1d5436a6e99b3e53491147a0",
       "bytes": 656664,
       "fetched_at": "2026-12-18T22:23:03.483190Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "kensington-and-chelsea-room-the-brydon-room",
@@ -598,7 +657,8 @@
       "sha256": "4a499f7234213d32103014aa0159c446f877ad855b898e9cb599fcea185ebba2",
       "bytes": 47692,
       "fetched_at": "2026-12-18T22:23:05.605773Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "kingston-upon-thames-room-statutory-ceremony-kingston-register-office",
@@ -608,7 +668,8 @@
       "sha256": "99bfaab2601d1edb50d585fc71af1873a331a3082efbb5319dba66216027e61b",
       "bytes": 195246,
       "fetched_at": "2026-12-18T22:23:07.991637Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "kingston-upon-thames-room-the-acorn-room",
@@ -618,7 +679,8 @@
       "sha256": "f0275de907317ee96811999d8fab05c0065904f7a6f89196426de20d52e7fe39",
       "bytes": 170054,
       "fetched_at": "2026-12-18T22:23:05.659139Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-suite-20",
@@ -628,7 +690,8 @@
       "sha256": "394663dc1344489a47b8a71044af3faa5c7250ea2ceca156cbd9d363ad854e38",
       "bytes": 60194,
       "fetched_at": "2026-12-18T22:23:16.064381Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-suite-21",
@@ -638,7 +701,8 @@
       "sha256": "6432247f220ae43e7e10abbd21052e750462d97f8228902593ba1b5e48c7fa35",
       "bytes": 158219,
       "fetched_at": "2026-12-18T22:23:14.067343Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-suites-20-21-22-three-rooms-combined",
@@ -648,7 +712,8 @@
       "sha256": "a12b4caf7eac7ccf796d5deb8afd386fddb4b92c4afbff8e21e17e39b505c9a5",
       "bytes": 68720,
       "fetched_at": "2026-12-18T22:23:20.056052Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-suites-20-21-two-rooms-combined",
@@ -658,7 +723,8 @@
       "sha256": "83ebedc5892257da0aa5caafb0568ad5425f6dc2c68d025bfad425714459a7b8",
       "bytes": 55979,
       "fetched_at": "2026-12-18T22:23:18.042413Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-ante-chamber",
@@ -668,7 +734,8 @@
       "sha256": "31fad1a205a4f1af7235a9e7a02ea6f9aa23aadb9776aa97a916f45c635d2956",
       "bytes": 116987,
       "fetched_at": "2026-12-18T22:23:24.296826Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-bowie-room",
@@ -678,7 +745,8 @@
       "sha256": "5251fedefbca7edb0c1620710249a653b8aae7c781e913a0a0c1e64f5843c24f",
       "bytes": 78134,
       "fetched_at": "2026-12-18T22:23:22.233637Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-circular-hall",
@@ -688,7 +756,8 @@
       "sha256": "a942a88854fc213277c38080a4a0c38cdfe32cdff846a843687f8be6d41ee118",
       "bytes": 59140,
       "fetched_at": "2026-12-18T22:23:12.042999Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-council-chamber",
@@ -698,7 +767,8 @@
       "sha256": "6c944b8c01df5654c144a3bbcb22d0ed8ae62a018629e9e9a1d3ab61b99f8ed0",
       "bytes": 65249,
       "fetched_at": "2026-12-18T22:23:24.150543Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-olive-morris-suite",
@@ -708,7 +778,8 @@
       "sha256": "9fccaacfa8a67aafbe1cce6719245d9b56ea20ae51ca13d190b22a22b97d1080",
       "bytes": 184152,
       "fetched_at": "2026-12-18T22:23:10.076646Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lambeth-room-the-pauline-room",
@@ -718,7 +789,8 @@
       "sha256": "ceefe76dc874514cb1ec1810af7ff6f54b57c9392d79ccd43c06ee32c6c58664",
       "bytes": 191871,
       "fetched_at": "2026-12-18T22:23:22.406415Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lewisham-room-evelyn-suite",
@@ -728,7 +800,8 @@
       "sha256": "5c33de93e05bf86b5137d7b06f843fc066af385ab441298aaeb9c91bdbf94eef",
       "bytes": 82181,
       "fetched_at": "2026-12-18T22:23:26.404548Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "lewisham-room-register-office-statutory-room",
@@ -738,7 +811,8 @@
       "sha256": "58908e0c1cb65bd5e70f0a22406c33b008175c9d2ce8cfe6bf1c420a35c879a4",
       "bytes": 81892,
       "fetched_at": "2026-12-18T22:23:28.490537Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "merton-room-ewart",
@@ -748,17 +822,19 @@
       "sha256": "eb36bebd9a48f7a5939280bc1da0486dbb2e298c196b0254a7cbd70a9af24dcc",
       "bytes": 194494,
       "fetched_at": "2026-12-18T22:23:34.581204Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "merton-room-lord-nelson",
       "source_url": "https://images.squarespace-cdn.com/content/v1/5c56bbfe7980b36ee3d50871/e3ec3088-9d3e-48ce-bcb4-7a17dc7d5183/Lord+Nelson+Fireplace.jpg",
-      "file": "merton-room-lord-nelson.webp",
+      "file": "merton-room-lord-nelson.jpg",
       "content_type": "image/webp",
       "sha256": "7a00b9ee5ffb4811264217ff5a456c309e751c6de866870ba9c2abbc378a0a57",
       "bytes": 698206,
       "fetched_at": "2026-12-18T22:23:32.665155Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "merton-room-sheridan",
@@ -768,7 +844,8 @@
       "sha256": "546637b5f3773fc2b9a1412e5359368b71319be590f905ed70b8734ff9cf0c3a",
       "bytes": 338766,
       "fetched_at": "2026-12-18T22:23:30.697019Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "merton-room-statutory-ceremony-merton-register-office",
@@ -778,7 +855,8 @@
       "sha256": "885566492480b5f1fac34c2bf73bb435b717214f4ddf3bebd07b5b5eee6dc8ae",
       "bytes": 102140,
       "fetched_at": "2026-12-18T22:23:28.590602Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "newham-room-newham-register-office",
@@ -788,7 +866,8 @@
       "sha256": "373104fae3278e7ce018958618c6f7ae2dc396084594731a7e0d85d27e5c90f2",
       "bytes": 154563,
       "fetched_at": "2026-12-18T22:23:34.710608Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "newham-room-the-old-court-room",
@@ -798,7 +877,8 @@
       "sha256": "373104fae3278e7ce018958618c6f7ae2dc396084594731a7e0d85d27e5c90f2",
       "bytes": 154563,
       "fetched_at": "2026-12-18T22:23:36.643976Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "redbridge-room-roding-room",
@@ -808,7 +888,8 @@
       "sha256": "e515ca94496b3da435653c3a2b7c45f572d52406f12198b4aabc610cb8988a5a",
       "bytes": 20745,
       "fetched_at": "2026-12-18T22:23:40.705887Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "redbridge-room-the-elizabeth-suite",
@@ -818,7 +899,8 @@
       "sha256": "42ac39d16121649cb946d737f48f9990b4103f1f6c2a852ae6b6a5b05d5faa57",
       "bytes": 30146,
       "fetched_at": "2026-12-18T22:23:38.620731Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "redbridge-room-the-register-office",
@@ -828,7 +910,8 @@
       "sha256": "42ac39d16121649cb946d737f48f9990b4103f1f6c2a852ae6b6a5b05d5faa57",
       "bytes": 30146,
       "fetched_at": "2026-12-18T22:23:40.734758Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-any-room-york-house-twickenham",
@@ -838,7 +921,8 @@
       "sha256": "bc3b7c0a19612826b87afe14378c60e89864753fbcf49dd77ae7a32298a8906f",
       "bytes": 12916,
       "fetched_at": "2026-12-18T22:23:46.782715Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-orleans-house-gallery",
@@ -848,7 +932,8 @@
       "sha256": "5d1b42e7d678dd2bc6322e53ab23d939b1e5668a7ea452fb49110e605f91de5b",
       "bytes": 42951,
       "fetched_at": "2026-12-18T22:23:51.791579Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-simple-ceremony-room",
@@ -858,7 +943,8 @@
       "sha256": "bc3b7c0a19612826b87afe14378c60e89864753fbcf49dd77ae7a32298a8906f",
       "bytes": 12916,
       "fetched_at": "2026-12-18T22:23:44.791772Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-the-loggia-room",
@@ -868,7 +954,8 @@
       "sha256": "4bc35154339c080b89aed2a41c0c183b21428d789c9e6872bd65d12e16cee1d8",
       "bytes": 41686,
       "fetched_at": "2026-12-18T22:23:42.846246Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-the-salon",
@@ -878,7 +965,8 @@
       "sha256": "aa6b9f515114c57adbf73e4d205f211ac739638f43b7dca2e97104b70582f7ba",
       "bytes": 313794,
       "fetched_at": "2026-12-18T22:23:49.722715Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-the-terrace-room",
@@ -888,7 +976,8 @@
       "sha256": "bc3b7c0a19612826b87afe14378c60e89864753fbcf49dd77ae7a32298a8906f",
       "bytes": 12916,
       "fetched_at": "2026-12-18T22:23:49.760102Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "richmond-upon-thames-room-the-winter-garden",
@@ -898,47 +987,52 @@
       "sha256": "cad92caa65e908e6a4e3501ef6f4064bcc89738e319beaa8131ae2d1a013696d",
       "bytes": 148244,
       "fetched_at": "2026-12-18T22:23:49.961715Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "sandwell-room-the-garden-room",
       "source_url": "https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png",
-      "file": "sandwell-room-the-garden-room.png",
+      "file": "sandwell-room-the-garden-room.jpg",
       "content_type": "image/png",
       "sha256": "f38605e0fa9c6b1494fe7910af954fd7ad45d76fdc53fc372b7442764b6dcf19",
       "bytes": 544833,
       "fetched_at": "2026-12-22T23:31:39.614392Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sandwell-room-the-highfields-room",
       "source_url": "https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png",
-      "file": "sandwell-room-the-highfields-room.png",
+      "file": "sandwell-room-the-highfields-room.jpg",
       "content_type": "image/png",
       "sha256": "f38605e0fa9c6b1494fe7910af954fd7ad45d76fdc53fc372b7442764b6dcf19",
       "bytes": 544833,
       "fetched_at": "2026-12-22T23:31:41.699554Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sandwell-room-the-sandwell-suite",
       "source_url": "https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png",
-      "file": "sandwell-room-the-sandwell-suite.png",
+      "file": "sandwell-room-the-sandwell-suite.jpg",
       "content_type": "image/png",
       "sha256": "f38605e0fa9c6b1494fe7910af954fd7ad45d76fdc53fc372b7442764b6dcf19",
       "bytes": 544833,
       "fetched_at": "2026-12-22T23:31:37.937781Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sandwell-room-the-statutory-register-office-room",
       "source_url": "https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png",
-      "file": "sandwell-room-the-statutory-register-office-room.png",
+      "file": "sandwell-room-the-statutory-register-office-room.jpg",
       "content_type": "image/png",
       "sha256": "f38605e0fa9c6b1494fe7910af954fd7ad45d76fdc53fc372b7442764b6dcf19",
       "bytes": 544833,
       "fetched_at": "2026-12-22T23:31:43.856229Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "southwark-room-camberwell-house",
@@ -948,7 +1042,8 @@
       "sha256": "e7a1194364a1e1d257b26569393eee6c66d9c6932f78266271b03922034c210a",
       "bytes": 104161,
       "fetched_at": "2026-12-18T22:23:53.881407Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "southwark-room-southwark-register-office",
@@ -958,7 +1053,8 @@
       "sha256": "2569900d10c8bf10dd67349f6d4a2144008919130c36ef401d2cf304e156d945",
       "bytes": 68952,
       "fetched_at": "2026-12-18T22:23:55.905532Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "sutton-room-honeywood-drawing-room",
@@ -968,7 +1064,8 @@
       "sha256": "a6df5ec5ce83d0fa5db0562eea141db28472ae9a1be5962c357842a273c873dd",
       "bytes": 64626,
       "fetched_at": "2026-12-18T22:23:57.967569Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "sutton-room-honeywood-museum",
@@ -978,7 +1075,8 @@
       "sha256": "a6398f006e899cbebe0415e1b7f09e03a082287d2f06bd6c5d992d9fec7fa816",
       "bytes": 15721569,
       "fetched_at": "2026-12-18T22:24:05.075710Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sutton-room-oru-sutton",
@@ -988,7 +1086,8 @@
       "sha256": "1efdfcb6902b1c7cd2b2b1bd5d092b469167985a52e28693c78ab1b25fb1189b",
       "bytes": 1325867,
       "fetched_at": "2026-12-18T22:24:05.609621Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sutton-room-the-grange",
@@ -998,27 +1097,30 @@
       "sha256": "45291cf7b3181dcda704734fa8b083b37d4ec6389beeafa00faa98bbc4bcc021",
       "bytes": 1707245,
       "fetched_at": "2026-12-18T22:24:07.942084Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sutton-room-the-lavender-room",
       "source_url": "https://www.sutton.gov.uk/sites/default/files/2026-08/iframe%20%282%29.png",
-      "file": "sutton-room-the-lavender-room.png",
+      "file": "sutton-room-the-lavender-room.jpg",
       "content_type": "image/png",
       "sha256": "d3f071b267be533e7b8b2e27fbc913e8f526aa613405cca491f6005a8b32bc49",
       "bytes": 7179379,
       "fetched_at": "2026-12-18T22:24:02.941086Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sutton-room-the-oaks-room",
       "source_url": "https://www.sutton.gov.uk/sites/default/files/2026-08/iframe%20%281%29.png",
-      "file": "sutton-room-the-oaks-room.png",
+      "file": "sutton-room-the-oaks-room.jpg",
       "content_type": "image/png",
       "sha256": "e7de7281d6018b7e31e9bd43a8d77e9595b1bae90075352b83faa0af6cb7a343",
       "bytes": 6669264,
       "fetched_at": "2026-12-18T22:24:00.864825Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "sutton-room-the-oaks-sports-club",
@@ -1028,7 +1130,8 @@
       "sha256": "6c42ae40039998e59fe64d3d8795b539573f6949b66e9329819e5fa9f65aee29",
       "bytes": 435408,
       "fetched_at": "2026-12-18T22:24:10.411100Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "tower-hamlets-room-fireplace-room",
@@ -1038,7 +1141,8 @@
       "sha256": "c7434b36c5077941d2ca8b4069f172878182a165f26188ddaa2e89b3b7b068c7",
       "bytes": 1646550,
       "fetched_at": "2026-12-19T13:36:40.262676Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "tower-hamlets-room-garden-suite",
@@ -1048,7 +1152,8 @@
       "sha256": "156ca418c66f2fd91da8c5f74b1ca109cd119c9b7ceb08e7cb28663dd30e22e2",
       "bytes": 864189,
       "fetched_at": "2026-12-19T13:36:45.926058Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "tower-hamlets-room-hamlet-suite",
@@ -1058,7 +1163,8 @@
       "sha256": "572cf412851af5299f6866cc8dc1340e117097c40c2157269d6deef5e87365b2",
       "bytes": 209658,
       "fetched_at": "2026-12-19T13:36:43.793832Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "tower-hamlets-room-st-george-s-town-hall",
@@ -1068,7 +1174,8 @@
       "sha256": "287dbcbc6a53393c1dca4174f2065af2d9efde4c85cdef84298d119943ef6bad",
       "bytes": 92506,
       "fetched_at": "2026-12-18T22:24:12.474283Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "tower-hamlets-room-tower-suite",
@@ -1078,57 +1185,63 @@
       "sha256": "cecb9a19ea8ce54a0a239abc80fb40a5435caf1366273c8ae1f9d78dd490f89b",
       "bytes": 209605,
       "fetched_at": "2026-12-19T13:36:41.811672Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "walsall-room-hatherton-suite",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/walsall-registry-office-photo.png",
-      "file": "walsall-room-hatherton-suite.png",
+      "file": "walsall-room-hatherton-suite.jpg",
       "content_type": "image/png",
       "sha256": "ab65e4adfaa7b8dba248d8b137940ed3f88f7bd3501f4ac3b424aaa4d14e306d",
       "bytes": 2962968,
       "fetched_at": "2026-12-22T23:32:00.234992Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "walsall-room-statutory-ceremony-room",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/walsall-registry-office-photo.png",
-      "file": "walsall-room-statutory-ceremony-room.png",
+      "file": "walsall-room-statutory-ceremony-room.jpg",
       "content_type": "image/png",
       "sha256": "ab65e4adfaa7b8dba248d8b137940ed3f88f7bd3501f4ac3b424aaa4d14e306d",
       "bytes": 2962968,
       "fetched_at": "2026-12-22T23:31:55.657615Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "waltham-forest-room-grand-civic-chamber",
       "source_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2827%29.png",
-      "file": "waltham-forest-room-grand-civic-chamber.png",
+      "file": "waltham-forest-room-grand-civic-chamber.jpg",
       "content_type": "image/png",
       "sha256": "3ccf08a899ba4185688fe14c3204417bbbbfa258fff117caa79f65d433048e43",
       "bytes": 596141,
       "fetched_at": "2026-12-18T22:24:18.722138Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "waltham-forest-room-lodden-suite",
       "source_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2826%29.png",
-      "file": "waltham-forest-room-lodden-suite.png",
+      "file": "waltham-forest-room-lodden-suite.jpg",
       "content_type": "image/png",
       "sha256": "81652d3f9d7af496d41d9f2317d7c57fae6e64ca9d168208b7a1fae2a97842c6",
       "bytes": 844132,
       "fetched_at": "2026-12-18T22:24:16.745523Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "waltham-forest-room-marigold-room",
       "source_url": "https://walthamforestceremonies.co.uk/sites/default/files/inline-images/Untitled%20design%20%2825%29.png",
-      "file": "waltham-forest-room-marigold-room.png",
+      "file": "waltham-forest-room-marigold-room.jpg",
       "content_type": "image/png",
       "sha256": "1dc31af98e8a62d0a58b215f52323254ae3707188c247aee40d418604c4c0f68",
       "bytes": 873781,
       "fetched_at": "2026-12-18T22:24:14.768866Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "waltham-forest-room-waltham-forest-register-office",
@@ -1138,7 +1251,8 @@
       "sha256": "cc0b5e8c74a42c711d488c40e83c44d020b09b438e10ef115a021eca00dc2a5b",
       "bytes": 89637,
       "fetched_at": "2026-12-18T22:24:12.573106Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "wandsworth-room-the-alexandra-room",
@@ -1148,7 +1262,8 @@
       "sha256": "7bc449d5f21e5eb9114cbb8b76da75c58ec85f4c15dfa2d6bca4b3d425dbb503",
       "bytes": 388925,
       "fetched_at": "2026-12-18T22:24:24.806420Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "wandsworth-room-the-elizabeth-room",
@@ -1158,7 +1273,8 @@
       "sha256": "6ade87b272223944f960812e7e65bf1d1ce19377b9384fa0265e9a1a2de7ff47",
       "bytes": 32616,
       "fetched_at": "2026-12-18T22:24:20.756665Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "wandsworth-room-the-grand-chamber",
@@ -1168,7 +1284,8 @@
       "sha256": "ab77b1d2b8cc041966de7ae4646bac06a580b04e330664b9024eb4efe8e87bd9",
       "bytes": 458530,
       "fetched_at": "2026-12-18T22:24:26.817144Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "wandsworth-room-the-mayor-s-parlour",
@@ -1178,7 +1295,8 @@
       "sha256": "2723ff94709d24a9f32462964cbd2488206f01e7532deecaf4b8a4f9c1cfb33e",
       "bytes": 103204,
       "fetched_at": "2026-12-18T22:24:28.779552Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "wandsworth-room-the-victoria-room",
@@ -1188,17 +1306,19 @@
       "sha256": "5b4b7ec1ca0e7b70b97a1b7fe733b5996357f0945002704a26c7af019d416975",
       "bytes": 379919,
       "fetched_at": "2026-12-18T22:24:22.814909Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "westminster-room-statutory-ceremony-westminster-register-office",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/westminster-registry-office-photo.png",
-      "file": "westminster-room-statutory-ceremony-westminster-register-office.png",
+      "file": "westminster-room-statutory-ceremony-westminster-register-office.jpg",
       "content_type": "image/png",
       "sha256": "608ac3a5c5057963c89b476140156724b7c98556acd0d9b914681baa56803baf",
       "bytes": 2695586,
       "fetched_at": "2026-12-18T22:24:31.274007Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-knightsbridge-room",
@@ -1208,7 +1328,8 @@
       "sha256": "f9c51ffd4c6b2b5c077af3ad347ae04f7d1958fb960642c8c955caaa07702b8e",
       "bytes": 659480,
       "fetched_at": "2026-12-18T22:24:37.442136Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-marylebone-room-mayfair-library",
@@ -1218,7 +1339,8 @@
       "sha256": "31ef424593713688d7a279f72fdd54015de7619695c54ea154fdee649182b878",
       "bytes": 780160,
       "fetched_at": "2026-12-18T22:24:49.471370Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-marylebone-room-old-marylebone-town-hall",
@@ -1228,7 +1350,8 @@
       "sha256": "3e30811a40b5da75536eb48f7b3f54d412ae53023907d55ecd6a6e052721466d",
       "bytes": 799239,
       "fetched_at": "2026-12-18T22:24:41.411970Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-mayfair-room-mayfair-library",
@@ -1238,7 +1361,8 @@
       "sha256": "7cf018c61b5702de12181eceea48fcaa7c9fb9c5a03fa893b77985ecba090d03",
       "bytes": 700134,
       "fetched_at": "2026-12-18T22:24:47.409722Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-mayfair-room-old-marylebone-town-hall",
@@ -1248,7 +1372,8 @@
       "sha256": "9c9e8c9f9ef25cf0928215c7b34b748a4770aae8a7c28a38e62e19a5d1f5a18a",
       "bytes": 664467,
       "fetched_at": "2026-12-18T22:24:39.428961Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-paddington-room",
@@ -1258,7 +1383,8 @@
       "sha256": "0def5103a7081c68774de5ad26a08e1d9eb4682736bca602cb7482759e05256c",
       "bytes": 854495,
       "fetched_at": "2026-12-18T22:24:35.452087Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-pimlico-room",
@@ -1268,7 +1394,8 @@
       "sha256": "6f12fd24009b9149bdec0cec7e4fa8a5844398b141a1feced296cb2ab2baf08f",
       "bytes": 719375,
       "fetched_at": "2026-12-18T22:24:45.420497Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-soho-room",
@@ -1278,7 +1405,8 @@
       "sha256": "9798b70e141dfdc2800661c37c9f64d55e62715ee0c0bd19fdd16aa9f07a9391",
       "bytes": 761534,
       "fetched_at": "2026-12-18T22:24:43.414562Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "westminster-room-the-westminster-room",
@@ -1288,7 +1416,8 @@
       "sha256": "53502bd2da32d207b03dbe5ce426bddb225b6b1aa030ffed847d190936406236",
       "bytes": 864136,
       "fetched_at": "2026-12-18T22:24:33.448588Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "wolverhampton-room-the-city-suite",
@@ -1298,7 +1427,8 @@
       "sha256": "61aafb45a05c5b7c80a7f0c6837bae6ddf9bec65b20f7a22901db12db69e7dc1",
       "bytes": 82340,
       "fetched_at": "2026-12-22T23:03:08.686621Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "wolverhampton-room-the-oak-room",
@@ -1308,7 +1438,8 @@
       "sha256": "5f2e69e259c501ee19997e26976c5bd31d932c8a8ffc5b2c1641c4abecb28651",
       "bytes": 2347035,
       "fetched_at": "2026-12-22T23:03:06.328938Z",
-      "note": null
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "wolverhampton-room-the-register-office",
@@ -1318,7 +1449,8 @@
       "sha256": "a22969856250ddafb5cabde3221a9ee5dd18c6b78640cba94adfdf81c7cd1fad",
       "bytes": 64520,
       "fetched_at": "2026-12-22T23:03:10.693134Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "wolverhampton-room-the-rococo-room",
@@ -1328,7 +1460,8 @@
       "sha256": "6e59a39d33a55729f24bb36673badaf2c9e9499815c5e0aefbbf88ce10b16885",
       "bytes": 67553,
       "fetched_at": "2026-12-22T23:03:06.658127Z",
-      "note": null
+      "note": null,
+      "resized_to": null
     }
   ]
 }
