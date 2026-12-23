@@ -1,0 +1,267 @@
+{
+  "authority_id": "rhondda-cynon-taf",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Marriagearrangementsandceremony.aspx",
+      "final_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Marriagearrangementsandceremony.aspx",
+      "fetched_at": "2026-12-23T21:54:37.279869+00:00",
+      "relative_path": "rhondda-cynon-taf/2026-12-23/registration_service-en-resident-birthsmarriagesanddeaths-marriages-marriagearran-c4813f1e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7d9515e9a5e96e8ea0a01adc00476146565e14a8e24268b3a0ee572f69a6b786"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "final_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "fetched_at": "2026-12-23T21:54:39.487582+00:00",
+      "relative_path": "rhondda-cynon-taf/2026-12-23/fees_page-en-resident-birthsmarriagesanddeaths-tableoflocalauthorityse-1323e445.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "41d5f77c2b04b1cb61bbf5f38520444fc084c2caacfeecad44210f72ca95cc6e"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx",
+      "final_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx",
+      "fetched_at": "2026-12-23T21:54:41.481932+00:00",
+      "relative_path": "rhondda-cynon-taf/2026-12-23/fees_page-en-resident-birthsmarriagesanddeaths-marriages-ceremonyvenue-42cb085c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1ce9460f15db78278d4fbad0ffde7ada253a25df11724506576b0b61c62753bd"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Rhondda Cynon Taff Register Office / (10 Guest)\t£56.00\t£62.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office",
+      "authority_id": "rhondda-cynon-taf",
+      "room_name": "Rhondda Cynon Taf Register Office",
+      "building_name": "Municipal Buildings, Gelliwastad Road, Pontypridd",
+      "address": null,
+      "postcode": "CF37 2DP",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "(10 Guest)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Evan James Suite & Civic Chamber / (45 Guests)\t£184.00\t£193.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-evan-james-suite",
+      "authority_id": "rhondda-cynon-taf",
+      "room_name": "Evan James Suite",
+      "building_name": "Municipal Buildings, Gelliwastad Road, Pontypridd",
+      "address": null,
+      "postcode": "CF37 2DP",
+      "nearest_station": null,
+      "capacity_total": 45,
+      "capacity_source_snippet": "(45 Guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Rhondda Cynon Taff Register Office / (10 Guest)\t£56.00\t£62.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office-monday-saturday-7f8677d5",
+      "room_id": "rhondda-cynon-taf-room-rhondda-cynon-taf-register-office",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Evan James Suite & Civic Chamber / (45 Guests)\t£184.00\t£193.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-room-evan-james-suite-monday-saturday-139292b4",
+      "room_id": "rhondda-cynon-taf-room-evan-james-suite",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "193",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Fees for booking a wedding / Civil Partnership\tNon refundable booking fee\t£34.00\t£36.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-booking-terms",
+      "authority_id": "rhondda-cynon-taf",
+      "deposit_gbp_or_pct": "£36 non-refundable booking fee (2026/27)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Aproved Venues (Monday to Saturday)\t£481.00\t£505.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-approved-venue-monday-to-saturday-978ea226",
+      "authority_id": "rhondda-cynon-taf",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx",
+      "source_snippet": "Aproved Venues / (Sundays & Bank Holidays)\t£572.00\t£601.00",
+      "fetched_at": "2026-12-23T21:54:39.487582Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "rhondda-cynon-taf-approved-venue-sundays-bank-holidays-fbab437d",
+      "authority_id": "rhondda-cynon-taf",
+      "day_type": "Sundays & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "601",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Rhondda Cynon Taf Register Office': 'capacity_source_snippet' differs between https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx ('(10 Guest)') and https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx ('The room holds up to 10 guests.'); kept the first value",
+    "room 'Rhondda Cynon Taf Register Office' enriched with fields from https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx",
+    "room 'Evan James Suite': 'capacity_source_snippet' differs between https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/TableofLocalAuthoritysetregistrationfees.aspx ('(45 Guests)') and https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx ('The room holds up to 45 guests.'); kept the first value",
+    "room 'Evan James Suite' enriched with fields from https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx"
+  ]
+}

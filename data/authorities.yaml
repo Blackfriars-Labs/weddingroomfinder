@@ -1778,6 +1778,8 @@
   registration_service_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/
   fees_page_urls:
     - https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies
+  info_page_urls:
+    - https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/legal-weddings/statutory-marriage-appointment/
 
 - id: devon
   name: Devon County Council
@@ -1851,7 +1853,7 @@
   region: south-west
   registration_service_url: https://www.swindon.gov.uk/info/20052/marriages_and_civil_partnerships
   fees_page_urls:
-    - https://www.swindon.gov.uk/marriagefees
+    - https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees
   info_page_urls:
     - https://www.swindon.gov.uk/ceremonyrooms
 
@@ -1892,11 +1894,11 @@
 - id: caerphilly
   name: Caerphilly County Borough Council
   region: south-west
-  registration_service_url: https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/about-the-registration-service
+  registration_service_url: https://www.caerphilly.gov.uk/about-the-registration-service
   fees_page_urls:
-    - https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/charges-and-fees/marriage-fees
+    - https://www.caerphilly.gov.uk/marriage-and-civil-partnership-fees
   info_page_urls:
-    - https://www.caerphilly.gov.uk/services/births,-marriages,-deaths/marriages-and-civil-partnerships/ceremonies-at-penallta-house
+    - https://www.caerphilly.gov.uk/ceremonies-at-penallta-house
 
 - id: cardiff
   name: Cardiff Council
@@ -1954,7 +1956,7 @@
   region: south-west
   registration_service_url: https://www.gwynedd.llyw.cymru/en/Residents/Births-marriages-deaths/Marriages-and-civil-partnerships/Weddings-civil-partnerships.aspx
   fees_page_urls:
-    - https://www.gwynedd.llyw.cymru/en/Residents/Documents-Residents/Births-marriages-deaths-documents/Weddingcivil-partnership-costs.pdf
+    - https://www.gwynedd.llyw.cymru/asset-library/en/Residents/Documents-Residents/Births-marriages-deaths-documents/Fees/registration-fees.pdf
   info_page_urls:
     - https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/ceremony-rooms
 
@@ -1997,9 +1999,9 @@
 - id: newport
   name: Newport City Council
   region: south-west
-  registration_service_url: https://www.newport.gov.uk/en/Council-Democracy/Registrar-service/Marriage-and-civil-partnership/Wedding-venues.aspx
+  registration_service_url: https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees
   fees_page_urls:
-    - https://www.newport.gov.uk/en/Council-Democracy/Registrar-service/Fees/Marriage-and-civil-partnership-fees.aspx
+    - https://www.newport.gov.uk/births-deaths-and-ceremonies/registrar-service/ceremony-fees
 
 - id: pembrokeshire
   name: Pembrokeshire County Council
@@ -2014,7 +2016,7 @@
   region: south-west
   registration_service_url: https://en.powys.gov.uk/article/2548/Registration-service-fees
   fees_page_urls:
-    - https://en.powys.gov.uk/article/2555/Marriage-and-Civil-Ceremonies-fees
+    - https://en.powys.gov.uk/article/2548/Registration-service-fees
 
 - id: rhondda-cynon-taf
   name: Rhondda Cynon Taf County Borough Council
@@ -2027,11 +2029,9 @@
 - id: swansea
   name: Swansea Council
   region: south-west
-  registration_service_url: https://www.swansea.gov.uk/weddingsinswansea
+  registration_service_url: https://www.swansea.gov.uk/registrationfees
   fees_page_urls:
     - https://www.swansea.gov.uk/registrationfees
-  info_page_urls:
-    - https://www.swansea.gov.uk/celebrationsuite
 
 - id: torfaen
   name: Torfaen County Borough Council

@@ -1,0 +1,577 @@
+{
+  "authority_id": "conwy",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Marriage-and-Civil-Partnerships/Marriage-and-Civil-Partnerships.aspx",
+      "final_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Marriage-and-Civil-Partnerships/Marriage-and-Civil-Partnerships.aspx",
+      "fetched_at": "2026-12-23T21:53:38.356584+00:00",
+      "relative_path": "conwy/2026-12-23/registration_service-en-resident-births-marriages-and-deaths-marriage-and-civil-p-07691154.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c0ba804c8cb48f2086bf4670a7646ffbd22ff8d7e7551255e547c22da68bfae9"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Birth-Marriages-Deaths-Fees/Registration-Fees.aspx",
+      "final_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "fetched_at": "2026-12-23T21:53:40.499870+00:00",
+      "relative_path": "conwy/2026-12-23/fees_page-en-resident-births-marriages-and-deaths-birth-marriages-deat-532c6544.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c1951fcc28330c39fba4fb9ef4a71b7b3974892032bd8de38dcdc844f2d6cc68"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Register Office, Town Hall, Llandudno\t2 witnesses only\tTuesday & Friday between 10am & before 12 noon\t£62*",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-register-office",
+      "authority_id": "conwy",
+      "room_name": "Register Office",
+      "building_name": "Town Hall, Llandudno",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "2 witnesses only",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Friday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Tudno Room, Town Hall, Llandudno\t15 guests (max)",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-tudno-room",
+      "authority_id": "conwy",
+      "room_name": "Tudno Room",
+      "building_name": "Town Hall, Llandudno",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 15,
+      "capacity_source_snippet": "15 guests (max)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Conwy Suite, Town Hall, Llandudno\t40 guests (max)",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-conwy-suite",
+      "authority_id": "conwy",
+      "room_name": "Conwy Suite",
+      "building_name": "Town Hall, Llandudno",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "40 guests (max)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Assembly Hall, Town Hall, Llandudno\t160 guests (max)",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-assembly-hall",
+      "authority_id": "conwy",
+      "room_name": "Assembly Hall",
+      "building_name": "Town Hall, Llandudno",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 160,
+      "capacity_source_snippet": "160 guests (max)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Register Office, Town Hall, Llandudno\t2 witnesses only\tTuesday & Friday between 10am & before 12 noon\t£62*",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-register-office-tuesday-friday-3578556c",
+      "room_id": "conwy-room-register-office",
+      "day_type": "Tuesday & Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "10am to 12 noon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Tudno Room, Town Hall, Llandudno\t15 guests (max)\tTuesday & Friday between 10am & before 12 noon\t£132",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-tudno-room-tuesday-friday-ceac0d39",
+      "room_id": "conwy-room-tudno-room",
+      "day_type": "Tuesday & Friday",
+      "day_type_normalised": [
+        "tuesday",
+        "friday"
+      ],
+      "amount_gbp": "132",
+      "time_band": "10am & before 12 noon",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Tudno Room, Town Hall, Llandudno\t15 guests (max)\tMonday - Saturday between 10am & before 5pm\t£291",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-tudno-room-monday-saturday-2134e3b3",
+      "room_id": "conwy-room-tudno-room",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "291",
+      "time_band": "10am & before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Conwy Suite, Town Hall, Llandudno\t40 guests (max)\tMonday - Saturday between 10am & before 5pm\t£370",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-conwy-suite-monday-saturday-f49540c7",
+      "room_id": "conwy-room-conwy-suite",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": "10am & before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Conwy Suite, Town Hall, Llandudno\t40 guests (max)\tMonday - Saturday between 6pm & before 8pm\t£503",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-conwy-suite-monday-saturday-8c8c6610",
+      "room_id": "conwy-room-conwy-suite",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "503",
+      "time_band": "6pm & before 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Assembly Hall, Town Hall, Llandudno\t160 guests (max)\tMonday - Saturday between 10am & before 5pm\t£445",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-assembly-hall-monday-saturday-225abd29",
+      "room_id": "conwy-room-assembly-hall",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "445",
+      "time_band": "10am & before 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Assembly Hall, Town Hall, Llandudno\t160 guests (max)\tMonday - Saturday between 6pm & before 8pm\t£550",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-room-assembly-hall-monday-saturday-7b05b5c4",
+      "room_id": "conwy-room-assembly-hall",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "6pm & before 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tMonday - Thursday ... £556",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-monday-thursday-50444c84",
+      "authority_id": "conwy",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "556",
+      "time_band": "10am to 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tFriday ... £572",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-friday-d410211a",
+      "authority_id": "conwy",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "572",
+      "time_band": "10am to 5pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tSaturday ... £609",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-saturday-0d63a663",
+      "authority_id": "conwy",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "609",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tSunday ... £646",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-sunday-3ed11629",
+      "authority_id": "conwy",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "646",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tPublic Holidays ... £741",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-public-holidays-989c0e0b",
+      "authority_id": "conwy",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "741",
+      "time_band": "10am to 6pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tMonday - Saturday ... £741",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-monday-saturday-034ced9d",
+      "authority_id": "conwy",
+      "day_type": "Monday - Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "741",
+      "time_band": "6pm to 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Registration-Fees.aspx",
+      "source_snippet": "Approved Premises i.e hotels etc\tSundays & Public Holidays ... £826",
+      "fetched_at": "2026-12-23T21:53:40.499870Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "conwy-approved-venue-sundays-public-holidays-51eff765",
+      "authority_id": "conwy",
+      "day_type": "Sundays & Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "826",
+      "time_band": "6pm to 8pm",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee (April 2026 to March 2027)",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

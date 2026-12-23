@@ -1,0 +1,343 @@
+{
+  "authority_id": "monmouthshire",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.monmouthshire.gov.uk/services/the-register-office",
+      "final_url": "https://www.monmouthshire.gov.uk/services/the-register-office/",
+      "fetched_at": "2026-12-23T21:54:08.946206+00:00",
+      "relative_path": "monmouthshire/2026-12-23/registration_service-services-the-register-office-5ae7522f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "42585bca0c17ce1d94b69fca8cee407bf9bbe247164fa884f9fcca7ec1c8a3be"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.monmouthshire.gov.uk/?p=626",
+      "final_url": "https://www.monmouthshire.gov.uk/fees/",
+      "fetched_at": "2026-12-23T21:54:11.847173+00:00",
+      "relative_path": "monmouthshire/2026-12-23/fees_page-index-p-626-f047bb9e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1628cd05a0e7154b93f897ef84251b17015bbca154af8c0eba932fcde87f9c5c"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.monmouthshire.gov.uk/services/the-register-office/weddings-civil/wedding-venues",
+      "final_url": "https://www.monmouthshire.gov.uk/services/the-register-office/weddings-civil/wedding-venues/",
+      "fetched_at": "2026-12-23T21:54:13.462340+00:00",
+      "relative_path": "monmouthshire/2026-12-23/info_page-services-the-register-office-weddings-civil-wedding-venues-270fcc63.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0265cc41e713923d27a38a3c80acefeb9c5973264ee0345d51165b97c23094dc"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Register Office\tMonday to Thursday\t£62.00\t£12.50\t£74.50",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-register-office",
+      "authority_id": "monmouthshire",
+      "room_name": "Register Office",
+      "building_name": "The Register Office, County Hall, The Rhadyr, Usk",
+      "address": null,
+      "postcode": "NP15 1GA",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Old Parlour\tMonday to Friday\t£284.50\t£12.50\t£297.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-old-parlour",
+      "authority_id": "monmouthshire",
+      "room_name": "Old Parlour",
+      "building_name": "Old Parlour, The Rhadyr, Usk",
+      "address": null,
+      "postcode": "NP15 1GA",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Register Office\tMonday to Thursday\t£62.00\t£12.50\t£74.50",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-register-office-monday-to-thursday-c32f60f4",
+      "room_id": "monmouthshire-room-register-office",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Old Parlour\tMonday to Friday\t£284.50\t£12.50\t£297.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-old-parlour-monday-to-friday-afe10a8f",
+      "room_id": "monmouthshire-room-old-parlour",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "284.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Saturday\t£337.50\t£12.50\t£350.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-old-parlour-saturday-101327eb",
+      "room_id": "monmouthshire-room-old-parlour",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "337.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Old Parlour\tMonday to Friday\t£284.50\t£12.50\t£297.00\nSaturday\t£337.50\t£12.50\t£350.00\nSunday and Bank Holidays\t£605.50\t£12.50\t£618.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-room-old-parlour-sunday-and-bank-holidays-61d5adc9",
+      "room_id": "monmouthshire-room-old-parlour",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "605.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Approved Venues:\tMonday to Wednesday\t£487.50\t£12.50\t£500.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-approved-venue-monday-to-wednesday-debcbf66",
+      "authority_id": "monmouthshire",
+      "day_type": "Monday to Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "487.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Thursday to Friday\t£515.50\t£12.50\t£528.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-approved-venue-thursday-to-friday-e6ff7b9a",
+      "authority_id": "monmouthshire",
+      "day_type": "Thursday to Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "515.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Saturday\t£535.50\t£12.50\t£548.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-approved-venue-saturday-b2460d30",
+      "authority_id": "monmouthshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "535.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.monmouthshire.gov.uk/fees/",
+      "source_snippet": "Approved Venues:\tMonday to Wednesday\t£487.50\t£12.50\t£500.00\nThursday to Friday\t£515.50\t£12.50\t£528.00\nSaturday\t£535.50\t£12.50\t£548.00\nSunday and Bank Holidays\t£605.50\t£12.50\t£618.00",
+      "fetched_at": "2026-12-23T21:54:11.847173Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "monmouthshire-approved-venue-sunday-and-bank-holidays-7099d99f",
+      "authority_id": "monmouthshire",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "605.5",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

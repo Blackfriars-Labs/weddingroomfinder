@@ -1,0 +1,820 @@
+{
+  "authority_id": "flintshire",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Marriages.aspx",
+      "final_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Marriages.aspx",
+      "fetched_at": "2026-12-23T21:53:46.775752+00:00",
+      "relative_path": "flintshire/2026-12-23/registration_service-en-resident-registration-service-marriages-aspx-b63a0198.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "dd651d1730eb6fe9a935243ce6bdbab99ed0b78c2295009ace453d150ef23166"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "final_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "fetched_at": "2026-12-23T21:53:49.192758+00:00",
+      "relative_path": "flintshire/2026-12-23/fees_page-en-resident-registration-service-fees-for-registration-servi-08c725c2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a2f380c0f66eca32599fcc8eae72188a5b2241d321910fc444e626ebd1336184"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Ceremonies.aspx",
+      "final_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Ceremonies.aspx",
+      "fetched_at": "2026-12-23T21:53:51.592255+00:00",
+      "relative_path": "flintshire/2026-12-23/info_page-en-resident-registration-service-ceremonies-aspx-6e75989c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b71a7da658ceb429ea9ca6747d0de080483361faf35818531482d253276a6cd0"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Our venues\nThe Ceremony Room, Llwynegrin Hall, Mold",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "authority_id": "flintshire",
+      "room_name": "The Ceremony Room, Llwynegrin Hall",
+      "building_name": "Llwynegrin Hall, Mold",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Additionally, couples can chose to have a statutory service in the Register Office for £62.00. The Register Office can be booked on Tuesdays and up to a minimum of 3 months in advance only. This room is limited to the couple plus two guests.",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-register-office-statutory-service",
+      "authority_id": "flintshire",
+      "room_name": "Register Office (statutory service)",
+      "building_name": "Llwynegrin Hall, Mold",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This room is limited to the couple plus two guests.",
+      "capacity_includes": "couple and two guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Additionally, couples can chose to have a statutory service in the Register Office for £62.00. The Register Office can be booked on Tuesdays",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-register-office-statutory-service-tuesdays-e7f18465",
+      "room_id": "flintshire-room-register-office-statutory-service",
+      "day_type": "Tuesdays",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£250\t£255\t£285",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-monday-wednesday-a406f71e",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£250\t£255\t£285",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-monday-wednesday-c84244a1",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "255",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£250\t£255\t£285",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-monday-wednesday-6d545f2d",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£340\t£360\t£395",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-thursday-friday-4b20c152",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£340\t£360\t£395",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-thursday-friday-e9f89ad8",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£340\t£360\t£395",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-thursday-friday-7dfa5974",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£370\t£385\t£430",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-saturday-f97e65ef",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£370\t£385\t£430",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-saturday-e8881e15",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "385",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£370\t£385\t£430",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-saturday-42b6c527",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "430",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£445\t£450\t£460",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-sunday-bank-holidays-a25f0fb4",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "445",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£445\t£450\t£460",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-sunday-bank-holidays-e54f5383",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "The Ceremony Room, Llwynegrin Hall, Mold\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£445\t£450\t£460",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-room-the-ceremony-room-llwynegrin-hall-sunday-bank-holidays-1bcdd9e1",
+      "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "includes the non-refundable deposit",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Deposit (non refundable - deducted from full fee)\t£125\t£125\t£150",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-booking-terms",
+      "authority_id": "flintshire",
+      "deposit_gbp_or_pct": "£125 non-refundable deposit (£30 for the register office), deducted from the full fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£455\t£455\t£455",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-monday-wednesday-35165f55",
+      "authority_id": "flintshire",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "455",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£455\t£455\t£455",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-monday-wednesday-3cf1573c",
+      "authority_id": "flintshire",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "455",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Monday - Wednesday\t£455\t£455\t£455",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-monday-wednesday-f1df18c1",
+      "authority_id": "flintshire",
+      "day_type": "Monday - Wednesday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday"
+      ],
+      "amount_gbp": "455",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£590\t£600\t£670",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-thursday-friday-e685aff0",
+      "authority_id": "flintshire",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "590",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£590\t£600\t£670",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-thursday-friday-caf49fe2",
+      "authority_id": "flintshire",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Thursday - Friday\t£590\t£600\t£670",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-thursday-friday-37bd1df0",
+      "authority_id": "flintshire",
+      "day_type": "Thursday - Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "670",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£640\t£670\t£720",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-saturday-36a397ea",
+      "authority_id": "flintshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "640",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£640\t£670\t£720",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-saturday-de1e0dd9",
+      "authority_id": "flintshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "670",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Saturday\t£640\t£670\t£720",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-saturday-4db0d10f",
+      "authority_id": "flintshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "720",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£690\t£700\t£780",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-sunday-bank-holidays-f1d9a0e1",
+      "authority_id": "flintshire",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026-27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£690\t£700\t£780",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-sunday-bank-holidays-1386e0f4",
+      "authority_id": "flintshire",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "2027-28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Fees-for-Registration-Services.aspx",
+      "source_snippet": "Approved Premises (Hotels) in Flintshire\t2026-27\t2027-28\t2028 - 29\n... Sunday & Bank Holidays\t£690\t£700\t£780",
+      "fetched_at": "2026-12-23T21:53:49.192758Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "flintshire-approved-venue-sunday-bank-holidays-f7bf8493",
+      "authority_id": "flintshire",
+      "day_type": "Sunday & Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "780",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "2028 - 29",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "fee 'Tuesdays' for 'Register Office (statutory service)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "authority_id": "devon",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.devon.gov.uk/registrationservice/registrationoffices/devon-register-office",
+      "final_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "fetched_at": "2026-12-23T21:51:57.858279+00:00",
+      "relative_path": "devon/2026-12-23/registration_service-registrationservice-registrationoffices-devon-register-offic-544cd8b1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b4a6ec46d60e8f5e45c322e57ab139dd4210f40a3cd95a92b579bf6850f394b9"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "final_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "fetched_at": "2026-12-23T21:52:02.499322+00:00",
+      "relative_path": "devon/2026-12-23/fees_page-registration-service-marriages-and-civil-partnerships-ceremo-f827f05f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f6a41565388632d47c64236a75b4297efd2254f4e5cab5c28c2ed17d883d2f29"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Statutory ceremonies (held in the small ceremony room in Bellair)\nMondays (except bank holidays) and Tuesdays 9.00 am to 5.00 pm (slots every 30 minutes). Please note that these ceremonies cannot be personalised.",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-statutory-ceremony-small-ceremony-room-in-bellair",
+      "authority_id": "devon",
+      "room_name": "Statutory ceremony (small ceremony room in Bellair)",
+      "building_name": "Bellair, Coaver Club (County Hall grounds), Exeter",
+      "address": null,
+      "postcode": "EX2 4QX",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Two witnesses only",
+      "capacity_includes": "couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Large ceremony room in Bellair\nWednesday to Friday 9.00am to 5.00pm, Saturdays 12 pm – 5.00 pm, Sundays and bank holidays 9.00am – 5.00 pm.",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-large-ceremony-room-in-bellair",
+      "authority_id": "devon",
+      "room_name": "Large ceremony room in Bellair",
+      "building_name": "Bellair, Coaver Club (County Hall grounds), Exeter",
+      "address": null,
+      "postcode": "EX2 4QX",
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "A maximum of 60 guests (to include the two witnesses).",
+      "capacity_includes": "couple plus 60 guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Small ceremony room in Bellair (20 guests)\nMondays (except bank holidays) and Tuesdays 9.00 am to 5.00 pm, Saturdays 9.00 am to 11.00 am.",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-small-ceremony-room-in-bellair-20-guests",
+      "authority_id": "devon",
+      "room_name": "Small ceremony room in Bellair (20 guests)",
+      "building_name": "Bellair, Coaver Club (County Hall grounds), Exeter",
+      "address": null,
+      "postcode": "EX2 4QX",
+      "nearest_station": null,
+      "capacity_total": 22,
+      "capacity_source_snippet": "A maximum of 20 guests (to include the two witnesses).",
+      "capacity_includes": "couple plus 20 guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Small ceremony room in Bellair (eight guests)\nMondays (except bank holidays) and Tuesdays 9.00 am to 5.00 pm, Saturdays 9.00 am to 11.00 am. Please note that these ceremonies cannot be personalised.",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-small-ceremony-room-in-bellair-eight-guests",
+      "authority_id": "devon",
+      "room_name": "Small ceremony room in Bellair (eight guests)",
+      "building_name": "Bellair, Coaver Club (County Hall grounds), Exeter",
+      "address": null,
+      "postcode": "EX2 4QX",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "A maximum of eight guests (to include the two witnesses).",
+      "capacity_includes": "couple plus eight guests including witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": false,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Statutory ceremonies ... Two witnesses only\n£62",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-statutory-ceremony-small-ceremony-room-in-bellair-mondays-except-bank-holidays-a-d887b3ac-fd669af1",
+      "room_id": "devon-room-statutory-ceremony-small-ceremony-room-in-bellair",
+      "day_type": "Mondays (except bank holidays) and Tuesdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Large ceremony room in Bellair\nWednesday to Friday 9.00am to 5.00pm ... A maximum of 60 guests (to include the two witnesses).\n£625",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-large-ceremony-room-in-bellair-wednesday-to-friday-2aec7031",
+      "room_id": "devon-room-large-ceremony-room-in-bellair",
+      "day_type": "Wednesday to Friday",
+      "day_type_normalised": [
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Saturdays 12 to 5 pm, Sundays and bank holidays 9.00 am to 5.00 pm. ... £625",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-large-ceremony-room-in-bellair-saturdays-12-to-5-pm-sundays-and-bank-holidays-8843757a",
+      "room_id": "devon-room-large-ceremony-room-in-bellair",
+      "day_type": "Saturdays 12 to 5 pm, Sundays and bank holidays",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Small ceremony room in Bellair (20 guests) ... A maximum of 20 guests (to include the two witnesses).\n£425",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-small-ceremony-room-in-bellair-20-guests-mondays-and-tuesdays-saturday-mornings-488ceebe",
+      "room_id": "devon-room-small-ceremony-room-in-bellair-20-guests",
+      "day_type": "Mondays and Tuesdays, Saturday mornings",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/approvedvenues/devon-register-office/",
+      "source_snippet": "Small ceremony room in Bellair (eight guests) ... A maximum of eight guests (to include the two witnesses).\n£225",
+      "fetched_at": "2026-12-23T21:51:57.858279Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-room-small-ceremony-room-in-bellair-eight-guests-mondays-and-tuesdays-saturday-mornings-8599cc81",
+      "room_id": "devon-room-small-ceremony-room-in-bellair-eight-guests",
+      "day_type": "Mondays and Tuesdays, Saturday mornings",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "saturday"
+      ],
+      "amount_gbp": "225",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Amend a booking: £75",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-booking-terms",
+      "authority_id": "devon",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "75",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Monday to Friday: £575 (£600 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-monday-to-friday-20828714",
+      "authority_id": "devon",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Monday to Friday: £575 (£600 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-monday-to-friday-9facecd2",
+      "authority_id": "devon",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": "£600 from 1 April 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Saturday: £600 (£625 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-saturday-52939566",
+      "authority_id": "devon",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Saturday: £600 (£625 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-saturday-c42594f4",
+      "authority_id": "devon",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "625",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": "£625 from 1 April 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Sunday or bank holidays: £675 (£700 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-sunday-or-bank-holidays-e11c54bb",
+      "authority_id": "devon",
+      "day_type": "Sunday or bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/ceremony-fees/",
+      "source_snippet": "Sunday or bank holidays: £675 (£700 from 1 April 2027",
+      "fetched_at": "2026-12-23T21:52:02.499322Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "devon-approved-venue-sunday-or-bank-holidays-04601fc5",
+      "authority_id": "devon",
+      "day_type": "Sunday or bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "700",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": null,
+      "validity_text": "£700 from 1 April 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "fee 'Mondays (except bank holidays) and Tuesdays' for 'Statutory ceremony (small ceremony room in Bellair)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Wednesday to Friday' for 'Large ceremony room in Bellair': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturdays 12 to 5 pm, Sundays and bank holidays' for 'Large ceremony room in Bellair': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Mondays and Tuesdays, Saturday mornings' for 'Small ceremony room in Bellair (20 guests)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Mondays and Tuesdays, Saturday mornings' for 'Small ceremony room in Bellair (eight guests)': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "approved-venue registrar fee 'Sunday or bank holidays': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

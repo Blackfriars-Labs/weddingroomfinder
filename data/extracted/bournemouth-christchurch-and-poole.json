@@ -1,0 +1,644 @@
+{
+  "authority_id": "bournemouth-christchurch-and-poole",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/ceremonies-at-bcp-civic-centre-town-hall-and-the-guildhall",
+      "final_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/ceremonies-at-bcp-civic-centre-town-hall-and-the-guildhall",
+      "fetched_at": "2026-12-23T21:51:28.530054+00:00",
+      "relative_path": "bournemouth-christchurch-and-poole/2026-12-23/registration_service-births-deaths-marriages-and-civil-partnerships-weddings-marr-2c4a7d87.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f28c42a4f5790e5b30d2282e6d18730d1b42afa028c49fac97d378bf53ebd4f4"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "final_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "fetched_at": "2026-12-23T21:51:37.238555+00:00",
+      "relative_path": "bournemouth-christchurch-and-poole/2026-12-23/fees_page-births-deaths-marriages-and-civil-partnerships-weddings-marr-c6d760ce.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "058354d7561564dd1c4c0a025834b70b442e5036d97d9f7f58ce9558cef935b9"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Register Office (Bournemouth) up to 2 guests\nWednesday morning\t£74.50",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-register-office-bournemouth",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "Register Office (Bournemouth)",
+      "building_name": "BCP Civic Centre (Town Hall), Bournemouth",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Register Office in Bournemouth\t2",
+      "capacity_includes": "couple plus 2 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Wednesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Laurels room in Bournemouth\t12",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-laurels",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "The Laurels",
+      "building_name": "BCP Civic Centre (Town Hall), Bournemouth",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "Laurels room in Bournemouth\t12",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Willows room in Bournemouth\t50",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-willows",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "The Willows",
+      "building_name": "BCP Civic Centre (Town Hall), Bournemouth",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Willows room in Bournemouth\t50",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Council Chambers in Bournemouth\t125",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-council-chambers",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "Council Chambers",
+      "building_name": "BCP Civic Centre (Town Hall), Bournemouth",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 125,
+      "capacity_source_snippet": "Council Chambers in Bournemouth\t125",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Guildhall in Poole\t120 guests in the larger space and 12 in the smaller space",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "The Guildhall (Poole), larger space",
+      "building_name": "The Guildhall, Poole",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 120,
+      "capacity_source_snippet": "120 guests in the larger space",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Guildhall in Poole\t120 guests in the larger space and 12 in the smaller space",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "room_name": "The Guildhall (Poole), smaller space",
+      "building_name": "The Guildhall, Poole",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 12,
+      "capacity_source_snippet": "12 in the smaller space",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Register Office (Bournemouth) up to 2 guests\nWednesday morning\t£74.50",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-register-office-bournemouth-wednesday-morning-6fa52e52",
+      "room_id": "bournemouth-christchurch-and-poole-room-register-office-bournemouth",
+      "day_type": "Wednesday morning",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Thursday\t£249",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-laurels-monday-to-thursday-996b0859",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-laurels",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "249",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Friday\t£299",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-laurels-friday-1f866279",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-laurels",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "299",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Saturday (AM only)\t£299",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-laurels-saturday-am-only-69558db6",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-laurels",
+      "day_type": "Saturday (AM only)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "299",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Thursday\t£505",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-willows-monday-to-thursday-56480818",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-willows",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Friday to Saturday\t£704",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-willows-friday-to-saturday-a2d87d27",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-willows",
+      "day_type": "Friday to Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "704",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Saturday (winter promotion January to March)\t£340",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-willows-monday-to-saturday-winter-promotion-jan-0a5f2c57-d546293a",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-willows",
+      "day_type": "Monday to Saturday (winter promotion January to March)",
+      "day_type_normalised": null,
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Saturday\t£749",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-council-chambers-saturday-4725503e",
+      "room_id": "bournemouth-christchurch-and-poole-room-council-chambers",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "749",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Sunday and bank holidays\t£749",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-council-chambers-sunday-and-bank-holidays-197b24e8",
+      "room_id": "bournemouth-christchurch-and-poole-room-council-chambers",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "749",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Thursday\t£549",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space-monday-to-thursday-c19658cb",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "549",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Friday to Sunday\t£749",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space-friday-to-sunday-e5b6df42",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space",
+      "day_type": "Friday to Sunday",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "749",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Saturday (winter promotion January to March)\t£340",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space-monday-to-saturday-08cf701c-811acb55",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-larger-space",
+      "day_type": "Monday to Saturday (winter promotion January to March)",
+      "day_type_normalised": null,
+      "amount_gbp": "340",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Monday to Thursday\t£249",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space-monday-to-thursday-96807ce2",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "249",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "Friday\t£299",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space-friday-bc0f5eaf",
+      "room_id": "bournemouth-christchurch-and-poole-room-the-guildhall-poole-smaller-space",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "299",
+      "time_band": null,
+      "includes": "room and registrars; includes one marriage or civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Ceremony fees - 1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.bcpcouncil.gov.uk/births-deaths-marriages-and-civil-partnerships/weddings-marriages-and-civil-partnerships/fees-for-ceremonies-at-bournemouth-civic-centre-town-hall-and-poole-guildhall",
+      "source_snippet": "A non-refundable deposit of £100 is required on all bookings except for register office and religious venues which are payable in full at the time of booking.",
+      "fetched_at": "2026-12-23T21:51:37.238555Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bournemouth-christchurch-and-poole-booking-terms",
+      "authority_id": "bournemouth-christchurch-and-poole",
+      "deposit_gbp_or_pct": "£100 non-refundable deposit (register office paid in full at booking)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

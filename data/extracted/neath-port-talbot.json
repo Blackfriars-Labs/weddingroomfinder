@@ -1,0 +1,414 @@
+{
+  "authority_id": "neath-port-talbot",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/marriages",
+      "final_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/marriages",
+      "fetched_at": "2026-12-23T21:54:15.805578+00:00",
+      "relative_path": "neath-port-talbot/2026-12-23/registration_service-births-deaths-and-marriages-marriages-and-ceremonies-marriag-0cd2a8f7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "920ca543e53a5b0735c9623fbc6ca5300f6f84c7938393bd496b9a3856b0bdea"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "final_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "fetched_at": "2026-12-23T21:54:18.047702+00:00",
+      "relative_path": "neath-port-talbot/2026-12-23/fees_page-births-deaths-and-marriages-marriages-and-ceremonies-ceremon-73b745b5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "35727ff609df8cde7854e34fa592e17de6b6d5ed23eaf0ad6b2abac73ff1d3bc"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/the-old-court-room-suite",
+      "final_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms/",
+      "fetched_at": "2026-12-23T21:54:20.017456+00:00",
+      "relative_path": "neath-port-talbot/2026-12-23/info_page-births-deaths-and-marriages-marriages-and-ceremonies-the-old-189b2048.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6e74ddb1c9783a369557b067193c93714086721a7a09b33e89b5f1c580097a63"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Neath Port Talbot Register Office\nAccommodation\nCouple plus 4 guests\nThe maximum number applies to head count and must not be exceeded.\nAvailability\nCeremonies take place daily from Monday to Friday and Saturday mornings only.",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-register-office",
+      "authority_id": "neath-port-talbot",
+      "room_name": "Neath Port Talbot Register Office",
+      "building_name": "Neath Port Talbot Register Office, Forster Road, Neath",
+      "address": null,
+      "postcode": "SA11 3BN",
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "Couple plus 4 guests",
+      "capacity_includes": "couple plus 4 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Neath Port Talbot Ceremonies Room\nAccommodation\nCouple plus 25 guests",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-ceremonies-room",
+      "authority_id": "neath-port-talbot",
+      "room_name": "Neath Port Talbot Ceremonies Room",
+      "building_name": "Neath Port Talbot Register Office, Forster Road, Neath",
+      "address": null,
+      "postcode": "SA11 3BN",
+      "nearest_station": null,
+      "capacity_total": 27,
+      "capacity_source_snippet": "Couple plus 25 guests",
+      "capacity_includes": "couple plus 25 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "The Old Court Room Suite\nAccommodation\nCouple plus 65 guests\nThe maximum number applies to head count and must not be exceeded.\nAvailability\nCeremonies take place daily from Sunday through to  Saturday, including on bank holidays.",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-the-old-court-room-suite",
+      "authority_id": "neath-port-talbot",
+      "room_name": "The Old Court Room Suite",
+      "building_name": "Neath Port Talbot Register Office, Forster Road, Neath",
+      "address": null,
+      "postcode": "SA11 3BN",
+      "nearest_station": null,
+      "capacity_total": 67,
+      "capacity_source_snippet": "Couple plus 65 guests",
+      "capacity_includes": "couple plus 65 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Monday to Friday\t£62 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-register-office-monday-to-friday-621381e6",
+      "room_id": "neath-port-talbot-room-neath-port-talbot-register-office",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Saturday (morning only)\t£62 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-register-office-saturday-morning-only-ced586f5",
+      "room_id": "neath-port-talbot-room-neath-port-talbot-register-office",
+      "day_type": "Saturday (morning only)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "62",
+      "time_band": "morning only",
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Monday to Friday\t£125 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-ceremonies-room-monday-to-friday-390ad98a",
+      "room_id": "neath-port-talbot-room-neath-port-talbot-ceremonies-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "125",
+      "time_band": null,
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Saturday (morning only)\t£125 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-neath-port-talbot-ceremonies-room-saturday-morning-only-c09e7dc7",
+      "room_id": "neath-port-talbot-room-neath-port-talbot-ceremonies-room",
+      "day_type": "Saturday (morning only)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "125",
+      "time_band": "morning only",
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Monday to Friday\t£285 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-the-old-court-room-suite-monday-to-friday-26bc5b5f",
+      "room_id": "neath-port-talbot-room-the-old-court-room-suite",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Saturday\t£325 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-the-old-court-room-suite-saturday-e2195076",
+      "room_id": "neath-port-talbot-room-the-old-court-room-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "325",
+      "time_band": null,
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "Sunday and Bank Holidays\t£425 + certificates",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-room-the-old-court-room-suite-sunday-and-bank-holidays-80391a3e",
+      "room_id": "neath-port-talbot-room-the-old-court-room-suite",
+      "day_type": "Sunday and Bank Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "plus certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms",
+      "source_snippet": "When making a booking you will need to pay a\nnon-refundable\nbooking fee:\nType\tFee\nBooking\t£50",
+      "fetched_at": "2026-12-23T21:54:18.047702Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "neath-port-talbot-booking-terms",
+      "authority_id": "neath-port-talbot",
+      "deposit_gbp_or_pct": "£50 non-refundable booking fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "fee 'Monday to Friday' for 'Neath Port Talbot Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (morning only)' for 'Neath Port Talbot Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday' for 'Neath Port Talbot Ceremonies Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday (morning only)' for 'Neath Port Talbot Ceremonies Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Saturday' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Sunday and Bank Holidays' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Monday to Friday' for 'Neath Port Talbot Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-neath-port-talbot-register-office-monday-to-friday-621381e6 skipped",
+    "fee 'Saturday (morning only)' for 'Neath Port Talbot Register Office': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-neath-port-talbot-register-office-saturday-morning-only-ced586f5 skipped",
+    "fee 'Monday to Friday' for 'Neath Port Talbot Ceremonies Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-neath-port-talbot-ceremonies-room-monday-to-friday-390ad98a skipped",
+    "fee 'Saturday (morning only)' for 'Neath Port Talbot Ceremonies Room': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-neath-port-talbot-ceremonies-room-saturday-morning-only-c09e7dc7 skipped",
+    "fee 'Monday to Friday' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-the-old-court-room-suite-monday-to-friday-26bc5b5f skipped",
+    "fee 'Saturday' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-the-old-court-room-suite-saturday-e2195076 skipped",
+    "fee 'Sunday and Bank Holidays' for 'The Old Court Room Suite': page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "duplicate fee neath-port-talbot-room-the-old-court-room-suite-sunday-and-bank-holidays-80391a3e skipped",
+    "duplicate booking terms from https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/ceremony-rooms/; kept the existing record"
+  ]
+}

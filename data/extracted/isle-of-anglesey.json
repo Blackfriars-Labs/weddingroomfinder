@@ -1,0 +1,106 @@
+{
+  "authority_id": "isle-of-anglesey",
+  "extracted_at": "2026-12-23T22:22:54.166629+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Marriage-and-civil-partnerships.aspx",
+      "final_url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Marriage-and-civil-partnerships.aspx",
+      "fetched_at": "2026-12-23T21:53:59.515397+00:00",
+      "relative_path": "isle-of-anglesey/2026-12-23/registration_service-en-residents-births-marriages-and-deaths-marriage-marriage-a-d267e9fd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "71700ab16a55d9a0de94e52de4be8c2f32b9670a1e18e9e05711fb1a46443ad3"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Council-approved-wedding-premises-at-Llangefni.aspx",
+      "final_url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Council-approved-wedding-premises-at-Llangefni.aspx",
+      "fetched_at": "2026-12-23T21:54:01.875606+00:00",
+      "relative_path": "isle-of-anglesey/2026-12-23/info_page-en-residents-births-marriages-and-deaths-marriage-council-ap-e7842236.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e09d3b5aafce3af1da6f5064671ba613dd09f316df4934b9eb2668af6ebc5216"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Council-approved-wedding-premises-at-Llangefni.aspx",
+      "source_snippet": "Registry Office\nThis room is used for small weddings and can hold a maximum of 6 people.",
+      "fetched_at": "2026-12-23T21:54:01.875606Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-anglesey-room-registry-office",
+      "authority_id": "isle-of-anglesey",
+      "room_name": "Registry Office",
+      "building_name": "Register Office, Llangefni",
+      "address": null,
+      "postcode": "LL77 7XA",
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "can hold a maximum of 6 people",
+      "capacity_includes": "people including 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Marriage/Council-approved-wedding-premises-at-Llangefni.aspx",
+      "source_snippet": "Ystafell Bryn Cefni suite (ceremony room)\nThis room can be used for larger weddings with a maximum limit of 42 people.\n38 guests (including witnesses)",
+      "fetched_at": "2026-12-23T21:54:01.875606Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "isle-of-anglesey-room-ystafell-bryn-cefni-suite-ceremony-room",
+      "authority_id": "isle-of-anglesey",
+      "room_name": "Ystafell Bryn Cefni suite (ceremony room)",
+      "building_name": "Ystafell Bryn Cefni, Business Park, Llangefni",
+      "address": null,
+      "postcode": "LL77 7XA",
+      "nearest_station": null,
+      "capacity_total": 42,
+      "capacity_source_snippet": "a maximum limit of 42 people",
+      "capacity_includes": "people (38 guests including witnesses)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}
