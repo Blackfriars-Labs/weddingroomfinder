@@ -1,0 +1,351 @@
+{
+  "authority_id": "reading",
+  "rooms": [
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/ceremonies/register-office-ceremony-room/",
+      "source_snippet": "The Ceremony Room can accommodate a maximum of\n47 people\n, including the couple, witnesses, photographer and all guests, in line with fire safety regulations.",
+      "fetched_at": "2026-12-23T19:04:12.019004Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-ceremony-room",
+      "authority_id": "reading",
+      "room_name": "Ceremony Room",
+      "building_name": "Reading Museum and Town Hall",
+      "address": "Blagrave Street, Reading",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 47,
+      "capacity_source_snippet": "47 people\n, including the couple, witnesses, photographer and all guests",
+      "capacity_includes": "people including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/ceremonies/register-office-ceremony-room/",
+      "source_snippet": "Also located in Reading Town Hall is The Forbury Room which offers a simple and intimate ceremony option for couples wishing to celebrate with a small number of guests.",
+      "fetched_at": "2026-12-23T19:04:12.019004Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-the-forbury-room",
+      "authority_id": "reading",
+      "room_name": "The Forbury Room",
+      "building_name": "Reading Museum and Town Hall",
+      "address": "Blagrave Street, Reading",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "Couple plus up to 4 guests",
+      "capacity_includes": "the couple plus up to 4 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Reading Register Office\tFee\nFirst Tuesday of the month only\t£62",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-reading-register-office",
+      "authority_id": "reading",
+      "room_name": "Reading Register Office",
+      "building_name": "Reading Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "first Tuesday of the month"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "First Tuesday of the month only\t£62",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-reading-register-office-first-tuesday-of-the-month-only-7587752b",
+      "room_id": "reading-room-reading-register-office",
+      "day_type": "First Tuesday of the month only",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Mondays only\t£120",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-the-forbury-room-mondays-only-e46f99ee",
+      "room_id": "reading-room-the-forbury-room",
+      "day_type": "Mondays only",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "120",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Monday to Thursday\t£248",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-ceremony-room-monday-to-thursday-9933acde",
+      "room_id": "reading-room-ceremony-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "248",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Friday to Saturday\t£336",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-ceremony-room-friday-to-saturday-8db3d71b",
+      "room_id": "reading-room-ceremony-room",
+      "day_type": "Friday to Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "336",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Sunday\t£572",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-room-ceremony-room-sunday-0e867996",
+      "room_id": "reading-room-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "572",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Ceremony booking deposit (paid at time of booking)*\t£56",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-booking-terms",
+      "authority_id": "reading",
+      "deposit_gbp_or_pct": "£56 non-refundable deposit (part of the ceremony fee)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "55",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Monday to Thursday\t£463",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-approved-venue-monday-to-thursday-9am-to-5pm-f9a00985",
+      "authority_id": "reading",
+      "day_type": "Monday to Thursday (9am to 5pm)",
+      "day_type_normalised": null,
+      "amount_gbp": "463",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Friday and Saturday\t£533",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-approved-venue-friday-and-saturday-9am-to-5pm-ad9f7cc8",
+      "authority_id": "reading",
+      "day_type": "Friday and Saturday (9am to 5pm)",
+      "day_type_normalised": null,
+      "amount_gbp": "533",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.reading.gov.uk/life-events/register-office-fees-and-charges/",
+      "source_snippet": "Sunday\t£575",
+      "fetched_at": "2026-12-23T19:04:14.127422Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:55.959160Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "reading-approved-venue-sunday-9am-to-5pm-ae337925",
+      "authority_id": "reading",
+      "day_type": "Sunday (9am to 5pm)",
+      "day_type_normalised": null,
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

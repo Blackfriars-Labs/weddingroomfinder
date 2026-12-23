@@ -1,0 +1,855 @@
+{
+  "authority_id": "cambridgeshire",
+  "rooms": [
+    {
+      "source_url": "https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/table-of-fees",
+      "source_snippet": "Attendance at the ceremony\nType of service\tFees\nAt the register office\t£62.00",
+      "fetched_at": "2026-12-23T19:25:23.901231Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-register-office-statutory-ceremony",
+      "authority_id": "cambridgeshire",
+      "room_name": "Register office statutory ceremony",
+      "building_name": "Cambridgeshire Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Only the couple and two witnesses are permitted to attend.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Tuesday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Council Ceremony Room - Mon to Thu",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room",
+      "authority_id": "cambridgeshire",
+      "room_name": "Council Ceremony Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Council Ceremony Room (Enhanced) - Mon to Thu",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "authority_id": "cambridgeshire",
+      "room_name": "Council Ceremony Room (enhanced ceremony)",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Orchard Ceremony Room",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-orchard-ceremony-room",
+      "authority_id": "cambridgeshire",
+      "room_name": "Orchard Ceremony Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/table-of-fees",
+      "source_snippet": "At the register office\t£62.00",
+      "fetched_at": "2026-12-23T19:25:23.901231Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-register-office-statutory-ceremony-register-office-5a6b28a9",
+      "room_id": "cambridgeshire-room-register-office-statutory-ceremony",
+      "day_type": "Register office",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £335",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-mon-to-thu-4573eaf2",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "335",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £480",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-fri-and-sat-2522b0e0",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £450",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-mon-to-thu-9a3f0ff9",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £600",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-fri-and-sat-95d81be9",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "600",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £265",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-orchard-ceremony-room-appointment-eaf5195d",
+      "room_id": "cambridgeshire-room-orchard-ceremony-room",
+      "day_type": "Appointment",
+      "day_type_normalised": null,
+      "amount_gbp": "265",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £62",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-register-office-statutory-ceremony-tuesdays-0f972592",
+      "room_id": "cambridgeshire-room-register-office-statutory-ceremony",
+      "day_type": "Tuesdays",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £355",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-mon-to-thu-6a2821cd",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £505",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-fri-and-sat-e9a1a700",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £475",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-mon-to-thu-23dc02d5",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £635",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-fri-and-sat-df85e7bc",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £280",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-orchard-ceremony-room-appointment-ce74f825",
+      "room_id": "cambridgeshire-room-orchard-ceremony-room",
+      "day_type": "Appointment",
+      "day_type_normalised": null,
+      "amount_gbp": "280",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £62",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-register-office-statutory-ceremony-tuesdays-01d4a3fa",
+      "room_id": "cambridgeshire-room-register-office-statutory-ceremony",
+      "day_type": "Tuesdays",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £360",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-mon-to-thu-ed713e70",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £515",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-fri-and-sat-4e9d084c",
+      "room_id": "cambridgeshire-room-council-ceremony-room",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "515",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £480",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-mon-to-thu-95eb74f9",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Mon to Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £645",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony-fri-and-sat-753f68d5",
+      "room_id": "cambridgeshire-room-council-ceremony-room-enhanced-ceremony",
+      "day_type": "Fri and Sat",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "645",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £285",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-orchard-ceremony-room-appointment-f20e781a",
+      "room_id": "cambridgeshire-room-orchard-ceremony-room",
+      "day_type": "Appointment",
+      "day_type_normalised": null,
+      "amount_gbp": "285",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for appointment £62",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-room-register-office-statutory-ceremony-tuesdays-030a0f5b",
+      "room_id": "cambridgeshire-room-register-office-statutory-ceremony",
+      "day_type": "Tuesdays",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes notices and the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "£50 after the initial 14 day booking period",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-booking-terms",
+      "authority_id": "cambridgeshire",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £755",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-mon-to-sat-3cf4f478",
+      "authority_id": "cambridgeshire",
+      "day_type": "Mon to Sat",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "755",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £890",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-sun-and-bank-holiday-79f1a83b",
+      "authority_id": "cambridgeshire",
+      "day_type": "Sun and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "890",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 26 - 31 March 27",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £795",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-mon-to-sat-80b1aeed",
+      "authority_id": "cambridgeshire",
+      "day_type": "Mon to Sat",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "795",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £940",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-sun-and-bank-holiday-b33d2827",
+      "authority_id": "cambridgeshire",
+      "day_type": "Sun and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "940",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 27 - 31 March 28",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £805",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-mon-to-sat-af7a3bfe",
+      "authority_id": "cambridgeshire",
+      "day_type": "Mon to Sat",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "805",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.cambridgeshireceremonies.co.uk/fees",
+      "source_snippet": "Fee for ceremony £955",
+      "fetched_at": "2026-12-23T19:25:28.155159Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:29.421031Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "cambridgeshire-approved-venue-sun-and-bank-holiday-8fa10d5f",
+      "authority_id": "cambridgeshire",
+      "day_type": "Sun and Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "955",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 28 - 31 March 29",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

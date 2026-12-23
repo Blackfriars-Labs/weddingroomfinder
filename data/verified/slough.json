@@ -1,0 +1,344 @@
+{
+  "authority_id": "slough",
+  "rooms": [
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships",
+      "source_snippet": "The room has a total capacity of 50. This includes:\nyour guests\nyour witnesses\nanyone you hire for photography and videography services.",
+      "fetched_at": "2026-12-23T19:25:55.849425Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room",
+      "authority_id": "slough",
+      "room_name": "Elizabeth Room",
+      "building_name": "Slough Register Office, The Curve",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The room has a total capacity of 50.",
+      "capacity_includes": "guests, witnesses and photographers",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Please contact us to check availability - £62. This is for the couple plus two witnesses.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-slough-register-office-statutory-ceremony",
+      "authority_id": "slough",
+      "room_name": "Slough Register Office (statutory ceremony)",
+      "building_name": "Slough Register Office, The Curve",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This is for the couple plus two witnesses.",
+      "capacity_includes": "the couple plus two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Monday to Thursday - £275.00.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-monday-to-thursday-506e5bd4",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "275.0",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Friday - £286.35.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-friday-69fd187c",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "286.35",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Saturday - £410.30.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-saturday-52d70540",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "410.3",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Sundays at register office - £654.20.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-sundays-at-register-office-898001be",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Sundays at register office",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "654.2",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Bank Holidays - £654.20.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-bank-holidays-a1f3fbef",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "654.2",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Monday-Friday after 5pm - £410.30.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-monday-friday-after-5pm-f5d626c7",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Monday-Friday after 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "410.3",
+      "time_band": "evening",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Saturday after 7pm - £654.20.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-elizabeth-room-saturday-after-7pm-1904de4c",
+      "room_id": "slough-room-elizabeth-room",
+      "day_type": "Saturday after 7pm",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "654.2",
+      "time_band": "evening",
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Please contact us to check availability - £62.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-room-slough-register-office-statutory-ceremony-by-availability-b712b82e",
+      "room_id": "slough-room-slough-register-office-statutory-ceremony",
+      "day_type": "By availability",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Saturdays at outside venues - £700.20.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-approved-venue-saturdays-at-outside-venues-5dfca236",
+      "authority_id": "slough",
+      "day_type": "Saturdays at outside venues",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "700.2",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.slough.gov.uk/marriage-civil-partnerships/register-office-weddings-civil-partnerships/2",
+      "source_snippet": "Sundays at outside venues - £916.20.",
+      "fetched_at": "2026-12-23T19:25:58.054932Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:57.943648Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "slough-approved-venue-sundays-at-outside-venues-bec844e4",
+      "authority_id": "slough",
+      "day_type": "Sundays at outside venues",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "916.2",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

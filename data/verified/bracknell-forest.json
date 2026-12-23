@@ -1,0 +1,552 @@
+{
+  "authority_id": "bracknell-forest",
+  "rooms": [
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "The Haversham Room\nSet within South Hill Park, the Haversham is Bracknell Forest’s large ceremonies’ room.",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room",
+      "authority_id": "bracknell-forest",
+      "room_name": "Haversham Room",
+      "building_name": "South Hill Park",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "The Ceremonies Room\nLocated at Time Square, the Ceremonies Room is suitable for up to 38 guests plus the couple.",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-ceremonies-room",
+      "authority_id": "bracknell-forest",
+      "room_name": "Ceremonies Room",
+      "building_name": "Time Square",
+      "address": "Market Street, Bracknell",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "suitable for up to 38 guests plus the couple",
+      "capacity_includes": "38 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": true,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Register office marriage or civil partnership signing\t£62",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-register-office-signing",
+      "authority_id": "bracknell-forest",
+      "room_name": "Register Office signing",
+      "building_name": "Time Square",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Thursday\t£729\t£750",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-monday-to-thursday-17327f0e",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "729",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Thursday\t£729\t£750",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-monday-to-thursday-d9d0a3ff",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "750",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Friday and Saturday\t£893\t£920",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-friday-and-saturday-effbcd84",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "893",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Friday and Saturday\t£893\t£920",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-friday-and-saturday-6a17133c",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "920",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Sunday and bank holidays\t£949\t£975",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-sunday-and-bank-holidays-528f7afb",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "949",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Sunday and bank holidays\t£949\t£975",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-haversham-room-sunday-and-bank-holidays-bb377f62",
+      "room_id": "bracknell-forest-room-haversham-room",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "975",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Friday\t£332\t£345",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-ceremonies-room-monday-to-friday-cfdd3922",
+      "room_id": "bracknell-forest-room-ceremonies-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "332",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Friday\t£332\t£345",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-ceremonies-room-monday-to-friday-138a11ee",
+      "room_id": "bracknell-forest-room-ceremonies-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": "room hire and registrars' attendance; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Register office marriage or civil partnership signing\t£62",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-room-register-office-signing-register-office-signing-3160a4ec",
+      "room_id": "bracknell-forest-room-register-office-signing",
+      "day_type": "Register office signing",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Cancellation or amendment fee\t£50",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-booking-terms",
+      "authority_id": "bracknell-forest",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "50",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Thursday\t£627\t£650",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-monday-to-thursday-faee42d7",
+      "authority_id": "bracknell-forest",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "627",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Monday to Thursday\t£627\t£650",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-monday-to-thursday-94710e65",
+      "authority_id": "bracknell-forest",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "650",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Friday and Saturday\t£765\t£790",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-friday-and-saturday-5f538d22",
+      "authority_id": "bracknell-forest",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "765",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Friday and Saturday\t£765\t£790",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-friday-and-saturday-351d41b8",
+      "authority_id": "bracknell-forest",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "790",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Sunday and bank holidays\t£826\t£855",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-sunday-and-bank-holidays-39ca3285",
+      "authority_id": "bracknell-forest",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "826",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Price from April 2026 to March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/weddings-and-civil-partnerships",
+      "source_snippet": "Sunday and bank holidays\t£826\t£855",
+      "fetched_at": "2026-12-23T18:57:33.896662Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:23.337629Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bracknell-forest-approved-venue-sunday-and-bank-holidays-e758ca75",
+      "authority_id": "bracknell-forest",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "855",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "Price from April 2027 to March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

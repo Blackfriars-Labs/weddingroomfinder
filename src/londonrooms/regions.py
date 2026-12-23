@@ -212,7 +212,53 @@ NORTH = Region(
     possessive="the North of England's",
 )
 
-REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS, NORTH)}
+#: The South East and East of England regions (ONS), as one site region. Each
+#: entry is a registration authority: a county or unitary council.
+SOUTH_EAST = Region(
+    id="south-east",
+    name="the South East and East",
+    authority_ids=frozenset(
+        {
+            # South East.
+            "bracknell-forest",
+            "brighton-and-hove",
+            "buckinghamshire",
+            "east-sussex",
+            "hampshire",
+            "isle-of-wight",
+            "kent",
+            "medway",
+            "milton-keynes",
+            "oxfordshire",
+            "portsmouth",
+            "reading",
+            "slough",
+            "southampton",
+            "surrey",
+            "west-berkshire",
+            "west-sussex",
+            "windsor-and-maidenhead",
+            "wokingham",
+            # East of England.
+            "bedford",
+            "cambridgeshire",
+            "central-bedfordshire",
+            "essex",
+            "hertfordshire",
+            "luton",
+            "norfolk",
+            "peterborough",
+            "southend-on-sea",
+            "suffolk",
+            "thurrock",
+        }
+    ),
+    map_centre=(51.75, 0.0, 7),
+    adjective="South East and East",
+    possessive="the South East and East's",
+)
+
+REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST)}
 
 #: Regions the live site publishes beside London. A region is added here on
 #: launch day; until then `londonrooms site build --region <id>` previews it.

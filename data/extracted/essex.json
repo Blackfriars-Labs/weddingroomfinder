@@ -1,0 +1,131 @@
+{
+  "authority_id": "essex",
+  "extracted_at": "2026-12-23T19:21:00.640925+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/book-and-pay-registrar",
+      "final_url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/book-registrar",
+      "fetched_at": "2026-12-23T18:58:16.818442+00:00",
+      "relative_path": "essex/2026-12-23/registration_service-births-ceremonies-and-deaths-get-married-or-form-civil-partn-154d5676.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2467c2fa048d7d193379c05c1ac1fdf60b66b57986b07e750cfd136d81ab231e"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/essex-register-office",
+      "final_url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/find-venue-your-ceremony/essex",
+      "fetched_at": "2026-12-23T18:58:19.108180+00:00",
+      "relative_path": "essex/2026-12-23/info_page-births-ceremonies-and-deaths-get-married-or-form-civil-partn-9bf5f8f0.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9a7c8e74d6d4496f0a8402a292678490bc51ef4927d0d1e955456b419391c856"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/find-venue-your-ceremony/essex",
+      "source_snippet": "The Essex Register Office in Chelmsford\noffers 'You Plus Two' marriage or civil partnership ceremonies. These are small ceremonies with just the couple, their two legal witnesses and the registrars.",
+      "fetched_at": "2026-12-23T18:58:19.108180Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "essex-room-essex-register-office-you-plus-two",
+      "authority_id": "essex",
+      "room_name": "Essex Register Office (You Plus Two)",
+      "building_name": "Essex Register Office, Chelmsford",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "just the couple, their two legal witnesses and the registrars",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Thursday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/find-venue-your-ceremony/essex",
+      "source_snippet": "It costs £62 to get married or form a civil partnership in the Essex Register Office.",
+      "fetched_at": "2026-12-23T18:58:19.108180Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "essex-room-essex-register-office-you-plus-two-mondays-and-thursdays-7f3943c3",
+      "room_id": "essex-room-essex-register-office-you-plus-two",
+      "day_type": "Mondays and Thursdays",
+      "day_type_normalised": [
+        "monday",
+        "thursday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.essex.gov.uk/births-ceremonies-and-deaths/get-married-or-form-civil-partnership/book-registrar",
+      "source_snippet": "There will be a £55 administration charge if you make any of the following changes to your ceremony:",
+      "fetched_at": "2026-12-23T18:58:16.818442Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "essex-booking-terms",
+      "authority_id": "essex",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "55",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "booking terms amendment fee: page states no validity date; recorded as valid from today's date (2026-12-23)",
+    "fee 'Mondays and Thursdays' for 'Essex Register Office (You Plus Two)': page states no validity date; recorded as valid from today's date (2026-12-23)"
+  ]
+}

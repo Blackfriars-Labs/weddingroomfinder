@@ -1,0 +1,633 @@
+{
+  "authority_id": "suffolk",
+  "rooms": [
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Capacity: 56 guests + couple.",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "authority_id": "suffolk",
+      "room_name": "Bury St Edmunds ceremony room",
+      "building_name": "Bury St Edmunds Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 58,
+      "capacity_source_snippet": "Capacity: 56 guests + couple.",
+      "capacity_includes": "56 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday to Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "Local authority rooms Ipswich, Stowmarket, Sudbury, Lowestoft and Woodbridge 1 April 2026 - 31 March 2029",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "authority_id": "suffolk",
+      "room_name": "Local authority ceremony room (Ipswich, Stowmarket, Sudbury, Lowestoft or Woodbridge)",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "Registrar attending a statutory marriage or Civil Partnership formation at a Register Office\t£62\t£62\t£62",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-register-office-statutory-ceremony",
+      "authority_id": "suffolk",
+      "room_name": "Register office statutory ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Traditional ceremony\t£440 Monday - Friday / £460 Saturday morning",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-monday-friday-cc4c8921",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Traditional ceremony\t£440 Monday - Friday / £460 Saturday morning",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-saturday-morning-33a59e70",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "460",
+      "time_band": "morning",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Afternoon ceremony (Saturday & Sunday only)\t£530",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-afternoon-ceremony-saturday-sunday-only-a2860003",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Afternoon ceremony (Saturday & Sunday only)",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "530",
+      "time_band": "afternoon",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Traditional ceremony\t£456 Monday - Thursday / £496 Friday and Saturday morning",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-monday-thursday-a08b043d",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "456",
+      "time_band": null,
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Traditional ceremony\t£456 Monday - Thursday / £496 Friday and Saturday morning",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-friday-and-saturday-morning-8f17dda9",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "496",
+      "time_band": "morning",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds",
+      "source_snippet": "Afternoon ceremony (Saturday & Sunday only)\t£546",
+      "fetched_at": "2026-12-23T19:04:32.743791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-bury-st-edmunds-ceremony-room-afternoon-ceremony-saturday-sunday-only-d96c86eb",
+      "room_id": "suffolk-room-bury-st-edmunds-ceremony-room",
+      "day_type": "Afternoon ceremony (Saturday & Sunday only)",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "546",
+      "time_band": "afternoon",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£410 Monday - Friday / £430 Saturday morning / £500 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-5f38fa8e-18bc3478",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£410 Monday - Friday / £430 Saturday morning / £500 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-44a8aeda-76ad3081",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "430",
+      "time_band": "morning",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£410 Monday - Friday / £430 Saturday morning / £500 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-5223086b-29f76951",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Saturday afternoon from 1pm and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "500",
+      "time_band": "afternoon",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£426 Monday - Thursday / £466 Friday and Saturday morning / £516 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-580826ce-6b5b5f95",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "426",
+      "time_band": null,
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£426 Monday - Thursday / £466 Friday and Saturday morning / £516 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-50fa700c-5ffe260d",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "466",
+      "time_band": "morning",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£426 Monday - Thursday / £466 Friday and Saturday morning / £516 Saturday afternoon from 1pm and Sunday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbrid-5223086b-7a95e99a",
+      "room_id": "suffolk-room-local-authority-ceremony-room-ipswich-stowmarket-sudbury-lowestoft-or-woodbridge",
+      "day_type": "Saturday afternoon from 1pm and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "516",
+      "time_band": "afternoon",
+      "includes": "room hire included; excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "Registrar attending a statutory marriage or Civil Partnership formation at a Register Office\t£62\t£62\t£62",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-room-register-office-statutory-ceremony-statutory-ceremony-be9b01f0",
+      "room_id": "suffolk-room-register-office-statutory-ceremony",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "Alteration to a ceremony date and/or time\t£52\t£54\t£56",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-booking-terms",
+      "authority_id": "suffolk",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "52",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£656 Monday - Friday\t£688 Monday - Thursday\t£750 Monday - Thursday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-approved-venue-monday-friday-32eccd7d",
+      "authority_id": "suffolk",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "656",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£690 Saturday\t£728 Friday & Saturday\t£800 Friday & Saturday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-approved-venue-saturday-16043dff",
+      "authority_id": "suffolk",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "690",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£770 Sunday, Bank Holiday & all days after 5pm\t£778 Sunday, Bank Holiday & all days after 5pm",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-approved-venue-sunday-bank-holiday-all-days-after-5pm-5c205082",
+      "authority_id": "suffolk",
+      "day_type": "Sunday, Bank Holiday & all days after 5pm",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "770",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 - 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£656 Monday - Friday\t£688 Monday - Thursday\t£750 Monday - Thursday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-approved-venue-monday-thursday-c26975ec",
+      "authority_id": "suffolk",
+      "day_type": "Monday - Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "688",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.suffolk.gov.uk/births-deaths-and-ceremonies/fees-paid-to-suffolk-registration-service",
+      "source_snippet": "£690 Saturday\t£728 Friday & Saturday\t£800 Friday & Saturday",
+      "fetched_at": "2026-12-23T19:04:34.929244Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:03.928030Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "suffolk-approved-venue-friday-saturday-f631e68a",
+      "authority_id": "suffolk",
+      "day_type": "Friday & Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "728",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 - 31 March 2028",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,0 +1,1568 @@
+{
+  "authority_id": "brighton-and-hove",
+  "extracted_at": "2026-12-23T19:30:47.254741+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.brighton-hove.gov.uk/births-deaths-marriages-civil-partnership-and-citizenship/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies",
+      "final_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies",
+      "fetched_at": "2026-12-23T19:25:03.239654+00:00",
+      "relative_path": "brighton-and-hove/2026-12-23/registration_service-births-deaths-marriages-civil-partnership-and-citizenship-ce-5e1e0182.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4fc92b088270fa2be4dccff40874dbd417dfaac8849bc32422999af122b5e1e9"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "final_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "fetched_at": "2026-12-23T19:25:05.916178+00:00",
+      "relative_path": "brighton-and-hove/2026-12-23/fees_page-ceremonies-and-approved-venues-fees-and-cancellations-ceremo-896249ff.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1262b09f0d529c538f80be1f9e5432a7d9c1814bf5ff8d2a02bce3f2a66e5d2e"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Regency Suite fees apply to the Regency Room, Fitzherbert Room and the Floral Room. Ceremonies are on the hour.",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite",
+      "authority_id": "brighton-and-hove",
+      "room_name": "Regency Suite",
+      "building_name": "Brighton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Council Chamber",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber",
+      "authority_id": "brighton-and-hove",
+      "room_name": "Council Chamber",
+      "building_name": "Brighton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Mayor's Parlour",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour",
+      "authority_id": "brighton-and-hove",
+      "room_name": "Mayor's Parlour",
+      "building_name": "Brighton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "The Bijou Ceremony is a simple 30-minute ceremony offered at a reduced fee. Available exclusively in the Floral Room on selected dates",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-floral-room-bijou-ceremony",
+      "authority_id": "brighton-and-hove",
+      "room_name": "Floral Room (Bijou ceremony)",
+      "building_name": "Brighton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "selected dates"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£350\t£380\t£400",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-monday-to-thursday-6c695eae",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "350.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£350\t£380\t£400",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-monday-to-thursday-d749c8f9",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "380.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£350\t£380\t£400",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-monday-to-thursday-6938ff1f",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "400.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£445\t£480\t£505",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-friday-7240905e",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "445.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£445\t£480\t£505",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-friday-0496896e",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "480.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£445\t£480\t£505",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-friday-4e59eaa6",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "505.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£605\t£640\t£690",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-weekend-0905e69f",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "605.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£605\t£640\t£690",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-weekend-49ae616d",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "640.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£605\t£640\t£690",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-weekend-6945fdf6",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "690.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£765\t£805\t£865",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-bank-holiday-61f997d9",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "765.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£765\t£805\t£865",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-bank-holiday-13dfe928",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "805.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£765\t£805\t£865",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-regency-suite-bank-holiday-db1631f8",
+      "room_id": "brighton-and-hove-room-regency-suite",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "865.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£770\t£810\t£850",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-monday-to-thursday-d39632a8",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "770.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£770\t£810\t£850",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-monday-to-thursday-4d037ceb",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "810.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£770\t£810\t£850",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-monday-to-thursday-bc3e1e59",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "850.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£815\t£850\t£895",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-friday-fc1e428e",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "815.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£815\t£850\t£895",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-friday-c65ab123",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "850.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£815\t£850\t£895",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-friday-50f02819",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "895.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£905\t£940\t£1,010",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-weekend-23699005",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "905.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£905\t£940\t£1,010",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-weekend-b1553772",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "940.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£905\t£940\t£1,010",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-weekend-d0b928e4",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "1010.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,020\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-bank-holiday-30def04c",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1020.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,020\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-bank-holiday-d165d9d7",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1040.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,020\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-council-chamber-bank-holiday-5160368b",
+      "room_id": "brighton-and-hove-room-council-chamber",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1120.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£500\t£530\t£565",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-monday-to-thursday-e84616bd",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "500.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£500\t£530\t£565",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-monday-to-thursday-96a51475",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "530.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£500\t£530\t£565",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-monday-to-thursday-c38c8d1b",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "565.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£600\t£600\t£670",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-friday-653f7dad",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "600.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£600\t£600\t£670",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-friday-060476fd",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "600.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£600\t£600\t£670",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-friday-e4192ad4",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "670.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£850\t£855\t£920",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-weekend-d85d8222",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "850.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£850\t£855\t£920",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-weekend-91ab3ffa",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "855.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£850\t£855\t£920",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-weekend-3a40af27",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "920.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,035\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-bank-holiday-80d0ebde",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1035.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,035\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-bank-holiday-891a7e5d",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1040.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£1,035\t£1,040\t£1,120",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-mayor-s-parlour-bank-holiday-a97da202",
+      "room_id": "brighton-and-hove-room-mayor-s-parlour",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1120.0",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Floral Bijou\t£195\t£215\t£250",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-floral-room-bijou-ceremony-selected-dates-749291e5",
+      "room_id": "brighton-and-hove-room-floral-room-bijou-ceremony",
+      "day_type": "Selected dates",
+      "day_type_normalised": null,
+      "amount_gbp": "195",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Floral Bijou\t£195\t£215\t£250",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-floral-room-bijou-ceremony-selected-dates-d2940832",
+      "room_id": "brighton-and-hove-room-floral-room-bijou-ceremony",
+      "day_type": "Selected dates",
+      "day_type_normalised": null,
+      "amount_gbp": "215",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Floral Bijou\t£195\t£215\t£250",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-room-floral-room-bijou-ceremony-selected-dates-041970e9",
+      "room_id": "brighton-and-hove-room-floral-room-bijou-ceremony",
+      "day_type": "Selected dates",
+      "day_type_normalised": null,
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": "your ceremony room, your registrars, 2 statutory certificates, a celebratory certificate and the non-refundable booking fee (£175; £200 from 1 April 2028)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Ceremony administration fee - Non-refundable booking fee deducted from your refund in the event of cancellation\t£175\t£175\t£200",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-booking-terms",
+      "authority_id": "brighton-and-hove",
+      "deposit_gbp_or_pct": "£175 non-refundable booking fee, included in the ceremony fee (£200 from 1 April 2028)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£675\t£705\t£740",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-monday-to-thursday-4f0e5634",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "675",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£675\t£705\t£740",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-monday-to-thursday-1f7f6dec",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "705",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Monday to Thursday\t£675\t£705\t£740",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-monday-to-thursday-b183306c",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "740",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£735\t£760\t£800",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-friday-9be817bc",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "735",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£735\t£760\t£800",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-friday-5ffa3b80",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "760",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Friday\t£735\t£760\t£800",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-friday-91fc62ee",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£765\t£800\t£860",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-weekend-3bcfad85",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "765",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£765\t£800\t£860",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-weekend-843a6ba8",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "800",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Weekend\t£765\t£800\t£860",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-weekend-30895f04",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Weekend",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "860",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£835\t£865\t£930",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-bank-holiday-0d62cec2",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "835",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "1 April 2026 to 31 March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£835\t£865\t£930",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-bank-holiday-46f3abc2",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "865",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "1 April 2027 to 31 March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/fees-and-cancellations-ceremonies/fees-marriage-and-civil-partnership-ceremonies",
+      "source_snippet": "Bank Holiday\t£835\t£865\t£930",
+      "fetched_at": "2026-12-23T19:25:05.916178Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "brighton-and-hove-approved-venue-bank-holiday-8d4bee36",
+      "authority_id": "brighton-and-hove",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "930",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "1 April 2028 to 31 March 2029",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

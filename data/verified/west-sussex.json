@@ -1,0 +1,1559 @@
+{
+  "authority_id": "west-sussex",
+  "rooms": [
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/west-sussex-register-office/",
+      "source_snippet": "Registrations take place in the statutory Register office in Crawley on the first Tuesday of each month.",
+      "fetched_at": "2026-12-23T19:26:10.268491Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-west-sussex-register-office-statutory",
+      "authority_id": "west-sussex",
+      "room_name": "West Sussex Register Office (statutory)",
+      "building_name": "West Sussex Register Office, Crawley",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "There is no option for guests to be present.",
+      "capacity_includes": "the couple and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "first Tuesday of each month"
+      ],
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Thursdays, Fridays and Saturdays.",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Balcony Room",
+      "building_name": "West Sussex Register Office, Crawley",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 28,
+      "capacity_source_snippet": "Capacity\n26",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-henshall-ceremony-suite/",
+      "source_snippet": "Thursdays, Fridays and Saturdays subject to availability.",
+      "fetched_at": "2026-12-23T19:26:14.280874Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-henshall-ceremony-suite",
+      "authority_id": "west-sussex",
+      "room_name": "The Henshall Ceremony Suite",
+      "building_name": "West Sussex Register Office, Crawley",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "Capacity\n60",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Wednesdays, Thursdays, Fridays and Saturdays subject to availability.",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Chairman's Room",
+      "building_name": "Park House, Horsham",
+      "address": "Park House, North Street, Horsham",
+      "postcode": "RH12 1RL",
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Capacity\n8",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Thursdays, Fridays and Saturdays subject to availability.",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Drawing Room",
+      "building_name": "Park House, Horsham",
+      "address": "Park House, North Street, Horsham",
+      "postcode": "RH12 1RL",
+      "nearest_station": null,
+      "capacity_total": 32,
+      "capacity_source_snippet": "Capacity\n30",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-library-ceremony-room/",
+      "source_snippet": "Saturdays, subject to availability.",
+      "fetched_at": "2026-12-23T19:26:20.283716Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-library-ceremony-room",
+      "authority_id": "west-sussex",
+      "room_name": "Worthing Library Ceremony Room",
+      "building_name": "Worthing Library",
+      "address": "Worthing Library, Richmond Road, Worthing",
+      "postcode": "BN11 1HD",
+      "nearest_station": null,
+      "capacity_total": 32,
+      "capacity_source_snippet": "Capacity\n30",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-library-small-ceremony-room/",
+      "source_snippet": "Mondays, subject to availability.",
+      "fetched_at": "2026-12-23T19:26:22.295361Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-library-small-ceremony-room",
+      "authority_id": "west-sussex",
+      "room_name": "Worthing Library Small Ceremony Room",
+      "building_name": "Worthing Library",
+      "address": "Worthing Library, Richmond Road, Worthing",
+      "postcode": "BN11 1HD",
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "Capacity\n4",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-town-hall-partnership-room/",
+      "source_snippet": "Selected Fridays subject to availability.",
+      "fetched_at": "2026-12-23T19:26:24.297895Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-town-hall-partnership-room",
+      "authority_id": "west-sussex",
+      "room_name": "Worthing Town Hall Partnership Room",
+      "building_name": "Worthing Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 52,
+      "capacity_source_snippet": "Capacity\n50",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-cowdray-room/",
+      "source_snippet": "Thursdays: 10am to 6pm",
+      "fetched_at": "2026-12-23T19:26:26.304523Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-cowdray-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Cowdray Room",
+      "building_name": "Edes House, Chichester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "Capacity\n4",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-richmond-room/",
+      "source_snippet": "Thursdays, Fridays and Saturdays: 10am to 6pm.",
+      "fetched_at": "2026-12-23T19:26:28.314390Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-richmond-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Richmond Room",
+      "building_name": "Edes House, Chichester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 62,
+      "capacity_source_snippet": "Capacity\n60",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Saturdays: 10am to 6pm",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Warnham Room",
+      "building_name": "Edes House, Chichester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 16,
+      "capacity_source_snippet": "Capacity\n14",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-norfolk-room/",
+      "source_snippet": "Thursdays, Fridays and Saturdays: 10am to 6pm.",
+      "fetched_at": "2026-12-23T19:26:32.313642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-norfolk-room",
+      "authority_id": "west-sussex",
+      "room_name": "The Norfolk Room",
+      "building_name": "Edes House, Chichester",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 34,
+      "capacity_source_snippet": "Capacity\n32",
+      "capacity_includes": "guests (adults, babies and children), plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/west-sussex-register-office/",
+      "source_snippet": "£74.50 (£62 statutory fee, plus one certificate at £12.50)",
+      "fetched_at": "2026-12-23T19:26:10.268491Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-west-sussex-register-office-statutory-first-tuesday-of-each-month-2a623ffa",
+      "room_id": "west-sussex-room-west-sussex-register-office-statutory",
+      "day_type": "First Tuesday of each month",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes the certificate (£12.50)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Tuesday pm - £239",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room-tuesday-pm-99666790",
+      "room_id": "west-sussex-room-the-balcony-room",
+      "day_type": "Tuesday pm",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "239.0",
+      "time_band": "afternoon",
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Thursday - £315",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room-thursday-6efc0f4e",
+      "room_id": "west-sussex-room-the-balcony-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "315.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Friday - £396",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room-friday-29b90153",
+      "room_id": "west-sussex-room-the-balcony-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "396.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Saturday - £453",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room-saturday-53d1f7d3",
+      "room_id": "west-sussex-room-the-balcony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "453.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-balcony-room/",
+      "source_snippet": "Bank holiday - £554",
+      "fetched_at": "2026-12-23T19:26:12.267441Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-balcony-room-bank-holiday-2d987a11",
+      "room_id": "west-sussex-room-the-balcony-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "554.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-henshall-ceremony-suite/",
+      "source_snippet": "Thursday - £370",
+      "fetched_at": "2026-12-23T19:26:14.280874Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-henshall-ceremony-suite-thursday-63862aaa",
+      "room_id": "west-sussex-room-the-henshall-ceremony-suite",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "370.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-henshall-ceremony-suite/",
+      "source_snippet": "Friday - £443",
+      "fetched_at": "2026-12-23T19:26:14.280874Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-henshall-ceremony-suite-friday-741619a9",
+      "room_id": "west-sussex-room-the-henshall-ceremony-suite",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "443.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-henshall-ceremony-suite/",
+      "source_snippet": "Saturday - £517",
+      "fetched_at": "2026-12-23T19:26:14.280874Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-henshall-ceremony-suite-saturday-450b59bb",
+      "room_id": "west-sussex-room-the-henshall-ceremony-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "517.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-henshall-ceremony-suite/",
+      "source_snippet": "Bank holiday - £664",
+      "fetched_at": "2026-12-23T19:26:14.280874Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-henshall-ceremony-suite-bank-holiday-885c7f89",
+      "room_id": "west-sussex-room-the-henshall-ceremony-suite",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "664.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Wednesday - £370",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room-wednesday-aaa7f847",
+      "room_id": "west-sussex-room-the-chairman-s-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "370.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Thursday - £370",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room-thursday-e3acb12b",
+      "room_id": "west-sussex-room-the-chairman-s-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "370.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Friday - £433",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room-friday-e4f0670e",
+      "room_id": "west-sussex-room-the-chairman-s-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "433.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Saturday - £517",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room-saturday-724d3e23",
+      "room_id": "west-sussex-room-the-chairman-s-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "517.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-chairmans-room/",
+      "source_snippet": "Bank holiday - £664",
+      "fetched_at": "2026-12-23T19:26:16.278446Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-chairman-s-room-bank-holiday-2b9b3a7f",
+      "room_id": "west-sussex-room-the-chairman-s-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "664.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Wednesday - £566",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room-wednesday-38d3f8ae",
+      "room_id": "west-sussex-room-the-drawing-room",
+      "day_type": "Wednesday",
+      "day_type_normalised": [
+        "wednesday"
+      ],
+      "amount_gbp": "566.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Thursday - £591",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room-thursday-8766add1",
+      "room_id": "west-sussex-room-the-drawing-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "591.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Friday - £653",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room-friday-3bf1d5e2",
+      "room_id": "west-sussex-room-the-drawing-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "653.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Saturday - £791",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room-saturday-c128d91c",
+      "room_id": "west-sussex-room-the-drawing-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "791.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/the-drawing-room/",
+      "source_snippet": "Bank holiday - £868",
+      "fetched_at": "2026-12-23T19:26:18.279791Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-drawing-room-bank-holiday-0e574f54",
+      "room_id": "west-sussex-room-the-drawing-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "868.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-library-ceremony-room/",
+      "source_snippet": "Saturday - £517",
+      "fetched_at": "2026-12-23T19:26:20.283716Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-library-ceremony-room-saturday-f343b01b",
+      "room_id": "west-sussex-room-worthing-library-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "517.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-library-small-ceremony-room/",
+      "source_snippet": "Mondays - £194.50",
+      "fetched_at": "2026-12-23T19:26:22.295361Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-library-small-ceremony-room-mondays-197be01e",
+      "room_id": "west-sussex-room-worthing-library-small-ceremony-room",
+      "day_type": "Mondays",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "194.5",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/venue-finder/west-sussex-ceremony-rooms/worthing-town-hall-partnership-room/",
+      "source_snippet": "Friday - £723",
+      "fetched_at": "2026-12-23T19:26:24.297895Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-worthing-town-hall-partnership-room-friday-1caa8b42",
+      "room_id": "west-sussex-room-worthing-town-hall-partnership-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "723.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-cowdray-room/",
+      "source_snippet": "Tie the knot Tuesday - £370",
+      "fetched_at": "2026-12-23T19:26:26.304523Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-cowdray-room-tie-the-knot-tuesday-067310c8",
+      "room_id": "west-sussex-room-the-cowdray-room",
+      "day_type": "Tie the knot Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "370.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-cowdray-room/",
+      "source_snippet": "Thursday - £370",
+      "fetched_at": "2026-12-23T19:26:26.304523Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-cowdray-room-thursday-15034a32",
+      "room_id": "west-sussex-room-the-cowdray-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "370.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-cowdray-room/",
+      "source_snippet": "Friday - £443",
+      "fetched_at": "2026-12-23T19:26:26.304523Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-cowdray-room-friday-8317364a",
+      "room_id": "west-sussex-room-the-cowdray-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "443.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-cowdray-room/",
+      "source_snippet": "Bank holiday - £664",
+      "fetched_at": "2026-12-23T19:26:26.304523Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-cowdray-room-bank-holiday-3b307fb7",
+      "room_id": "west-sussex-room-the-cowdray-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "664.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-richmond-room/",
+      "source_snippet": "Thursday - £982",
+      "fetched_at": "2026-12-23T19:26:28.314390Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-richmond-room-thursday-c8cf098f",
+      "room_id": "west-sussex-room-the-richmond-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "982.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-richmond-room/",
+      "source_snippet": "Friday - £1,044",
+      "fetched_at": "2026-12-23T19:26:28.314390Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-richmond-room-friday-44dc080e",
+      "room_id": "west-sussex-room-the-richmond-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "1044.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-richmond-room/",
+      "source_snippet": "Saturday - £1,139",
+      "fetched_at": "2026-12-23T19:26:28.314390Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-richmond-room-saturday-27ad89d6",
+      "room_id": "west-sussex-room-the-richmond-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1139.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-richmond-room/",
+      "source_snippet": "Bank holiday - £1,233",
+      "fetched_at": "2026-12-23T19:26:28.314390Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-richmond-room-bank-holiday-cdd99a5b",
+      "room_id": "west-sussex-room-the-richmond-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1233.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Tuesday - £591",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room-tuesday-771eb7b4",
+      "room_id": "west-sussex-room-the-warnham-room",
+      "day_type": "Tuesday",
+      "day_type_normalised": [
+        "tuesday"
+      ],
+      "amount_gbp": "591.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Thursday - £591",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room-thursday-13167f3f",
+      "room_id": "west-sussex-room-the-warnham-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "591.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Friday - £653",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room-friday-d7f9516b",
+      "room_id": "west-sussex-room-the-warnham-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "653.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Saturday - £791",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room-saturday-c62d7209",
+      "room_id": "west-sussex-room-the-warnham-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "791.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-warnham-room/",
+      "source_snippet": "Bank holiday - £868",
+      "fetched_at": "2026-12-23T19:26:30.313130Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-warnham-room-bank-holiday-5954db0c",
+      "room_id": "west-sussex-room-the-warnham-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "868.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-norfolk-room/",
+      "source_snippet": "Thursday - £822",
+      "fetched_at": "2026-12-23T19:26:32.313642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-norfolk-room-thursday-11baa094",
+      "room_id": "west-sussex-room-the-norfolk-room",
+      "day_type": "Thursday",
+      "day_type_normalised": [
+        "thursday"
+      ],
+      "amount_gbp": "822.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-norfolk-room/",
+      "source_snippet": "Friday - £881",
+      "fetched_at": "2026-12-23T19:26:32.313642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-norfolk-room-friday-f16e9e0f",
+      "room_id": "west-sussex-room-the-norfolk-room",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "881.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-norfolk-room/",
+      "source_snippet": "Saturday - £991",
+      "fetched_at": "2026-12-23T19:26:32.313642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-norfolk-room-saturday-439bd8b3",
+      "room_id": "west-sussex-room-the-norfolk-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "991.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/leisure-recreation-and-community/events-activities-and-venues/venues-and-locations/edes-house/ceremonies-at-edes-house/ceremonies-in-the-norfolk-room/",
+      "source_snippet": "Bank holiday - £1,074",
+      "fetched_at": "2026-12-23T19:26:32.313642Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-room-the-norfolk-room-bank-holiday-78e72c92",
+      "room_id": "west-sussex-room-the-norfolk-room",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "1074.0",
+      "time_band": null,
+      "includes": "registrar attendance and certificates",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/",
+      "source_snippet": "Monday to Thursday - £591",
+      "fetched_at": "2026-12-23T19:26:06.188017Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-approved-venue-monday-to-thursday-bb78066e",
+      "authority_id": "west-sussex",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "591",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/",
+      "source_snippet": "Friday - £653",
+      "fetched_at": "2026-12-23T19:26:06.188017Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-approved-venue-friday-d341755b",
+      "authority_id": "west-sussex",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "653",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/",
+      "source_snippet": "Saturday or Sunday - £791",
+      "fetched_at": "2026-12-23T19:26:06.188017Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-approved-venue-saturday-or-sunday-b9ac326c",
+      "authority_id": "west-sussex",
+      "day_type": "Saturday or Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "791",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-booking-fees/",
+      "source_snippet": "Bank holiday - £868",
+      "fetched_at": "2026-12-23T19:26:06.188017Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:13:11.956523Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-sussex-approved-venue-bank-holiday-ad987337",
+      "authority_id": "west-sussex",
+      "day_type": "Bank holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "868",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

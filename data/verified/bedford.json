@@ -1,0 +1,239 @@
+{
+  "authority_id": "bedford",
+  "rooms": [
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Statutory fee ceremony / formation (Bedford Register Office): £62.",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-room-bedford-register-office-statutory-ceremony",
+      "authority_id": "bedford",
+      "room_name": "Bedford Register Office statutory ceremony",
+      "building_name": "Bedford Register Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Old Town Hall\nSaturday: £437.20",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-room-old-town-hall",
+      "authority_id": "bedford",
+      "room_name": "Old Town Hall",
+      "building_name": "Old Town Hall, Bedford",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Saturday"
+      ],
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Statutory fee ceremony / formation (Bedford Register Office): £62.",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-room-bedford-register-office-statutory-ceremony-statutory-ceremony-91c8cf77",
+      "room_id": "bedford-room-bedford-register-office-statutory-ceremony",
+      "day_type": "Statutory ceremony",
+      "day_type_normalised": null,
+      "amount_gbp": "62",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Old Town Hall\nSaturday: £437.20",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-room-old-town-hall-saturday-90757b83",
+      "room_id": "bedford-room-old-town-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "437.2",
+      "time_band": null,
+      "includes": "excludes certificates (£12.50 each)",
+      "certificate_fee_gbp": "12.5",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "2027 fees for marriages and civil partnerships",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Monday to Thursday: £639.10",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-approved-venue-monday-to-thursday-5c02e555",
+      "authority_id": "bedford",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "639.1",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "2027 fees for marriages and civil partnerships",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Friday and Saturday: £759.15",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-approved-venue-friday-and-saturday-2ef089db",
+      "authority_id": "bedford",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "759.15",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "2027 fees for marriages and civil partnerships",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Sunday: £902.90",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-approved-venue-sunday-f843ea08",
+      "authority_id": "bedford",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "902.9",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "2027 fees for marriages and civil partnerships",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.bedford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/how-much-will-it-cost",
+      "source_snippet": "Bank Holiday: £945.65",
+      "fetched_at": "2026-12-23T18:57:29.840421Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T20:12:21.325318Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "bedford-approved-venue-bank-holiday-a3bbfd6f",
+      "authority_id": "bedford",
+      "day_type": "Bank Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "945.65",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-12-31",
+      "validity_text": "2027 fees for marriages and civil partnerships",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
