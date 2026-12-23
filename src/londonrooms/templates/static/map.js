@@ -6,8 +6,9 @@
   if (!container || !dataEl || typeof L === "undefined") return;
 
   var sites = JSON.parse(dataEl.textContent || "[]");
-  // Pages under map/ link back up one level to rooms/ and authorities/.
-  var ROOT = "..";
+  // Links to rooms/ and authorities/ start from the site root: one level up
+  // from London's map/, or as the page says (a region's map sits deeper).
+  var ROOT = container.getAttribute("data-root") || "..";
 
   // Quarter-step zooms let the first view fit the region snugly instead
   // of jumping out to a whole zoom level (Oxford to Canterbury).

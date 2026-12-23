@@ -117,6 +117,10 @@ WEST_MIDLANDS = Region(
 
 REGIONS: dict[str, Region] = {region.id: region for region in (LONDON, WEST_MIDLANDS)}
 
+#: Regions the live site publishes beside London. A region is added here on
+#: launch day; until then `londonrooms site build --region <id>` previews it.
+LIVE_EXTRA_REGIONS: tuple[str, ...] = ()
+
 
 def region_of_authority(authority_id: str) -> Region | None:
     """The region whose list names this authority, if any."""

@@ -1,6 +1,6 @@
 {
   "authority_id": "birmingham",
-  "extracted_at": "2026-12-22T20:14:04.610727+00:00",
+  "extracted_at": "2026-12-23T10:37:42.916143+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -150,10 +150,18 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "birmingham-room-statutory-ceremony-fee-3886510c",
+      "id": "birmingham-room-statutory-ceremony-every-day-assumed-the-page-gives-one-fee-dc3a56d3",
       "room_id": "birmingham-room-statutory-ceremony",
-      "day_type": null,
-      "day_type_normalised": null,
+      "day_type": "Every day (assumed: the page gives one fee)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
       "amount_gbp": "62",
       "time_band": null,
       "includes": "Certificate and postage not included",
@@ -174,13 +182,46 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "birmingham-room-ceremony-suite-from-150-to-487-50-c3a0f077",
+      "id": "birmingham-room-ceremony-suite-monday-to-thursday-assumed-664ed5fd",
       "room_id": "birmingham-room-ceremony-suite",
-      "day_type": "from £150 to £487.50",
-      "day_type_normalised": null,
+      "day_type": "Monday to Thursday (assumed)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
       "amount_gbp": "150",
       "time_band": null,
-      "includes": "Lowest price of the published range for a ceremony in the ceremony suite; the page does not say which room or day it applies to",
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": null,
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Ceremony fees at Birmingham Register Office, 1 April 2026 to 31 March 2027 ... Ceremony in ceremony suite from £150 to £487.50",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "birmingham-room-ceremony-suite-friday-to-sunday-assumed-6109d2e4",
+      "room_id": "birmingham-room-ceremony-suite",
+      "day_type": "Friday to Sunday (assumed)",
+      "day_type_normalised": [
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "487.50",
+      "time_band": null,
+      "includes": null,
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
@@ -291,7 +332,5 @@
       "validity_text": null,
       "validity_basis": "as_verified"
     }
-  ],
-  "room_facts": [],
-  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
+  ]
 }

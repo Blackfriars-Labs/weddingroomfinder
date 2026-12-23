@@ -1287,3 +1287,87 @@ def test_another_regions_councils_stay_off_the_london_site(
     for page in out_dir.rglob("*.html"):
         assert "Birmingham" not in page.read_text(encoding="utf-8"), page
     assert not (out_dir / "authorities" / "birmingham").exists()
+
+
+def _with_birmingham(verified_dir: Path, authority: Authority) -> Registry:
+    birmingham = Authority.model_validate(
+        {"id": "birmingham", "name": "Birmingham City Council", "region": "west-midlands"}
+    )
+    source = verified_dir / f"{AUTHORITY_ID}.json"
+    (verified_dir / "birmingham.json").write_text(
+        source.read_text(encoding="utf-8").replace(AUTHORITY_ID, "birmingham"), encoding="utf-8"
+    )
+    return Registry([authority, birmingham])
+
+
+def test_an_extra_region_gets_its_own_home_map_and_guides(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    import re
+
+    from londonrooms.regions import WEST_MIDLANDS
+
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir,
+        _with_birmingham(verified_dir, authority),
+        out_dir,
+        site_url="https://example.org",
+        extra_regions=(WEST_MIDLANDS,),
+    )
+
+    home = (out_dir / "west-midlands" / "index.html").read_text(encoding="utf-8")
+    assert '<html lang="en" data-region="the West Midlands">' in home
+    assert "West Midlands register office rooms, compared" in home
+    assert 'href="https://example.org/west-midlands/"' in home  # canonical
+    assert (out_dir / "west-midlands" / "map" / "index.html").exists()
+    assert (out_dir / "west-midlands" / "guides" / "index.html").exists()
+    # Council and room pages sit beside London's, and name their own region.
+    council = (out_dir / "authorities" / "birmingham" / "index.html").read_text(encoding="utf-8")
+    assert "London" not in council
+    assert 'href="../../west-midlands/map/"' in council
+    # London's home page is unchanged by the extra region.
+    london = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "Birmingham" not in london
+    # Every local link on every page leads to a file that was written.
+    for page in out_dir.rglob("*.html"):
+        for link in re.findall(r'(?:href|src)="([^"#?]*)', page.read_text(encoding="utf-8")):
+            if link and not link.startswith(("http", "mailto:", "tel:", "data:", "/")):
+                assert (page.parent / link).resolve().exists(), (page, link)
+    sitemap = (out_dir / "sitemap.xml").read_text(encoding="utf-8")
+    assert "https://example.org/west-midlands/map/" in sitemap
+    assert "https://example.org/authorities/birmingham/" in sitemap
+
+
+def test_a_region_left_out_of_the_build_is_taken_off_the_site(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    from londonrooms.regions import WEST_MIDLANDS
+
+    registry = _with_birmingham(verified_dir, authority)
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir, extra_regions=(WEST_MIDLANDS,))
+    assert (out_dir / "west-midlands").is_dir()
+
+    build_site(verified_dir, registry, out_dir)
+    assert not (out_dir / "west-midlands").exists()
+    assert not (out_dir / "authorities" / "birmingham").exists()
+
+
+def test_the_room_page_shows_its_approved_note_above_the_fees(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    from londonrooms.fee_notes import FeeNote
+
+    note = FeeNote(
+        room_id="example-borough-oak-room",
+        note="We assume this fee applies every day.",
+        approved_by="Project owner",
+        approved_at=datetime(2026, 12, 23).date(),
+    )
+    build_site(verified_dir, registry, out_dir, fee_notes=[note])
+
+    page = (out_dir / "rooms" / "example-borough-oak-room" / "index.html").read_text("utf-8")
+    assert "How we read these fees.</strong> We assume this fee applies every day." in page
+    assert page.index("fee-reading") < page.index('class="data fees"')

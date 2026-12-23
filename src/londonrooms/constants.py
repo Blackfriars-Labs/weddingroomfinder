@@ -18,9 +18,10 @@ GOV_UK_FROM_ABROAD_URL = (
 #: GOV.UK pages above. Re-check them and update this when revising the guide.
 GUIDE_CHECKED_ON = "18 December 2026"
 
-#: Shown on every published page.
-SITE_DISCLAIMER = (
-    "This is an independent comparison of information published by London "
+#: Shown on every published page; ``{councils}`` names the page's region.
+SITE_DISCLAIMER_TEMPLATE = (
+    "This is an independent comparison of information published by {councils} "
     "councils. Always confirm details with the council before booking. "
     "Nothing here is legal advice."
 )
+SITE_DISCLAIMER = SITE_DISCLAIMER_TEMPLATE.format(councils="London")
