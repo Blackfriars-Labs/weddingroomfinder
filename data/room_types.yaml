@@ -3042,3 +3042,43 @@ rooms:
   reason: The council describes it as a simple/statutory ceremony room.
   approved_by: Project owner
   approved_at: '2026-12-23'
+- room_id: north-lincolnshire-room-20-21-visual-arts-centre-ceremony-room
+  authority_id: north-lincolnshire
+  room_name: 20-21 Visual Arts Centre ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: north-lincolnshire-room-standard-register-office-ceremony-room
+  authority_id: north-lincolnshire
+  room_name: Standard register office ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-green-room
+  authority_id: oldham
+  room_name: Green Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-oak-room
+  authority_id: oldham
+  room_name: Oak Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: null
+  approved_at: null
+- room_id: oldham-room-register-office
+  authority_id: oldham
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: null
+  approved_at: null

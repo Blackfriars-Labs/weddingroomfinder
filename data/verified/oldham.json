@@ -1,0 +1,467 @@
+{
+  "authority_id": "oldham",
+  "rooms": [
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Room booking fees – Chadderton Town Hall. Oak room. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-oak-room",
+      "authority_id": "oldham",
+      "room_name": "Oak Room",
+      "building_name": "Chadderton Town Hall",
+      "address": "Middleton Road, Chadderton, Oldham",
+      "postcode": "OL9 6PP",
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "The Oak room can accommodate up to 100 guests including the bride and groom",
+      "capacity_includes": "guests including the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Room booking fees – Chadderton Town Hall ... Green room",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-green-room",
+      "authority_id": "oldham",
+      "room_name": "Green Room",
+      "building_name": "Chadderton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Register office. Monday – Thursday, Saturday morning – £74.50. This booking is for the couple and 2 adult witnesses only, a simple ceremony with no additional readings, or music.",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-register-office",
+      "authority_id": "oldham",
+      "room_name": "Register Office",
+      "building_name": "Chadderton Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "This booking is for the couple and 2 adult witnesses only",
+      "capacity_includes": "the couple and 2 adult witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": false,
+      "readings_allowed": false,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Oak room: Monday – Thursday – £257. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-oak-room-monday-thursday-9e2714f9",
+      "room_id": "oldham-room-oak-room",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "257",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Oak room: Friday and Saturday morning – £292. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-oak-room-friday-and-saturday-morning-fe5e464e",
+      "room_id": "oldham-room-oak-room",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "292",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Oak room: Saturday afternoon – £470. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-oak-room-saturday-afternoon-e5ac64f1",
+      "room_id": "oldham-room-oak-room",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "470",
+      "time_band": "afternoon",
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Oak room: Sunday and bank holidays – £553. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-oak-room-sunday-and-bank-holidays-f5d5e319",
+      "room_id": "oldham-room-oak-room",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "553",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Green room: Monday – Thursday – £176. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-green-room-monday-thursday-f5916d4e",
+      "room_id": "oldham-room-green-room",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "176",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Green room: Friday and Saturday morning – £189. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-green-room-friday-and-saturday-morning-709004e1",
+      "room_id": "oldham-room-green-room",
+      "day_type": "Friday and Saturday morning",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "189",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Green room: Saturday afternoon – £470. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-green-room-saturday-afternoon-77401a5e",
+      "room_id": "oldham-room-green-room",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "470",
+      "time_band": "afternoon",
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Green room: Sunday and bank holidays – £553. The following fees include the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-green-room-sunday-and-bank-holidays-71822f09",
+      "room_id": "oldham-room-green-room",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "553",
+      "time_band": null,
+      "includes": "the room booking fee, the ceremony, registration plus 1 marriage/civil partnership certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Register office. Monday – Thursday, Saturday morning – £74.50. This booking is for the couple and 2 adult witnesses only ... All fees include 1 marriage certificate.",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-room-register-office-monday-thursday-saturday-morning-586f8a91",
+      "room_id": "oldham-room-register-office",
+      "day_type": "Monday – Thursday, Saturday morning",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "saturday"
+      ],
+      "amount_gbp": "74.5",
+      "time_band": null,
+      "includes": "1 marriage certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Non-refundable date reservation fee £67",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-booking-terms",
+      "authority_id": "oldham",
+      "deposit_gbp_or_pct": "£67 non-refundable date reservation fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Registrar attendance fees. Other approved venues in Oldham: Monday – Thursday – £506",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-approved-venue-monday-thursday-8654739a",
+      "authority_id": "oldham",
+      "day_type": "Monday – Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "506",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Registrar attendance fees. Other approved venues in Oldham: Friday and Saturday – £522",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-approved-venue-friday-and-saturday-6f8cf9b3",
+      "authority_id": "oldham",
+      "day_type": "Friday and Saturday",
+      "day_type_normalised": [
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "522",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married",
+      "source_snippet": "Registrar attendance fees. Other approved venues in Oldham: Sunday and bank holidays – £626",
+      "fetched_at": "2026-12-23T18:31:09.086729Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T18:43:29.906056Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "oldham-approved-venue-sunday-and-bank-holidays-45d556c6",
+      "authority_id": "oldham",
+      "day_type": "Sunday and bank holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "626",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
