@@ -95,6 +95,7 @@ class Settings(BaseSettings):
     photos_manifest_path: Path = Path("data/photos.json")
     #: Reviewed photos found outside the council pages (see londonrooms.photos).
     photo_sources_path: Path = Path("data/photo_sources.yaml")
+    fee_notes_path: Path = Path("data/fee_notes.yaml")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")

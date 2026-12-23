@@ -25,6 +25,7 @@ from londonrooms.extraction import (
     extract_registry,
     is_pdf_snapshot,
 )
+from londonrooms.fee_notes import FeeNoteError, load_fee_notes
 from londonrooms.fetching import PoliteClient
 from londonrooms.inbox import InboxPageExtractor, pending_requests, prepare_registry
 from londonrooms.indexnow import MANIFEST as INDEXNOW_MANIFEST
@@ -1025,6 +1026,7 @@ def site_build(
         room_types = load_room_types(settings.room_types_path)
         photos = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
         photo_sources = load_photo_sources(settings.photo_sources_path)
+        fee_notes = load_fee_notes(settings.fee_notes_path)
         result = build_site(
             verified_dir,
             registry,
@@ -1034,6 +1036,7 @@ def site_build(
             room_types=room_types,
             photos=photos,
             photo_sources=photo_sources,
+            fee_notes=fee_notes,
             contact=(
                 ContactForm(settings.contact_form_url, settings.contact_form_access_key)
                 if settings.contact_form_url
@@ -1045,7 +1048,7 @@ def site_build(
             indexnow_key=settings.indexnow_key,
             extra_regions=extra_regions,
         )
-    except (SiteError, LocationError, RoomTypeError, PhotoError) as exc:
+    except (SiteError, LocationError, RoomTypeError, PhotoError, FeeNoteError) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
 

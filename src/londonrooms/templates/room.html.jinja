@@ -152,6 +152,7 @@
   {% set show_cert = shared_cert is none and room.fees | selectattr("certificate_fee_gbp", "ne", none) | list | length > 0 %}
   {% set show_includes = shared_includes is none and room.fees | selectattr("includes") | list | length > 0 %}
   <p class="section-lede">As published by the council, in day order. Where a new price starts on a date, both are listed.</p>
+  {% if fee_note(r.id) %}<p class="callout fee-reading"><strong>How we read these fees.</strong> {{ fee_note(r.id) }}</p>{% endif %}
   <div class="card card-flush">
     {% if shared_includes or shared_cert is not none or shared_valid or shared_source %}
     <dl class="fees-shared">

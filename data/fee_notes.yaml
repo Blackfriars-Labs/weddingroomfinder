@@ -1,0 +1,20 @@
+# Notes on how a council's fees were read, shown on the room's page above its
+# fees. Each one explains an "(assumed)" reading recorded in data/verified/.
+# Only notes with approved_by and approved_at are published.
+notes:
+- room_id: birmingham-room-statutory-ceremony
+  note: >-
+    Birmingham City Council's page gives one statutory ceremony fee, £62,
+    without saying which days it applies to. We assume it applies on every day
+    the room holds ceremonies. Please check the fee for your date with the
+    council before booking.
+  approved_by: Project owner
+  approved_at: 2026-12-23
+- room_id: birmingham-room-ceremony-suite
+  note: >-
+    Birmingham City Council's page gives the ceremony suite's fee as a range,
+    from £150 to £487.50, without saying which days each price applies to. We
+    assume £150 applies Monday to Thursday and £487.50 Friday to Sunday. Please
+    check the fee for your date with the council before booking.
+  approved_by: Project owner
+  approved_at: 2026-12-23

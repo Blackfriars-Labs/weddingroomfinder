@@ -1352,3 +1352,22 @@ def test_a_region_left_out_of_the_build_is_taken_off_the_site(
     build_site(verified_dir, registry, out_dir)
     assert not (out_dir / "west-midlands").exists()
     assert not (out_dir / "authorities" / "birmingham").exists()
+
+
+def test_the_room_page_shows_its_approved_note_above_the_fees(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    from londonrooms.fee_notes import FeeNote
+
+    note = FeeNote(
+        room_id="example-borough-oak-room",
+        note="We assume this fee applies every day.",
+        approved_by="Project owner",
+        approved_at=datetime(2026, 12, 23).date(),
+    )
+    build_site(verified_dir, registry, out_dir, fee_notes=[note])
+
+    page = (out_dir / "rooms" / "example-borough-oak-room" / "index.html").read_text("utf-8")
+    assert "How we read these fees.</strong> We assume this fee applies every day." in page
+    assert page.index("fee-reading") < page.index('class="data fees"')

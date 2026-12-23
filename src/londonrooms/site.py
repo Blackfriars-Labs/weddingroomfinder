@@ -42,6 +42,7 @@ from londonrooms.constants import (
     SITE_DISCLAIMER,
     SITE_DISCLAIMER_TEMPLATE,
 )
+from londonrooms.fee_notes import FeeNote, approved_fee_notes
 from londonrooms.fee_view import (
     ALL_DAYS,
     TABLE_COLUMNS,
@@ -1400,6 +1401,7 @@ def build_site(
     room_types: list[RoomTypeEntry] | None = None,
     photos: PhotoStore | None = None,
     photo_sources: list[PhotoSource] | None = None,
+    fee_notes: list[FeeNote] | None = None,
     today: date | None = None,
     contact: ContactForm | None = None,
     guided_start: bool = GUIDED_START,
@@ -1491,6 +1493,7 @@ def build_site(
 
     env.globals["photo_src"] = photo_src
     env.globals["photo_credit"] = photo_credit
+    env.globals["fee_note"] = approved_fee_notes(fee_notes or []).get
     env.globals["photo_file"] = local_photos.get
     env.globals["home_structured_data"] = home_structured_data
     env.globals["room_structured_data"] = room_structured_data
