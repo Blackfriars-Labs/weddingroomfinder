@@ -1,0 +1,28 @@
+# Council and room facts for dudley, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 01384 815373
+  label: Register office
+  url: https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/
+  snippet: 'Telephone: 01384 815373'
+- fact: email
+  value: register.office@dudley.gov.uk
+  label: Register office
+  url: https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/
+  snippet: please email register.office@dudley.gov.uk giving us a day time phone number
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/
+  snippet: The statutory fee for a standard notice is £46.50 each, £93 per couple.
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person, for foreign nationals without settled status or a marriage visa
+  url: https://www.dudley.gov.uk/residents/register-office/marriages/giving-notice-of-marriage-and-civil-partnership/
+  snippet: If you are a foreign national without EU settled status, indefinite leave to remain or a valid
+    marriage visa, the notice fee is £63 each.
+  validity_basis: as_verified

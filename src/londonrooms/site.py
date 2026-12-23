@@ -70,7 +70,13 @@ from londonrooms.models import (
     Room,
     RoomFact,
 )
-from londonrooms.photos import PhotoStore, write_web_photos
+from londonrooms.photos import (
+    PhotoSource,
+    PhotoStore,
+    approved_photo_sources,
+    with_photo_sources,
+    write_web_photos,
+)
 from londonrooms.regions import LONDON, OTHER_AREA, Region, region_of_authority
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
@@ -667,6 +673,7 @@ def load_site_data(
     locations: list[LocationEntry] | None = None,
     geocode: GeocodeCache | None = None,
     room_types: list[RoomTypeEntry] | None = None,
+    photo_sources: list[PhotoSource] | None = None,
     today: date | None = None,
     region: Region = LONDON,
 ) -> SiteData:
@@ -718,7 +725,10 @@ def load_site_data(
                     *facts_by_room.get(room.id, []),
                 ],
             )
-            for room in sorted(records.rooms, key=lambda r: r.room_name.casefold())
+            for room in sorted(
+                with_photo_sources(list(records.rooms), photo_sources or []),
+                key=lambda r: r.room_name.casefold(),
+            )
         ]
         booking_terms = records.booking_terms[0] if records.booking_terms else None
 
@@ -1311,6 +1321,7 @@ def build_site(
     geocode: GeocodeCache | None = None,
     room_types: list[RoomTypeEntry] | None = None,
     photos: PhotoStore | None = None,
+    photo_sources: list[PhotoSource] | None = None,
     today: date | None = None,
     contact: ContactForm | None = None,
     guided_start: bool = GUIDED_START,
@@ -1331,6 +1342,7 @@ def build_site(
         locations=locations,
         geocode=geocode,
         room_types=room_types,
+        photo_sources=photo_sources,
         today=today,
         region=region,
     )
@@ -1369,7 +1381,20 @@ def build_site(
             return f"{prefix}/{folder}/{local_photos[room_id]}"
         return None if original is None else str(original)
 
+    credits = {
+        room_id: str(source.page_url)
+        for room_id, source in approved_photo_sources(photo_sources or []).items()
+    }
+
+    def photo_credit(room_id: str, original: object) -> tuple[str, str]:
+        """Where the photo came from: the page it was found on, else the image
+        itself (a council photo), with the host name shown beside the link."""
+        url = credits.get(room_id) or str(original)
+        host = urlsplit(url).netloc.removeprefix("www.")
+        return url, host
+
     env.globals["photo_src"] = photo_src
+    env.globals["photo_credit"] = photo_credit
     env.globals["photo_file"] = local_photos.get
     env.globals["home_structured_data"] = home_structured_data
     env.globals["room_structured_data"] = room_structured_data

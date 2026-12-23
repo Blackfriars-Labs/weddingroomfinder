@@ -755,5 +755,57 @@
     "review: 'wolverhampton-approved-venue-monday-to-friday-9bb6e489' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page",
     "review: 'wolverhampton-approved-venue-saturday-a19e3201' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page",
     "review: 'wolverhampton-approved-venue-sunday-and-bank-holidays-ac4569d6' (approved_venue_fee) marked needs_recheck by Project owner: Duplicate: the same fee is recorded from another council page"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Basic Notice of Marriage: £46.50 (Per person)",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "wolverhampton-notice-fee-9a660bdced",
+      "authority_id": "wolverhampton",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.wolverhampton.gov.uk/births-marriages-and-deaths/weddings/fees",
+      "source_snippet": "Notice, if either party are subject to Home Office Immigration Control: £63.00 (Per person)",
+      "fetched_at": "2026-12-22T20:07:26.731052Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "wolverhampton-notice-fee-c6c6c9838c",
+      "authority_id": "wolverhampton",
+      "fact": "notice_fee",
+      "label": "per person, if either party is subject to immigration control",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63.00",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import io
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import httpx
@@ -13,7 +13,17 @@ from PIL import Image
 from londonrooms.config import Settings
 from londonrooms.fetching import PoliteClient
 from londonrooms.models import Room
-from londonrooms.photos import PhotoStore, fetch_photos, write_web_photos
+from londonrooms.photos import (
+    PhotoError,
+    PhotoSource,
+    PhotoStore,
+    approve_photo_sources,
+    fetch_photos,
+    load_photo_sources,
+    with_photo_sources,
+    write_photo_sources,
+    write_web_photos,
+)
 
 NOW = datetime(2026, 12, 18, tzinfo=UTC)
 
@@ -115,3 +125,50 @@ def test_web_copies_are_resized_webp_and_stale_ones_removed(
         assert image.format == "WEBP"
         assert max(image.size) == 1600
     assert not (out / "gone-room.webp").exists()
+
+
+# --------------------------------------------------------------------------- #
+# Reviewed photo sources (data/photo_sources.yaml)
+# --------------------------------------------------------------------------- #
+
+
+def _source(room_id: str, *, approved: bool) -> PhotoSource:
+    return PhotoSource(
+        room_id=room_id,
+        image_url="https://directory.example/photos/room.jpg",
+        page_url="https://directory.example/venues/room",
+        approved_by="Project owner" if approved else None,
+        approved_at=date(2026, 12, 23) if approved else None,
+    )
+
+
+def test_an_approved_photo_source_fills_a_room_with_no_photo(room: Room) -> None:
+    bare = room.model_copy(update={"image_url": None})
+    [filled] = with_photo_sources([bare], [_source(bare.id, approved=True)])
+    assert str(filled.image_url) == "https://directory.example/photos/room.jpg"
+
+
+def test_an_unapproved_photo_source_is_ignored(room: Room) -> None:
+    bare = room.model_copy(update={"image_url": None})
+    [kept] = with_photo_sources([bare], [_source(bare.id, approved=False)])
+    assert kept.image_url is None
+
+
+def test_a_council_photo_always_wins_over_a_photo_source(room: Room) -> None:
+    council = _with_image(room, "https://council.example/room.jpg")
+    [kept] = with_photo_sources([council], [_source(council.id, approved=True)])
+    assert str(kept.image_url) == "https://council.example/room.jpg"
+
+
+def test_photo_sources_round_trip_and_approve(tmp_path: Path) -> None:
+    path = tmp_path / "photo_sources.yaml"
+    assert load_photo_sources(path) == []
+    write_photo_sources(
+        path, [_source("a-room", approved=False), _source("b-room", approved=False)]
+    )
+    [approved] = approve_photo_sources(path, by="Project owner", room_id="b-room")
+    assert approved.room_id == "b-room" and approved.approved
+    states = {s.room_id: s.approved for s in load_photo_sources(path)}
+    assert states == {"a-room": False, "b-room": True}
+    with pytest.raises(PhotoError):
+        approve_photo_sources(path, by="Project owner", room_id="no-such-room")

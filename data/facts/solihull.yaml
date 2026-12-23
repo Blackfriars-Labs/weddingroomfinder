@@ -1,0 +1,17 @@
+# Council and room facts for solihull, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: notice_fee
+  amount_gbp: '46.50'
+  label: per person
+  url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/marriage-and-civil-partnerships/giving-notice-marriage-or-civil-partnership
+  snippet: The fee for giving notice is £46.50 per person (£63 per person for non-relevant nationals)
+  validity_basis: as_verified
+- fact: notice_fee
+  amount_gbp: '63'
+  label: per person, for non-relevant nationals
+  url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/marriage-and-civil-partnerships/giving-notice-marriage-or-civil-partnership
+  snippet: The fee for giving notice is £46.50 per person (£63 per person for non-relevant nationals)
+  validity_basis: as_verified

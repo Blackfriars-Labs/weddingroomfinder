@@ -1057,3 +1057,187 @@ rooms:
   reason: The council names it 'Statutory ceremony'.
   approved_by: Project owner
   approved_at: '2026-12-22'
+- room_id: birmingham-room-ceremony-suite
+  authority_id: birmingham
+  room_name: Ceremony suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: birmingham-room-statutory-ceremony
+  authority_id: birmingham
+  room_name: Statutory ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: wolverhampton-room-the-city-suite
+  authority_id: wolverhampton
+  room_name: The City Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: wolverhampton-room-the-oak-room
+  authority_id: wolverhampton
+  room_name: The Oak Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: wolverhampton-room-the-register-office
+  authority_id: wolverhampton
+  room_name: The Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: wolverhampton-room-the-rococo-room
+  authority_id: wolverhampton
+  room_name: The Rococo Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: coventry-room-black-prince-room
+  authority_id: coventry
+  room_name: Black Prince Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: coventry-room-library-room
+  authority_id: coventry
+  room_name: Library Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: coventry-room-queen-isabella-room
+  authority_id: coventry
+  room_name: Queen Isabella Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: coventry-room-register-office
+  authority_id: coventry
+  room_name: Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: dudley-room-castle-suite
+  authority_id: dudley
+  room_name: Castle Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: dudley-room-dudley-register-office
+  authority_id: dudley
+  room_name: Dudley Register Office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: dudley-room-priory-suite
+  authority_id: dudley
+  room_name: Priory Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: dudley-room-wollescote-suite
+  authority_id: dudley
+  room_name: Wollescote Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: sandwell-room-the-garden-room
+  authority_id: sandwell
+  room_name: The Garden Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: sandwell-room-the-highfields-room
+  authority_id: sandwell
+  room_name: The Highfields Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: sandwell-room-the-sandwell-suite
+  authority_id: sandwell
+  room_name: The Sandwell Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: sandwell-room-the-statutory-register-office-room
+  authority_id: sandwell
+  room_name: The Statutory Register Office Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: solihull-room-ceremony-suite
+  authority_id: solihull
+  room_name: Ceremony Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: solihull-room-jubilee-room
+  authority_id: solihull
+  room_name: Jubilee Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: solihull-room-statutory-room
+  authority_id: solihull
+  room_name: Statutory Room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: walsall-room-hatherton-suite
+  authority_id: walsall
+  room_name: Hatherton Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+- room_id: walsall-room-statutory-ceremony-room
+  authority_id: walsall
+  room_name: Statutory ceremony room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-22'

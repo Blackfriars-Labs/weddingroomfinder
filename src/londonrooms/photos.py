@@ -14,10 +14,11 @@ from __future__ import annotations
 import hashlib
 import json
 from dataclasses import dataclass, field
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from pathlib import Path
 
-from pydantic import BaseModel, ConfigDict, ValidationError
+import yaml
+from pydantic import BaseModel, ConfigDict, HttpUrl, ValidationError
 
 from londonrooms.fetching import PoliteClient
 from londonrooms.models import Room
@@ -98,6 +99,89 @@ class PhotoStore:
             if entry is not None:
                 result[room.id] = entry.file
         return result
+
+
+# --------------------------------------------------------------------------- #
+# Reviewed photo sources for rooms whose council page shows no photo
+# --------------------------------------------------------------------------- #
+
+
+class PhotoSource(BaseModel):
+    """A photo found elsewhere for a room whose verified record has none.
+
+    Lives in ``data/photo_sources.yaml``: the image, the page it appears on
+    (credited on the room page as the photo's source), and the reviewer's
+    approval. Only approved entries are used, and only for rooms whose own
+    record has no ``image_url``: a council's photo always wins.
+    """
+
+    model_config = ConfigDict(extra="forbid")
+
+    room_id: str
+    image_url: HttpUrl
+    page_url: HttpUrl
+    note: str | None = None
+    approved_by: str | None = None
+    approved_at: date | None = None
+
+    @property
+    def approved(self) -> bool:
+        return bool(self.approved_by) and self.approved_at is not None
+
+
+def load_photo_sources(path: Path) -> list[PhotoSource]:
+    """Read ``data/photo_sources.yaml``; a missing file means no extra photos."""
+    if not path.exists():
+        return []
+    try:
+        raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        return [PhotoSource.model_validate(item) for item in raw.get("photos", [])]
+    except (yaml.YAMLError, ValidationError, AttributeError) as exc:
+        raise PhotoError(f"{path}: {exc}") from exc
+
+
+def write_photo_sources(path: Path, sources: list[PhotoSource]) -> None:
+    payload = {"photos": [source.model_dump(mode="json") for source in sources]}
+    path.write_text(
+        "# Photos found outside the council pages, for rooms whose verified record has\n"
+        "# none. Each names the page it appears on; only approved entries are used.\n"
+        + yaml.safe_dump(payload, sort_keys=False, allow_unicode=True, width=100),
+        encoding="utf-8",
+    )
+
+
+def approve_photo_sources(
+    path: Path, *, by: str, room_id: str | None = None, approve_all: bool = False
+) -> list[PhotoSource]:
+    """Approve one room's photo source, or every pending one."""
+    sources = load_photo_sources(path)
+    approved: list[PhotoSource] = []
+    updated: list[PhotoSource] = []
+    for source in sources:
+        if not source.approved and (approve_all or source.room_id == room_id):
+            source = source.model_copy(update={"approved_by": by, "approved_at": date.today()})
+            approved.append(source)
+        updated.append(source)
+    if room_id is not None and not approved:
+        raise PhotoError(f"no pending photo source for room '{room_id}'")
+    write_photo_sources(path, updated)
+    return approved
+
+
+def approved_photo_sources(sources: list[PhotoSource]) -> dict[str, PhotoSource]:
+    """room id -> its approved photo source."""
+    return {source.room_id: source for source in sources if source.approved}
+
+
+def with_photo_sources(rooms: list[Room], sources: list[PhotoSource]) -> list[Room]:
+    """Give each room without a photo its approved photo source's image, if any."""
+    approved = approved_photo_sources(sources)
+    return [
+        room.model_copy(update={"image_url": approved[room.id].image_url})
+        if room.image_url is None and room.id in approved
+        else room
+        for room in rooms
+    ]
 
 
 @dataclass

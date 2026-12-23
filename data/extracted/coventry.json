@@ -666,5 +666,81 @@
     "room 'Black Prince Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
     "room 'Queen Isabella Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite",
     "room 'Library Room' enriched with fields from https://www.ceremoniesinsidecoventry.co.uk/cheylesmoremanorceremonysuite"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.coventry.gov.uk/registeroffice",
+      "source_snippet": "Telephone: 024 7683 3141",
+      "fetched_at": "2026-12-22T20:06:42.991689Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "coventry-phone-e3afe5cb30",
+      "authority_id": "coventry",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "024 7683 3141",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.coventry.gov.uk/registeroffice",
+      "source_snippet": "Email: registeroffice@coventry.gov.uk",
+      "fetched_at": "2026-12-22T20:06:42.991689Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "coventry-email-daa7f2c6b1",
+      "authority_id": "coventry",
+      "fact": "email",
+      "label": "Register office",
+      "value": "registeroffice@coventry.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.coventry.gov.uk/ceremonies-1/marriages/3",
+      "source_snippet": "There is a charge of £46.50 per person to give a Notice of Marriage/Civil Partnership.",
+      "fetched_at": "2026-12-22T20:06:51.932105Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "coventry-notice-fee-eaf70419c4",
+      "authority_id": "coventry",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

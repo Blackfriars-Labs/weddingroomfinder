@@ -43,7 +43,14 @@ from londonrooms.locations import (
     write_locations,
 )
 from londonrooms.models import Room
-from londonrooms.photos import PhotoError, PhotoStore, fetch_photos
+from londonrooms.photos import (
+    PhotoError,
+    PhotoStore,
+    approve_photo_sources,
+    fetch_photos,
+    load_photo_sources,
+    with_photo_sources,
+)
 from londonrooms.quest import METRICS as QUEST_METRICS
 from londonrooms.quest import (
     QuestError,
@@ -57,6 +64,7 @@ from londonrooms.quest import (
 from londonrooms.quest import State as QuestState
 from londonrooms.quest import render as render_quest
 from londonrooms.refresh import refresh_registry
+from londonrooms.regions import regions_with_files
 from londonrooms.registry import (
     DEFAULT_REGISTRY_PATH,
     RegistryError,
@@ -997,6 +1005,7 @@ def site_build(
         geocode = GeocodeCache.load(settings.geocode_cache_path)
         room_types = load_room_types(settings.room_types_path)
         photos = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+        photo_sources = load_photo_sources(settings.photo_sources_path)
         result = build_site(
             verified_dir,
             registry,
@@ -1005,6 +1014,7 @@ def site_build(
             geocode=geocode,
             room_types=room_types,
             photos=photos,
+            photo_sources=photo_sources,
             contact=(
                 ContactForm(settings.contact_form_url, settings.contact_form_access_key)
                 if settings.contact_form_url
@@ -1257,17 +1267,27 @@ def room_types_sync(
     """Propose a type for every verified room that has no entry yet."""
     settings = get_settings()
     try:
-        data = load_site_data(settings.verified_dir, load_registry(path))
+        registry = load_registry(path)
+        # Every region with verified councils, not just the one the site builds.
+        datasets = [
+            load_site_data(settings.verified_dir, registry, region=region)
+            for region in regions_with_files(settings.verified_dir)
+        ]
         entries = load_room_types(settings.room_types_path)
     except (SiteError, RegistryError, RoomTypeError) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
-    lowest = {row.room_id: row.lowest_day_fee for row in data.index_rows}
-    proposals = [
-        (room_page.room, *propose_type(room_page.room, room_page.fees, lowest[room_page.room.id]))
-        for page in data.authorities
-        for room_page in page.rooms
-    ]
+    proposals = []
+    for data in datasets:
+        lowest = {row.room_id: row.lowest_day_fee for row in data.index_rows}
+        proposals += [
+            (
+                room_page.room,
+                *propose_type(room_page.room, room_page.fees, lowest[room_page.room.id]),
+            )
+            for page in data.authorities
+            for room_page in page.rooms
+        ]
     updated = sync_room_types(entries, proposals)
     write_room_types(settings.room_types_path, updated)
     console.print(
@@ -1327,10 +1347,11 @@ def photos_fetch(
     settings = get_settings()
     try:
         store = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+        sources = load_photo_sources(settings.photo_sources_path)
     except PhotoError as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
-    rooms = _verified_rooms(settings.verified_dir)
+    rooms = with_photo_sources(_verified_rooms(settings.verified_dir), sources)
     with PoliteClient(settings) as client:
         report = fetch_photos(rooms, store, client, force=force)
     store.save(settings.photos_manifest_path)
@@ -1342,6 +1363,29 @@ def photos_fetch(
         console.print(
             f"  [yellow]skipped[/yellow] {room_id}: {reason} (still linked to the original)"
         )
+
+
+@photos_app.command("approve")
+def photos_approve(
+    by: Annotated[str, typer.Option("--by", help="Reviewer name.")],
+    room: Annotated[str | None, typer.Option("--room", help="Room id to approve.")] = None,
+    approve_all: Annotated[
+        bool, typer.Option("--all", help="Approve every pending photo source.")
+    ] = False,
+) -> None:
+    """Approve a photo found outside the council pages (data/photo_sources.yaml)."""
+    if (room is None) == (not approve_all):
+        console.print("[red]give --room <id> or --all[/red]")
+        raise typer.Exit(code=1)
+    settings = get_settings()
+    try:
+        approved = approve_photo_sources(
+            settings.photo_sources_path, by=by, room_id=room, approve_all=approve_all
+        )
+    except PhotoError as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    console.print(f"[green]approved[/green] {len(approved)} photo source(s)")
 
 
 @facts_app.command("record")

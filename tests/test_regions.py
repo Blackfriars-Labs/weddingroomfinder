@@ -10,6 +10,7 @@ from londonrooms.regions import (
     REGIONS,
     WEST_MIDLANDS,
     region_of_authority,
+    regions_with_files,
 )
 from londonrooms.registry import EXPECTED_AUTHORITY_IDS, Registry
 from londonrooms.site import area_of
@@ -146,3 +147,13 @@ def test_answers_use_the_region() -> None:
         count_answer(rows, "a Sunday fee", WEST_MIDLANDS)  # type: ignore[arg-type]
         == "3 West Midlands register office rooms publish a Sunday fee."
     )
+
+
+def test_regions_with_files_lists_each_region_once_in_order(tmp_path):
+    for name in ("westminster", "camden", "birmingham", "not-a-council"):
+        (tmp_path / f"{name}.json").write_text("{}")
+    assert [region.id for region in regions_with_files(tmp_path)] == ["london", "west-midlands"]
+
+
+def test_regions_with_files_is_empty_for_an_empty_folder(tmp_path):
+    assert regions_with_files(tmp_path) == []

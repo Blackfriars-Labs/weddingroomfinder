@@ -1,0 +1,101 @@
+# Photos found outside the council pages, for rooms whose verified record has
+# none. Each names the page it appears on; only approved entries are used.
+photos:
+- room_id: birmingham-room-ceremony-suite
+  image_url: https://www.birmingham.gov.uk/images/Ceremony_Room_3__7_.jpg
+  page_url: https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office
+  note: Council photo captioned 'ceremony room 3 at Birmingham Register Office', one of the ceremony suite's
+    rooms.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: birmingham-room-statutory-ceremony
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/05/birmingham-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/birmingham-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: coventry-room-register-office
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/06/coventry-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/coventry-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image. Shows Cheylesmore Manor House.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: dudley-room-wollescote-suite
+  image_url: https://www.dudley.gov.uk/media/8717/wollescote-suite-thomas-robinson-building.jpg?width=768&height=600&quality=80&v=1d5460a219492e0
+  page_url: https://www.dudley.gov.uk/residents/register-office/marriages/
+  note: Council photo captioned 'Wollescote Suite, Thomas Robinson Building'. Dudley's robots.txt disallows
+    /media/, so it is linked, not copied.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: dudley-room-castle-suite
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/06/dudley-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/dudley-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image. Shows Priory Hall.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: dudley-room-dudley-register-office
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/06/dudley-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/dudley-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image. Shows Priory Hall.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sandwell-room-the-sandwell-suite
+  image_url: https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png
+  page_url: https://bridebook.com/uk/wedding-venues/sandwell-registry-office-west-bromwich-west-midlands-eewXobaN8M
+  note: Outside view of Highfields House and its garden, from the Bridebook directory (2016).
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sandwell-room-the-garden-room
+  image_url: https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png
+  page_url: https://bridebook.com/uk/wedding-venues/sandwell-registry-office-west-bromwich-west-midlands-eewXobaN8M
+  note: Outside view of Highfields House and its garden, from the Bridebook directory (2016).
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sandwell-room-the-highfields-room
+  image_url: https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png
+  page_url: https://bridebook.com/uk/wedding-venues/sandwell-registry-office-west-bromwich-west-midlands-eewXobaN8M
+  note: Outside view of Highfields House and its garden, from the Bridebook directory (2016).
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: sandwell-room-the-statutory-register-office-room
+  image_url: https://image.bridebook.com/weddingsuppliers/venue/EE012169/Screen_Shot_2016-08-15_at_10.01.44_z3mq6f.png
+  page_url: https://bridebook.com/uk/wedding-venues/sandwell-registry-office-west-bromwich-west-midlands-eewXobaN8M
+  note: Outside view of Highfields House and its garden, from the Bridebook directory (2016).
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: solihull-room-statutory-room
+  image_url: https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Statutory-room.png?itok=DMt9aTS5
+  page_url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
+  note: Council photo captioned 'The Statutory Room'.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: solihull-room-jubilee-room
+  image_url: https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Jubilee-Room-Reduced.png?itok=7VBQ-BOM
+  page_url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
+  note: Council photo captioned 'Jubilee Room'.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: solihull-room-ceremony-suite
+  image_url: https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Ceremony-suite.png?itok=5nZlyouQ
+  page_url: https://www.solihull.gov.uk/births-marriages-deaths-cemeteries-and-citizenship/book-your-ceremony-solihull-register-office
+  note: Council photo captioned 'The Ceremony Suite'.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: walsall-room-statutory-ceremony-room
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/08/walsall-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/walsall-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image. Shows Walsall Civic Centre.
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+- room_id: walsall-room-hatherton-suite
+  image_url: https://www.lifeevents.co.uk/wp-content/uploads/2025/08/walsall-registry-office-photo.png
+  page_url: https://www.lifeevents.co.uk/walsall-registry-office/
+  note: Outside view of the building, from the Life Events directory; it looks like a Google Street View
+    image. Shows Walsall Civic Centre.
+  approved_by: Project owner
+  approved_at: '2026-12-23'

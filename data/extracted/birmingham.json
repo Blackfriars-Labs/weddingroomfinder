@@ -193,5 +193,105 @@
   "approved_venue_fees": [],
   "warnings": [
     "room 'Statutory ceremony' enriched with fields from https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office/2"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Alternatively, you can phone us: 0121 675 9354.",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "birmingham-phone-cf0e424f54",
+      "authority_id": "birmingham",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "0121 675 9354",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Email: ROCeremonies@birmingham.gov.uk",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "birmingham-email-2b21cdd361",
+      "authority_id": "birmingham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "ROCeremonies@birmingham.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Notice of marriage or civil partnership £46.50",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "birmingham-notice-fee-42df6713d9",
+      "authority_id": "birmingham",
+      "fact": "notice_fee",
+      "label": "per person",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.birmingham.gov.uk/info/20212/marriages_and_civil_partnerships/735/book_a_marriage_or_civil_partnership_ceremony_at_birmingham_register_office",
+      "source_snippet": "Notice for persons subject to Home Office Referral £63",
+      "fetched_at": "2026-12-22T20:06:33.061895Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "birmingham-notice-fee-f647d9dd70",
+      "authority_id": "birmingham",
+      "fact": "notice_fee",
+      "label": "per person subject to Home Office referral",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "63",
+      "valid_from": "2026-12-22",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-22T23:07:45.080200+00:00"
 }

@@ -41,7 +41,8 @@
   {% if r.image_url %}
   <figure class="room-photo-frame">
     <img src="{{ photo_src(r.id, r.image_url, static_prefix) }}" alt="Photo of {{ r.room_name }}" class="room-photo" data-council-photo>
-    <figcaption class="photo-credit"><a href="{{ r.image_url }}">Photo source</a> ({{ r.image_url.host | replace("www.", "", 1) }})</figcaption>
+    {% set credit_url, credit_host = photo_credit(r.id, r.image_url) %}
+    <figcaption class="photo-credit"><a href="{{ credit_url }}">Photo source</a> ({{ credit_host }})</figcaption>
   </figure>
   {% endif %}
 

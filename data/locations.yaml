@@ -477,9 +477,9 @@ locations:
   note: Candidate suggested by Claude from general knowledge, NOT from a source; confirm on the council/venue
     site before approving. Approved in bulk by the project owner on 2026-12-18 without a separate source
     check; source_url is a Google Maps search for the building, added at approval, not where the postcode
-    came from. On 2026-12-19 the postcode was confirmed on the council's own Opening hours and access page ("St Georges
-    Town Hall 236 Cable Street London E1 0BL"), now the source_url; rooms updated after the Tower Hamlets
-    re-extraction (six named rooms replace the single building record).
+    came from. On 2026-12-19 the postcode was confirmed on the council's own Opening hours and access
+    page ("St Georges Town Hall 236 Cable Street London E1 0BL"), now the source_url; rooms updated after
+    the Tower Hamlets re-extraction (six named rooms replace the single building record).
 - id: waltham-forest-waltham-forest-register-office
   authority_id: waltham-forest
   building: Waltham Forest Register Office
@@ -627,7 +627,21 @@ locations:
   source_url: https://www.google.com/maps/search/1+Gentleman%27s+Row+Enfield+EN2+6PT
   approved_by: Project owner
   approved_at: '2026-12-20'
-  note: "Address given by the project owner in chat on 2026-12-20: 1 Gentleman's Row, Enfield EN2 6PT
-    (Admiral's Suite, Enfield Register Office). Not taken from a stored council page; source_url is a
-    Google Maps search for that address, added for checking. Covers only the Admiral's Suite: the
-    statutory ceremony room's location is not stated."
+  note: 'Address given by the project owner in chat on 2026-12-20: 1 Gentleman''s Row, Enfield EN2 6PT
+    (Admiral''s Suite, Enfield Register Office). Not taken from a stored council page; source_url is a
+    Google Maps search for that address, added for checking. Covers only the Admiral''s Suite: the statutory
+    ceremony room''s location is not stated.'
+- id: coventry-cheylesmore-manor-house
+  authority_id: coventry
+  building: Cheylesmore Manor House
+  rooms:
+  - coventry-room-black-prince-room
+  - coventry-room-queen-isabella-room
+  - coventry-room-library-room
+  postcode: CV1 2ND
+  source_url: https://www.coventry.gov.uk/registeroffice
+  approved_by: Project owner
+  approved_at: '2026-12-22'
+  note: The council's Register Office page gives the address "Cheylesmore Manor House, Manor House Drive,
+    Coventry CV1 2ND"; the Ceremonies inside Coventry suite page places these three rooms in Cheylesmore
+    Manor House.
