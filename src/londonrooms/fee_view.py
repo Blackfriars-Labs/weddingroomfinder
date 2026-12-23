@@ -94,6 +94,23 @@ def excludes_hire(fee: FeeEntry) -> bool:
     return any(text and _EXCLUDES_HIRE_RE.search(text) for text in (fee.includes, fee.day_type))
 
 
+#: A charge the council adds to a room's ceremony fee on some days (bank
+#: holidays, Christmas Eve...), not a ceremony fee of its own.
+_SURCHARGE_RE = re.compile(
+    r"(additional|extra) (charge|fee) on top of"
+    r"|on top of the (standard|usual|normal) (ceremony )?fee"
+    r"|\bsurcharge\b",
+    re.IGNORECASE,
+)
+
+
+def is_surcharge(fee: FeeEntry) -> bool:
+    """Whether the council words this fee as an extra charge on top of the
+    ceremony fee: it is listed with the room's fees, but never compared as
+    a price for the ceremony."""
+    return any(text and _SURCHARGE_RE.search(text) for text in (fee.includes, fee.day_type))
+
+
 def _variant(fee: FeeEntry, siblings: list[FeeEntry]) -> str | None:
     """The council's words that tell ``fee`` apart from other prices for the same day.
 

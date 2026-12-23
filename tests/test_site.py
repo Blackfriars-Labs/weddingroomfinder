@@ -1407,3 +1407,28 @@ def test_the_region_map_shows_once_the_site_has_two_regions(
     assert "Contains OS data © Crown copyright" in (both / "about" / "index.html").read_text(
         "utf-8"
     )
+
+
+def test_guides_leave_out_charges_on_top_of_the_ceremony_fee() -> None:
+    from datetime import date
+    from decimal import Decimal
+
+    from londonrooms.fee_view import is_surcharge
+    from londonrooms.guides import qualifying_fees
+    from londonrooms.models import FeeEntry
+
+    def fee(**kw: object) -> FeeEntry:
+        base = dict(id="f", room_id="r", amount_gbp=Decimal("256.50"), valid_from=None)
+        return FeeEntry.model_construct(**{**base, **kw})
+
+    ceremony = fee(day_type="Monday to Thursday", includes="one certificate")
+    # Barking and Dagenham's Woodlands House, word for word.
+    extra = fee(
+        amount_gbp=Decimal("96"),
+        day_type="St Valentine's Day, Christmas Eve, New Year's Eve, public holidays",
+        includes="additional charge on top of the standard ceremony fee for this suite",
+    )
+    assert is_surcharge(extra)
+    assert not is_surcharge(ceremony)
+    assert is_surcharge(fee(includes="Bank holiday surcharge"))
+    assert qualifying_fees([ceremony, extra], date(2026, 12, 20)) == [ceremony]
