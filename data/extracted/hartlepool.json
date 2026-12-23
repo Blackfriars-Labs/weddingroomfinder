@@ -1,6 +1,6 @@
 {
   "authority_id": "hartlepool",
-  "extracted_at": "2026-12-23T16:51:17.033293+00:00",
+  "extracted_at": "2026-12-23T17:24:05.145365+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -73,7 +73,7 @@
       "capacity_source_snippet": null,
       "capacity_includes": null,
       "image_url": null,
-      "is_simple_ceremony_room": null,
+      "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
       "readings_allowed": null,
