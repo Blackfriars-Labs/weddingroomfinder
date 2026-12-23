@@ -914,3 +914,541 @@
   registration_service_url: https://www.westnorthants.gov.uk/weddings-and-civil-partnerships
   fees_page_urls:
     - https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees
+
+# --------------------------------------------------------------------------- #
+# North of England (region: north): the North East, North West and Yorkshire
+# and the Humber. URLs found by web search and fetched on 2026-12-23; councils
+# whose sites block automated clients say so in their notes.
+# --------------------------------------------------------------------------- #
+
+- id: county-durham
+  name: Durham County Council
+  region: north
+  registration_service_url: https://durham.gov.uk/article/2224/Getting-married
+  fees_page_urls:
+    - https://durham.gov.uk/article/22655/Ceremony-fees
+  info_page_urls:
+    - https://durham.gov.uk/article/19863/Where-to-get-married
+  notes: >-
+    The fees page found on 2026-12-23 covers 1 April 2025 to 31 March 2026.
+
+- id: darlington
+  name: Darlington Borough Council
+  region: north
+  registration_service_url: https://darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/register-office-weddings
+  fees_page_urls:
+    - https://www.darlington.gov.uk/births-deaths-and-marriages/fees
+    - https://www.darlington.gov.uk/media/tmhpyf2u/ceremony-fees-as-at-april-2026.pdf
+  info_page_urls:
+    - https://www.darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/your-ceremony/
+  notes: >-
+    The ceremony prices for 1 April 2026 to 31 March 2027 are in a PDF linked from
+    the fees page (checked 2026-12-23).
+
+- id: gateshead
+  name: Gateshead Council
+  region: north
+  registration_service_url: https://www.gateshead.gov.uk/article/2846/Fees-and-charges
+  fees_page_urls:
+    - https://www.gateshead.gov.uk/article/2846/Fees-and-charges
+  info_page_urls:
+    - https://www.gateshead.gov.uk/article/11083/The-Tyne-Suite
+    - https://www.gateshead.gov.uk/article/11082/The-Ravensworth-Suite
+    - https://www.gateshead.gov.uk/article/28653/The-Angel-Room
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: hartlepool
+  name: Hartlepool Borough Council
+  region: north
+  registration_service_url: https://www.hartlepool.gov.uk/registeroffice
+  fees_page_urls:
+    - https://www.hartlepool.gov.uk/births-deaths-marriages/marriage-civil-partnership-fees
+  info_page_urls:
+    - https://www.hartlepool.gov.uk/registeroffice/middlegate-room
+    - https://www.hartlepool.gov.uk/registeroffice/constable-room
+  notes: >-
+    The fees page found on 2026-12-23 is labelled 2025-2026.
+
+- id: middlesbrough
+  name: Middlesbrough Council
+  region: north
+  registration_service_url: https://www.middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/where-get-married
+  fees_page_urls:
+    - https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/register-office-fees/
+  info_page_urls:
+    - https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/ceremony-rooms/erimus-room/
+    - https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/your-ceremony-in-middlesbrough/ceremony-rooms/victoria-room/
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: newcastle-upon-tyne
+  name: Newcastle City Council
+  region: north
+  registration_service_url: https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service
+  fees_page_urls:
+    - https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/newcastle-registration-service/newcastle-registration-service-fees-charges/venue-ceremony-room-fees
+  info_page_urls:
+    - https://new.newcastle.gov.uk/births-deaths-marriages-ceremonies/directory-approved-ceremony-venues/newcastle-civic-centre
+
+- id: north-tyneside
+  name: North Tyneside Council
+  region: north
+  registration_service_url: https://www.northtyneside.gov.uk/weddings-and-civil-partnerships
+  fees_page_urls:
+    - https://www.northtyneside.gov.uk/getting-married-maritime-chambers/register-office
+    - https://www.northtyneside.gov.uk/getting-married-maritime-chambers/river-suite-maritime-chambers
+    - https://www.northtyneside.gov.uk/getting-married-maritime-chambers/tyne-view-room-maritime-chambers
+  info_page_urls:
+    - https://www.northtyneside.gov.uk/getting-married-maritime-chambers
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`. Prices are on each Maritime Chambers room page.
+
+- id: northumberland
+  name: Northumberland County Council
+  region: north
+  registration_service_url: https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Campaigns/Weddings/Wedding-brochure.pdf
+  notes: >-
+    The council's old weddings pages return 404 (2026-12-23) and a current fee
+    list was not found online (the newest is for 2021-22). The wedding brochure
+    lists register offices at Alnwick, Berwick, Hexham and Morpeth.
+
+- id: redcar-and-cleveland
+  name: Redcar and Cleveland Borough Council
+  region: north
+  registration_service_url: https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/ceremonies/getting-married-or-forming-a-civil-partnership
+  info_page_urls:
+    - https://www.redcar-cleveland.gov.uk/births-deaths-and-ceremonies/getting-married
+  notes: >-
+    A fees page was not found: the council publishes no ceremony prices, and its
+    pages say fees vary by venue and day and to phone the register office (checked
+    2026-12-23).
+
+- id: south-tyneside
+  name: South Tyneside Council
+  region: north
+  registration_service_url: https://www.southtyneside.gov.uk/article/3010/Booking-a-ceremony
+  fees_page_urls:
+    - https://www.southtyneside.gov.uk/article/3060/Register-Office-Fees
+  info_page_urls:
+    - https://www.southtyneside.gov.uk/article/3006/The-Register-Office
+    - https://southtyneside.gov.uk/article/3007/South-Shields-Town-Hall-and-Civic-Offices
+    - https://www.southtyneside.gov.uk/article/3008/Jarrow-Town-Hall
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: stockton-on-tees
+  name: Stockton-on-Tees Borough Council
+  region: north
+  registration_service_url: https://stockton.gov.uk/marriage-civil-partnership-ceremonies
+  fees_page_urls:
+    - https://stockton.gov.uk/article/9987/Fees-for-your-marriage-and-civil-partnership-ceremony
+    - https://stockton.gov.uk/registration-fees
+  info_page_urls:
+    - https://stockton.gov.uk/register-office-ceremonies
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: sunderland
+  name: Sunderland City Council
+  region: north
+  registration_service_url: https://www.sunderland.gov.uk/ceremonies
+  fees_page_urls:
+    - https://www.sunderland.gov.uk/article/41598/Fees-and-charges
+  info_page_urls:
+    - https://www.sunderland.gov.uk/article/29974/Ceremonies-in-City-Hall
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: blackburn-with-darwen
+  name: Blackburn with Darwen Borough Council
+  region: north
+  registration_service_url: https://www.blackburn.gov.uk/births-deaths-marriages-and-citizenship/marriages-and-civil-partnerships/step-by-step/get-married-or-form-civil-partnership-step-step/your-ceremony
+  fees_page_urls:
+    - https://www.blackburn.gov.uk/births-deaths-marriages-and-citizenship/marriages-and-civil-partnerships/registrar-fees/registrar-attendance-northgate-suite-blackburn
+  notes: >-
+    Its site gave our fetcher no answer (checked 2026-12-23); the pages load in a
+    browser and must be saved by hand for `londonrooms fetch-import`.
+
+- id: blackpool
+  name: Blackpool Council
+  region: north
+  registration_service_url: https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies
+  fees_page_urls:
+    - https://www.blackpool.gov.uk/Residents/Life-events/Getting-married/Marriage-and-Civil-Partnership-fees.aspx
+  booking_page_urls:
+    - https://www.blackpool.gov.uk/residents/life-events/getting-married/ceremonies/making-a-booking
+  info_page_urls:
+    - https://www.blackpool.gov.uk/residents/life-events/getting-married/the-wedding-chapel
+
+- id: bolton
+  name: Bolton Council
+  region: north
+  registration_service_url: https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/2
+  fees_page_urls:
+    - https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1/3
+
+- id: bury
+  name: Bury Council
+  region: north
+  registration_service_url: https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies
+  info_page_urls:
+    - https://www.bury.gov.uk/births-deaths-and-ceremonies/ceremonies/licensed-venues
+    - https://www.bury.gov.uk/births-deaths-and-ceremonies/register-office
+  notes: >-
+    A ceremony fees page was not found on the council's site (checked 2026-12-23).
+
+- id: cheshire-east
+  name: Cheshire East Council
+  region: north
+  registration_service_url: https://www.cheshireeast.gov.uk/register-office/marriages-and-civil-partnerships/booking-your-ceremony
+  fees_page_urls:
+    - https://www.cheshireeast.gov.uk/register-office/fees/marriage-fees
+  info_page_urls:
+    - https://www.cheshireeast.gov.uk/register-office/ceremony-venues/ceremony-rooms
+
+- id: cheshire-west-and-chester
+  name: Cheshire West and Chester Council
+  region: north
+  registration_service_url: https://cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/how-to-book-your-marriage
+  fees_page_urls:
+    - https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/fees-for-marriage-and-civil-partnership
+  info_page_urls:
+    - https://www.cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/ceremony-rooms
+
+- id: cumberland
+  name: Cumberland Council
+  region: north
+  registration_service_url: https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service
+  fees_page_urls:
+    - https://cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/venue-and-ceremony-room-fees
+    - https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-service-fees-and-charges/register-office-fees
+  info_page_urls:
+    - https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office
+
+- id: halton
+  name: Halton Borough Council
+  region: north
+  registration_service_url: https://www.halton.gov.uk/births-marriages-deaths-and-citizenship
+  info_page_urls:
+    - https://www.halton.gov.uk/births-marriages-deaths-and-citizenship/halton-registration-service-service-standards
+  notes: >-
+    Current ceremony fees were not found online (the newest council fee list is
+    for 2010-11); ceremonies are at Runcorn Town Hall (checked 2026-12-23).
+
+- id: knowsley
+  name: Knowsley Council
+  region: north
+  registration_service_url: https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil
+  fees_page_urls:
+    - https://knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/ceremony-fees
+
+- id: lancashire
+  name: Lancashire County Council
+  region: north
+  registration_service_url: https://www.lancashire.gov.uk/births-marriages-and-deaths/ceremonies/
+  fees_page_urls:
+    - https://www.lancashire.gov.uk/births-marriages-and-deaths/ceremonies/marriage-and-civil-partnership-fees/
+  info_page_urls:
+    - https://www.lancashire.gov.uk/births-marriages-and-deaths/ceremonies/locations-for-your-ceremony/
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`. Its registration-office prices are one list for all its
+    offices; only the Preston register office (Bow Lane) is named.
+
+- id: liverpool
+  name: Liverpool City Council
+  region: north
+  registration_service_url: https://liverpool.gov.uk/births-marriage-deaths/marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://liverpool.gov.uk/births-marriage-deaths/marriages-and-civil-partnerships/planning-your-day/ceremony-prices
+  info_page_urls:
+    - https://liverpool.gov.uk/births-marriage-deaths/marriages-and-civil-partnerships/liverpool-register-office
+    - https://liverpool.gov.uk/births-marriage-deaths/marriages-and-civil-partnerships/planning-your-ceremony-at-liverpool-register-office
+
+- id: manchester
+  name: Manchester City Council
+  region: north
+  registration_service_url: https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office
+  fees_page_urls:
+    - https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office/fees-and-payment
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`. The council moved its ceremony pages in 2026; the old
+    /info/876/ addresses redirect.
+
+- id: oldham
+  name: Oldham Council
+  region: north
+  registration_service_url: https://www.oldham.gov.uk/marriages
+  info_page_urls:
+    - https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships
+  notes: >-
+    The wedding fees list page found by search (/634/how_to_get_married/2)
+    returned 404 on 2026-12-23; a current fees page was not found.
+
+- id: rochdale
+  name: Rochdale Borough Council
+  region: north
+  registration_service_url: https://www.rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies
+  fees_page_urls:
+    - https://rochdale.gov.uk/marriages-civil-partnerships/marriage-civil-partnership-fees
+  info_page_urls:
+    - https://rochdale.gov.uk/marriages-civil-partnerships/rochdale-register-office-ceremonies/3
+
+- id: salford
+  name: Salford City Council
+  region: north
+  registration_service_url: https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/where-to-get-married/
+  fees_page_urls:
+    - https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremony-fees
+  info_page_urls:
+    - https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremonies-at-buile-hill-mansion/
+    - https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/ceremonies-at-the-town-hall
+
+- id: sefton
+  name: Sefton Council
+  region: north
+  registration_service_url: https://www.sefton.gov.uk/births-marriages-and-deaths/register-offices-in-sefton/
+  fees_page_urls:
+    - https://sefton.gov.uk/births-marriages-and-deaths/getting-married/
+
+- id: st-helens
+  name: St Helens Borough Council
+  region: north
+  registration_service_url: https://sthelens.gov.uk/weddings
+  fees_page_urls:
+    - https://www.sthelens.gov.uk/article/4239/Ceremony-and-venue-fees
+  info_page_urls:
+    - https://www.sthelens.gov.uk/townhallweddings
+    - https://www.sthelens.gov.uk/article/4236/Plan-your-ceremony
+
+- id: stockport
+  name: Stockport Council
+  region: north
+  registration_service_url: https://www.stockport.gov.uk/town-hall-ceremonies-wedding-breakfasts-receptions
+  fees_page_urls:
+    - https://www.stockport.gov.uk/info-for-getting-married/marriage-fees
+  info_page_urls:
+    - https://www.stockport.gov.uk/explore-the-venue/henry-bell-room
+    - https://www.stockport.gov.uk/explore-the-venue/robert-hyde-ceremony-room
+    - https://www.stockport.gov.uk/explore-the-venue/sir-a-brumwell-thomas-room
+
+- id: tameside
+  name: Tameside Council
+  region: north
+  registration_service_url: https://tameside.gov.uk/registrars/marriages
+  fees_page_urls:
+    - https://tameside.gov.uk/registrars/marriages
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: trafford
+  name: Trafford Council
+  region: north
+  registration_service_url: https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/get-married-or-have-civil-partnership-us/trafford-register-office
+  fees_page_urls:
+    - https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-and-civil-partnership-ceremonies
+  info_page_urls:
+    - https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/step-by-step/how-get-married-or-enter-civil-partnership/how-book
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`.
+
+- id: warrington
+  name: Warrington Borough Council
+  region: north
+  registration_service_url: https://www.warrington.gov.uk/ceremonies-warrington-register-office
+  fees_page_urls:
+    - https://www.warrington.gov.uk/ceremonies-warrington-register-office
+  booking_page_urls:
+    - https://www.warrington.gov.uk/book-your-ceremony
+
+- id: westmorland-and-furness
+  name: Westmorland and Furness Council
+  region: north
+  registration_service_url: https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service
+  fees_page_urls:
+    - https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/venue-and-ceremony-room-fees
+    - https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-service-fees-and-charges/register-office-fees
+  info_page_urls:
+    - https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-offices
+
+- id: wigan
+  name: Wigan Council
+  region: north
+  registration_service_url: https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Plan-your-ceremony.aspx
+  fees_page_urls:
+    - https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Fees/Wedding-ceremony-fees.aspx
+  booking_page_urls:
+    - https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Booking-and-paying-for-your-ceremony.aspx
+
+- id: wirral
+  name: Wirral Council
+  region: north
+  registration_service_url: https://www.wirral.gov.uk/births-deaths-and-marriages/marriage-and-civil-partnership
+  fees_page_urls:
+    - https://www.wirral.gov.uk/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnership/venues-and-fees
+  info_page_urls:
+    - https://www.wirral.gov.uk/births-deaths-and-marriages/marriage-and-civil-partnership/marriage
+
+- id: barnsley
+  name: Barnsley Council
+  region: north
+  registration_service_url: https://www.barnsley.gov.uk/book-registrar
+  fees_page_urls:
+    - https://www.barnsley.gov.uk/services/births-deaths-and-marriages/registration-charges
+  info_page_urls:
+    - https://www.barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/
+
+- id: bradford
+  name: City of Bradford Metropolitan District Council
+  region: north
+  registration_service_url: https://www.bradford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriages-and-civil-partnerships/marriages-and-civil-partnerships/
+  fees_page_urls:
+    - https://www.bradford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees/certificate-and-ceremony-fees/
+  info_page_urls:
+    - https://www.bradford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriages-and-civil-partnerships/the-register-office-city-hall-bradford/
+    - https://www.bradford.gov.uk/births-deaths-marriages-and-civil-partnerships/marriages-and-civil-partnerships/the-priestley-suite-city-hall-bradford/
+
+- id: calderdale
+  name: Calderdale Council
+  region: north
+  registration_service_url: https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership
+  fees_page_urls:
+    - https://new.calderdale.gov.uk/births-marriages-and-deaths/certificate-and-ceremony-fees
+  info_page_urls:
+    - https://new.calderdale.gov.uk/births-marriages-and-deaths/ceremony-suite-and-register-office
+
+- id: doncaster
+  name: City of Doncaster Council
+  region: north
+  registration_service_url: https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage
+  fees_page_urls:
+    - https://www.doncaster.gov.uk/services/births-marriages-deaths-nationality/registering-a-marriage
+  info_page_urls:
+    - https://doncaster.gov.uk/services/births-marriages-deaths-nationality/marriages
+  notes: >-
+    Its pages answer our fetcher with HTTP 403 (bot protection, checked
+    2026-12-23); they load in a browser and must be saved by hand for `londonrooms
+    fetch-import`. Prices are on the booking page. Premium ceremonies move to
+    Cusworth Hall from January to April 2027 while the Mansion House is closed.
+
+- id: east-riding-of-yorkshire
+  name: East Riding of Yorkshire Council
+  region: north
+  registration_service_url: https://www.eastriding.gov.uk/living/marriage-and-civil-partnerships/marriages/
+  fees_page_urls:
+    - https://www.eastridingceremonies.co.uk/all-ceremonies/fees
+  info_page_urls:
+    - https://www.eastridingceremonies.co.uk/weddings-and-civil-partnerships/wedding-ceremonies
+  notes: >-
+    Ceremonies are published on the council's East Riding Ceremonies site
+    (eastridingceremonies.co.uk).
+
+- id: kingston-upon-hull
+  name: Hull City Council
+  region: north
+  registration_service_url: https://www.hull.gov.uk/WeddingsandCeremoniesinHull/marriages-civil-partnerships/fees-marriage-civil-partnerships
+  fees_page_urls:
+    - https://www.hull.gov.uk/WeddingsandCeremoniesinHull/marriages-civil-partnerships/fees-marriage-civil-partnerships
+
+- id: kirklees
+  name: Kirklees Council
+  region: north
+  registration_service_url: https://www.kirklees.gov.uk/registeroffices
+  fees_page_urls:
+    - https://www.kirklees.gov.uk/beta/register-offices/registrars-fees.aspx
+    - https://www.kirklees.gov.uk/beta/weddings/fees-how-to-pay.aspx
+  info_page_urls:
+    - https://www.kirklees.gov.uk/beta/weddings/town-halls.aspx
+    - https://www.kirklees.gov.uk/beta/weddings/simple-ceremony.aspx
+    - https://www.kirklees.gov.uk/beta/weddings/express-ceremony.aspx
+
+- id: leeds
+  name: Leeds City Council
+  region: north
+  registration_service_url: https://www.leeds.gov.uk/births-deaths-and-marriages/ceremonies/booking-a-ceremony
+  fees_page_urls:
+    - https://www.leeds.gov.uk/births-deaths-and-marriages/registrars-fees
+  info_page_urls:
+    - https://www.leeds.gov.uk/births-deaths-and-marriages/ceremonies/ceremonies-at-leeds-civic-hall
+
+- id: north-east-lincolnshire
+  name: North East Lincolnshire Council
+  region: north
+  registration_service_url: https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies
+  fees_page_urls:
+    - https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies/venues-for-your-ceremony
+
+- id: north-lincolnshire
+  name: North Lincolnshire Council
+  region: north
+  registration_service_url: https://www.northlincs.gov.uk/community-advice-and-support/ceremonies
+  fees_page_urls:
+    - https://www.northlincs.gov.uk/community-advice-and-support/ceremonies
+
+- id: north-yorkshire
+  name: North Yorkshire Council
+  region: north
+  registration_service_url: https://www.northyorks.gov.uk/ceremonies
+  fees_page_urls:
+    - https://www.northyorks.gov.uk/births-deaths-marriages/registration-service-fees
+    - https://edemocracy.northyorks.gov.uk/documents/s64834/Appendix%20A%20-%20Registration%20Service%20-%20Ceremonies%20Fees%202026-2028.docx.pdf
+  info_page_urls:
+    - https://www.northyorks.gov.uk/wedding-ceremony-venues
+  notes: >-
+    The 2026-28 ceremony fees were approved in February 2026 (committee appendix).
+
+- id: rotherham
+  name: Rotherham Metropolitan Borough Council
+  region: north
+  registration_service_url: https://www.rotherham.gov.uk/ceremonies/premium-ceremonies/2
+  fees_page_urls:
+    - https://www.rotherham.gov.uk/ceremonies/registrars-fees-charges
+  info_page_urls:
+    - https://www.rotherham.gov.uk/ceremonies/premium-ceremonies
+
+- id: sheffield
+  name: Sheffield City Council
+  region: north
+  registration_service_url: https://www.sheffield.gov.uk/births-deaths-marriages/weddings-register-office
+  fees_page_urls:
+    - https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/ceremony-rooms-prices
+    - https://www.sheffield.gov.uk/births-deaths-marriages/weddings-register-office
+  info_page_urls:
+    - https://www.sheffield.gov.uk/births-deaths-marriages/about-register-office
+
+- id: wakefield
+  name: Wakefield Council
+  region: north
+  registration_service_url: https://www.wakefield.gov.uk/births-marriages-and-deaths/ceremonies/marriage-and-civil-partnership-ceremonies
+  fees_page_urls:
+    - https://www.wakefield.gov.uk/births-marriages-and-deaths/ceremonies/marriage-and-civil-partnership-ceremonies/paying-for-your-ceremony
+  info_page_urls:
+    - https://www.wakefield.gov.uk/births-marriages-and-deaths/ceremonies/marriage-and-civil-partnership-ceremonies/ceremony-venues-in-wakefield/statutory-ceremony-venues/
+
+- id: york
+  name: City of York Council
+  region: north
+  registration_service_url: https://ceremonies.york.gov.uk/civil-partnerships-marriages
+  fees_page_urls:
+    - https://ceremonies.york.gov.uk/civil-partnerships-marriages/ceremony-fees
+    - https://york.gov.uk/RegisterOfficeFees
