@@ -246,6 +246,31 @@
       "validity_basis": "as_verified"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues",
+      "source_snippet": "email registrars@rutland.gov.uk",
+      "fetched_at": "2026-12-23T11:49:34.364350Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:42.682072Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "rutland-email-046de89186",
+      "authority_id": "rutland",
+      "fact": "email",
+      "label": "Registration service",
+      "value": "registrars@rutland.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

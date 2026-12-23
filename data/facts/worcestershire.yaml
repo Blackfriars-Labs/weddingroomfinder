@@ -1,0 +1,15 @@
+# Council and room facts for worcestershire, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registeroffice@worcestershire.gov.uk
+  label: Register office
+  url: https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites
+  snippet: 'email: registeroffice@worcestershire.gov.uk'
+- fact: phone
+  value: 01905 768181
+  label: Register office
+  url: https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites
+  snippet: 'phone: 01905 768181'

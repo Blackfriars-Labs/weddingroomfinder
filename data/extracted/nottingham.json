@@ -1835,5 +1835,81 @@
     "room 'Robin Hood Suite': 'capacity_source_snippet' differs between https://www.nottinghamcity.gov.uk/council-house/ceremony-fees/ ('Room SEATING CAPACITY Robin Hood Suite 12') and https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx ('Robin Hood Suite 12 185 225 225 195 240 240'); kept the first value",
     "room 'Robin Hood Suite' enriched with fields from https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx",
     "duplicate booking terms from https://www.nottinghamcity.gov.uk/media/c5wg3oyk/ceremony-fees-new-26-27-27-28.docx; kept the existing record"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "Please ring us for more information, prices and book to come to see our range of rooms on 0115 841 5554",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "nottingham-phone-836ec096cf",
+      "authority_id": "nottingham",
+      "fact": "phone",
+      "label": "Council House ceremonies",
+      "value": "0115 841 5554",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "Opening hours: Mon to Fri 9am to 4.30pm office.register@nottinghamcity.gov.uk",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "nottingham-email-1505bd13db",
+      "authority_id": "nottingham",
+      "fact": "email",
+      "label": "Register office",
+      "value": "office.register@nottinghamcity.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.nottinghamcity.gov.uk/registrar",
+      "source_snippet": "Notice of Marriage or Civil Partnership: £46.50 or £63 each",
+      "fetched_at": "2026-12-23T11:49:21.135516Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "nottingham-notice-fee-b4b3f81dcb",
+      "authority_id": "nottingham",
+      "fact": "notice_fee",
+      "label": "per person (£63 with Home Office referral)",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

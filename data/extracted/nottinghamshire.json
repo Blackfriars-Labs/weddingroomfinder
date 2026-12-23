@@ -959,5 +959,33 @@
     "approved-venue registrar fee 'Friday and Saturday': validity derived from fee year wording '2026 - 2027' (2026-04-01 to 2027-03-31)",
     "approved-venue registrar fee 'Sunday and Bank Holiday': validity derived from fee year wording '2026 - 2027' (2026-04-01 to 2027-03-31)",
     "booking terms amendment fee: validity derived from fee year wording '2026 - 2027' (2026-04-01 to 2027-03-31)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Giving notice of marriage or civil partnership Monday to Friday - £46.50",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "nottinghamshire-notice-fee-06cc510680",
+      "authority_id": "nottinghamshire",
+      "fact": "notice_fee",
+      "label": "per person, Monday to Friday",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

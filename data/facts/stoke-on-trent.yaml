@@ -1,0 +1,15 @@
+# Council and room facts for stoke-on-trent, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: phone
+  value: 01782 235260
+  label: Register office
+  url: https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/43/book_one_of_our_venues
+  snippet: You can contact the team on 01782 235260
+- fact: email
+  value: Register.office@stoke.gov.uk
+  label: Register office
+  url: https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent
+  snippet: Please check with your venue or email Register.office@stoke.gov.uk

@@ -261,6 +261,55 @@
       "validity_basis": "as_verified"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/43/book_one_of_our_venues",
+      "source_snippet": "You can contact the team on 01782 235260",
+      "fetched_at": "2026-12-23T11:47:58.887427Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:05.985177Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "stoke-on-trent-phone-b1a40da6a8",
+      "authority_id": "stoke-on-trent",
+      "fact": "phone",
+      "label": "Register office",
+      "value": "01782 235260",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/85/where_can_you_get_married_in_stoke-on-trent",
+      "source_snippet": "Please check with your venue or email Register.office@stoke.gov.uk",
+      "fetched_at": "2026-12-23T11:47:54.695443Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:05.985177Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "stoke-on-trent-email-28386d6148",
+      "authority_id": "stoke-on-trent",
+      "fact": "email",
+      "label": "Register office",
+      "value": "Register.office@stoke.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "room_facts": []
 }

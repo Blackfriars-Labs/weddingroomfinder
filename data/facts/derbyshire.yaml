@@ -1,0 +1,15 @@
+# Council and room facts for derbyshire, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: functions@derbyshire.gov.uk
+  label: County Hall weddings
+  url: https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx
+  snippet: 'Or email functions@derbyshire.gov.uk or telephone: 01629 536066'
+- fact: phone
+  value: 01629 536066
+  label: County Hall weddings
+  url: https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall/weddings-at-county-hall.aspx
+  snippet: 'Or email functions@derbyshire.gov.uk or telephone: 01629 536066'

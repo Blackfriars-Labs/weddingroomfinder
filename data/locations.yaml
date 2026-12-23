@@ -645,3 +645,446 @@ locations:
   note: The council's Register Office page gives the address "Cheylesmore Manor House, Manor House Drive,
     Coventry CV1 2ND"; the Ceremonies inside Coventry suite page places these three rooms in Cheylesmore
     Manor House.
+- id: bexley-danson-house
+  authority_id: bexley
+  building: Danson House
+  rooms:
+  - bexley-room-basic-registration
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: camden-register-office-statutory-ceremony
+  authority_id: camden
+  building: Register Office (Statutory Ceremony)
+  rooms:
+  - camden-room-register-office-statutory-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: derbyshire-county-hall-matlock
+  authority_id: derbyshire
+  building: County Hall, Matlock
+  rooms:
+  - derbyshire-room-small-ceremony-room
+  - derbyshire-room-large-ceremony-room
+  - derbyshire-room-council-chamber
+  postcode: DE4 3AG
+  source_url: https://www.derbyshire.gov.uk/community/births-deaths-marriages-and-civil-partnerships/marriage/weddings-at-county-hall
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: County Hall, Smedley Street, Matlock DE4 3AG. Found by a web search on 2026-12-23 (not on the
+    council's saved pages); check before approving.
+- id: enfield-register-office-statutory-ceremony
+  authority_id: enfield
+  building: Register office statutory ceremony
+  rooms:
+  - enfield-room-register-office-statutory-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: hackney-statutory-ceremony
+  authority_id: hackney
+  building: Statutory ceremony
+  rooms:
+  - hackney-room-statutory-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: herefordshire-gardner-hall
+  authority_id: herefordshire
+  building: Gardner Hall
+  rooms:
+  - herefordshire-room-hereford-register-office
+  - herefordshire-room-the-woollard-room
+  - herefordshire-room-the-orangery
+  postcode: HR1 1DT
+  source_url: https://www.herefordshire.gov.uk/community/births-deaths-and-marriages/marriage-and-civil-partnership-ceremonies-in-herefordshire/gardner-hall/
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s Gardner Hall page: "Find us Address: Gardner Hall, Venns Lane, Hereford HR1 1DT.
+    Gardner Hall is also the location of Hereford Register Office." Checked 2026-12-23.'
+- id: leicester-town-hall-leicester
+  authority_id: leicester
+  building: Town Hall, Leicester
+  rooms:
+  - leicester-room-oak-room
+  - leicester-room-fountain-room
+  - leicester-room-laurel-room
+  postcode: LE1 9BG
+  source_url: https://www.leicester.gov.uk/weddings
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: Leicester's register office and ceremony rooms are in the Town Hall, Town Hall Square, Leicester
+    LE1 9BG. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: leicester-register-office
+  authority_id: leicester
+  building: Register Office
+  rooms:
+  - leicester-room-cherry-room
+  postcode: LE1 9BG
+  source_url: https://www.leicester.gov.uk/weddings
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: The Register Office (Cherry Room) is in the Town Hall, Town Hall Square, Leicester LE1 9BG. Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: lincolnshire-the-usher-gallery
+  authority_id: lincolnshire
+  building: The Usher Gallery
+  rooms:
+  - lincolnshire-room-gallery-one
+  postcode: LN2 1NN
+  source_url: https://www.lincolnshire.gov.uk/directory-record/80654/usher-gallery-lincoln
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s directory record: "Address The Usher Gallery Lindum Road Lincoln LN2 1NN". Checked
+    2026-12-23.'
+- id: lincolnshire-boston-registration-office
+  authority_id: lincolnshire
+  building: Boston Registration Office
+  rooms:
+  - lincolnshire-room-you-plus-two-office-boston-registration-office
+  postcode: PE21 8QR
+  source_url: https://www.lincolnshire.gov.uk/directory-record/80655/council-chamber-boston-registration-office
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s directory record: "Address Boston Registration Office Municipal Buildings West
+    Street Boston PE21 8QR". Checked 2026-12-23.'
+- id: lincolnshire-totemic-house
+  authority_id: lincolnshire
+  building: Totemic House
+  rooms:
+  - lincolnshire-room-you-plus-two-office-totemic-house
+  postcode: NG31 7FZ
+  source_url: https://www.lincolnshire.gov.uk/directory-record/80657/grantham-registration-office-totemic-house
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s directory record: "Address Totemic House Caunt Road (off Springfield Road) Grantham
+    Lincolnshire NG31 7FZ". Checked 2026-12-23.'
+- id: north-northamptonshire-registration-service-ceremony-room
+  authority_id: north-northamptonshire
+  building: Registration Service ceremony room
+  rooms:
+  - north-northamptonshire-room-registration-service-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: north-northamptonshire-fletton-house-oundle
+  authority_id: north-northamptonshire
+  building: Fletton House, Oundle
+  rooms:
+  - north-northamptonshire-room-fletton-house-oundle
+  postcode: PE8 4JA
+  source_url: https://www.oundle.gov.uk/fletton-house
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'Oundle Town Council: Fletton House, Fletton Way, Glapthorn Road PE8 4JA. Found by a web search
+    on 2026-12-23 (not on the council''s saved pages); check before approving.'
+- id: north-northamptonshire-wellingborough-registration-office-library
+  authority_id: north-northamptonshire
+  building: Wellingborough Registration Office (Library)
+  rooms:
+  - north-northamptonshire-room-wellingborough-registration-office
+  postcode: NN8 1AS
+  source_url: https://www.northnorthants.gov.uk/births-deaths-and-marriages/registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s registration offices page: "Wellingborough Registration Office Wellingborough
+    Library Pebble Lane Wellingborough NN8 1AS". Checked 2026-12-23.'
+- id: north-northamptonshire-kettering-registration-office
+  authority_id: north-northamptonshire
+  building: Kettering Registration Office
+  rooms:
+  - north-northamptonshire-room-kettering-registration-office
+  postcode: NN15 7QX
+  source_url: https://www.northnorthants.gov.uk/births-deaths-and-marriages/registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s registration offices page: "Kettering Registration Office Municipal Offices Bowling
+    Green Road Kettering Northamptonshire NN15 7QX". Checked 2026-12-23.'
+- id: nottingham-the-council-house
+  authority_id: nottingham
+  building: The Council House
+  rooms:
+  - nottingham-room-the-ballroom
+  - nottingham-room-the-dining-room
+  - nottingham-room-tea-room
+  - nottingham-room-members-lounge
+  - nottingham-room-lord-mayor-s-parlour
+  - nottingham-room-sheriff-s-room
+  - nottingham-room-robin-hood-suite
+  postcode: NG1 2DT
+  source_url: https://www.nottinghamcity.gov.uk/registrar
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s registrar page: "The Register Office The Council House Old Market Square Nottingham
+    NG1 2DT". Checked 2026-12-23.'
+- id: nottinghamshire-nottinghamshire-register-office-worksop
+  authority_id: nottinghamshire
+  building: Nottinghamshire Register Office, Worksop
+  rooms:
+  - nottinghamshire-room-worksop-register-office-ceremony-room
+  - nottinghamshire-room-statutory-ceremony-worksop
+  postcode: S80 2BP
+  source_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/nottinghamshire-register-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register offices page: "Nottinghamshire Register Office Memorial Avenue, Worksop,
+    Notts, S80 2BP". Checked 2026-12-23.'
+- id: nottinghamshire-mansfield-registration-office
+  authority_id: nottinghamshire
+  building: Mansfield Registration Office
+  rooms:
+  - nottinghamshire-room-mansfield-registration-office-ceremony-room
+  postcode: NG19 7DN
+  source_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/nottinghamshire-register-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register offices page: "Mansfield Registration Office County House, 100 Chesterfield
+    Road South, Mansfield, NG19 7DN". Checked 2026-12-23.'
+- id: nottinghamshire-newark-registration-office
+  authority_id: nottinghamshire
+  building: Newark Registration Office
+  rooms:
+  - nottinghamshire-room-newark-registration-office-ceremony-room
+  postcode: NG24 1BG
+  source_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/nottinghamshire-register-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register offices page: "Newark Registration Office The Gilstrap, Castle Gate,
+    Newark, NG24 1BG". Checked 2026-12-23.'
+- id: nottinghamshire-west-bridgford-registration-office
+  authority_id: nottinghamshire
+  building: West Bridgford Registration Office
+  rooms:
+  - nottinghamshire-room-west-bridgford-registration-office-ceremony-room
+  postcode: NG2 6AT
+  source_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/nottinghamshire-register-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register offices page: "West Bridgford Registration Office Bridgford Hall, Bridgford
+    Road, West Bridgford, Nottingham, NG2 6AT". Checked 2026-12-23.'
+- id: nottinghamshire-arnold-registration-office-arnot-hill
+  authority_id: nottinghamshire
+  building: Arnold Registration Office (Arnot Hill)
+  rooms:
+  - nottinghamshire-room-arnold-registration-office-ceremony-room
+  postcode: NG5 6LU
+  source_url: https://www.nottinghamshire.gov.uk/births-deaths-marriages-and-civil-partnerships/register-offices-and-fees/nottinghamshire-register-offices
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s register offices page: "Arnold Registration Office Arnot Hill House, Arnot Hill
+    Park, Arnold, NG5 6LU". Checked 2026-12-23.'
+- id: rutland-registration-services-building-oakham
+  authority_id: rutland
+  building: Registration Services Building, Oakham
+  rooms:
+  - rutland-room-register-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: shropshire-registrars-office-shrewsbury
+  authority_id: shropshire
+  building: Registrars office, Shrewsbury
+  rooms:
+  - shropshire-room-registrars-office-shrewsbury
+  postcode: SY3 8HQ
+  source_url: https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/registration-service-points/shrewsbury-registration-point
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: The Shrewsbury registration point is at the Guildhall, Frankwell Quay, Shrewsbury SY3 8HQ. Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: shropshire-castle-view-oswestry
+  authority_id: shropshire
+  building: Castle View, Oswestry
+  rooms:
+  - shropshire-room-castle-view
+  postcode: SY11 1JR
+  source_url: https://next.shropshire.gov.uk/births-deaths-and-ceremonies/our-ceremony-rooms/castle-view-oswestry-ceremony-room/
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s Castle View page: "located at the Shropshire Council area headquarters building
+    at Castle View, Arthur Street, Oswestry, SY11 1JR". Checked 2026-12-23.'
+- id: shropshire-guildhall
+  authority_id: shropshire
+  building: Guildhall
+  rooms:
+  - shropshire-room-the-ceremony-room-at-the-guildhall
+  postcode: SY3 8HQ
+  source_url: https://next.shropshire.gov.uk/births-deaths-and-ceremonies/find-approved-ceremony-venues/guildhall-shrewsbury-ceremony-room
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: The Guildhall, Frankwell Quay, Shrewsbury SY3 8HQ (one older council notice says SY3 8HB). Found
+    by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: staffordshire-registration-office-ceremony-room
+  authority_id: staffordshire
+  building: Registration office ceremony room
+  rooms:
+  - staffordshire-room-registration-office-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: staffordshire-county-buildings
+  authority_id: staffordshire
+  building: County Buildings
+  rooms:
+  - staffordshire-room-county-buildings
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: staffordshire-statutory-ceremony-room-stafford
+  authority_id: staffordshire
+  building: Statutory ceremony room, Stafford
+  rooms:
+  - staffordshire-room-statutory-ceremony-room-stafford
+  postcode: ST16 2LA
+  source_url: https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices/stafford-registration-office
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The statutory ceremony is "Stafford Only"; the council''s Stafford Registration Office page:
+    "Judges Chambers St Martins Place Stafford ST16 2LA". Checked 2026-12-23.'
+- id: stoke-on-trent-stoke-town-hall
+  authority_id: stoke-on-trent
+  building: Stoke Town Hall
+  rooms:
+  - stoke-on-trent-room-queen-elizabeth-ii-room
+  postcode: ST4 1RG
+  source_url: https://www.stoke.gov.uk/info/20054/marriages_and_civil_partnerships/88/approved_premises_for_weddings_and_civil_partnerships
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s approved premises list: Stoke Town Hall, Glebe Street, Stoke ST4 1RG (one directory
+    says ST4 1RT). Found by a web search on 2026-12-23 (not on the council''s saved pages); check before
+    approving.'
+- id: warwickshire-bloxam-room-rugby
+  authority_id: warwickshire
+  building: Bloxam Room, Rugby
+  rooms:
+  - warwickshire-room-bloxam-room
+  postcode: CV21 3DS
+  source_url: https://ceremonies.warwickshire.gov.uk/contactus
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s contact page: "Rugby Registration Office 5 Bloxam Place Rugby CV21 3DS". Checked
+    2026-12-23.'
+- id: warwickshire-heritage-room-nuneaton
+  authority_id: warwickshire
+  building: Heritage Room, Nuneaton
+  rooms:
+  - warwickshire-room-heritage-room
+  postcode: CV11 5HA
+  source_url: https://ceremonies.warwickshire.gov.uk/contactus
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s contact page: "Nuneaton Registration Office Coton Road Nuneaton CV11 5HA". Checked
+    2026-12-23.'
+- id: warwickshire-henley-room-stratford-upon-avon
+  authority_id: warwickshire
+  building: Henley Room, Stratford Upon Avon
+  rooms:
+  - warwickshire-room-henley-room
+  postcode: CV37 6PZ
+  source_url: https://ceremonies.warwickshire.gov.uk/contactus
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s contact page: "Stratford Registration Office 12 Henley Street Stratford upon Avon
+    CV37 6PZ". Checked 2026-12-23.'
+- id: warwickshire-st-john-s-house-warwick
+  authority_id: warwickshire
+  building: St John's House, Warwick
+  rooms:
+  - warwickshire-room-st-john-s-house
+  postcode: CV34 4NF
+  source_url: https://apps.warwickshire.gov.uk/ApprovedVenue/venues/178
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s approved venue listing: St Johns House, St Johns, Warwick CV34 4NF. Found by a
+    web search on 2026-12-23 (not on the council''s saved pages); check before approving.'
+- id: warwickshire-judges-house-warwick
+  authority_id: warwickshire
+  building: Judges' House, Warwick
+  rooms:
+  - warwickshire-room-judges-house
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: warwickshire-warwickshire-register-office
+  authority_id: warwickshire
+  building: Warwickshire Register Office
+  rooms:
+  - warwickshire-room-warwickshire-register-office
+  postcode: CV34 4RL
+  source_url: https://ceremonies.warwickshire.gov.uk/contactus
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: 'The council''s contact page: "Warwick Register Office Shire Hall Warwick CV34 4RL". Checked 2026-12-23.'
+- id: west-northamptonshire-registration-service-ceremony-room
+  authority_id: west-northamptonshire
+  building: Registration Service ceremony room
+  rooms:
+  - west-northamptonshire-room-registration-service-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: west-northamptonshire-the-forum-towcester
+  authority_id: west-northamptonshire
+  building: The Forum, Towcester
+  rooms:
+  - west-northamptonshire-room-the-forum-towcester-simple-ceremonies
+  postcode: NN12 6AD
+  source_url: https://www.westnorthants.gov.uk/contact-or-visit-us/visiting-us/towcester-forum
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: The Forum, Moat Lane, Towcester NN12 6AD. Found by a web search on 2026-12-23 (not on the council's
+    saved pages); check before approving.
+- id: west-northamptonshire-northampton-registry-office-central-library
+  authority_id: west-northamptonshire
+  building: Northampton Registry Office (Central Library)
+  rooms:
+  - west-northamptonshire-room-northampton-registry-office
+  postcode: NN1 2BA
+  source_url: https://www.westnorthants.gov.uk/list-libraries/northamptonshire-central-library
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: Northamptonshire Central Library, Abington Street, Northampton NN1 2BA. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: west-northamptonshire-towcester-registry-office-the-forum
+  authority_id: west-northamptonshire
+  building: Towcester Registry Office (The Forum)
+  rooms:
+  - west-northamptonshire-room-towcester-registry-office
+  postcode: NN12 6AD
+  source_url: https://www.westnorthants.gov.uk/contact-or-visit-us/visiting-us/towcester-forum
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: Towcester Registry Office is at The Forum, Moat Lane, Towcester NN12 6AD. Found by a web search
+    on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: worcestershire-worcester-register-office
+  authority_id: worcestershire
+  building: Worcester Register Office
+  rooms:
+  - worcestershire-room-statutory-ceremony-office-worcester
+  postcode: WR1 3PD
+  source_url: https://www.worcestershire.gov.uk/ceremonies/registration-ceremony-suites
+  approved_by: Project owner
+  approved_at: '2026-12-23'
+  note: The council's ceremony suites page gives Worcester's address as "The Hive Sawmill Walk The Butts
+    Worcester WR1 3PD". Checked 2026-12-23.

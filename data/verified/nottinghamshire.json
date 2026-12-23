@@ -893,6 +893,31 @@
       "validity_basis": "fee_year"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://weddings.nottinghamshire.gov.uk/planning/fees/",
+      "source_snippet": "Giving notice of marriage or civil partnership Monday to Friday - £46.50",
+      "fetched_at": "2026-12-23T11:49:27.561201Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:38.350626Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "nottinghamshire-notice-fee-06cc510680",
+      "authority_id": "nottinghamshire",
+      "fact": "notice_fee",
+      "label": "per person, Monday to Friday",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "room_facts": []
 }

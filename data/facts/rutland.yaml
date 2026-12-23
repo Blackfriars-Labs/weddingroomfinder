@@ -1,0 +1,10 @@
+# Council and room facts for rutland, read by hand from the council's own pages.
+# Each entry quotes the page word for word (`snippet`); `londonrooms facts record`
+# checks the quote is on the stored page and contains the value before writing
+# unverified records for review. Nothing here is inferred: no entry, no fact.
+facts:
+- fact: email
+  value: registrars@rutland.gov.uk
+  label: Registration service
+  url: https://www.rutland.gov.uk/births-deaths-ceremonies/ceremonies/marriage-civil-partnership-ceremonies/ceremony-venues
+  snippet: email registrars@rutland.gov.uk

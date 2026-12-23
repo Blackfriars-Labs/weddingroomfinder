@@ -767,5 +767,57 @@
     "approved-venue registrar fee 'Friday': page states no validity date; recorded as valid from today's date (2026-12-23)",
     "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-23)",
     "approved-venue registrar fee 'Sunday or bank holiday': page states no validity date; recorded as valid from today's date (2026-12-23)"
-  ]
+  ],
+  "council_facts": [
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "call the Registration Service on 0116 454 1000",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "leicester-phone-e3c5489676",
+      "authority_id": "leicester",
+      "fact": "phone",
+      "label": "Registration Service",
+      "value": "0116 454 1000",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    },
+    {
+      "source_url": "https://www.leicester.gov.uk/births-deaths-marriages-and-citizenship/ceremony-fees-and-payments",
+      "source_snippet": "email register.office@leicester.gov.uk",
+      "fetched_at": "2026-12-23T12:10:01.679948Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "leicester-email-3ff3ed1baf",
+      "authority_id": "leicester",
+      "fact": "email",
+      "label": "Register office",
+      "value": "register.office@leicester.gov.uk",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "room_facts": [],
+  "facts_recorded_at": "2026-12-23T13:30:01.867851+00:00"
 }

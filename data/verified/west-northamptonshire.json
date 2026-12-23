@@ -570,6 +570,31 @@
       "validity_basis": "fee_year"
     }
   ],
-  "council_facts": [],
+  "council_facts": [
+    {
+      "source_url": "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/ceremony-fees",
+      "source_snippet": "Notice of Marriage or Civil Partnership (given during normal opening hours)* £46.50",
+      "fetched_at": "2026-12-23T11:49:38.534737Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-23T13:31:50.800603Z",
+        "extraction_model": "claude-code (read by hand from stored snapshots)",
+        "extraction_confidence": "high"
+      },
+      "id": "west-northamptonshire-notice-fee-ee0433dbe1",
+      "authority_id": "west-northamptonshire",
+      "fact": "notice_fee",
+      "label": "per person, during normal opening hours",
+      "value": null,
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "46.50",
+      "valid_from": "2026-12-23",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
   "room_facts": []
 }
