@@ -18,6 +18,14 @@
     room page links to the page its photo comes from.{% if contact_form %} If a photo or text is yours and you
     would like it changed or removed, <a href="../contact/?topic=removal">tell us</a>.{% endif %}
   </p>
+  {% if region_map_shown %}
+  <h2>Region map</h2>
+  <p>
+    The map of the UK's regions is drawn from boundaries published by the Office for National Statistics,
+    under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open
+    Government Licence v3.0</a>. Contains OS data © Crown copyright and database right 2025.
+  </p>
+  {% endif %}
   {% if contact_form %}
   <h2>Spotted a mistake?</h2>
   <p><a href="../contact/?topic=wrong-fee">Tell us</a>: we check it against the council's page and correct the site.

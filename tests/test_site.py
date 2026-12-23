@@ -1371,3 +1371,39 @@ def test_the_room_page_shows_its_approved_note_above_the_fees(
     page = (out_dir / "rooms" / "example-borough-oak-room" / "index.html").read_text("utf-8")
     assert "How we read these fees.</strong> We assume this fee applies every day." in page
     assert page.index("fee-reading") < page.index('class="data fees"')
+
+
+def test_the_region_map_shows_once_the_site_has_two_regions(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    from londonrooms.regions import WEST_MIDLANDS
+
+    registry = _with_birmingham(verified_dir, authority)
+    alone = tmp_path / "alone"
+    build_site(verified_dir, registry, alone)
+    assert "region-picker" not in (alone / "index.html").read_text("utf-8")
+    assert "Region map" not in (alone / "about" / "index.html").read_text("utf-8")
+
+    both = tmp_path / "both"
+    build_site(verified_dir, registry, both, extra_regions=(WEST_MIDLANDS,))
+    london = (both / "index.html").read_text("utf-8")
+    west = (both / "west-midlands" / "index.html").read_text("utf-8")
+    # Each home page highlights itself and links to the other.
+    assert 'aria-label="West Midlands" ' not in london
+    assert '<a href="./west-midlands/" aria-label="The West Midlands">' in london
+    assert '<a href="../" aria-label="London">' in west
+    assert west.count('aria-current="page"') == 1
+    assert "You're looking at <strong>West Midlands</strong>" in west
+    assert (
+        'Go to: <span class="region-go" aria-live="polite"><a href="../">London</a></span>.' in west
+    )
+    assert "coming soon." not in west.lower().replace("(coming soon)", "")
+    assert 'data-name="Scotland (coming soon)"' in west
+    assert "static/region-map.js" in west
+    assert 'class="uk-ring"' in west
+    # Regions not built yet are on the map, marked as coming soon.
+    assert "Scotland: coming soon" in west
+    assert "Northern Ireland: coming soon" in west
+    assert "Contains OS data © Crown copyright" in (both / "about" / "index.html").read_text(
+        "utf-8"
+    )

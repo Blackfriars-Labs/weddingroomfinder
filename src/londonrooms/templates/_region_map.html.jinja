@@ -1,0 +1,14 @@
+{# The UK region picker beside a region home page's heading (site.region_map).
+   static/region-map.js names the region under the pointer after "Go to:". #}
+<aside class="region-picker" aria-labelledby="region-picker-text">
+  <svg class="uk-map" viewBox="{{ region_map.view_box }}" role="group" aria-label="Map of the UK's regions" focusable="false">
+    {% for shape in region_map.shapes %}
+    {% if shape.href %}<a href="{{ shape.href }}" aria-label="{{ shape.label }}">{% endif %}<path class="uk-region is-{{ shape.state }}" d="{{ shape.d }}" data-name="{{ shape.name }}"{% if shape.href %} data-href="{{ shape.href }}"{% endif %}{% if shape.state == "current" %} aria-current="page"{% endif %}><title>{{ shape.label }}</title></path>{% if shape.href %}</a>{% endif %}
+    {% endfor %}
+    {% if region_map.ring %}<circle class="uk-ring" cx="{{ region_map.ring.cx }}" cy="{{ region_map.ring.cy }}" r="{{ region_map.ring.r }}"/>{% endif %}
+  </svg>
+  <p class="region-picker-text" id="region-picker-text">
+    You're looking at <strong>{{ region.name.removeprefix("the ") }}</strong>.
+    Go to: <span class="region-go" aria-live="polite">{% for other in region_map.others %}<a href="{{ other.href }}">{{ other.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span>.
+  </p>
+</aside>

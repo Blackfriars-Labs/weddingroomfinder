@@ -264,6 +264,33 @@ main.container {
 
 .hero { margin-bottom: 1.75rem; }
 
+/* --- Region picker: a UK map beside a region home page's heading --- */
+.hero-with-map {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 2.5rem;
+  align-items: start;
+}
+.hero-with-map > * { grid-column: 1; }
+.hero-with-map > .region-picker { grid-column: 2; grid-row: 1 / span 6; }
+.region-picker { display: flex; align-items: center; gap: 1rem; }
+.uk-map { width: 7.5rem; height: auto; display: block; flex: none; }
+.uk-ring { fill: none; stroke: var(--accent); stroke-width: 2px; vector-effect: non-scaling-stroke; pointer-events: none; }
+.uk-region { stroke: var(--bg); stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; transition: fill 0.15s; }
+.uk-region.is-soon { fill: var(--border-strong); }
+.uk-region.is-soon:hover { fill: #c4b8a6; }
+.uk-region.is-live { fill: #a9bfae; }
+.uk-map a:hover .uk-region.is-live, .uk-map a:focus-visible .uk-region.is-live { fill: var(--accent-hover); }
+.uk-map a:focus-visible { outline: none; }
+.uk-region.is-current { fill: var(--accent); }
+.region-picker-text { margin: 0; width: 9.5rem; font-size: 0.85rem; line-height: 1.5; color: var(--muted); }
+@media (max-width: 760px) {
+  .hero-with-map { display: block; }
+  .region-picker { margin-top: 0.5rem; }
+  .uk-map { width: 5rem; }
+  .region-picker-text { width: auto; }
+}
+
 .lede {
   max-width: 62ch;
   margin: 0 0 1.5rem;
