@@ -113,9 +113,16 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
     def shape(key: str, d: str, name: str) -> dict[str, Any]:
         one = pages.get(key)
         if one is None:
-            return {"d": d, "label": f"{name[0].upper()}{name[1:]}: coming soon", "state": "soon"}
+            short = name.removeprefix("the ")
+            return {
+                "d": d,
+                "label": f"{short[0].upper()}{short[1:]}: coming soon",
+                "name": f"{short[0].upper()}{short[1:]} (coming soon)",
+                "state": "soon",
+            }
         return {
             "d": d,
+            "name": one.name.removeprefix("the "),
             "label": f"{one.name[0].upper()}{one.name[1:]}",
             "state": "current" if one is current else "live",
             "href": None if one is current else _region_home(one, prefix),

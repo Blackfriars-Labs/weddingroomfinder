@@ -1393,7 +1393,13 @@ def test_the_region_map_shows_once_the_site_has_two_regions(
     assert '<a href="./west-midlands/" aria-label="The West Midlands">' in london
     assert '<a href="../" aria-label="London">' in west
     assert west.count('aria-current="page"') == 1
-    assert "You're looking at <strong>the West Midlands</strong>" in west
+    assert "You're looking at <strong>West Midlands</strong>" in west
+    assert (
+        'Go to: <span class="region-go" aria-live="polite"><a href="../">London</a></span>.' in west
+    )
+    assert "coming soon." not in west.lower().replace("(coming soon)", "")
+    assert 'data-name="Scotland (coming soon)"' in west
+    assert "static/region-map.js" in west
     assert 'class="uk-ring"' in west
     # Regions not built yet are on the map, marked as coming soon.
     assert "Scotland: coming soon" in west
