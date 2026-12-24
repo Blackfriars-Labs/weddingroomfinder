@@ -1249,48 +1249,27 @@ def test_llms_txt_summarises_the_site_and_links_every_council(
     assert not (plain / "llms.txt").exists()
 
 
-def test_data_downloads_hold_the_published_facts_with_their_sources(
+def test_the_data_is_not_offered_for_download(
     verified_dir: Path, registry: Registry, tmp_path: Path
 ) -> None:
-    import csv
-
     out_dir = tmp_path / "site"
+    # Files an earlier build wrote are removed; anything else in the folder stays.
+    old = out_dir / "data"
+    old.mkdir(parents=True)
+    for name in ("rooms.csv", "fees.csv", "weddingroomfinder.json", "index.html"):
+        (old / name).write_text("old", encoding="utf-8")
     build_site(verified_dir, registry, out_dir, site_url="https://example.org/")
-    data = load_site_data(verified_dir, registry)
-    folder = out_dir / "data"
+    assert not old.exists()
+    home = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "Download the data" not in home and "/data/" not in home
+    assert "/data/" not in (out_dir / "llms.txt").read_text(encoding="utf-8")
+    assert "text/csv" not in (out_dir / "_headers").read_text(encoding="utf-8")
+    assert "/data/" not in (out_dir / "sitemap.xml").read_text(encoding="utf-8")
 
-    rooms = list(
-        csv.DictReader((folder / "rooms.csv").read_text(encoding="utf-8-sig").splitlines())
-    )
-    fees = list(csv.DictReader((folder / "fees.csv").read_text(encoding="utf-8-sig").splitlines()))
-    assert len(rooms) == sum(len(page.rooms) for page in data.authorities)
-    assert len(fees) == sum(len(rp.fees) for page in data.authorities for rp in page.rooms)
-    assert all(row["source_url"].startswith("https://") for row in rooms + fees)
-    assert all(row["page_url"].startswith("https://example.org/rooms/") for row in rooms + fees)
-    priced = [row for row in fees if row["amount_gbp"]]
-    assert priced and all(row["valid_from"] for row in priced), "no fee without its period"
-
-    everything = json.loads((folder / "weddingroomfinder.json").read_text(encoding="utf-8"))
-    assert "All rights reserved" in everything["rights"]
-    assert len(everything["fees"]) == len(fees)
-    assert set(everything["columns"]["fees"]) == set(fees[0])
-
-    page = (folder / "index.html").read_text(encoding="utf-8")
-    assert "All rights reserved" in page and '"@type": "Dataset"' in page
-    assert 'href="../data/fees.csv"' in page
-    assert "charset=utf-8" in (out_dir / "_headers").read_text(encoding="utf-8")
-    assert "(https://example.org/data/)" in (out_dir / "llms.txt").read_text(encoding="utf-8")
-
-    plain = tmp_path / "plain"
-    build_site(verified_dir, registry, plain)
-    assert not (plain / "data").exists()
-
-
-def test_csv_cells_never_run_as_spreadsheet_formulas() -> None:
-    from londonrooms.opendata import to_csv
-
-    text = to_csv([{"a": "=HYPERLINK(1)", "b": None}], (("a", ""), ("b", "")))
-    assert text == "a,b\r\n'=HYPERLINK(1),\r\n"
+    (out_dir / "data").mkdir()
+    (out_dir / "data" / "keep.txt").write_text("mine", encoding="utf-8")
+    build_site(verified_dir, registry, out_dir, site_url="https://example.org/")
+    assert (out_dir / "data" / "keep.txt").exists()
 
 
 def test_pages_tell_the_scripts_their_region(
