@@ -8,6 +8,7 @@ from londonrooms.regions import (
     LONDON,
     MIDLANDS,
     NORTH,
+    NORTHERN_IRELAND,
     OTHER_AREA,
     REGIONS,
     SCOTLAND,
@@ -42,7 +43,17 @@ def test_regions_do_not_share_councils() -> None:
         assert not other.authority_ids & SOUTH_WEST.authority_ids
     for other in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST):
         assert not other.authority_ids & SCOTLAND.authority_ids
-    assert set(REGIONS) == {"london", "midlands", "north", "south-east", "south-west", "scotland"}
+    for other in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST, SCOTLAND):
+        assert not other.authority_ids & NORTHERN_IRELAND.authority_ids
+    assert set(REGIONS) == {
+        "london",
+        "midlands",
+        "north",
+        "south-east",
+        "south-west",
+        "scotland",
+        "northern-ireland",
+    }
 
 
 def test_london_is_the_33_councils_and_the_default() -> None:
@@ -121,8 +132,8 @@ def test_a_council_filed_under_the_wrong_region_is_caught() -> None:
 
 
 def test_an_unknown_region_is_caught() -> None:
-    registry = Registry([*_london(), _council("belfast", "northern-ireland")])
-    assert registry.coverage_problems() == ["belfast: unknown region northern-ireland"]
+    registry = Registry([*_london(), _council("douglas", "isle-of-man")])
+    assert registry.coverage_problems() == ["douglas: unknown region isle-of-man"]
 
 
 def test_london_must_stay_complete_even_when_another_region_is_present() -> None:
@@ -203,3 +214,10 @@ def test_scotland_is_its_32_council_areas() -> None:
     assert {"edinburgh", "glasgow", "highland", "na-h-eileanan-siar"} < SCOTLAND.authority_ids
     assert region_of_authority("shetland-islands") is SCOTLAND
     assert SCOTLAND.name == "Scotland"
+
+
+def test_northern_ireland_is_its_11_district_councils() -> None:
+    assert len(NORTHERN_IRELAND.authority_ids) == 11
+    assert {"belfast", "derry-and-strabane", "mid-ulster"} < NORTHERN_IRELAND.authority_ids
+    assert region_of_authority("fermanagh-and-omagh") is NORTHERN_IRELAND
+    assert NORTHERN_IRELAND.name == "Northern Ireland"

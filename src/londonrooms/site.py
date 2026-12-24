@@ -111,6 +111,7 @@ _MAP_SHAPE = {
     "south-east": "south-east",
     "south-west": "south-west",
     "scotland": "scotland",
+    "northern-ireland": "northern-ireland",
 }
 
 

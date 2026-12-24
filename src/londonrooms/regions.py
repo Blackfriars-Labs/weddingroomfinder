@@ -38,7 +38,8 @@ class Region:
     possessive: str = "London's"
     #: Words added after an area's name to say it in full ("Central" + " London").
     area_suffix: str = ""
-    #: Which bank holidays the site's date tools use ("england-wales" or "scotland").
+    #: Which bank holidays the site's date tools use: "england-wales",
+    #: "scotland" or "northern-ireland".
     holidays: str = "england-wales"
 
     def area_of(self, authority_id: str) -> str:
@@ -362,8 +363,44 @@ SCOTLAND = Region(
     holidays="scotland",
 )
 
+NORTHERN_IRELAND = Region(
+    id="northern-ireland",
+    name="Northern Ireland",
+    # Northern Ireland's 11 district councils (since 2015), each its own
+    # registration authority. Its marriage law differs from Great Britain's,
+    # so this region needs its own guide text.
+    authority_ids=frozenset(
+        {
+            "antrim-and-newtownabbey",
+            "ards-and-north-down",
+            "armagh-banbridge-and-craigavon",
+            "belfast",
+            "causeway-coast-and-glens",
+            "derry-and-strabane",
+            "fermanagh-and-omagh",
+            "lisburn-and-castlereagh",
+            "mid-and-east-antrim",
+            "mid-ulster",
+            "newry-mourne-and-down",
+        }
+    ),
+    map_centre=(54.6, -6.7, 8),
+    adjective="Northern Ireland",
+    possessive="Northern Ireland's",
+    holidays="northern-ireland",
+)
+
 REGIONS: dict[str, Region] = {
-    region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST, SCOTLAND)
+    region.id: region
+    for region in (
+        LONDON,
+        MIDLANDS,
+        NORTH,
+        SOUTH_EAST,
+        SOUTH_WEST,
+        SCOTLAND,
+        NORTHERN_IRELAND,
+    )
 }
 
 #: Regions the live site publishes beside London. A region is added here on
