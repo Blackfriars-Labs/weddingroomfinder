@@ -1,0 +1,241 @@
+{
+  "authority_id": "belfast",
+  "extracted_at": "2026-12-24T12:02:49.868002+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "final_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "fetched_at": "2026-12-24T11:57:42.044534+00:00",
+      "relative_path": "belfast/2026-12-24/registration_service-births-deaths-and-ceremonies-births-deaths-marriages-and-civ-35966609.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c71600313de3c98708d4807973435daa28b4d50081d66695b5fd72f4574f1fb3"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.belfastcity.gov.uk/Documents/Marriages-civil-partnerships-guidance-advice/Locations-for-your-civil-ceremony",
+      "final_url": "https://www.belfastcity.gov.uk/documents/marriages-civil-partnerships-guidance-advice/locations-for-your-civil-ceremony",
+      "fetched_at": "2026-12-24T11:57:44.623218+00:00",
+      "relative_path": "belfast/2026-12-24/info_page-documents-marriages-civil-partnerships-guidance-advice-locat-733bf9b5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "29375d0cb724baaf0f685a811f3e8cb602ceec35acfcdf9674f7cc1eede10e86"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Fees for Belfast City Hall Registrar's office",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-room-belfast-city-hall-registrar-s-office",
+      "authority_id": "belfast",
+      "room_name": "Belfast City Hall Registrar's Office",
+      "building_name": "Belfast City Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ceremonies Monday to Saturday at set times; the room used on the day is not guaranteed. A couple-and-two-witnesses ceremony is offered at limited times."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Registrar's office fees Weekdays: Two notice fees (£22 each) £44; Ceremony £36; Room hire £350; Registrar's attendance Free; Total £430",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-weekdays-1ffc609b",
+      "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "430",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £350, registrar's attendance free",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Registrar's office fees Saturdays: Two notice fees (£22 each) £44; Ceremony £36; Room hire £500; Registrar's attendance £126; Total £706",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-saturdays-678758a0",
+      "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "706",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £500, registrar's attendance £126",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Registrar's office fees Bank holidays: Two notice fees (£22 each) £44; Ceremony £36; Room hire £500; Registrar's attendance £180; Total £760",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-bank-holidays-f0188d49",
+      "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "760",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £500, registrar's attendance £180",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Fees for approved council venues Weekdays: Two notice fees (£22 each) £44; Ceremony £36; Fee for the attendance of a registrar £383; Total £463",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-approved-venue-weekdays-1b9cd504",
+      "authority_id": "belfast",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "463",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £383",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Fees for approved council venues Saturdays: Two notice fees (£22 each) £44; Ceremony £36; Fee for the attendance of a registrar £600; Total £680",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-approved-venue-saturdays-23ee2a59",
+      "authority_id": "belfast",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "680",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £600",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony",
+      "source_snippet": "Fees for approved council venues Bank Holidays: Two notice fees (£22 each) £44; Ceremony £36; Fee for the attendance of a registrar £632; Total £712",
+      "fetched_at": "2026-12-24T11:57:42.044534Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "belfast-approved-venue-bank-holidays-efe747e1",
+      "authority_id": "belfast",
+      "day_type": "Bank Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "712",
+      "time_band": null,
+      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £632",
+      "certificate_fee_gbp": null,
+      "valid_from": "2024-07-01",
+      "valid_to": null,
+      "validity_text": "Our prices are effective from 1 July 2024.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Belfast City Hall Registrar's Office' enriched with fields from https://www.belfastcity.gov.uk/documents/marriages-civil-partnerships-guidance-advice/locations-for-your-civil-ceremony"
+  ]
+}

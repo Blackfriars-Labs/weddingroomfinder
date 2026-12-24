@@ -1,0 +1,482 @@
+{
+  "authority_id": "antrim-and-newtownabbey",
+  "extracted_at": "2026-12-24T12:02:49.868002+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/marriages/",
+      "final_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/marriages/",
+      "fetched_at": "2026-12-24T11:57:32.984058+00:00",
+      "relative_path": "antrim-and-newtownabbey/2026-12-24/registration_service-residents-births-deaths-marriages-civil-partnerships-marriag-2fb3dc53.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "581c45e13d412e60f04a6dad14e0cc39567e2c2a21a21aec03f1969b19b54377"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "final_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "fetched_at": "2026-12-24T11:57:35.205218+00:00",
+      "relative_path": "antrim-and-newtownabbey/2026-12-24/fees_page-residents-births-deaths-marriages-civil-partnerships-where-t-9acda005.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "016008e2b7b176c6cdf0984bb66045e1c966187a9df66efbebbc6ff464d22b31"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Antrim Civic Centre: Purpose built Whinstone Marriage Suite with private entrance and seats up to 30 people.",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-whinstone-marriage-suite",
+      "authority_id": "antrim-and-newtownabbey",
+      "room_name": "Whinstone Marriage Suite",
+      "building_name": "Antrim Civic Centre",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "seats up to 30 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall ... Civil marriages can take place in one of two rooms: Ollar Room (seats up to 100 people)",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-ollar-room",
+      "authority_id": "antrim-and-newtownabbey",
+      "room_name": "Ollar Room",
+      "building_name": "Ballyclare Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "Ollar Room (seats up to 100 people)",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall ... Civil marriages can take place in one of two rooms: Dorsten Room (seats 8-10 people)",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-dorsten-room",
+      "authority_id": "antrim-and-newtownabbey",
+      "room_name": "Dorsten Room",
+      "building_name": "Ballyclare Town Hall",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Dorsten Room (seats 8-10 people)",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Antrim Civic Centre Price Monday to Friday (9am to 5pm) £210",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-whinstone-marriage-suite-monday-to-friday-9am-to-5pm-fcbf41d5",
+      "room_id": "antrim-and-newtownabbey-room-whinstone-marriage-suite",
+      "day_type": "Monday to Friday (9am to 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "210",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Antrim Civic Centre Price Saturday (up to 3pm) £470",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-whinstone-marriage-suite-saturday-up-to-3pm-751bbe14",
+      "room_id": "antrim-and-newtownabbey-room-whinstone-marriage-suite",
+      "day_type": "Saturday (up to 3pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "470",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Antrim Civic Centre Price Public Holidays £490",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-whinstone-marriage-suite-public-holidays-d9b3785b",
+      "room_id": "antrim-and-newtownabbey-room-whinstone-marriage-suite",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Monday to Friday (9am to 5pm) £150",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-ollar-room-monday-to-friday-9am-to-5pm-d35c132a",
+      "room_id": "antrim-and-newtownabbey-room-ollar-room",
+      "day_type": "Monday to Friday (9am to 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "150",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Saturday (up to 3pm) £350",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-ollar-room-saturday-up-to-3pm-7bf54c36",
+      "room_id": "antrim-and-newtownabbey-room-ollar-room",
+      "day_type": "Saturday (up to 3pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Public Holidays £390",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-ollar-room-public-holidays-1872d350",
+      "room_id": "antrim-and-newtownabbey-room-ollar-room",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Monday to Friday (9am to 5pm) £150",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-dorsten-room-monday-to-friday-9am-to-5pm-f394b700",
+      "room_id": "antrim-and-newtownabbey-room-dorsten-room",
+      "day_type": "Monday to Friday (9am to 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "150",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Saturday (up to 3pm) £350",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-dorsten-room-saturday-up-to-3pm-456e9d4d",
+      "room_id": "antrim-and-newtownabbey-room-dorsten-room",
+      "day_type": "Saturday (up to 3pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "350",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Ballyclare Town Hall Price Public Holidays £390",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-room-dorsten-room-public-holidays-4b0e391e",
+      "room_id": "antrim-and-newtownabbey-room-dorsten-room",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Approved Private Venues / Hotels ... Price Monday to Friday (9am to 5pm) £240",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-approved-venue-monday-to-friday-9am-to-5pm-60b34fa9",
+      "authority_id": "antrim-and-newtownabbey",
+      "day_type": "Monday to Friday (9am to 5pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": "additional hire costs payable to the venue directly",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Approved Private Venues / Hotels ... Price Saturday (up to 3pm) £400",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-approved-venue-saturday-up-to-3pm-13d1ac93",
+      "authority_id": "antrim-and-newtownabbey",
+      "day_type": "Saturday (up to 3pm)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": null,
+      "includes": "additional hire costs payable to the venue directly",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/",
+      "source_snippet": "Approved Private Venues / Hotels ... Price Public Holidays £420",
+      "fetched_at": "2026-12-24T11:57:35.205218Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "antrim-and-newtownabbey-approved-venue-public-holidays-fc763ef4",
+      "authority_id": "antrim-and-newtownabbey",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "420",
+      "time_band": null,
+      "includes": "additional hire costs payable to the venue directly",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Friday (9am to 5pm)' for 'Whinstone Marriage Suite': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday (up to 3pm)' for 'Whinstone Marriage Suite': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Public Holidays' for 'Whinstone Marriage Suite': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday to Friday (9am to 5pm)' for 'Ollar Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday (up to 3pm)' for 'Ollar Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Public Holidays' for 'Ollar Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday to Friday (9am to 5pm)' for 'Dorsten Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday (up to 3pm)' for 'Dorsten Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Public Holidays' for 'Dorsten Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday to Friday (9am to 5pm)': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday (up to 3pm)': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Public Holidays': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}
