@@ -1006,6 +1006,13 @@
       var lng = parseFloat(row.getAttribute("data-lng"));
       var known = point && !isNaN(lat) && !isNaN(lng);
       var d = known ? Near.km(point, { lat: lat, lng: lng }) : null;
+      // A room offered at several offices is as near as its nearest office.
+      var others = known ? (row.getAttribute("data-other-points") || "").split(";") : [];
+      for (var o = 0; o < others.length; o++) {
+        var ll = others[o].split(",");
+        var od = ll.length === 2 ? Near.km(point, { lat: parseFloat(ll[0]), lng: parseFloat(ll[1]) }) : NaN;
+        if (!isNaN(od) && od < d) d = od;
+      }
       if (cell) {
         cell.setAttribute("data-sort", d === null ? "" : d.toFixed(2));
         cell.textContent = d === null ? "\u2013" : Near.formatKm(d);

@@ -37,8 +37,10 @@ from londonrooms.locations import (
     LocationError,
     approve_locations,
     approved_entries_by_room,
+    approved_sites_by_room,
     geocode_postcodes,
     load_locations,
+    normalise_postcode,
     pending_location_ids,
     room_postcode,
     sync_locations,
@@ -1179,10 +1181,17 @@ def locations_geocode(
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
     approved = approved_entries_by_room(entries)
+    rooms = _verified_rooms(settings.verified_dir)
     postcodes = {
-        loc.postcode
-        for room in _verified_rooms(settings.verified_dir)
-        if (loc := room_postcode(room, approved)) is not None
+        loc.postcode for room in rooms if (loc := room_postcode(room, approved)) is not None
+    }
+    # A room offered at several offices has one approved entry per office.
+    all_sites = approved_sites_by_room(entries)
+    postcodes |= {
+        postcode
+        for room in rooms
+        for entry in all_sites.get(room.id, [])[1:]
+        if entry.postcode and (postcode := normalise_postcode(entry.postcode))
     }
     cache = GeocodeCache.load(settings.geocode_cache_path)
     with PoliteClient(settings) as client:

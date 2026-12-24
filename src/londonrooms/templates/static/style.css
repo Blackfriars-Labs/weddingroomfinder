@@ -1412,6 +1412,7 @@ table.compare .cell-type .type-badge { white-space: normal; text-align: center; 
 .id-card-fee:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .view-on-map { font-weight: 600; }
+.room-offices { margin: 0 0 0.4rem; padding-left: 1.1rem; }
 
 /* ---- Beginner's guide ---- */
 .guide h3 { margin: 0 0 0.4rem; font-family: var(--font-serif); font-size: 1.1rem; }

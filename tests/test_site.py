@@ -1461,3 +1461,75 @@ def test_guides_leave_out_charges_on_top_of_the_ceremony_fee() -> None:
     assert not is_surcharge(ceremony)
     assert is_surcharge(fee(includes="Bank holiday surcharge"))
     assert qualifying_fees([ceremony, extra], date(2026, 12, 20)) == [ceremony]
+
+
+def test_a_room_offered_at_several_offices_is_pinned_at_each(
+    tmp_path: Path,
+    registry: Registry,
+    room: Room,
+    fee: FeeEntry,
+    booking_terms: BookingTerms,
+    notice_guidance: NoticeGuidance,
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint, LocationEntry
+
+    # No postcode on the record: the room's offices come from the location file.
+    bare = room.model_copy(update={"postcode": None, "address": None})
+    verified = tmp_path / "verified"
+    extracted = tmp_path / "extracted"
+    extracted.mkdir()
+    payload = {
+        "authority_id": AUTHORITY_ID,
+        "extracted_at": datetime(2026, 11, 1, tzinfo=UTC).isoformat(),
+        "model": "claude-test",
+        "usage": {"input_tokens": 1, "output_tokens": 1},
+        "pages_extracted": 1,
+        "snapshots": [],
+        "failed_pages": [],
+        "rooms": [bare.model_dump(mode="json")],
+        "fees": [fee.model_dump(mode="json")],
+        "booking_terms": [booking_terms.model_dump(mode="json")],
+        "notice_guidance": [notice_guidance.model_dump(mode="json")],
+        "warnings": [],
+    }
+    (extracted / f"{AUTHORITY_ID}.json").write_text(json.dumps(payload), encoding="utf-8")
+    approve_all_pending(
+        extracted,
+        verified,
+        AUTHORITY_ID,
+        reviewer="Jane Doe",
+        now=datetime(2026, 11, 7, tzinfo=UTC),
+    )
+
+    def office(name: str, postcode: str) -> LocationEntry:
+        return LocationEntry.model_validate(
+            {
+                "id": f"{AUTHORITY_ID}-{name.lower()}",
+                "authority_id": AUTHORITY_ID,
+                "building": f"{name} Register Office",
+                "rooms": [bare.id],
+                "postcode": postcode,
+                "source_url": f"https://example.gov.uk/{name.lower()}",
+                "approved_by": "Jane Doe",
+                "approved_at": "2026-12-24",
+            }
+        )
+
+    locations = [office("Northtown", "EX1 1AA"), office("Southtown", "EX9 9ZZ")]
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1), "EX9 9ZZ": GeoPoint(50.5, -3.5)})
+    out_dir = tmp_path / "site"
+    result = build_site(verified, registry, out_dir, locations=locations, geocode=cache)
+
+    assert (result.pinned_rooms, result.map_sites) == (1, 2)
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload_text = page.split('<script id="map-data" type="application/json">')[1]
+    sites = json.loads(payload_text.split("</script>")[0])
+    assert [site["rooms"][0]["room_id"] for site in sites] == [bare.id, bare.id]
+    assert sites[0]["rooms"][0]["other_postcodes"] == ["EX9 9ZZ"]
+
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'data-other-points="50.5,-3.5"' in index
+    room_page = (out_dir / "rooms" / bare.id / "index.html").read_text(encoding="utf-8")
+    assert "Northtown Register Office, EX1 1AA" in room_page
+    assert "Southtown Register Office, EX9 9ZZ" in room_page
+    assert "https://example.gov.uk/southtown" in room_page

@@ -2648,11 +2648,11 @@ locations:
   - caerphilly-room-statutory-register-office
   - caerphilly-room-craig-penallta
   postcode: CF82 7PG
-  source_url: https://www.caerphilly.gov.uk/ceremonies-at-penallta-house
+  source_url: https://www.caerphilly.gov.uk/register-office-opening-times?lang=en
   approved_by: Project owner
   approved_at: '2026-12-23'
-  note: Penallta House, Tredomen Park, Ystrad Mynach CF82 7PG. Not confirmed by any search result; check
-    carefully. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+  note: Penallta House, Tredomen Park, Ystrad Mynach CF82 7PG, as given on the council's register office
+    opening times page (found by the project owner on 2026-12-24).
 - id: cardiff-glamorgan-archives-leckwith-cardiff
   authority_id: cardiff
   building: Glamorgan Archives, Leckwith, Cardiff
@@ -2718,19 +2718,136 @@ locations:
   approved_at: '2026-12-23'
   note: Superintendent Registrar, Town Hall, Lloyd Street, Llandudno LL30 2UP. Found by a web search on
     2026-12-23 (not on the council's saved pages); check before approving.
-- id: cornwall-cornwall-registration-office-ceremony-rooms-bodmin-bude-camborne-falmouth-helston-launceston-liskeard-penzance-st-austell-truro
+- id: cornwall-truro-registration-office
   authority_id: cornwall
-  building: Cornwall registration office ceremony rooms (Bodmin, Bude, Camborne, Falmouth, Helston, Launceston,
-    Liskeard, Penzance, St Austell, Truro)
+  building: Truro Registration Office, Dalvenie House, County Hall
   rooms:
   - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
   - cornwall-room-classic-ceremony-registration-office-ceremony-room
   - cornwall-room-simple-ceremony-registration-office-ceremony-room
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: TR1 3AY
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/cornwall-registration-office-truro/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-bodmin-registration-office
+  authority_id: cornwall
+  building: Bodmin Registration Office, Chy Trevail, Beacon Technology Park
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: PL31 2FR
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/bodmin-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-bude-registration-office
+  authority_id: cornwall
+  building: Bude Registration Office, Bude Visitor Centre, The Crescent
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: EX23 8LE
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/bude-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-pool-registration-office
+  authority_id: cornwall
+  building: Camborne, Pool, Redruth Registration Office, Jayne Hooper House, Heartlands, Pool
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: TR15 3FE
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/camborne-pool-redruth-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-falmouth-registration-office
+  authority_id: cornwall
+  building: Falmouth Registration Office, Chi Aberfala, Tregenver Road
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: TR11 2QL
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/falmouth-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-helston-registration-office
+  authority_id: cornwall
+  building: Helston Registration Office, Isaac House, Tyacke Road
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: TR13 8RR
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/helston-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-launceston-registration-office
+  authority_id: cornwall
+  building: Launceston Registration Office, Launceston Library, Bounsalls Lane
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: PL15 9AB
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/launceston-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-liskeard-registration-office
+  authority_id: cornwall
+  building: Liskeard Registration Office, Chi Marghas, Fairpark Road
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: PL14 4BA
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/liskeard-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-penzance-registration-office
+  authority_id: cornwall
+  building: Penzance Registration Office, St Johns Hall, Alverton Street
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: TR18 2QR
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/penzance-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: cornwall-st-austell-registration-office
+  authority_id: cornwall
+  building: St Austell Registration Office, Chi Austel, White River Place
+  rooms:
+  - cornwall-room-distinctive-ceremony-registration-office-ceremony-room
+  - cornwall-room-classic-ceremony-registration-office-ceremony-room
+  - cornwall-room-simple-ceremony-registration-office-ceremony-room
+  postcode: PL25 5AZ
+  source_url: https://www.cornwall.gov.uk/births-marriages-deaths/cornwall-registration-offices/st-austell-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
 - id: cornwall-selected-cornwall-registration-offices
   authority_id: cornwall
   building: Selected Cornwall registration offices
@@ -2757,21 +2874,23 @@ locations:
   building: Ystafell Glan y Môr, Rhyl
   rooms:
   - denbighshire-room-ystafell-glan-y-m-r
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: LL18 1BA
+  source_url: https://www.sirddinbych.gov.uk/en/contact-us/council-offices/register-offices.aspx
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The project owner confirmed on 2026-12-24 that Ystafell Glan y Môr is an approved ceremony room
+    at Rhyl Town Hall, Wellington Road, Rhyl LL18 1BA; the source page gives the town hall's address.
 - id: denbighshire-ystafell-menlli-ruthin
   authority_id: denbighshire
   building: Ystafell Menlli, Ruthin
   rooms:
   - denbighshire-room-ystafell-menlli
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: LL15 1YN
+  source_url: https://www.sirddinbych.gov.uk/en/contact-us/council-offices/register-offices.aspx
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The project owner confirmed on 2026-12-24 that Ystafell Menlli is a ceremony room at the Ruthin
+    registration office, County Hall, Wynnstay Road, Ruthin LL15 1YN.
 - id: dorset-dorset-register-office-dorchester
   authority_id: dorset
   building: Dorset Register Office, Dorchester
@@ -2850,45 +2969,62 @@ locations:
   approved_at: '2026-12-23'
   note: The Register Office, Llwynegrin Hall, Mold CH7 6NR. Found by a web search on 2026-12-23 (not on
     the council's saved pages); check before approving.
-- id: gloucestershire-cheltenham-and-gloucester-register-offices
+- id: gloucestershire-cheltenham-register-office
   authority_id: gloucestershire
-  building: Cheltenham and Gloucester register offices
+  building: Cheltenham Register Office, St Georges Road
   rooms:
   - gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester
   - gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester
   - gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
-- id: gloucestershire-stroud-and-cinderford-register-offices
+  postcode: GL50 3EW
+  source_url: https://www.gloucestershire.gov.uk/births-marriages-deaths-and-civil-partnerships/registration-offices/cheltenham-register-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: gloucestershire-gloucester-register-office
   authority_id: gloucestershire
-  building: Stroud and Cinderford register offices
+  building: Gloucester Register Office, Shire Hall, Westgate Street
+  rooms:
+  - gloucestershire-room-statutory-ceremony-register-office-cheltenham-gloucester
+  - gloucestershire-room-classic-ceremony-register-office-cheltenham-gloucester
+  - gloucestershire-room-enhanced-ceremony-register-office-cheltenham-gloucester
+  postcode: GL1 2TG
+  source_url: https://www.gloucestershire.gov.uk/births-marriages-deaths-and-civil-partnerships/registration-offices/gloucester-located-within-shire-hall/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: gloucestershire-stroud-register-office
+  authority_id: gloucestershire
+  building: Stroud Register Office, The Old Victorian School, Parliament Street
   rooms:
   - gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
-- id: gwynedd-gwynedd-register-offices-caernarfon-pwllheli-dolgellau
-  authority_id: gwynedd
-  building: Gwynedd register offices (Caernarfon, Pwllheli, Dolgellau)
+  postcode: GL5 1DY
+  source_url: https://www.gloucestershire.gov.uk/births-marriages-deaths-and-civil-partnerships/registration-offices/stroud-register-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
+- id: gloucestershire-cinderford-register-office
+  authority_id: gloucestershire
+  building: Forest of Dean Register Office, Belle Vue Centre, 6 Belle Vue Road, Cinderford
   rooms:
-  - gwynedd-room-basic-ceremony-register-office
-  - gwynedd-room-enhanced-ceremony-register-office
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  - gloucestershire-room-enhanced-ceremony-register-office-stroud-cinderford
+  postcode: GL14 2AB
+  source_url: https://www.gloucestershire.gov.uk/births-marriages-deaths-and-civil-partnerships/registration-offices/cinderford-register-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: One of several offices where this price applies; address and postcode from the council's page
+    for this office (checked 2026-12-24).
 - id: gwynedd-council-offices-shirehall-street-caernarfon
   authority_id: gwynedd
   building: Council Offices, Shirehall Street, Caernarfon
   rooms:
   - gwynedd-room-dafydd-orwig-s-chamber
   - gwynedd-room-the-chairman-s-room
+  - gwynedd-room-basic-ceremony-register-office
+  - gwynedd-room-enhanced-ceremony-register-office
   postcode: LL55 1SH
   source_url: https://www.gwynedd.llyw.cymru/en-gb/council-and-democracy/information/council-services-privacy-notices/registrars-privacy-notices
   approved_by: Project owner
@@ -2900,6 +3036,8 @@ locations:
   building: Meirionnydd Area Office, Dolgellau
   rooms:
   - gwynedd-room-dolgellau-ceremonies-room
+  - gwynedd-room-basic-ceremony-register-office
+  - gwynedd-room-enhanced-ceremony-register-office
   postcode: LL40 2YB
   source_url: https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/approved-hotelsproperties
   approved_by: Project owner
@@ -2911,6 +3049,8 @@ locations:
   building: Dwyfor Area Office, Pwllheli
   rooms:
   - gwynedd-room-pwllheli-ceremonies-room
+  - gwynedd-room-basic-ceremony-register-office
+  - gwynedd-room-enhanced-ceremony-register-office
   postcode: LL53 5AA
   source_url: https://www.gwynedd.llyw.cymru/en-gb/births-deaths-and-ceremonies/marriages-and-civil-partnerships/approved-hotelsproperties
   approved_by: Project owner
