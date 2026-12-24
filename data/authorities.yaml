@@ -2060,9 +2060,9 @@
 - id: aberdeen
   name: Aberdeen City Council
   region: scotland
-  registration_service_url: https://www.aberdeencity.gov.uk/node/4423
-  info_page_urls:
-    - https://www.aberdeencity.gov.uk/services/births-deaths-and-ceremonies/our-wedding-venues
+  registration_service_url: https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/ceremony-venues-and-photo-sessions
+  fees_page_urls:
+    - https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/
 
 - id: aberdeenshire
   name: Aberdeenshire Council
@@ -2076,7 +2076,9 @@
 - id: angus
   name: Angus Council
   region: scotland
-  registration_service_url: https://www.angus.gov.uk/node/601
+  registration_service_url: https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/venues
+  fees_page_urls:
+    - https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies
 
 - id: argyll-and-bute
   name: Argyll and Bute Council
@@ -2098,8 +2100,10 @@
   name: Dumfries and Galloway Council
   region: scotland
   registration_service_url: https://www.dumfriesandgalloway.gov.uk/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/decide-have-your-ceremony-registration
+  fees_page_urls:
+    - https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge
   info_page_urls:
-    - https://www.dumfriesandgalloway.gov.uk/births-marriages-civil-partnerships-deaths/registration-offices
+    - https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/solway-suite
 
 - id: dundee
   name: Dundee City Council
@@ -2165,7 +2169,9 @@
   region: scotland
   registration_service_url: https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow
   fees_page_urls:
-    - https://www.glasgow.gov.uk/article/23002/civilceremonies
+    - https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf
+    - https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf
+    - https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf
 
 - id: highland
   name: The Highland Council
@@ -2233,9 +2239,9 @@
 - id: renfrewshire
   name: Renfrewshire Council
   region: scotland
-  registration_service_url: https://www.renfrewshire.gov.uk/article/3208/Marriage-fees
+  registration_service_url: https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships
   fees_page_urls:
-    - https://www.renfrewshire.gov.uk/article/3208/Marriage-fees
+    - https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships
 
 - id: scottish-borders
   name: Scottish Borders Council
@@ -2255,6 +2261,8 @@
   name: South Ayrshire Council
   region: scotland
   registration_service_url: https://www.south-ayrshire.gov.uk/register-a-marriage
+  fees_page_urls:
+    - https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees
 
 - id: south-lanarkshire
   name: South Lanarkshire Council
