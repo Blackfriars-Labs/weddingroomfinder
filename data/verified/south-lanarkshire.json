@@ -1,0 +1,574 @@
+{
+  "authority_id": "south-lanarkshire",
+  "rooms": [
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Any Registration / office\t4\t£73.74\t£73.74(am)\tsee office\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-registration-office",
+      "authority_id": "south-lanarkshire",
+      "room_name": "Registration office",
+      "building_name": "Any Registration office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Any Registration / office\t4\t£73.74\t£73.74(am)\tsee office\tn/a",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Hamilton Town House - / Netherton room\t10\t£100.44\t£123.32\t£288.62\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-netherton-room",
+      "authority_id": "south-lanarkshire",
+      "room_name": "Netherton room",
+      "building_name": "Hamilton Town House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 10,
+      "capacity_source_snippet": "Hamilton Town House - / Netherton room\t10\t£100.44\t£123.32\t£288.62\tn/a",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Hamilton Town House - / Brandon or Clyde room\t30\t£130.96\t£151.30\t£331.85\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-brandon-or-clyde-room",
+      "authority_id": "south-lanarkshire",
+      "room_name": "Brandon or Clyde room",
+      "building_name": "Hamilton Town House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "Hamilton Town House - / Brandon or Clyde room\t30\t£130.96\t£151.30\t£331.85\tn/a",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Hamilton Town House - / Cadzow room\t84\t£180.54\t£217.41\t£404.31\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-cadzow-room",
+      "authority_id": "south-lanarkshire",
+      "room_name": "Cadzow room",
+      "building_name": "Hamilton Town House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 84,
+      "capacity_source_snippet": "Hamilton Town House - / Cadzow room\t84\t£180.54\t£217.41\t£404.31\tn/a",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Any Registration / office\t4\t£73.74\t£73.74(am)\tsee office\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-registration-office-mon-thu-1e8639d4",
+      "room_id": "south-lanarkshire-room-registration-office",
+      "day_type": "Mon - Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "128.74",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Any Registration / office\t4\t£73.74\t£73.74(am)\tsee office\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-registration-office-fri-bbcacc37",
+      "room_id": "south-lanarkshire-room-registration-office",
+      "day_type": "Fri",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "128.74",
+      "time_band": "am",
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Netherton room\t10\t£100.44\t£123.32\t£288.62\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-netherton-room-mon-thu-ee771fb2",
+      "room_id": "south-lanarkshire-room-netherton-room",
+      "day_type": "Mon - Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "155.44",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Netherton room\t10\t£100.44\t£123.32\t£288.62\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-netherton-room-fri-d70a900d",
+      "room_id": "south-lanarkshire-room-netherton-room",
+      "day_type": "Fri",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "178.32",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Netherton room\t10\t£100.44\t£123.32\t£288.62\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-netherton-room-sat-c8c64695",
+      "room_id": "south-lanarkshire-room-netherton-room",
+      "day_type": "Sat",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "343.62",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Brandon or Clyde room\t30\t£130.96\t£151.30\t£331.85\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-brandon-or-clyde-room-mon-thu-75099d20",
+      "room_id": "south-lanarkshire-room-brandon-or-clyde-room",
+      "day_type": "Mon - Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "185.96",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Brandon or Clyde room\t30\t£130.96\t£151.30\t£331.85\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-brandon-or-clyde-room-fri-131fafb3",
+      "room_id": "south-lanarkshire-room-brandon-or-clyde-room",
+      "day_type": "Fri",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "206.3",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Brandon or Clyde room\t30\t£130.96\t£151.30\t£331.85\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-brandon-or-clyde-room-sat-2eb3a740",
+      "room_id": "south-lanarkshire-room-brandon-or-clyde-room",
+      "day_type": "Sat",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "386.85",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Cadzow room\t84\t£180.54\t£217.41\t£404.31\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-cadzow-room-mon-thu-e2e07d1b",
+      "room_id": "south-lanarkshire-room-cadzow-room",
+      "day_type": "Mon - Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "235.54",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Cadzow room\t84\t£180.54\t£217.41\t£404.31\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-cadzow-room-fri-fca1a63f",
+      "room_id": "south-lanarkshire-room-cadzow-room",
+      "day_type": "Fri",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "272.41",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "statutory fees are separate and set by the Scottish Government (currently £155) ... Hamilton Town House - / Cadzow room\t84\t£180.54\t£217.41\t£404.31\tn/a",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-room-cadzow-room-sat-9df4b1fc",
+      "room_id": "south-lanarkshire-room-cadzow-room",
+      "day_type": "Sat",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "459.31",
+      "time_band": null,
+      "includes": "page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "if you change your booking after paying the deposit, we charge £43.23\nCancellation and changes\nbooking fees are non-refundable\nif you cancel within 28 days of making your booking, we refund the fee minus a £43.23 administration charge",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-booking-terms",
+      "authority_id": "south-lanarkshire",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "43.23",
+      "cancellation_rules": "booking fees are non-refundable; if you cancel within 28 days of making your booking, we refund the fee minus a £43.23 administration charge",
+      "discount_schemes": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Venues outwith: Chatelherault, / Low Parks Museum, hotels\tas per venue\t£253.02\t£288.62\t£433.56\t£506.03",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-approved-venue-mon-thu-6724aec5",
+      "authority_id": "south-lanarkshire",
+      "day_type": "Mon - Thu",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "308.02",
+      "time_band": null,
+      "includes": "Chatelherault, Low Parks Museum, hotels; a registrar visit beforehand costs £69.93; page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Venues outwith: Chatelherault, / Low Parks Museum, hotels\tas per venue\t£253.02\t£288.62\t£433.56\t£506.03",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-approved-venue-fri-739de030",
+      "authority_id": "south-lanarkshire",
+      "day_type": "Fri",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "343.62",
+      "time_band": null,
+      "includes": "Chatelherault, Low Parks Museum, hotels; a registrar visit beforehand costs £69.93; page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Venues outwith: Chatelherault, / Low Parks Museum, hotels\tas per venue\t£253.02\t£288.62\t£433.56\t£506.03",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-approved-venue-sat-3725cc4f",
+      "authority_id": "south-lanarkshire",
+      "day_type": "Sat",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "488.56",
+      "time_band": null,
+      "includes": "Chatelherault, Low Parks Museum, hotels; a registrar visit beforehand costs £69.93; page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.southlanarkshire.gov.uk/marriages/ceremony-booking-fees",
+      "source_snippet": "Venues outwith: Chatelherault, / Low Parks Museum, hotels\tas per venue\t£253.02\t£288.62\t£433.56\t£506.03",
+      "fetched_at": "2026-12-24T09:37:29.088008Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:31.698850Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-lanarkshire-approved-venue-sun-396ad989",
+      "authority_id": "south-lanarkshire",
+      "day_type": "Sun",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "561.03",
+      "time_band": null,
+      "includes": "Chatelherault, Low Parks Museum, hotels; a registrar visit beforehand costs £69.93; page booking fee excludes the £155 statutory fees; the £55 solemnisation fee added here, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

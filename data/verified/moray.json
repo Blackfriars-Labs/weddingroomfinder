@@ -1,0 +1,209 @@
+{
+  "authority_id": "moray",
+  "rooms": [
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "Civil Ceremony within the Council’s Marriage Room ... the use of the\nMarriage Room",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-room-elgin-marriage-room",
+      "authority_id": "moray",
+      "room_name": "Elgin Marriage Room",
+      "building_name": "Council Offices, Elgin",
+      "address": "Council Offices, High Street, Elgin",
+      "postcode": "IV30 1BX",
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "Capacity:\n20",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "Filming is permitted throughout.",
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "booking_method": "Please contact us using the details below to book.",
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "Monday to Friday\n4\n£155\nNIL\nN/A\n£155",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-room-elgin-marriage-room-monday-to-friday-c35a46a5",
+      "room_id": "moray-room-elgin-marriage-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "party of 4; the £155 Marriage Fee is the statutory civil fees; £100 (notices £90, certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "5 - 20\n£155\n£152\nN/A\n£307",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-room-elgin-marriage-room-monday-to-friday-c909666b",
+      "room_id": "moray-room-elgin-marriage-room",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "207",
+      "time_band": null,
+      "includes": "party of 5 - 20, room surcharge £152; the £155 Marriage Fee is the statutory civil fees; £100 (notices £90, certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "Weekends/Holidays\n4\n£155\nNIL\n£262\n£417",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-room-elgin-marriage-room-weekends-holidays-361e7089",
+      "room_id": "moray-room-elgin-marriage-room",
+      "day_type": "Weekends/Holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "317",
+      "time_band": null,
+      "includes": "party of 4, Saturday surcharge £262; the £155 Marriage Fee is the statutory civil fees; £100 (notices £90, certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "5 - 20\n£155\n£152\n£262\n£569",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-room-elgin-marriage-room-weekends-holidays-bc9b3075",
+      "room_id": "moray-room-elgin-marriage-room",
+      "day_type": "Weekends/Holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "469",
+      "time_band": null,
+      "includes": "party of 5 - 20, room surcharge £152, Saturday surcharge £262; the £155 Marriage Fee is the statutory civil fees; £100 (notices £90, certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "A non-refundable booking fee deposit of £83 is required at time of booking; however, the deposit will be deducted from fees due. ... A non-refundable booking fee deposit of £87 is required at time of booking",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-booking-terms",
+      "authority_id": "moray",
+      "deposit_gbp_or_pct": "Non-refundable booking fee deposit, deducted from fees due: £83 (registration office; the page also says £87) and £87 (other venues)",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/",
+      "source_snippet": "Civil Ceremony Fee – Other Venues ... Marriage Fee\nSurcharge\nTOTAL FEE\n£155\n£355\n£510",
+      "fetched_at": "2026-12-24T09:36:37.262525Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:21.536798Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "moray-approved-venue-fee-f29ea5c0",
+      "authority_id": "moray",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "surcharge £355; the £155 Marriage Fee is the statutory civil fees; £100 (notices £90, certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "2026/27 Ceremony Fees; With effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

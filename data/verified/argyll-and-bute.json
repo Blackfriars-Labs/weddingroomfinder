@@ -1,0 +1,286 @@
+{
+  "authority_id": "argyll-and-bute",
+  "rooms": [
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Civil Ceremonies at Registration Office",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony",
+      "authority_id": "argyll-and-bute",
+      "room_name": "Registration office ceremony",
+      "building_name": "Argyll and Bute registration offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Small Ceremony – Monday to Friday\nOnly the couple and the witnesses\nSolemnisation – Conducting of the ceremony: £55.00\nTotal:\n£155.00",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony-small-ceremony-monday-to-friday-6a324d93",
+      "room_id": "argyll-and-bute-room-registration-office-ceremony",
+      "day_type": "Small Ceremony – Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "only the couple and the witnesses; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Small Ceremony – Saturday ... Saturday Fee: £270.65\nTotal:\n£425.65",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony-small-ceremony-saturday-d2e3f4ac",
+      "room_id": "argyll-and-bute-room-registration-office-ceremony",
+      "day_type": "Small Ceremony – Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "325.65",
+      "time_band": null,
+      "includes": "only the couple and the witnesses; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Large Ceremony – Monday to Friday ... Accomodation Fee: £134.45\nTotal:\n£289.45",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony-large-ceremony-monday-to-friday-b9fb06ca",
+      "room_id": "argyll-and-bute-room-registration-office-ceremony",
+      "day_type": "Large Ceremony – Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "189.45",
+      "time_band": null,
+      "includes": "the couple, witnesses plus guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Large Ceremony – Saturday ... Saturday Fee: £270.65\nTotal:\n£560.10",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony-large-ceremony-saturday-76454691",
+      "room_id": "argyll-and-bute-room-registration-office-ceremony",
+      "day_type": "Large Ceremony – Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "460.1",
+      "time_band": null,
+      "includes": "the couple, witnesses plus guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Evening Ceremony – Monday to Saturday\nCeremony between 6 and 7pm ... Evening Fee: £451.30\nTotal:\n£606.30",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-room-registration-office-ceremony-evening-ceremony-monday-to-saturday-bcde624c",
+      "room_id": "argyll-and-bute-room-registration-office-ceremony",
+      "day_type": "Evening Ceremony – Monday to Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "506.3",
+      "time_band": "between 6 and 7pm",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Monday to Friday\nSolemnisation – Conducting of the ceremony: £55.00\nRegistrars’ Attendance Fee: £354.54\nTotal:\n£509.45\nplus travel costs",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-approved-venue-monday-to-friday-4052f25f",
+      "authority_id": "argyll-and-bute",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "409.45",
+      "time_band": null,
+      "includes": "plus travel costs; statutory £100 (two notices £90, one certificate £10) taken off the page total (the page's parts, £55 + £354.54, add to £409.54)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Saturdays ... Registrars’ Attendance Fee: £420.65\nTotal:\n£575.65\nplus travel costs",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-approved-venue-saturdays-9e34be53",
+      "authority_id": "argyll-and-bute",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "475.65",
+      "time_band": null,
+      "includes": "plus travel costs; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Evenings – Monday to Saturday\nBetween 6 and 7pm ... Registrars’ Attendance Fee: £478.40\nTotal:\n£ 633.40\nplus travel costs",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-approved-venue-evenings-monday-to-saturday-4d3e2c61",
+      "authority_id": "argyll-and-bute",
+      "day_type": "Evenings – Monday to Saturday",
+      "day_type_normalised": null,
+      "amount_gbp": "533.4",
+      "time_band": "Between 6 and 7pm",
+      "includes": "plus travel costs; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/",
+      "source_snippet": "Public Holidays/Sundays ... Total:\n£689.30\nplus travel costs",
+      "fetched_at": "2026-12-24T09:33:42.112751Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.733840Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "argyll-and-bute-approved-venue-public-holidays-sundays-5b4adf85",
+      "authority_id": "argyll-and-bute",
+      "day_type": "Public Holidays/Sundays",
+      "day_type_normalised": null,
+      "amount_gbp": "589.3",
+      "time_band": null,
+      "includes": "plus travel costs; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Prices from 1st April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

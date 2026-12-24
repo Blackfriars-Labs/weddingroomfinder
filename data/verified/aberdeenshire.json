@@ -1,0 +1,162 @@
+{
+  "authority_id": "aberdeenshire",
+  "rooms": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Aberdeenshire Ceremony Room\nA small ceremony refers to a maximum of the two parties to their ceremony and two witnesses. ... Please note that room sizes will vary.",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:08.463589Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "authority_id": "aberdeenshire",
+      "room_name": "Aberdeenshire Ceremony Room",
+      "building_name": "Aberdeenshire registration offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Room sizes vary between offices; bookings subject to confirmation that the party can be safely accommodated."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Monday to Friday / Small ceremony\t£55",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:08.463589Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-monday-to-friday-small-ceremony-76378328",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Monday to Friday / Small ceremony",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "maximum of the two parties and two witnesses; page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Monday to Friday / Large ceremony\t£265.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:08.463589Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-monday-to-friday-large-ceremony-ebcdadb7",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Monday to Friday / Large ceremony",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "265.82",
+      "time_band": null,
+      "includes": "more than the two parties and two witnesses; page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Saturday, Sunday and public holidays\t£463.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:08.463589Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-saturday-sunday-and-public-holidays-1b06d616",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Saturday, Sunday and public holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "463.82",
+      "time_band": null,
+      "includes": "page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "External venues and locations ... Monday to Sunday\t£463.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:08.463589Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-approved-venue-monday-to-sunday-94b0b202",
+      "authority_id": "aberdeenshire",
+      "day_type": "Monday to Sunday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "463.82",
+      "time_band": null,
+      "includes": "plus travel at 53.65 pence per mile; excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

@@ -1,0 +1,272 @@
+{
+  "authority_id": "south-ayrshire",
+  "rooms": [
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/register-a-marriage",
+      "source_snippet": "Marriage notice forms and supporting documents should be submitted by post to Ayr Registration Office, 5-9 High Street, Ayr, KA7 1LU.",
+      "fetched_at": "2026-12-24T10:06:53.123168Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-room-ayr-registration-office",
+      "authority_id": "south-ayrshire",
+      "room_name": "Ayr Registration Office",
+      "building_name": "Ayr Registration Office",
+      "address": "5-9 High Street, Ayr",
+      "postcode": "KA7 1LU",
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "max 30 attending\t£250.00",
+      "capacity_includes": "max attending",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Civil marriage / partnership fees (including all legal fees) ... Monday to Friday\nmax 4 attending\t£155.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-room-ayr-registration-office-monday-to-friday-max-4-attending-14344fdf",
+      "room_id": "south-ayrshire-room-ayr-registration-office",
+      "day_type": "Monday to Friday (max 4 attending)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "max 10 attending\t£185.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-room-ayr-registration-office-monday-to-friday-max-10-attending-46e2fea1",
+      "room_id": "south-ayrshire-room-ayr-registration-office",
+      "day_type": "Monday to Friday (max 10 attending)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "85",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "max 30 attending\t£250.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-room-ayr-registration-office-monday-to-friday-max-30-attending-8c7da20e",
+      "room_id": "south-ayrshire-room-ayr-registration-office",
+      "day_type": "Monday to Friday (max 30 attending)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "150",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday, Sunday, Public Holiday Fees\nmax 30 attending\t£460.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-room-ayr-registration-office-saturday-sunday-public-holiday-max-30-attending-ea5e7383",
+      "room_id": "south-ayrshire-room-ayr-registration-office",
+      "day_type": "Saturday, Sunday, Public Holiday (max 30 attending)",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "360",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Attendance of Registrar at agreed venue - 7 days a week\nMonday to Friday\t£410.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-approved-venue-monday-to-friday-717eb805",
+      "authority_id": "south-ayrshire",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "310",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday\t£465.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-approved-venue-saturday-5981796f",
+      "authority_id": "south-ayrshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "365",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Sunday\t£515.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-approved-venue-sunday-23929fd9",
+      "authority_id": "south-ayrshire",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Public Holiday\t£565.00",
+      "fetched_at": "2026-12-24T10:06:51.522387Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:29.662332Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "south-ayrshire-approved-venue-public-holiday-089fc2b6",
+      "authority_id": "south-ayrshire",
+      "day_type": "Public Holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "465",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

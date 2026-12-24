@@ -1,0 +1,323 @@
+{
+  "authority_id": "midlothian",
+  "rooms": [
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (interview room) - No guests, Monday to Friday\t£180.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-interview-room",
+      "authority_id": "midlothian",
+      "room_name": "Interview room",
+      "building_name": "Fairfield House Registration Office",
+      "address": "8 Lothian Road, Dalkeith, Midlothian",
+      "postcode": "EH22 3AA",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - Up to 30 guests, Monday to Friday\t£370.00 ... Fairfield House\nRegistration Office\n8 Lothian Road\nDalkeith",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-ceremony-room",
+      "authority_id": "midlothian",
+      "room_name": "Ceremony room",
+      "building_name": "Fairfield House Registration Office",
+      "address": "8 Lothian Road, Dalkeith, Midlothian",
+      "postcode": "EH22 3AA",
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - Up to 30 guests, Monday to Friday",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (interview room) - No guests, Monday to Friday\t£180.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-interview-room-no-guests-monday-to-friday-d2cc1058",
+      "room_id": "midlothian-room-interview-room",
+      "day_type": "No guests, Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "80",
+      "time_band": null,
+      "includes": "no guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - No guests, Monday to Friday\t£215.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-ceremony-room-no-guests-monday-to-friday-64c7669e",
+      "room_id": "midlothian-room-ceremony-room",
+      "day_type": "No guests, Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "115",
+      "time_band": null,
+      "includes": "no guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - Up to 30 guests, Monday to Friday\t£370.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-ceremony-room-up-to-30-guests-monday-to-friday-e6f472d0",
+      "room_id": "midlothian-room-ceremony-room",
+      "day_type": "Up to 30 guests, Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "270",
+      "time_band": null,
+      "includes": "up to 30 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - Saturday\t£415.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-ceremony-room-saturday-0cd26853",
+      "room_id": "midlothian-room-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "315",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in office (ceremony room) - Sunday or Public Holiday\t£455.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-room-ceremony-room-sunday-or-public-holiday-4518ac52",
+      "room_id": "midlothian-room-ceremony-room",
+      "day_type": "Sunday or Public Holiday",
+      "day_type_normalised": null,
+      "amount_gbp": "355",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "There is a non-refundable booking fee of £60 (registration office) or £100 (venue) for civil marriage and civil partnership ceremonies. This must be paid within 14 days of making a booking. ... If you decide to cancel the ceremony after lodging all the paperwork with the registration office, we will only refund the cost of the marriage certificate. ... Non Refundable Booking Fee (in office)\t£65.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-booking-terms",
+      "authority_id": "midlothian",
+      "deposit_gbp_or_pct": "Non-refundable booking fee: £60 (registration office) or £100 (venue), paid within 14 days of booking; the fee table lists £65.00 in office",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "If you decide to cancel the ceremony after lodging all the paperwork with the registration office, we will only refund the cost of the marriage certificate.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in other venue - Monday to Friday\t£490.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-approved-venue-monday-to-friday-cca5f13a",
+      "authority_id": "midlothian",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "390",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in other venue - Saturday\t£510.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-approved-venue-saturday-36b4a124",
+      "authority_id": "midlothian",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees",
+      "source_snippet": "Civil Marriage/Civil Partnership in other venue - Sunday or Public Holiday\t£550.00",
+      "fetched_at": "2026-12-24T09:36:28.700643Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:20.266763Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "midlothian-approved-venue-sunday-or-public-holiday-5ac74430",
+      "authority_id": "midlothian",
+      "day_type": "Sunday or Public Holiday",
+      "day_type_normalised": null,
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

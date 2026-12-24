@@ -1,0 +1,266 @@
+{
+  "authority_id": "east-renfrewshire",
+  "rooms": [
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Civil marriage and civil partnership fees for registration office",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-room-registration-office-ceremony",
+      "authority_id": "east-renfrewshire",
+      "room_name": "Registration office ceremony",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Monday to Friday (party of 4 only)\t£155",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-room-registration-office-ceremony-monday-to-friday-party-of-4-only-07a32ce9",
+      "room_id": "east-renfrewshire-room-registration-office-ceremony",
+      "day_type": "Monday to Friday (party of 4 only)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Monday to Friday (including guests)\t£313.50",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-room-registration-office-ceremony-monday-to-friday-including-guests-df30eeae",
+      "room_id": "east-renfrewshire-room-registration-office-ceremony",
+      "day_type": "Monday to Friday (including guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "213.5",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Saturday (with or without guests)\t£480.50",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-room-registration-office-ceremony-saturday-with-or-without-guests-616dfdee",
+      "room_id": "east-renfrewshire-room-registration-office-ceremony",
+      "day_type": "Saturday (with or without guests)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "380.5",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Sunday and public holiday (with or without guests)\t£554.50",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-room-registration-office-ceremony-sunday-and-public-holiday-with-or-without-guests-8acda9b5",
+      "room_id": "east-renfrewshire-room-registration-office-ceremony",
+      "day_type": "Sunday and public holiday (with or without guests)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "454.5",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Please note, all booking fees are non-refundable.",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-booking-terms",
+      "authority_id": "east-renfrewshire",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "Please note, all booking fees are non-refundable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Civil marriage and civil partnership fees for outside venues\nDay of ceremony\tFee\nMonday to Friday\t£374.00",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-approved-venue-monday-to-friday-950271bd",
+      "authority_id": "east-renfrewshire",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "274",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Saturday\t£583.50",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-approved-venue-saturday-0a11f5c4",
+      "authority_id": "east-renfrewshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "483.5",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees",
+      "source_snippet": "Sunday and public holiday\t£657.50",
+      "fetched_at": "2026-12-24T10:00:43.909910Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:14.315884Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-renfrewshire-approved-venue-sunday-and-public-holiday-e49eda67",
+      "authority_id": "east-renfrewshire",
+      "day_type": "Sunday and public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "557.5",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

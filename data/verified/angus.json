@@ -1,0 +1,635 @@
+{
+  "authority_id": "angus",
+  "rooms": [
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/venues",
+      "source_snippet": "Arbroath\tBrothock Gallery, Public Library, Hill Terrace (currently closed for refurbishment)\t60",
+      "fetched_at": "2026-12-24T09:58:49.779731Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-brothock-gallery",
+      "authority_id": "angus",
+      "room_name": "Brothock Gallery",
+      "building_name": "Public Library",
+      "address": "Hill Terrace, Arbroath",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Brothock Gallery, Public Library, Hill Terrace (currently closed for refurbishment)\t60",
+      "capacity_includes": "approximate",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Currently closed for refurbishment."
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/venues",
+      "source_snippet": "Forfar\tCanmore Room, Municipal Buildings, Castle Street\t50",
+      "fetched_at": "2026-12-24T09:58:49.779731Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room",
+      "authority_id": "angus",
+      "room_name": "Canmore Room",
+      "building_name": "Municipal Buildings",
+      "address": "Castle Street, Forfar",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Forfar\tCanmore Room, Municipal Buildings, Castle Street\t50",
+      "capacity_includes": "approximate",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/venues",
+      "source_snippet": "Montrose\tRose Room, Public Library, High Street\t60",
+      "fetched_at": "2026-12-24T09:58:49.779731Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room",
+      "authority_id": "angus",
+      "room_name": "Rose Room",
+      "building_name": "Public Library",
+      "address": "High Street, Montrose",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Montrose\tRose Room, Public Library, High Street\t60",
+      "capacity_includes": "approximate",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Registration Office, Montrose Townhouse or Library, Forfar Canmore Room, Arbroath Library ... Monday to Thursday\t9am to 4pm\t£477.40\t£155 / £248.55 * ... *The lower fee applies to a registration office ceremony where there are only four people present (the couple and 2 witnesses).",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-monday-to-friday-9am-to-4pm-couple-and-2-witnesses-only-ace7030e",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Monday to Friday 9am to 4pm, couple and 2 witnesses only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Registration Office, Montrose Townhouse or Library, Forfar Canmore Room, Arbroath Library ... Friday\t9am to 4pm\t£500\t£155 / £248.55 *",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-monday-to-friday-9am-to-4pm-with-guests-37f6e0bf",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Monday to Friday 9am to 4pm, with guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "148.55",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Monday to Friday\t5pm onwards\t£525\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-monday-to-friday-5pm-onwards-a8920d7e",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Monday to Friday 5pm onwards",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "5pm onwards",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Saturday\tAnytime\t£525\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-saturday-c72e595c",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Sunday\tAnytime\t£593.85\t£593.85",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-sunday-4970215b",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "493.85",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Public holidays\t12noon to 3:30pm\t£710.45\t£710.45",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-canmore-room-public-holidays-12noon-to-3-30pm-6a58d441",
+      "room_id": "angus-room-canmore-room",
+      "day_type": "Public holidays 12noon to 3:30pm",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "610.45",
+      "time_band": "12noon to 3:30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); Forfar Canmore Room does not have any extra charge",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Registration Office, Montrose Townhouse or Library, Forfar Canmore Room, Arbroath Library ... Monday to Thursday\t9am to 4pm\t£477.40\t£155 / £248.55 * ... *The lower fee applies to a registration office ceremony where there are only four people present (the couple and 2 witnesses).",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-monday-to-friday-9am-to-4pm-couple-and-2-witnesses-only-b5846bd1",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Monday to Friday 9am to 4pm, couple and 2 witnesses only",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Registration Office, Montrose Townhouse or Library, Forfar Canmore Room, Arbroath Library ... Friday\t9am to 4pm\t£500\t£155 / £248.55 *",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-monday-to-friday-9am-to-4pm-with-guests-75be1426",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Monday to Friday 9am to 4pm, with guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "148.55",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Monday to Friday\t5pm onwards\t£525\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-monday-to-friday-5pm-onwards-183a65fa",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Monday to Friday 5pm onwards",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "5pm onwards",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Saturday\tAnytime\t£525\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-saturday-677a83ed",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Sunday\tAnytime\t£593.85\t£593.85",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-sunday-c078c21e",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "493.85",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Public holidays\t12noon to 3:30pm\t£710.45\t£710.45",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-room-rose-room-public-holidays-12noon-to-3-30pm-6ce09cef",
+      "room_id": "angus-room-rose-room",
+      "day_type": "Public holidays 12noon to 3:30pm",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "610.45",
+      "time_band": "12noon to 3:30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); weddings in Montrose library are subject to a separate hire fee from ANGUSalive",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "A non-refundable deposit of £100 is taken for all bookings.\nAn administration fee of £25 will be charged for date changes.",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-booking-terms",
+      "authority_id": "angus",
+      "deposit_gbp_or_pct": "£100 non-refundable deposit",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "25",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Monday to Thursday\t9am to 4pm\t£477.40",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-monday-to-thursday-9am-to-4pm-3c9e8e48",
+      "authority_id": "angus",
+      "day_type": "Monday to Thursday 9am to 4pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "377.4",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Friday\t9am to 4pm\t£500",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-friday-9am-to-4pm-d707e3c5",
+      "authority_id": "angus",
+      "day_type": "Friday 9am to 4pm",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "9am to 4pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Monday to Friday\t5pm onwards\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-monday-to-friday-5pm-onwards-56b29b08",
+      "authority_id": "angus",
+      "day_type": "Monday to Friday 5pm onwards",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "5pm onwards",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Saturday\tAnytime\t£525",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-saturday-e96cfa5e",
+      "authority_id": "angus",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Sunday\tAnytime\t£593.85",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-sunday-d7ec0c31",
+      "authority_id": "angus",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "493.85",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies",
+      "source_snippet": "Public holidays\t12noon to 3:30pm\t£710.45",
+      "fetched_at": "2026-12-24T09:58:00.469337Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:09.067505Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "angus-approved-venue-public-holidays-12noon-to-3-30pm-ca4a28a3",
+      "authority_id": "angus",
+      "day_type": "Public holidays 12noon to 3:30pm",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "610.45",
+      "time_band": "12noon to 3:30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": "2027-03-31",
+      "validity_text": "Until 31 March 2027.",
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
