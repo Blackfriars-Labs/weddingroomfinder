@@ -1546,6 +1546,16 @@ class SiteBuildResult:
     map_sites: int = 0
 
 
+PLACEHOLDER_PHOTO = "placeholder-room.jpg"
+PLACEHOLDER_THUMB = "placeholder-room-thumb.jpg"
+
+
+def placeholder_src(prefix: str, small: bool = False) -> str:
+    """The illustrated ceremony room shown wherever a room has no photo
+    (a smaller copy for tables, cards and lists)."""
+    return f"{prefix}/static/{PLACEHOLDER_THUMB if small else PLACEHOLDER_PHOTO}"
+
+
 def _money_text(value: Decimal | None) -> str | None:
     if value is None:
         return None
@@ -1565,11 +1575,13 @@ def _room_json(
         "authority_name": row.authority_name,
         "area": row.area,
         # Map pages live in map/, so local photos are one level up (``root``).
+        # A room with no photo shows the site's illustrated placeholder.
         "image_url": (
             f"{root}/photos/thumbs/{local_photos[row.room_id]}"
             if local_photos and row.room_id in local_photos
-            else row.image_url
+            else row.image_url or placeholder_src(root, small=True)
         ),
+        "placeholder_url": placeholder_src(root, small=True),
         "capacity": row.capacity_total,
         # Current fee per table column, with "Thu only" / "from" notes.
         "day_fees": [
@@ -1753,6 +1765,7 @@ def build_site(
         return attributions.get(room_id)
 
     env.globals["photo_src"] = photo_src
+    env.globals["placeholder_src"] = placeholder_src
     env.globals["photo_credit"] = photo_credit
     env.globals["photo_attribution"] = photo_attribution
     env.globals["fee_note"] = approved_fee_notes(fee_notes or []).get

@@ -31,9 +31,9 @@
     <li class="room-card">
       <a href="{{ static_prefix }}/rooms/{{ room_page.room.id }}/">
         {% if room_page.room.image_url %}
-        <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo>
+        <img src="{{ photo_src(room_page.room.id, room_page.room.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo data-placeholder="{{ placeholder_src(static_prefix, small=True) }}">
         {% else %}
-        <span class="room-card-placeholder" aria-hidden="true"></span>
+        <img src="{{ placeholder_src(static_prefix, small=True) }}" alt="" loading="lazy" class="is-placeholder">
         {% endif %}
         <span class="room-card-body">
           <span class="room-card-title">{{ room_page.room.room_name }}</span>

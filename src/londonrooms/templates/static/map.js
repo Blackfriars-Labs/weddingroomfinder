@@ -60,7 +60,8 @@
       img.alt = "";
       // A council image that fails to load is dropped rather than shown broken.
       img.addEventListener("error", function () {
-        photo.remove();
+        if (room.placeholder_url && img.src.indexOf(room.placeholder_url.replace(/^(\.\.\/)+/, "")) === -1) img.src = room.placeholder_url;
+        else photo.remove();
       });
       photo.appendChild(img);
       card.appendChild(photo);
@@ -283,7 +284,10 @@
         var thumb = el("img", "venue-room-thumb");
         thumb.src = room.image_url;
         thumb.alt = "";
-        thumb.addEventListener("error", function () { thumb.remove(); });
+        thumb.addEventListener("error", function () {
+          if (room.placeholder_url && thumb.src.indexOf(room.placeholder_url.replace(/^(\.\.\/)+/, "")) === -1) thumb.src = room.placeholder_url;
+          else thumb.remove();
+        });
         toggle.appendChild(thumb);
       }
       var name = el("span", "venue-room-name", room.room_name);
