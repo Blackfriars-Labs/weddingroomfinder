@@ -122,6 +122,20 @@ class SnapshotStore:
                 newest = meta
         return newest
 
+    def latest_of_kinds(
+        self, authority_id: str, url: str, kinds: Iterable[UrlKind]
+    ) -> SnapshotMeta | None:
+        """Newest snapshot of ``url`` saved under any of ``kinds``.
+
+        One page can be listed under several kinds (a council whose fees page is
+        also its main page). A good copy saved under one kind must win over an
+        older blocked copy saved under another.
+        """
+        found = [
+            meta for kind in kinds if (meta := self.latest(authority_id, url, kind)) is not None
+        ]
+        return max(found, key=lambda meta: meta.fetched_at, default=None)
+
 
 def snapshot_filename(kind: UrlKind, url: str, content_type: str | None) -> str:
     """Stable, human-readable filename for one URL's snapshot body."""

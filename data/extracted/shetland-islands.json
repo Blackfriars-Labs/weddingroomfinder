@@ -1,0 +1,276 @@
+{
+  "authority_id": "shetland-islands",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.shetland.gov.uk/births-marriages-deaths/marriage-registration-civil-weddings/3",
+      "final_url": "https://www.shetland.gov.uk/births-marriages-deaths/marriage-registration-civil-weddings/3",
+      "fetched_at": "2026-12-24T09:37:16.654740+00:00",
+      "relative_path": "shetland-islands/2026-12-24/registration_service-births-marriages-deaths-marriage-registration-civil-weddings-9b677dfd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "7fda00de373667fe4de2d6cf74f187acc7a2fd89b799a5f6f0f9490f90875fa8"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "final_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "fetched_at": "2026-12-24T09:37:19.587272+00:00",
+      "relative_path": "shetland-islands/2026-12-24/fees_page-downloads-file-13381-civil-marriage-fees-20262027-f4977a41.pdf",
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "sha256": "924af33a24274c722b688439f0e25f31e17fca7d041cd6f15b8a34381253ae70"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "Registration Offices - All Districts  (except Lerwick)",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-district-registration-office",
+      "authority_id": "shetland-islands",
+      "room_name": "District registration office",
+      "building_name": "Registration Offices - All Districts (except Lerwick)",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "Lerwick Registration Office – Meeting Room",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-meeting-room",
+      "authority_id": "shetland-islands",
+      "room_name": "Meeting Room",
+      "building_name": "Lerwick Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Office Hours -  4+ Guests up to the maximum of 50",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "No guests/witnesses only \nMarriage Extract      £   10.00  \nStatutory Fees      £ 155.00 \nAccommodation and Attendance Fee   £   73.00   Total £238.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-district-registration-office-no-guests-witnesses-only-62aa6fdc",
+      "room_id": "shetland-islands-room-district-registration-office",
+      "day_type": "No guests/witnesses only",
+      "day_type_normalised": null,
+      "amount_gbp": "128",
+      "time_band": null,
+      "includes": "no guests, witnesses only; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "4+ Guests \nMarriage Extract      £   10.00  \nStatutory Fees      £ 155.00 \nAccommodation and Attendance Fee   £ 137.00   Total £302.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-district-registration-office-4-guests-ad0764fe",
+      "room_id": "shetland-islands-room-district-registration-office",
+      "day_type": "4+ Guests",
+      "day_type_normalised": null,
+      "amount_gbp": "192",
+      "time_band": null,
+      "includes": "4+ guests; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "Office Hours – no guests/witnesses only \nMarriage Extract      £   10.00  \nStatutory Fees      £ 155.00 \nAccommodation and Attendance Fee   £   73.00   Total £238.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-meeting-room-office-hours-no-guests-witnesses-only-732d4c6a",
+      "room_id": "shetland-islands-room-meeting-room",
+      "day_type": "Office Hours – no guests/witnesses only",
+      "day_type_normalised": null,
+      "amount_gbp": "128",
+      "time_band": "Office Hours",
+      "includes": "no guests, witnesses only; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "Office Hours -  4+ Guests up to the maximum of 50  \nMarriage Extract      £   10.00  \nStatutory Fees      £ 155.00 \nAccommodation and Attendance Fee   £ 137.00   Total £302.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-meeting-room-office-hours-4-guests-up-to-the-maximum-of-50-73e57447",
+      "room_id": "shetland-islands-room-meeting-room",
+      "day_type": "Office Hours - 4+ Guests up to the maximum of 50",
+      "day_type_normalised": null,
+      "amount_gbp": "192",
+      "time_band": "Office Hours",
+      "includes": "4+ guests up to 50; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "Outwith Office Hours – maximum of 50  \nMarriage Extract      £   10.00  \nStatutory Fees      £ 155.00 \nAccommodation and Attendance Fee   £ 201.00   Total £366.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-room-meeting-room-outwith-office-hours-maximum-of-50-a303f34f",
+      "room_id": "shetland-islands-room-meeting-room",
+      "day_type": "Outwith Office Hours – maximum of 50",
+      "day_type_normalised": null,
+      "amount_gbp": "256",
+      "time_band": "Outwith Office Hours",
+      "includes": "up to 50; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "All Accommodation and attendance fees include a £46 non-refundable deposit",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-booking-terms",
+      "authority_id": "shetland-islands",
+      "deposit_gbp_or_pct": "£46 non-refundable deposit, included in the accommodation and attendance fees",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027",
+      "source_snippet": "All other venues/locations (including Lerwick Town Hall Main Hall) \nMarriage Extract      £   10.00 \nStatutory Fees      £ 155.00 \nAdministration and Attendance Fee       £ 264.00   Total £429.00",
+      "fetched_at": "2026-12-24T09:37:19.587272Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "shetland-islands-approved-venue-fee-174d9ea1",
+      "authority_id": "shetland-islands",
+      "day_type": null,
+      "day_type_normalised": null,
+      "amount_gbp": "319",
+      "time_band": null,
+      "includes": "all other venues/locations, including Lerwick Town Hall Main Hall; plus travel; page total = marriage extract £10 + statutory fees £155 + accommodation and attendance fee; the extract and £100 of the statutory fees (notices and certificate) taken off, leaving the £55 solemnisation fee plus the council's fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "with effect from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

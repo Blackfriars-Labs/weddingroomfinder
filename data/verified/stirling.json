@@ -1,0 +1,328 @@
+{
+  "authority_id": "stirling",
+  "rooms": [
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Bruce Room – up to 4 people (including bridal party) - Free\nBruce Room: 5 to 30 guests - £85",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-bruce-room",
+      "authority_id": "stirling",
+      "room_name": "Bruce Room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "Bruce Room: 5 to 30 guests - £85",
+      "capacity_includes": "guests (up to 4 people including the bridal party with no room charge)",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Council chambers: up to 60 guests - £350",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-council-chambers",
+      "authority_id": "stirling",
+      "room_name": "Council chambers",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 60,
+      "capacity_source_snippet": "Council chambers: up to 60 guests - £350",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... Bruce Room – up to 4 people (including bridal party) - Free",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-bruce-room-weekday-up-to-4-people-including-bridal-party-2e43c74f",
+      "room_id": "stirling-room-bruce-room",
+      "day_type": "Weekday, up to 4 people (including bridal party)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... Bruce Room: 5 to 30 guests - £85",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-bruce-room-weekday-5-to-30-guests-7460e4b6",
+      "room_id": "stirling-room-bruce-room",
+      "day_type": "Weekday, 5 to 30 guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "140",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out; £85 room fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... In-office ceremonies\nSaturday - £290",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-bruce-room-saturday-3f8bc5b5",
+      "room_id": "stirling-room-bruce-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "345",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out; £290 Saturday charge (the £85 room fee for over 4 people may also apply)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... Public holiday - £370",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-bruce-room-public-holiday-61668ddc",
+      "room_id": "stirling-room-bruce-room",
+      "day_type": "Public holiday",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "425",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out; £370 public holiday charge (the £85 room fee for over 4 people may also apply)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... Council chambers: up to 60 guests - £350",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-room-council-chambers-weekday-up-to-60-guests-d61ccd7f",
+      "room_id": "stirling-room-council-chambers",
+      "day_type": "Weekday, up to 60 guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "405",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out; £350 room fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Provisional ceremony booking fee - £40 ... Certificate fees must be paid for before the ceremony or within one month of that date.",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-booking-terms",
+      "authority_id": "stirling",
+      "deposit_gbp_or_pct": "£40 provisional ceremony booking fee",
+      "balance_due_rule": "certificate fees paid before the ceremony or within one month of that date",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Statutory Civil Marriage or Civil Partnership fee - £55 ... Ceremonies at an outside venue\nMonday to Friday - £250",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-approved-venue-monday-to-friday-4a481899",
+      "authority_id": "stirling",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Ceremonies at an outside venue ... Saturday - £350",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-approved-venue-saturday-840c57a0",
+      "authority_id": "stirling",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "405",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges",
+      "source_snippet": "Ceremonies at an outside venue ... Sunday or public holiday - £450",
+      "fetched_at": "2026-12-24T10:07:14.273190Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:33.783440Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "stirling-approved-venue-sunday-or-public-holiday-57b68765",
+      "authority_id": "stirling",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "505",
+      "time_band": null,
+      "includes": "page lists fees separately; the £55 statutory civil marriage fee plus the room or day charge, the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

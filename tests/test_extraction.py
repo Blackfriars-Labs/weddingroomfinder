@@ -455,6 +455,27 @@ def test_room_image_url_is_kept_when_it_matches_a_page_image() -> None:
     assert not any("image_url" in warning for warning in result.warnings)
 
 
+def test_room_image_url_with_a_space_and_curly_apostrophe_is_kept() -> None:
+    # The stored URL is percent-encoded ("%20", "%E2%80%99"); the page's <img> URL is not.
+    raw = "https://cdn.example.org/media/The Queen’s Room.jpg"
+    page = PageExtraction(
+        rooms=[
+            ExtractedRoom(
+                room_name="The Queen's Room",
+                image_url=raw,
+                source_snippet="The Queen's Room seats 34 guests.",
+            )
+        ],
+    )
+    document = _document(images=[ImageCandidate(url=raw, alt="Image: Queen's Room")])
+    result = _result()
+
+    merge_page(result, document, page)
+
+    assert result.rooms[0].image_url is not None
+    assert not any("image_url" in warning for warning in result.warnings)
+
+
 def test_room_image_url_is_dropped_when_not_among_page_images() -> None:
     page = PageExtraction(
         rooms=[

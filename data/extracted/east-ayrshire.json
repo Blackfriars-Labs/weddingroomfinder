@@ -1,0 +1,257 @@
+{
+  "authority_id": "east-ayrshire",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Getting-married.aspx",
+      "final_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Getting-married.aspx",
+      "fetched_at": "2026-12-24T09:33:58.836829+00:00",
+      "relative_path": "east-ayrshire/2026-12-24/registration_service-councilandgovernment-birthmarriageanddeath-marriage-and-civi-d0ee9427.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "99845049076a27fa09e4f59deb78bf20a29b5350975a259e9f5a98e4bc8ad110"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "final_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "fetched_at": "2026-12-24T09:34:15.492139+00:00",
+      "relative_path": "east-ayrshire/2026-12-24/fees_page-councilandgovernment-birthmarriageanddeath-marriage-and-civi-346d2b13.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "198c79a60a8fdce712c76fc01e4385638332b1131d58e0586d81b275dde13f11"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Burns Monument Centre fees ... Registration Services\nBurns Monument Centre\nKay Park, Kilmarnock\nKA3 7RU",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-room-burns-monument-centre",
+      "authority_id": "east-ayrshire",
+      "room_name": "Burns Monument Centre",
+      "building_name": "Burns Monument Centre",
+      "address": "Kay Park, Kilmarnock",
+      "postcode": "KA3 7RU",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Civil Marriage/Civil Partnership Solemnisation Fee\t£55 ... Burns Monument Centre fees ... Monday to Thursday (where guests are attending)\t£185",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-room-burns-monument-centre-monday-to-thursday-where-guests-are-attending-aeb529ea",
+      "room_id": "east-ayrshire-room-burns-monument-centre",
+      "day_type": "Monday to Thursday (where guests are attending)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "240",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Civil Marriage/Civil Partnership Solemnisation Fee\t£55 ... Burns Monument Centre fees ... Friday\t£195",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-room-burns-monument-centre-friday-3801e621",
+      "room_id": "east-ayrshire-room-burns-monument-centre",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "250",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Civil Marriage/Civil Partnership Solemnisation Fee\t£55 ... Burns Monument Centre fees ... Weekend and public holidays\t£355",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-room-burns-monument-centre-weekend-and-public-holidays-1346af7a",
+      "room_id": "east-ayrshire-room-burns-monument-centre",
+      "day_type": "Weekend and public holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "410",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "There will be a £20 admin fee for a change of date for a ceremony.\nAll bookings are subject to a £55 non-refundable booking fee. This is not an additional charge and will be deducted from your final account. If you cancel your booking the fee will not be refunded.",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-booking-terms",
+      "authority_id": "east-ayrshire",
+      "deposit_gbp_or_pct": "£55 non-refundable booking fee, deducted from the final account",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "20",
+      "cancellation_rules": "If you cancel your booking the fee will not be refunded.",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Attendance of a Registrar at any other venue\nFees outwith the Burns Monument Centre ... Monday to Thursday\t£280",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-approved-venue-monday-to-thursday-116b4125",
+      "authority_id": "east-ayrshire",
+      "day_type": "Monday to Thursday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "335",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Fees outwith the Burns Monument Centre ... Friday\t£340",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-approved-venue-friday-cc33d342",
+      "authority_id": "east-ayrshire",
+      "day_type": "Friday",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx",
+      "source_snippet": "Fees outwith the Burns Monument Centre ... Weekend and public holidays\t£390",
+      "fetched_at": "2026-12-24T09:34:15.492139Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-ayrshire-approved-venue-weekend-and-public-holidays-e3d59193",
+      "authority_id": "east-ayrshire",
+      "day_type": "Weekend and public holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "445",
+      "time_band": null,
+      "includes": "page fee is on top of the £155 statutory fees; £55 solemnisation fee added here and the £100 notices and certificate left out",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "fees from the 1st April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,230 @@
+{
+  "authority_id": "renfrewshire",
+  "rooms": [
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "You can have a civil marriage or civil partnership ceremony at Paisley Marriage Suite on a Thursday, Friday, or Saturday.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-room-paisley-marriage-suite",
+      "authority_id": "renfrewshire",
+      "room_name": "Paisley Marriage Suite",
+      "building_name": null,
+      "address": "Paisley",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ceremonies on Thursdays, Fridays and Saturdays."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "A civil ceremony on a Thursday or Friday, without guests: a marriage or civil partnership certificate £10; 2 marriage or civil partnership notices £45 each; registration fee of £55. This is a total of £155.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-room-paisley-marriage-suite-thursday-or-friday-without-guests-496b043d",
+      "room_id": "renfrewshire-room-paisley-marriage-suite",
+      "day_type": "Thursday or Friday, without guests",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "Civil ceremony on a Thursday or Friday, with guests: a marriage or civil partnership certificate £10; 2 marriage or civil partnership notices £45 each; registration fee £55; accommodation fee £76. This is a total of £231.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-room-paisley-marriage-suite-thursday-or-friday-with-guests-6a01536d",
+      "room_id": "renfrewshire-room-paisley-marriage-suite",
+      "day_type": "Thursday or Friday, with guests",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "131",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "Civil ceremony on a Saturday, with or without guests: a marriage or civil partnership certificate £10; 2 marriage or civil partnership notices £45 each; registration fee £55; accommodation fee £76; Saturday supplement £123. This is a total of £354.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-room-paisley-marriage-suite-saturday-with-or-without-guests-9c143cfa",
+      "room_id": "renfrewshire-room-paisley-marriage-suite",
+      "day_type": "Saturday, with or without guests",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "254",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "You'll need to pay a £55 deposit when you contact us and pay the remaining amount when you have your appointment to give notice.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-booking-terms",
+      "authority_id": "renfrewshire",
+      "deposit_gbp_or_pct": "£55 deposit when you contact the registrars",
+      "balance_due_rule": "remaining amount at your appointment to give notice",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "On a Thursday or Friday: certificate £10; 2 notices £45 each; registration fee of £55; administration fee £175. This is a total of £330.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-approved-venue-thursday-or-friday-3a43d55c",
+      "authority_id": "renfrewshire",
+      "day_type": "Thursday or Friday",
+      "day_type_normalised": [
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "230",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "On a Saturday: certificate £10; 2 notices £45 each; registration fee of £55; administration fee £292. This is a total of £447.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-approved-venue-saturday-1269b623",
+      "authority_id": "renfrewshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "347",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships",
+      "source_snippet": "On a Sundays or public holiday: certificate £10; 2 notices £45 each; registration fee of £55; administration fee £384. This is a total of £539.",
+      "fetched_at": "2026-12-24T10:05:58.460398Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:26.170873Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "renfrewshire-approved-venue-sunday-or-public-holiday-e9d0006e",
+      "authority_id": "renfrewshire",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "439",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

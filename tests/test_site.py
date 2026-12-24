@@ -1289,7 +1289,10 @@ def test_pages_tell_the_scripts_their_region(
     build_site(verified_dir, registry, out_dir)
 
     for page in out_dir.rglob("*.html"):
-        assert '<html lang="en" data-region="London">' in page.read_text(encoding="utf-8"), page
+        assert (
+            '<html lang="en" data-region="London" data-holidays="england-wales">'
+            in page.read_text(encoding="utf-8")
+        ), page
     map_page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
     assert 'data-centre="51.5072,-0.1276,10"' in map_page
     dates = (out_dir / "static" / "dates.js").read_text(encoding="utf-8")
@@ -1344,7 +1347,7 @@ def test_an_extra_region_gets_its_own_home_map_and_guides(
     )
 
     home = (out_dir / "midlands" / "index.html").read_text(encoding="utf-8")
-    assert '<html lang="en" data-region="the Midlands">' in home
+    assert '<html lang="en" data-region="the Midlands" data-holidays="england-wales">' in home
     assert "Midlands register office rooms, compared" in home
     assert 'href="https://example.org/midlands/"' in home  # canonical
     assert (out_dir / "midlands" / "map" / "index.html").exists()
@@ -1533,3 +1536,30 @@ def test_a_room_offered_at_several_offices_is_pinned_at_each(
     assert "Northtown Register Office, EX1 1AA" in room_page
     assert "Southtown Register Office, EX9 9ZZ" in room_page
     assert "https://example.gov.uk/southtown" in room_page
+
+
+def test_scotland_gets_its_own_guide_holidays_and_venue_wording(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    from londonrooms.regions import SCOTLAND
+
+    glasgow = Authority.model_validate(
+        {"id": "glasgow", "name": "Glasgow City Council", "region": "scotland"}
+    )
+    source = verified_dir / f"{AUTHORITY_ID}.json"
+    (verified_dir / "glasgow.json").write_text(
+        source.read_text(encoding="utf-8").replace(AUTHORITY_ID, "glasgow"), encoding="utf-8"
+    )
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, Registry([authority, glasgow]), out_dir, extra_regions=(SCOTLAND,))
+
+    guide = (out_dir / "scotland" / "guide" / "index.html").read_text(encoding="utf-8")
+    assert 'data-holidays="scotland"' in guide
+    assert "How civil weddings work in Scotland" in guide
+    assert "at least 29 days" in guide and "nrscotland.gov.uk" in guide
+    assert "The fees on this site leave out that £100" in guide
+    assert "GOV.UK: giving notice" not in guide  # England and Wales guidance only
+    # London keeps its own guide and calendar.
+    london_guide = (out_dir / "guide" / "index.html").read_text(encoding="utf-8")
+    assert 'data-holidays="england-wales"' in london_guide
+    assert "GOV.UK: giving notice" in london_guide

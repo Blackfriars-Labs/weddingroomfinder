@@ -2053,3 +2053,277 @@
   registration_service_url: https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/civil-marriage-ceremonies-wrexham-register-office
   fees_page_urls:
     - https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony
+
+# Scotland (not yet live). URLs found by web search on 2026-12-24. Scottish
+# civil ceremonies carry national statutory fees (notices, solemnisation,
+# certificate) plus each council's own charge by day, room and venue.
+- id: aberdeen
+  name: Aberdeen City Council
+  region: scotland
+  registration_service_url: https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/ceremony-venues-and-photo-sessions
+  fees_page_urls:
+    - https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/
+
+- id: aberdeenshire
+  name: Aberdeenshire Council
+  region: scotland
+  registration_service_url: https://www.aberdeenshire.gov.uk/registrars/marriages/
+  fees_page_urls:
+    - https://www.aberdeenshire.gov.uk/registrars/registrars-fees
+  info_page_urls:
+    - https://www.aberdeenshire.gov.uk/registrars/ceremonies
+
+- id: angus
+  name: Angus Council
+  region: scotland
+  registration_service_url: https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/venues
+  fees_page_urls:
+    - https://www.angus.gov.uk/births_deaths_and_ceremonies/marriage_and_civil_partnerships/civil_ceremonies/fees_for_civil_ceremonies
+
+- id: argyll-and-bute
+  name: Argyll and Bute Council
+  region: scotland
+  registration_service_url: https://www.argyll-bute.gov.uk/marriage/
+  fees_page_urls:
+    - https://www.argyll-bute.gov.uk/marriage/2026/04/fees-and-charges/
+
+- id: clackmannanshire
+  name: Clackmannanshire Council
+  region: scotland
+  registration_service_url: https://www.clacks.gov.uk/regulation/marriages/
+  fees_page_urls:
+    - https://www.clacks.gov.uk/regulation/ceremonyfees/
+  info_page_urls:
+    - https://www.clacks.gov.uk/regulation/civilmarriagefacilities/
+
+- id: dumfries-and-galloway
+  name: Dumfries and Galloway Council
+  region: scotland
+  registration_service_url: https://www.dumfriesandgalloway.gov.uk/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/decide-have-your-ceremony-registration
+  fees_page_urls:
+    - https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge
+  info_page_urls:
+    - https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/solway-suite
+
+- id: dundee
+  name: Dundee City Council
+  region: scotland
+  registration_service_url: https://www.dundeecity.gov.uk/registrars/marriage
+  fees_page_urls:
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland
+  info_page_urls:
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace
+
+- id: east-ayrshire
+  name: East Ayrshire Council
+  region: scotland
+  registration_service_url: https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Getting-married.aspx
+  fees_page_urls:
+    - https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx
+
+- id: east-dunbartonshire
+  name: East Dunbartonshire Council
+  region: scotland
+  registration_service_url: https://www.eastdunbarton.gov.uk/residents/registration-services/marriages
+  fees_page_urls:
+    - https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges
+
+- id: east-lothian
+  name: East Lothian Council
+  region: scotland
+  registration_service_url: https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage
+  fees_page_urls:
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees
+  info_page_urls:
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/types-ceremonies
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/our-marriage-venues-east-lothian/adam-room-marriage-venue-haddington
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/our-marriage-venues-east-lothian/dunbar-town-house-marriage-venue-dunbar
+
+- id: east-renfrewshire
+  name: East Renfrewshire Council
+  region: scotland
+  registration_service_url: https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees
+  fees_page_urls:
+    - https://www.eastrenfrewshire.gov.uk/marriage-and-civil-fees
+
+- id: edinburgh
+  name: City of Edinburgh Council
+  region: scotland
+  registration_service_url: https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices
+  fees_page_urls:
+    - https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027
+    - https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees
+    - https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees
+  info_page_urls:
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/2
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/3
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/4
+  notes: >-
+    The ceremony fee sheets (Word files) still show 2025 prices; the 2026/27 fees come
+    from the council's spreadsheet of all its charges, transcribed for the registrar rows.
+    The Word sheets are kept for the Council Chamber and the Wee Neuk, which the
+    spreadsheet does not list.
+
+- id: falkirk
+  name: Falkirk Council
+  region: scotland
+  registration_service_url: https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/civil-marriages
+  fees_page_urls:
+    - https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees
+
+- id: fife
+  name: Fife Council
+  region: scotland
+  registration_service_url: https://www.fife.gov.uk/births,-deaths-and-marriages/ceremonies/book-a-registrar-to-conduct-your-ceremony
+  fees_page_urls:
+    - https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc
+    - https://www.fife.gov.uk/__data/assets/pdf_file/0029/96167/Fife-Ceremony-Guide.pdf
+  info_page_urls:
+    - https://www.fife.gov.uk/births,-deaths-and-marriages/ceremonies/where-you-can-have-your-ceremony-our-venues
+
+- id: glasgow
+  name: Glasgow City Council
+  region: scotland
+  registration_service_url: https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow
+  fees_page_urls:
+    - https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf
+    - https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf
+    - https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf
+
+- id: highland
+  name: The Highland Council
+  region: scotland
+  registration_service_url: https://www.highland.gov.uk/marriages-civil-partnerships/types-ceremonies
+  fees_page_urls:
+    - https://www.highland.gov.uk/downloads/file/3563/marriage_and_civil_partnership_fees
+
+- id: inverclyde
+  name: Inverclyde Council
+  region: scotland
+  registration_service_url: https://www.inverclyde.gov.uk/environment/registrars/ceremonies/civil-marriages/about-civil-marriages
+  fees_page_urls:
+    - https://www.inverclyde.gov.uk/assets/attach/8324/Marriage-Ceremonies.pdf
+
+- id: midlothian
+  name: Midlothian Council
+  region: scotland
+  registration_service_url: https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees
+  fees_page_urls:
+    - https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees
+
+- id: moray
+  name: The Moray Council
+  region: scotland
+  registration_service_url: https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/marriages/
+  fees_page_urls:
+    - https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/fees/
+  info_page_urls:
+    - https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/marriages/elgin-marriage-room/
+
+- id: na-h-eileanan-siar
+  name: Comhairle nan Eilean Siar
+  region: scotland
+  registration_service_url: https://www.cne-siar.gov.uk/more-services/births-marriages-and-deaths
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
+
+- id: north-ayrshire
+  name: North Ayrshire Council
+  region: scotland
+  registration_service_url: https://www.north-ayrshire.gov.uk/birth-deaths-marriages/getting-married
+  fees_page_urls:
+    - https://www.north-ayrshire.gov.uk/birth-deaths-marriages/ceremony-fees
+  info_page_urls:
+    - https://www.north-ayrshire.gov.uk/birth-deaths-marriages/ceremony-venues
+
+- id: north-lanarkshire
+  name: North Lanarkshire Council
+  region: scotland
+  registration_service_url: https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies
+  fees_page_urls:
+    - https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies
+  info_page_urls:
+    - https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/ceremony-suites
+
+- id: orkney-islands
+  name: Orkney Islands Council
+  region: scotland
+  registration_service_url: https://www.orkney.gov.uk/our-services/law-and-licensing/births-marriages-deaths-and-burials/marriages
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
+
+- id: perth-and-kinross
+  name: Perth and Kinross Council
+  region: scotland
+  registration_service_url: https://www.pkc.gov.uk/article/20900/Marriages
+  fees_page_urls:
+    - https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees
+  info_page_urls:
+    - https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships
+
+- id: renfrewshire
+  name: Renfrewshire Council
+  region: scotland
+  registration_service_url: https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships
+  fees_page_urls:
+    - https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/fees-marriages-and-civil-partnerships
+
+- id: scottish-borders
+  name: Scottish Borders Council
+  region: scotland
+  registration_service_url: https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees
+  fees_page_urls:
+    - https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees
+    - https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25
+  notes: >-
+    The fees web page shows the 2026/27 amounts under an old "April 2025/2026" heading;
+    the council's 2026/27 fees and charges PDF (filed under a 2024-25 name) confirms them.
+
+- id: shetland-islands
+  name: Shetland Islands Council
+  region: scotland
+  registration_service_url: https://www.shetland.gov.uk/births-marriages-deaths/marriage-registration-civil-weddings/3
+  fees_page_urls:
+    - https://www.shetland.gov.uk/downloads/file/13381/civil-marriage-fees-20262027
+
+- id: south-ayrshire
+  name: South Ayrshire Council
+  region: scotland
+  registration_service_url: https://www.south-ayrshire.gov.uk/register-a-marriage
+  fees_page_urls:
+    - https://www.south-ayrshire.gov.uk/article/30001/Marriage-and-civil-partnership-fees
+
+- id: south-lanarkshire
+  name: South Lanarkshire Council
+  region: scotland
+  registration_service_url: https://www.southlanarkshire.gov.uk/civil-ceremony
+  fees_page_urls:
+    - https://www.southlanarkshire.gov.uk/info/200208/marriages/1644/ceremony_booking_fees
+
+- id: stirling
+  name: Stirling Council
+  region: scotland
+  registration_service_url: https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges
+  fees_page_urls:
+    - https://www.stirling.gov.uk/births-deaths-and-marriages/registration-fees-and-charges
+
+- id: west-dunbartonshire
+  name: West Dunbartonshire Council
+  region: scotland
+  registration_service_url: https://www.west-dunbarton.gov.uk/birth-marriage-death/marriage-and-civil-partnership/marriage-civil-ceremonies/
+  fees_page_urls:
+    - https://www.west-dunbarton.gov.uk/birth-marriage-death/marriage-and-civil-partnership/civil-marriages-and-civil-partnerships-price-list
+  info_page_urls:
+    - https://www.west-dunbarton.gov.uk/birth-marriage-death/marriage-and-civil-partnership/venues/dumbarton-registration-office-weddings
+
+- id: west-lothian
+  name: West Lothian Council
+  region: scotland
+  registration_service_url: https://www.westlothian.gov.uk/marriage
+  fees_page_urls:
+    - https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf
+  info_page_urls:
+    - https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies
+  notes: >-
+    Wedding fees are only published in Appendix 5 of the council's 2026/27 revenue
+    budget report (page 86); the snapshot is a transcription of that table.

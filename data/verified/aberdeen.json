@@ -1,0 +1,375 @@
+{
+  "authority_id": "aberdeen",
+  "rooms": [
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/ceremony-venues-and-photo-sessions",
+      "source_snippet": "Grant Room (Marischal College)\nThe Grant Room in Marischal College can accommodate up to 50 people",
+      "fetched_at": "2026-12-24T10:08:37.641015Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-room-grant-room",
+      "authority_id": "aberdeen",
+      "room_name": "Grant Room",
+      "building_name": "Marischal College",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Grant Room in Marischal College can accommodate up to 50 people (including the two getting married and two witnesses)",
+      "capacity_includes": "including the two getting married and two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ceremonies Monday to Friday at 10.45am, 11.30am, 2.30pm and 3.15pm; Saturday at 1pm, 2pm and 3pm. The room cannot be booked without a registrar."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Private ceremony (up to 4 people) Monday to Thursday\t£155",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-room-grant-room-monday-to-thursday-private-ceremony-up-to-4-people-81549ca6",
+      "room_id": "aberdeen-room-grant-room",
+      "day_type": "Monday to Thursday, private ceremony (up to 4 people)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremony (5 - 10 people) Monday to Friday\t£225",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-room-grant-room-monday-to-friday-5-10-people-b928d709",
+      "room_id": "aberdeen-room-grant-room",
+      "day_type": "Monday to Friday (5 - 10 people)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "125",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremony (11 - 50 people) Monday to Friday\t£320",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-room-grant-room-monday-to-friday-11-50-people-985a683a",
+      "room_id": "aberdeen-room-grant-room",
+      "day_type": "Monday to Friday (11 - 50 people)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "220",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremony (Up to 50 people) Saturday\t£452",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-room-grant-room-saturday-up-to-50-people-fdb243b7",
+      "room_id": "aberdeen-room-grant-room",
+      "day_type": "Saturday (up to 50 people)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "352",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Bookings for civil marriage/ civil partnership ceremonies will only be taken upon receipt of a £55 non-refundable and non-transferable deposit, which will be deducted from the total fee when it is paid.",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-booking-terms",
+      "authority_id": "aberdeen",
+      "deposit_gbp_or_pct": "£55 non-refundable and non-transferable deposit, deducted from the total fee",
+      "balance_due_rule": "full balance when you submit your marriage/civil partnership notice forms",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Monday - Friday (daytime)\t£458",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-monday-friday-daytime-bf1baa80",
+      "authority_id": "aberdeen",
+      "day_type": "Monday - Friday (daytime)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "358",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Monday – Friday (evening)\t£513",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-monday-friday-evening-5ec8e108",
+      "authority_id": "aberdeen",
+      "day_type": "Monday – Friday (evening)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "413",
+      "time_band": "evening",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Saturday (daytime)\t£546",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-saturday-daytime-d68754dc",
+      "authority_id": "aberdeen",
+      "day_type": "Saturday (daytime)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "446",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Saturday (evening)\t£595",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-saturday-evening-04318ffc",
+      "authority_id": "aberdeen",
+      "day_type": "Saturday (evening)",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "495",
+      "time_band": "evening",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Sunday (daytime)\t£623",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-sunday-daytime-dfbb89da",
+      "authority_id": "aberdeen",
+      "day_type": "Sunday (daytime)",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "523",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies Sunday (evening)\t£661",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-sunday-evening-b1848fbb",
+      "authority_id": "aberdeen",
+      "day_type": "Sunday (evening)",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "561",
+      "time_band": "evening",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.aberdeencity.gov.uk/Council-Services/births-deaths-and-ceremonies/information-about-marriages-and-civil-partnership/information/marriage-and-civil-partnership-fees/",
+      "source_snippet": "Ceremonies public holidays\t£733",
+      "fetched_at": "2026-12-24T10:08:36.737815Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:07.836875Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeen-approved-venue-public-holidays-72d42937",
+      "authority_id": "aberdeen",
+      "day_type": "Public holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "633",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees are correct as of 1 April 2026.",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

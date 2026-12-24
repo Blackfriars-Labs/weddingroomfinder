@@ -2,10 +2,13 @@
 (function () {
   "use strict";
 
-  // --- England & Wales bank holidays (New Year's Day, Good Friday, Easter
-  // Monday, early May, spring, summer bank holidays, Christmas, Boxing Day),
-  // including the standard weekend substitute-day rules. Scotland/NI differ;
-  // out of scope for a regional dataset. ---
+  // --- Bank holidays, including the standard weekend substitute-day rules.
+  // England & Wales: New Year's Day, Good Friday, Easter Monday, early May,
+  // spring, late summer (last Monday of August), Christmas, Boxing Day.
+  // Scotland (pages with <html data-holidays="scotland">): 1 and 2 January,
+  // Good Friday, early May, spring, summer (first Monday of August),
+  // St Andrew's Day, Christmas, Boxing Day; no Easter Monday. Councils add
+  // local holidays of their own, which are not covered. ---
 
   function easterSunday(year) {
     var a = year % 19;
@@ -67,7 +70,49 @@
     return [new Date(year, 11, 25), new Date(year, 11, 26)];
   }
 
+  // Two consecutive holidays (25-26 December, 1-2 January): a day that falls
+  // on a weekend moves to the next weekday not already a holiday.
+  function observedPair(year, monthIndex, day) {
+    var taken = [];
+    for (var i = 0; i < 2; i++) {
+      var d = new Date(year, monthIndex, day + i);
+      while (
+        d.getDay() === 0 ||
+        d.getDay() === 6 ||
+        taken.some(function (t) { return t.getTime() === d.getTime(); })
+      ) {
+        d = addDays(d, 1);
+      }
+      taken.push(d);
+    }
+    return taken;
+  }
+
+  function stAndrewsDayObserved(year) {
+    var d = new Date(year, 10, 30);
+    if (d.getDay() === 6) return new Date(year, 11, 2);
+    if (d.getDay() === 0) return new Date(year, 11, 1);
+    return d;
+  }
+
+  function holidayCalendar() {
+    var root = typeof document !== "undefined" ? document.documentElement : null;
+    return (root && root.getAttribute("data-holidays")) || "england-wales";
+  }
+
+  function scottishBankHolidays(year) {
+    var easter = easterSunday(year);
+    return observedPair(year, 0, 1).concat([
+      addDays(easter, -2),
+      firstMondayOfMonth(year, 4),
+      lastMondayOfMonth(year, 4),
+      firstMondayOfMonth(year, 7),
+      stAndrewsDayObserved(year),
+    ], observedPair(year, 11, 25));
+  }
+
   function bankHolidays(year) {
+    if (holidayCalendar() === "scotland") return scottishBankHolidays(year);
     var easter = easterSunday(year);
     return [
       newYearsDayObserved(year),

@@ -1,0 +1,29 @@
+{
+  "authority_id": "na-h-eileanan-siar",
+  "extracted_at": "2026-12-24T09:44:01.976751+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.cne-siar.gov.uk/more-services/births-marriages-and-deaths",
+      "final_url": "https://www.cne-siar.gov.uk/more-services/births-marriages-and-deaths",
+      "fetched_at": "2026-12-24T09:36:41.422439+00:00",
+      "relative_path": "na-h-eileanan-siar/2026-12-24/registration_service-more-services-births-marriages-and-deaths-a554e6c8.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "3e9146ceec4d701a803bdc54df0f770a289dd1f000e6b9b712b25ab7f4e35a3b"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

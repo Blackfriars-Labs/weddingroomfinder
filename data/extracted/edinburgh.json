@@ -1,0 +1,683 @@
+{
+  "authority_id": "edinburgh",
+  "extracted_at": "2026-12-24T10:36:17.949091+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 7,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "final_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "fetched_at": "2026-12-24T09:34:31.466608+00:00",
+      "relative_path": "edinburgh/2026-12-24/registration_service-marriages-civil-partnerships-registrars-offices-53eb4949.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c7693885fa0888589286b89a6e317c9f6b81a9b28db0ffaf2f6a3a99d2894d3a"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "final_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "fetched_at": "2026-12-24T10:35:35.743756+00:00",
+      "relative_path": "edinburgh/2026-12-24/fees_page-downloads-file-27128-fees-and-charges-for-2026-to-2027-87ddc452.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "597ab7cc2312cb4ac811c6463cfec0f70e691ce181a2c96a66afc254cb87bda5"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "final_url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "fetched_at": "2026-12-24T10:35:36.690148+00:00",
+      "relative_path": "edinburgh/2026-12-24/fees_page-downloads-file-33408-2025-alexander-suite-european-room-and--6befc3d7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c1668e971df13b0f57c50120084575e9a762cc5256d373bfbf1129e2e5f1fcb2"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees",
+      "final_url": "https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees",
+      "fetched_at": "2026-12-24T10:35:38.068127+00:00",
+      "relative_path": "edinburgh/2026-12-24/fees_page-downloads-file-33418-2025-the-wee-neuk-fees-8e390006.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a3e9adda47c641e24c20cd6caab76786d476ee3297a7f18b8d2e676a25162def"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/2",
+      "final_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/2",
+      "fetched_at": "2026-12-24T10:34:58.466190+00:00",
+      "relative_path": "edinburgh/2026-12-24/info_page-marriages-civil-partnerships-registrars-offices-2-d70abc9c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "21c45b584134ebef7b7f1f41915e60461dde0798e5bfa2498f1755947a8b31f3"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/3",
+      "final_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/3",
+      "fetched_at": "2026-12-24T10:35:00.684239+00:00",
+      "relative_path": "edinburgh/2026-12-24/info_page-marriages-civil-partnerships-registrars-offices-3-26cd53da.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "d7f6b421de3672627c8dd17117a7346b9be0f7e1fc0fe83b84871b577140875d"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/4",
+      "final_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/4",
+      "fetched_at": "2026-12-24T10:35:02.853263+00:00",
+      "relative_path": "edinburgh/2026-12-24/info_page-marriages-civil-partnerships-registrars-offices-4-61bedeb4.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1b11616d443f11fa3abed478c7b09b12a4d773b11106fb46fc9533f2dee3c1a0"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "source_snippet": "The Alexander suite is on the ground floor within the main entrance to Edinburgh City Chambers.",
+      "fetched_at": "2026-12-24T09:34:31.466608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite",
+      "authority_id": "edinburgh",
+      "room_name": "Alexander suite",
+      "building_name": "City Chambers",
+      "address": "253 High Street, Edinburgh",
+      "postcode": "EH1 1YP",
+      "nearest_station": null,
+      "capacity_total": 36,
+      "capacity_source_snippet": "The ceremony room can host up to 36 guests with the couple standing",
+      "capacity_includes": "guests, with the couple standing",
+      "image_url": "https://www.edinburgh.gov.uk/images/Alexander_Suite_Photo_2_4.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Ground floor; overlooks the quadrangle courtyard, with a guest lounge looking north over Princes Street. Full disabled access."
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony European Room Saturday Morning",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-european-suite",
+      "authority_id": "edinburgh",
+      "room_name": "European suite",
+      "building_name": "City Chambers",
+      "address": "253 High Street, Edinburgh",
+      "postcode": "EH1 1YP",
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "The European room can host up to 70 guests with the couple standing",
+      "capacity_includes": "guests, with the couple standing",
+      "image_url": "https://www.edinburgh.gov.uk/images/European_suite_2.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "First floor, by the main staircase or lift; walls lined with paintings of episodes from Scotland's history."
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "source_snippet": "Council Chamber, City Chambers – Saturday – 1pm and 3pm – £750",
+      "fetched_at": "2026-12-24T10:35:36.690148Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-council-chamber",
+      "authority_id": "edinburgh",
+      "room_name": "Council Chamber",
+      "building_name": "City Chambers",
+      "address": "253 High Street, Edinburgh",
+      "postcode": "EH1 1YP",
+      "nearest_station": null,
+      "capacity_total": 110,
+      "capacity_source_snippet": "The ceremony room can host up to 110 guests with the couple standing.",
+      "capacity_includes": "guests, with the couple standing",
+      "image_url": "https://www.edinburgh.gov.uk/images/Council_Chamber.jpeg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Seventh floor, by stairs or lift; domed ceiling and views over the city skyline."
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees",
+      "source_snippet": "The Wee Neuk\nThe full fees below include :- £45 for each notice; £55 ceremony fee; £10 certificate fee",
+      "fetched_at": "2026-12-24T10:35:38.068127Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-the-wee-neuk",
+      "authority_id": "edinburgh",
+      "room_name": "The Wee Neuk",
+      "building_name": "City Chambers",
+      "address": "253 High Street, Edinburgh",
+      "postcode": "EH1 1YP",
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Accommodating a couple and their two witnesses only",
+      "capacity_includes": "the couple and their two witnesses only",
+      "image_url": "https://www.edinburgh.gov.uk/images/Wee_Neuk_Photo_300x300.jpg",
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Monday to Thursday only; a standard ceremony with no amendments."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Monday to Thursday Morning | | | 325 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-monday-to-thursday-morning-262df78e",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Monday to Thursday Morning",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "225",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Monday to Thursday Afternoon | | | 420 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-monday-to-thursday-afternoon-1c709d9e",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Monday to Thursday Afternoon",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Friday Morning | | | 420 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-friday-morning-048aae57",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Friday Morning",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "320",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Friday Afternoon | | | 475 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-friday-afternoon-73debe3c",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Friday Afternoon",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Saturday Morning | | | 475 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-saturday-morning-b063fe1f",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Saturday Morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "375",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Saturday Afternoon | | | 575 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-saturday-afternoon-a18ae49c",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Saturday Afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "475",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony Edinburgh Suite Sunday | | | 575 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite-sunday-80841551",
+      "room_id": "edinburgh-room-alexander-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "475",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the council's charges list calls this room the Edinburgh Suite, at the same prices as the Alexander Suite fee sheet",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony European Room Saturday Morning | | | 550 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-european-suite-saturday-morning-9d3262b1",
+      "room_id": "edinburgh-room-european-suite",
+      "day_type": "Saturday Morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the charges list calls this the European Room",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony European Room Saturday Afternoon | | | 650 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-european-suite-saturday-afternoon-98b65f06",
+      "room_id": "edinburgh-room-european-suite",
+      "day_type": "Saturday Afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the charges list calls this the European Room",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Corporate Services | Registrars Fees | Civil Ceremony European Room Sunday | | | 650 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-european-suite-sunday-f3737c0f",
+      "room_id": "edinburgh-room-european-suite",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the charges list calls this the European Room",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "source_snippet": "Council Chamber, City Chambers – Saturday – 1pm and 3pm – £750",
+      "fetched_at": "2026-12-24T10:35:36.690148Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-council-chamber-saturday-5819f8b9",
+      "room_id": "edinburgh-room-council-chamber",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "650",
+      "time_band": "1pm and 3pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the council's 2025 fee sheet, still the one linked from the room's page (the 2026/27 charges list does not list this room)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2025-04-01",
+      "valid_to": null,
+      "validity_text": "from 1/4/2025",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "source_snippet": "Council Chamber, City Chambers – Sunday – 1pm and 3pm – £750",
+      "fetched_at": "2026-12-24T10:35:36.690148Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-council-chamber-sunday-34a716a5",
+      "room_id": "edinburgh-room-council-chamber",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "650",
+      "time_band": "1pm and 3pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the council's 2025 fee sheet, still the one linked from the room's page (the 2026/27 charges list does not list this room)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2025-04-01",
+      "valid_to": null,
+      "validity_text": "from 1/4/2025",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees",
+      "source_snippet": "Wee Neuk – Mon-Thurs – 10.15am and 11.30am – £155 ... Wee Neuk – Mon-Thurs – 2pm – £155",
+      "fetched_at": "2026-12-24T10:35:38.068127Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-the-wee-neuk-mon-thurs-ce3297cf",
+      "room_id": "edinburgh-room-the-wee-neuk",
+      "day_type": "Mon-Thurs",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); the £155 is the statutory fees alone (two notices, £55 ceremony fee, certificate)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2025-04-01",
+      "valid_to": null,
+      "validity_text": "from 1/4/2025",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees",
+      "source_snippet": "Payment is required in full at time of booking – Most major credit/debit cards accepted.",
+      "fetched_at": "2026-12-24T10:35:36.690148Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-booking-terms",
+      "authority_id": "edinburgh",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": "Payment is required in full at time of booking",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2025-04-01",
+      "valid_to": null,
+      "validity_text": "from 1/4/2025",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Conducting Civil Ceremony Outwith Registrar Office | | Monday to Friday | 495 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-approved-venue-monday-to-friday-dda88e9e",
+      "authority_id": "edinburgh",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "395",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Conducting Civil Ceremony Outwith Registrar Office | | Saturday | 650 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-approved-venue-saturday-9c9caf0b",
+      "authority_id": "edinburgh",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027",
+      "source_snippet": "Conducting Civil Ceremony Outwith Registrar Office | | Sunday and Public Holidays | 675 | 01/04/2026 | 0",
+      "fetched_at": "2026-12-24T10:35:35.743756Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-approved-venue-sunday-and-public-holidays-3aa7ffb5",
+      "authority_id": "edinburgh",
+      "day_type": "Sunday and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "Fee and Charge Rates 2026-27, effective from 01/04/2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "duplicate booking terms from https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees; kept the existing record",
+    "room 'European suite' enriched with fields from https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/2",
+    "room 'Council Chamber' enriched with fields from https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/3",
+    "room 'The Wee Neuk' enriched with fields from https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/4"
+  ]
+}

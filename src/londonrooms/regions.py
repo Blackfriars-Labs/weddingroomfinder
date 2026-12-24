@@ -38,6 +38,8 @@ class Region:
     possessive: str = "London's"
     #: Words added after an area's name to say it in full ("Central" + " London").
     area_suffix: str = ""
+    #: Which bank holidays the site's date tools use ("england-wales" or "scotland").
+    holidays: str = "england-wales"
 
     def area_of(self, authority_id: str) -> str:
         for area, ids in self.areas.items():
@@ -312,8 +314,56 @@ SOUTH_WEST = Region(
     possessive="the South West and Wales's",
 )
 
+SCOTLAND = Region(
+    id="scotland",
+    name="Scotland",
+    # Scotland's 32 council areas, each its own registration authority.
+    # Scottish marriage law differs from England and Wales's (notice, fees,
+    # who may solemnise), so this region needs its own guide text.
+    authority_ids=frozenset(
+        {
+            "aberdeen",
+            "aberdeenshire",
+            "angus",
+            "argyll-and-bute",
+            "clackmannanshire",
+            "dumfries-and-galloway",
+            "dundee",
+            "east-ayrshire",
+            "east-dunbartonshire",
+            "east-lothian",
+            "east-renfrewshire",
+            "edinburgh",
+            "falkirk",
+            "fife",
+            "glasgow",
+            "highland",
+            "inverclyde",
+            "midlothian",
+            "moray",
+            "na-h-eileanan-siar",
+            "north-ayrshire",
+            "north-lanarkshire",
+            "orkney-islands",
+            "perth-and-kinross",
+            "renfrewshire",
+            "scottish-borders",
+            "shetland-islands",
+            "south-ayrshire",
+            "south-lanarkshire",
+            "stirling",
+            "west-dunbartonshire",
+            "west-lothian",
+        }
+    ),
+    map_centre=(57.0, -4.3, 6),
+    adjective="Scotland",
+    possessive="Scotland's",
+    holidays="scotland",
+)
+
 REGIONS: dict[str, Region] = {
-    region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST)
+    region.id: region for region in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST, SCOTLAND)
 }
 
 #: Regions the live site publishes beside London. A region is added here on

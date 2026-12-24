@@ -1,0 +1,285 @@
+{
+  "authority_id": "west-lothian",
+  "extracted_at": "2026-12-24T10:24:15.943926+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.westlothian.gov.uk/marriage",
+      "final_url": "https://www.westlothian.gov.uk/marriage",
+      "fetched_at": "2026-12-24T09:37:41.036331+00:00",
+      "relative_path": "west-lothian/2026-12-24/registration_service-marriage-0becdb1d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "923f5375cb1817231ca08179fa315c9dc14c156515ae4074efb188a37ff9bb54"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "final_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "fetched_at": "2026-12-24T10:23:35.157122+00:00",
+      "relative_path": "west-lothian/2026-12-24/fees_page-media-69088-revenue-budget-pdf-revenue-budget-pdf-6883932c.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e93865c28ef58744d45eb843b10314fa11612fb9c5f9e5b52551eca095599c7f"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies",
+      "final_url": "https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies",
+      "fetched_at": "2026-12-24T10:23:32.830975+00:00",
+      "relative_path": "west-lothian/2026-12-24/info_page-article-44715-marriage-ceremonies-d2da377f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4f7535f07e849de23c0c3fdec906b72acc3f69f5601c98f9bf45947bfdd400c6"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.westlothian.gov.uk/marriage",
+      "source_snippet": "A maximum number of\n50 plus bridal party\npeople may attend a ceremony within our\nAlmond Suite, Livingston Registration Office.",
+      "fetched_at": "2026-12-24T09:37:41.036331Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-room-almond-suite",
+      "authority_id": "west-lothian",
+      "room_name": "Almond Suite",
+      "building_name": "Livingston Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "A maximum number of\n50 plus bridal party\npeople may attend a ceremony within our\nAlmond Suite, Livingston Registration Office.\nThe maximum figure\nencompasses all those at the ceremony\n, including Registrar, children, carer's supporting attendees and photographers.",
+      "capacity_includes": "plus bridal party; includes registrar, children, carers and photographers",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Registry Office weddings – Monday to Thursday – without guests\t£155.00\t£155.00\t£155.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-room-almond-suite-monday-to-thursday-without-guests-3486c738",
+      "room_id": "west-lothian-room-almond-suite",
+      "day_type": "Monday to Thursday, without guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Registry Office weddings – Monday to Friday – with guests\t£266.00\t£280.00\t£295.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-room-almond-suite-monday-to-friday-with-guests-91697cda",
+      "room_id": "west-lothian-room-almond-suite",
+      "day_type": "Monday to Friday, with guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "180",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Registry Office weddings – Saturday\t£495.00\t£522.00\t£551.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-room-almond-suite-saturday-d2d4abac",
+      "room_id": "west-lothian-room-almond-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "422",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Administration Fee - change of date or time\t£25.00\t£25.00\t£25.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-booking-terms",
+      "authority_id": "west-lothian",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "25",
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Venue Weddings – Monday to Friday\t£402.00\t£424.00\t£447.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-approved-venue-monday-to-friday-999149aa",
+      "authority_id": "west-lothian",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "324",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Venue Weddings – Saturday and outwith hours (after 4pm)\t£476.00\t£502.00\t£530.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-approved-venue-saturday-and-outwith-hours-after-4pm-541bc047",
+      "authority_id": "west-lothian",
+      "day_type": "Saturday and outwith hours (after 4pm)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "402",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf",
+      "source_snippet": "Venue Weddings – Sunday and Public Holidays\t£548.00\t£578.00\t£610.00",
+      "fetched_at": "2026-12-24T10:23:35.157122Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-approved-venue-sunday-and-public-holidays-8595245e",
+      "authority_id": "west-lothian",
+      "day_type": "Sunday and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "478",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); from the 2026/27 column of the council's budget report, marked proposed",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "2026/27 (Proposed) column of the council's 2026/27 revenue budget, Appendix 5",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "room 'Almond Suite': 'capacity_source_snippet' differs between https://www.westlothian.gov.uk/marriage (\"A maximum number of\\n50 plus bridal party\\npeople may attend a ceremony within our\\nAlmond Suite, Livingston Registration Office.\\nThe maximum figure\\nencompasses all those at the ceremony\\n, including Registrar, children, carer's supporting attendees and photographers.\") and https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies ('A maximum number of\\n50 plus bridal party\\npeople may attend a ceremony within our\\nAlmond Suite, Livingston Registration Office.'); kept the first value",
+    "room 'Almond Suite': 'capacity_includes' differs between https://www.westlothian.gov.uk/marriage ('plus bridal party; includes registrar, children, carers and photographers') and https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies ('plus the bridal party; the 50 includes the registrar, children, carers and photographers'); kept the first value"
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "authority_id": "fife",
+  "extracted_at": "2026-12-24T10:18:58.440843+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "final_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "fetched_at": "2026-12-24T10:10:57.027575+00:00",
+      "relative_path": "fife/2026-12-24/fees_page-data-assets-file-0026-39914-marriage-and-cp-fees-from-1st-ja-4beeb9d0.pdf",
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "sha256": "d9d4245d169780b3f77ba84bcea9678bd7ba0c3657560ce9582d327c77bf1450"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Registrar’s ceremony room \n(couple and 2 witnesses - no guests)",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-registrar-s-ceremony-room",
+      "authority_id": "fife",
+      "room_name": "Registrar's ceremony room",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "St Andrews Burgh Chambers (with or without guests)",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-st-andrews-burgh-chambers",
+      "authority_id": "fife",
+      "room_name": "St Andrews Burgh Chambers",
+      "building_name": "St Andrews Burgh Chambers",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Registrar’s ceremony room \n(couple and 2 witnesses - no guests) \n£155",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-registrar-s-ceremony-room-monday-to-friday-during-office-hours-couple-and-2-witne-e7196420-1be37308",
+      "room_id": "fife-room-registrar-s-ceremony-room",
+      "day_type": "Monday to Friday during office hours, couple and 2 witnesses (no guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Registrar’s ceremony room with guests \n•St Andrews Burgh Chambers (with or without guests) \n£270",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-registrar-s-ceremony-room-monday-to-friday-during-office-hours-with-guests-09d18454",
+      "room_id": "fife-room-registrar-s-ceremony-room",
+      "day_type": "Monday to Friday during office hours, with guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "St Andrews Burgh Chambers (with or without guests) \n£270",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-st-andrews-burgh-chambers-monday-to-friday-during-office-hours-faab8051",
+      "room_id": "fife-room-st-andrews-burgh-chambers",
+      "day_type": "Monday to Friday during office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "170",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Evenings and Saturdays – all venues £470",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-registrar-s-ceremony-room-evenings-and-saturdays-90fccc8f",
+      "room_id": "fife-room-registrar-s-ceremony-room",
+      "day_type": "Evenings and Saturdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Evenings and Saturdays – all venues £470",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-st-andrews-burgh-chambers-evenings-and-saturdays-41697423",
+      "room_id": "fife-room-st-andrews-burgh-chambers",
+      "day_type": "Evenings and Saturdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Sundays and Public Holidays – all venues \n(including the Christmas and New Year weekend periods)\n£560",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-registrar-s-ceremony-room-sundays-and-public-holidays-717f5b2a",
+      "room_id": "fife-room-registrar-s-ceremony-room",
+      "day_type": "Sundays and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Sundays and Public Holidays – all venues \n(including the Christmas and New Year weekend periods)\n£560",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-room-st-andrews-burgh-chambers-sundays-and-public-holidays-8137794a",
+      "room_id": "fife-room-st-andrews-burgh-chambers",
+      "day_type": "Sundays and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "We ask for a non-returnable deposit of £50 when making a booking for a civil ceremony.  This is deducted \nfrom the total cost.",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-booking-terms",
+      "authority_id": "fife",
+      "deposit_gbp_or_pct": "£50 non-returnable deposit, deducted from the total cost",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "External venues (e.g. hotels, castles) £400",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-approved-venue-monday-to-friday-during-office-hours-ba637e80",
+      "authority_id": "fife",
+      "day_type": "Monday to Friday during office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "300",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Evenings and Saturdays – all venues £470",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-approved-venue-evenings-and-saturdays-ec8d9d50",
+      "authority_id": "fife",
+      "day_type": "Evenings and Saturdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "370",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.fife.gov.uk/__data/assets/file/0026/39914/MARRIAGE-AND-CP-FEES-From-1st-Jan-2026.doc",
+      "source_snippet": "Sundays and Public Holidays – all venues",
+      "fetched_at": "2026-12-24T10:10:57.027575Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "fife-approved-venue-sundays-and-public-holidays-63189fb3",
+      "authority_id": "fife",
+      "day_type": "Sundays and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "460",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-01-01",
+      "valid_to": null,
+      "validity_text": "MARRIAGE AND CIVIL PARTNERSHIP FEES From 1st January 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "skipped https://www.fife.gov.uk/births,-deaths-and-marriages/ceremonies/book-a-registrar-to-conduct-your-ceremony: bot protection",
+    "skipped https://www.fife.gov.uk/__data/assets/pdf_file/0029/96167/Fife-Ceremony-Guide.pdf: bot protection",
+    "skipped https://www.fife.gov.uk/births,-deaths-and-marriages/ceremonies/where-you-can-have-your-ceremony-our-venues: bot protection"
+  ]
+}

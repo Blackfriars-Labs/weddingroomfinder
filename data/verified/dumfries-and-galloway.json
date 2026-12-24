@@ -1,0 +1,244 @@
+{
+  "authority_id": "dumfries-and-galloway",
+  "rooms": [
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Registration office ceremony fees",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-room-solway-suite",
+      "authority_id": "dumfries-and-galloway",
+      "room_name": "Solway Suite",
+      "building_name": "Gretna Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "This beautifully decorated room will host up to 50 people.",
+      "capacity_includes": "max capacity",
+      "image_url": "https://www.dumfriesandgalloway.gov.uk/sites/default/files/styles/default/public/2024-05/Solway_suite_from_front.jpg?itok=scghv1ET",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Decorated in the style of Charles Rennie Mackintosh. Civil marriages from 10am to 4pm every day."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Registration office ceremony fees ... Civil marriage registration\t£55\nTotal\t£155",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-room-solway-suite-monday-to-friday-up-to-7-people-a5c74e20",
+      "room_id": "dumfries-and-galloway-room-solway-suite",
+      "day_type": "Monday to Friday, up to 7 people",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "registration office ceremony total (£155) less the £100 notices and certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Civil marriage registration\t£55\nTotal\t£155 ... Registration office ceremony for 8 to 50 people\t£133",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-room-solway-suite-monday-to-friday-8-to-50-people-36d3b315",
+      "room_id": "dumfries-and-galloway-room-solway-suite",
+      "day_type": "Monday to Friday, 8 to 50 people",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "188",
+      "time_band": null,
+      "includes": "registration office ceremony total (£155) less the £100 notices and certificate, plus £133 for 8 to 50 people",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Civil marriage registration\t£55\nTotal\t£155 ... Saturday, Sunday or public holiday ceremony\t£227",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-room-solway-suite-saturday-sunday-or-public-holiday-up-to-7-people-73964b4b",
+      "room_id": "dumfries-and-galloway-room-solway-suite",
+      "day_type": "Saturday, Sunday or public holiday, up to 7 people",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "282",
+      "time_band": null,
+      "includes": "registration office ceremony total (£155) less the £100 notices and certificate, plus £227 for a weekend or public holiday",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Saturday, Sunday or public holiday ceremony\t£227\nRegistration office ceremony for 8 to 50 people\t£133",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-room-solway-suite-saturday-sunday-or-public-holiday-8-to-50-people-e2034e20",
+      "room_id": "dumfries-and-galloway-room-solway-suite",
+      "day_type": "Saturday, Sunday or public holiday, 8 to 50 people",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "415",
+      "time_band": null,
+      "includes": "registration office ceremony total (£155) less the £100 notices and certificate, plus £227 for a weekend or public holiday and £133 for 8 to 50 people",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "The fee to give notice is £90 (£45 for each partner). This fee is not refundable. ... Advance booking of a registration office wedding for a date over 3 months away (maximum 1 year)\t£127",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-booking-terms",
+      "authority_id": "dumfries-and-galloway",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "The fee to give notice is £90 (£45 for each partner). This fee is not refundable.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Authorised venue ceremony fees ... Registrar attendance\t£284\nTotal\t£439",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-approved-venue-monday-to-friday-d7c8b807",
+      "authority_id": "dumfries-and-galloway",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "339",
+      "time_band": null,
+      "includes": "total £439 less the £100 notices and certificate; the venue charges its own fees",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/gretna-registration-office/births-marriages-civil-partnerships-deaths/step-by-step/married-form-civil-partnership/fees-we-charge",
+      "source_snippet": "Registrar attendance\t£284\nTotal\t£439 ... Saturday, Sunday or public holiday ceremony\t£227",
+      "fetched_at": "2026-12-24T10:00:06.429937Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:10.966663Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dumfries-and-galloway-approved-venue-saturday-sunday-or-public-holiday-196d9701",
+      "authority_id": "dumfries-and-galloway",
+      "day_type": "Saturday, Sunday or public holiday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "566",
+      "time_band": null,
+      "includes": "total £439 plus £227 weekend supplement, less the £100 notices and certificate",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}

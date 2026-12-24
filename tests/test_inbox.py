@@ -5,7 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 from dataclasses import asdict
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 import pytest
@@ -178,6 +178,42 @@ def test_prepare_force_rewrites_the_request_without_touching_the_response(
     assert outcome.request_path is not None
     assert outcome.request_path.exists()
     assert existing_response.read_text(encoding="utf-8") == '{"sentinel": true}'
+
+
+def test_prepare_uses_a_later_good_copy_over_an_earlier_blocked_one(
+    settings: Settings,
+) -> None:
+    # The same page listed as both the main page and the fees page: the first
+    # download (main page) was blocked, a later hand-saved copy (fees page) is good.
+    both = Registry(
+        [
+            Authority(
+                id="test-council",
+                name="Test Council",
+                registration_service_url=PAGE_URL,
+                fees_page_urls=[PAGE_URL],
+            )
+        ]
+    )
+    good = _write_snapshot(settings.raw_dir)
+    day = FIXED.date().isoformat()
+    name = snapshot_filename(UrlKind.REGISTRATION_SERVICE, PAGE_URL, "text/html")
+    directory = settings.raw_dir / "test-council" / day
+    (directory / name).write_text("Just a moment...", encoding="utf-8")
+    blocked = asdict(good) | {
+        "kind": UrlKind.REGISTRATION_SERVICE.value,
+        "fetched_at": (FIXED - timedelta(hours=1)).isoformat(),
+        "relative_path": f"test-council/{day}/{name}",
+        "ok": False,
+        "blocked_by_bot_protection": True,
+        "needs_manual_handling": True,
+        "manual_reason": "bot protection",
+    }
+    (directory / f"{name}.meta.json").write_text(json.dumps(blocked), encoding="utf-8")
+
+    outcomes = prepare_registry(both, settings=settings, store=SnapshotStore(settings.raw_dir))
+
+    assert [outcome.status for outcome in outcomes] == ["queued"]
 
 
 def test_prepare_reports_no_snapshot(registry: Registry, settings: Settings) -> None:

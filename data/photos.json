@@ -1,6 +1,50 @@
 {
   "photos": [
     {
+      "room_id": "aberdeen-room-grant-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Aberdeen_-_Marischal_College_-_geograph.org.uk_-_5268573.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "aberdeen-room-grant-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "5873b51af79f5f2baeca2760d9ff697a8b5615572dfcafbb6282a9f5613d174a",
+      "bytes": 2485805,
+      "fetched_at": "2026-12-24T11:37:20.065438Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "angus-room-brothock-gallery",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Arbroath_Library_-_geograph.org.uk_-_7427790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "angus-room-brothock-gallery.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "2c63425a5de51cb1b9bd11090a011051213043359840c713eb3facda67f19622",
+      "bytes": 4342565,
+      "fetched_at": "2026-12-24T11:37:26.012862Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "angus-room-canmore-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Forfar_Town_Hall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "angus-room-canmore-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4de771e7f617ba967a7a9acaef6c9731b11c676eac99b97d92a22335843ca236",
+      "bytes": 2320214,
+      "fetched_at": "2026-12-24T11:37:29.549474Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "angus-room-rose-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Montrose_Library_building%2C_Montrose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "angus-room-rose-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "80e6d581b60b9e80fb87d101bb1f0cc0d0a50280bf1a1725a04d815ac5d9112b",
+      "bytes": 2229943,
+      "fetched_at": "2026-12-24T11:37:32.861606Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "barking-and-dagenham-room-register-office",
       "source_url": "https://thevenueatwoodlands.com/wp-content/uploads/2022/02/Registrars-Woodlands-exterior-Autumn-2.jpg",
       "file": "barking-and-dagenham-room-register-office.jpg",
@@ -914,6 +958,17 @@
       "resized_to": 1600
     },
     {
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/LB21009_SpeirsCentre_Alloa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "clackmannanshire-room-speirs-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "2bb9fa7ac7db3429869ec2e80607f4a6aeeeb6ad2eeb2cbb6461b0e76c35f047",
+      "bytes": 3842512,
+      "fetched_at": "2026-12-24T11:37:38.074843Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "conwy-room-assembly-hall",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Town_Hall_Llandudno_%28geograph_4030180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "file": "conwy-room-assembly-hall.jpg",
@@ -1332,6 +1387,50 @@
       "resized_to": 1600
     },
     {
+      "room_id": "dundee-room-the-hollins-room",
+      "source_url": "https://www.dundeecity.gov.uk/sites/default/files/styles/large/public/imagebank/hollinsphoto.jpg.webp?itok=rPpcb4pg",
+      "file": "dundee-room-the-hollins-room.webp",
+      "content_type": "image/webp",
+      "sha256": "031a7920ba404f7397ee629c43db91ad59bc4df10906a1a752ad57cd7016058c",
+      "bytes": 13094,
+      "fetched_at": "2026-12-24T11:21:47.652049Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "east-ayrshire-room-burns-monument-centre",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Burns_Monument_Centre%2C_Kay_Park%2C_Kilmarnock%2C_East_Ayrshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "east-ayrshire-room-burns-monument-centre.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "b37a80f744095066aca96255f939a895da3368d1dd74bfdc5fda2c9f2769b979",
+      "bytes": 757586,
+      "fetched_at": "2026-12-24T11:37:48.768760Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "source_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Townhouse_Dunbar.png",
+      "file": "east-lothian-room-council-chamber-dunbar-town-house.png",
+      "content_type": "image/png",
+      "sha256": "e6a85be9136cf75531294707bb4f23cb6b9e57a55174d8b9278be3363d8b61e2",
+      "bytes": 236353,
+      "fetched_at": "2026-12-24T11:21:52.532854Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "east-lothian-room-the-adam-room",
+      "source_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Adam_Room_Haddington_.png",
+      "file": "east-lothian-room-the-adam-room.png",
+      "content_type": "image/png",
+      "sha256": "6e5923658ec68922374a40f64d01e9e8c8c0bd064316d370436bf5e8c6b19fb4",
+      "bytes": 260029,
+      "fetched_at": "2026-12-24T11:21:50.694345Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
       "room_id": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bridlington_Town_Hall_-_geograph.org.uk_-_1427256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "file": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony.jpg",
@@ -1497,6 +1596,39 @@
       "resized_to": 1600
     },
     {
+      "room_id": "falkirk-room-the-queen-s-room",
+      "source_url": "https://fcwebsites.blob.core.windows.net/www/media/faa22d5a-5907-42d5-8766-67e154603732/The%20Queen%E2%80%99s%20Room.jpg",
+      "file": "falkirk-room-the-queen-s-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c240ebcd71eb57c0506d995ac3a0c3895d342dbba4567a1ec0796e2943e702f1",
+      "bytes": 139721,
+      "fetched_at": "2026-12-24T11:22:00.023155Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "falkirk-room-the-study",
+      "source_url": "https://fcwebsites.blob.core.windows.net/www/media/a1f4955e-e218-455f-8074-09bd2f23c68c/The%20Study.jpg",
+      "file": "falkirk-room-the-study.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "a084acf79a0e1e8440958ae0d3d935e58cd377937262fb75a9c47778f0e065ad",
+      "bytes": 121197,
+      "fetched_at": "2026-12-24T11:21:57.418508Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "fife-room-st-andrews-burgh-chambers",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/St_Andrews_-_Town_Hall_-_general_view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "fife-room-st-andrews-burgh-chambers.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ef4ab20f1bcef1c9cd521f58d10aa344728353065c1ce8c27ee9ae55dec64d29",
+      "bytes": 3409626,
+      "fetched_at": "2026-12-24T11:37:56.858822Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
       "source_url": "https://live.staticflickr.com/4234/35443256065_882f6b4159_h.jpg",
       "file": "flintshire-room-the-ceremony-room-llwynegrin-hall.jpg",
@@ -1504,6 +1636,61 @@
       "sha256": "c25dcc6a192b747932dc0772d103a3efdb0ad77fb62eb3035e9f55557287a0b8",
       "bytes": 561190,
       "fetched_at": "2026-12-23T23:27:14.669880Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "glasgow-room-banqueting-hall",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "glasgow-room-banqueting-hall.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
+      "bytes": 3528510,
+      "fetched_at": "2026-12-24T11:38:13.934640Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "glasgow-room-clyde-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "glasgow-room-clyde-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
+      "bytes": 3528510,
+      "fetched_at": "2026-12-24T11:38:05.611479Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "glasgow-room-kelvin-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "glasgow-room-kelvin-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
+      "bytes": 3528510,
+      "fetched_at": "2026-12-24T11:38:01.261833Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "glasgow-room-montrose-street-ceremony-for-four",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "glasgow-room-montrose-street-ceremony-for-four.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
+      "bytes": 3528510,
+      "fetched_at": "2026-12-24T11:38:18.848823Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "glasgow-room-satinwood-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "glasgow-room-satinwood-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
+      "bytes": 3528510,
+      "fetched_at": "2026-12-24T11:38:09.780839Z",
       "note": null,
       "resized_to": 1600
     },
@@ -2718,6 +2905,50 @@
       "resized_to": 1600
     },
     {
+      "room_id": "north-ayrshire-room-brooksby-house-ceremony-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Brooksby_Medical_%26_Resource_Centre%2C_Largs_%28geograph_3605342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "north-ayrshire-room-brooksby-house-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "d96ca014661b52776bf252b71a31aa8f1b6a976bb354e64c9317286d9b212f38",
+      "bytes": 512387,
+      "fetched_at": "2026-12-24T11:38:26.467285Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "north-ayrshire-room-burns-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Irvine_Town_House%2C_Irvine%2C_North_Ayrshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "north-ayrshire-room-burns-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "7eee060bdf9d8f34f39d6eb8174d084a9c19d9d51f55c6ccbaf85c2fb079f0cb",
+      "bytes": 807869,
+      "fetched_at": "2026-12-24T11:38:24.851634Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "north-ayrshire-room-harbour-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Saltcoats_Town_Hall_%28geograph_3572795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "north-ayrshire-room-harbour-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "00ce2b85b66b94f01a835624c0f9d89233409d49b32af9e092362411d0688525",
+      "bytes": 692281,
+      "fetched_at": "2026-12-24T11:38:28.645511Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "north-ayrshire-room-sir-john-lavery-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Saltcoats_Town_Hall_%28geograph_3572795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "north-ayrshire-room-sir-john-lavery-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "00ce2b85b66b94f01a835624c0f9d89233409d49b32af9e092362411d0688525",
+      "bytes": 692281,
+      "fetched_at": "2026-12-24T11:38:30.490701Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "north-east-lincolnshire-room-council-chamber",
       "source_url": "https://www.nelincs.gov.uk/assets/uploads/2024/07/CTH-Council-Chamber.jpg",
       "file": "north-east-lincolnshire-room-council-chamber.jpg",
@@ -2749,6 +2980,17 @@
       "fetched_at": "2026-12-23T18:46:32.700723Z",
       "note": null,
       "resized_to": null
+    },
+    {
+      "room_id": "north-lanarkshire-room-ceremony-suite-motherwell",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Civic_Centre_and_Concert_Hall_and_Theatre_-_geograph.org.uk_-_3004330.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "north-lanarkshire-room-ceremony-suite-motherwell.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "9054a4c9daeacbd32bdd6f08570b367e5857458daa481ceaba78a5019d34ead0",
+      "bytes": 1049070,
+      "fetched_at": "2026-12-24T11:38:33.267590Z",
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "north-northamptonshire-room-fletton-house-oundle",
@@ -3026,6 +3268,17 @@
       "resized_to": 1600
     },
     {
+      "room_id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Breadalbane_Academy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "perth-and-kinross-room-breadalbane-campus-aberfeldy.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "dab7d00a202545a8e5e33fd95c2bf170f6dcfecf76d0d1fe6b65a24c4b93147a",
+      "bytes": 142661,
+      "fetched_at": "2026-12-24T11:38:33.728262Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
       "room_id": "plymouth-room-reception-room-council-house",
       "source_url": "https://www.plymouth.gov.uk/sites/default/files/styles/2_1_landscape_1200_x_600_/public/2022-08/Council-House-Ceremony-2_0.jpg?itok=pRoFmwWn",
       "file": "plymouth-room-reception-room-council-house.jpg",
@@ -3123,6 +3376,17 @@
       "fetched_at": "2026-12-18T22:23:40.734758Z",
       "note": null,
       "resized_to": null
+    },
+    {
+      "room_id": "renfrewshire-room-paisley-marriage-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Renfrewshire_House_-_geograph.org.uk_-_2495736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "renfrewshire-room-paisley-marriage-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c909b019f207d99e9adc9b39f5a27b19cec73c47a57163cbe4657e9fd0e351f2",
+      "bytes": 461229,
+      "fetched_at": "2026-12-24T11:38:36.426117Z",
+      "note": null,
+      "resized_to": 1600
     },
     {
       "room_id": "rhondda-cynon-taf-room-evan-james-suite",
@@ -3389,6 +3653,17 @@
       "resized_to": null
     },
     {
+      "room_id": "shetland-islands-room-meeting-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Lerwick_Town_Hall_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "shetland-islands-room-meeting-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "334f96217b26c074daf7dff1081a27ec1a6255879e981c90be5c5319b714c678",
+      "bytes": 383753,
+      "fetched_at": "2026-12-24T11:38:38.003898Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
       "room_id": "shropshire-room-castle-view",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/08/shrewsbury-registry-office-photo.png",
       "file": "shropshire-room-castle-view.jpg",
@@ -3429,6 +3704,39 @@
       "sha256": "2bfb1aed10a50bbf0919314c2b8ee22fbd9709fc08e8fef700cc166839cc1471",
       "bytes": 49760,
       "fetched_at": "2026-12-23T21:05:50.029302Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "south-lanarkshire-room-brandon-or-clyde-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hamilton_Town_House_-_geograph.org.uk_-_105376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "south-lanarkshire-room-brandon-or-clyde-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c9dfc69de76da1a7331b837313d0a9c580dd267cca066c00d6ecc930bff03235",
+      "bytes": 74305,
+      "fetched_at": "2026-12-24T11:38:46.634608Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "south-lanarkshire-room-cadzow-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hamilton_Town_House_-_geograph.org.uk_-_105376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "south-lanarkshire-room-cadzow-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c9dfc69de76da1a7331b837313d0a9c580dd267cca066c00d6ecc930bff03235",
+      "bytes": 74305,
+      "fetched_at": "2026-12-24T11:38:48.658639Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "south-lanarkshire-room-netherton-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hamilton_Town_House_-_geograph.org.uk_-_105376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "south-lanarkshire-room-netherton-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c9dfc69de76da1a7331b837313d0a9c580dd267cca066c00d6ecc930bff03235",
+      "bytes": 74305,
+      "fetched_at": "2026-12-24T11:38:44.386676Z",
       "note": null,
       "resized_to": null
     },
@@ -3594,6 +3902,28 @@
       "sha256": "e4b591f222548ec3a6e60f3ad5500d07801b7a28dd2721415c2bc882591beae8",
       "bytes": 1518425,
       "fetched_at": "2026-12-23T13:40:03.090137Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "stirling-room-bruce-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Viewforth_House_Stirling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "stirling-room-bruce-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "1c40b86b041c6b8d9e105e2bc1f699f5d152dc93068e71aef42f8a76e5e948cd",
+      "bytes": 962720,
+      "fetched_at": "2026-12-24T11:38:52.113966Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "stirling-room-council-chambers",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Viewforth_House_Stirling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "stirling-room-council-chambers.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "1c40b86b041c6b8d9e105e2bc1f699f5d152dc93068e71aef42f8a76e5e948cd",
+      "bytes": 962720,
+      "fetched_at": "2026-12-24T11:38:53.875220Z",
       "note": null,
       "resized_to": 1600
     },
@@ -4267,6 +4597,39 @@
       "fetched_at": "2026-12-23T21:06:57.117216Z",
       "note": null,
       "resized_to": 1600
+    },
+    {
+      "room_id": "west-dunbartonshire-room-chambers",
+      "source_url": "https://www.west-dunbarton.gov.uk/media/cifbyzem/the-chambers-front-view.jpg?width=607&height=455&mode=max",
+      "file": "west-dunbartonshire-room-chambers.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "0c2e7b1375f4f48288593f709b8b30626831e60b265c123f4e3041b5c745b792",
+      "bytes": 45802,
+      "fetched_at": "2026-12-24T11:22:18.974293Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "west-dunbartonshire-room-leven-suite",
+      "source_url": "https://www.west-dunbarton.gov.uk/media/4312220/municipal-buildings-2.jpg",
+      "file": "west-dunbartonshire-room-leven-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "d2ebf13c752b1316eb1dc74c970c3664bb4f81764beb5d1476b7d21e527c7a8f",
+      "bytes": 108271,
+      "fetched_at": "2026-12-24T11:39:00.028312Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "west-lothian-room-almond-suite",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Livingston_Civic_Centre_from_the_west_-_geograph.org.uk_-_1627821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "west-lothian-room-almond-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c8a8b02f5e079ea5095f07d26a8e1e5f3afd48c1226a8d30a8871b77f4a38dd1",
+      "bytes": 47048,
+      "fetched_at": "2026-12-24T11:39:00.586893Z",
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies",

@@ -1,0 +1,273 @@
+{
+  "authority_id": "north-lanarkshire",
+  "extracted_at": "2026-12-24T10:18:58.440843+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "final_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "fetched_at": "2026-12-24T10:04:11.541503+00:00",
+      "relative_path": "north-lanarkshire/2026-12-24/registration_service-births-marriages-and-deaths-marriage-and-civil-partnership-c-6b3453bd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "4d1b688eba4516707a32419696bb8c0166f7ce48496e31b221065472c8b2081d"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/ceremony-suites",
+      "final_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/ceremony-suites",
+      "fetched_at": "2026-12-24T10:03:58.597259+00:00",
+      "relative_path": "north-lanarkshire/2026-12-24/info_page-births-marriages-and-deaths-marriage-and-civil-partnership-c-b0027a46.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "1ca59886a9e5d3fa86b1fa797f44e9b64c9a15a438574753383d9e86e85629aa"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "You can have your ceremony in our Motherwell registration office",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-room-ceremony-suite-motherwell",
+      "authority_id": "north-lanarkshire",
+      "room_name": "Ceremony suite - Motherwell",
+      "building_name": "Civic Centre, Motherwell",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "The ceremony suite has air conditioning and can hold 40 people plus the principal party.",
+      "capacity_includes": "40 people plus the principal party",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "On the ground floor; air conditioned. Parking for two principal party cars at the front, guest parking at the back."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Weekdays\t£155 to £246\t£348",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-room-ceremony-suite-motherwell-weekdays-c1159dfe",
+      "room_id": "north-lanarkshire-room-ceremony-suite-motherwell",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "the page gives a range for the registration office; the lowest total taken, less the £100 notices and certificate (up to £146 at the top of the range)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Saturday\t£405 to £494\t£503",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-room-ceremony-suite-motherwell-saturday-70cb0df1",
+      "room_id": "north-lanarkshire-room-ceremony-suite-motherwell",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "305",
+      "time_band": null,
+      "includes": "the page gives a range for the registration office; the lowest total taken, less the £100 notices and certificate (up to £394 at the top of the range)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Sunday (and public holidays)\t£467 to £558\t£574",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-room-ceremony-suite-motherwell-sunday-and-public-holidays-07798c8f",
+      "room_id": "north-lanarkshire-room-ceremony-suite-motherwell",
+      "day_type": "Sunday (and public holidays)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "367",
+      "time_band": null,
+      "includes": "the page gives a range for the registration office; the lowest total taken, less the £100 notices and certificate (up to £458 at the top of the range)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "You must pay for your ceremony when you book it. We cannot refund this fee.",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-booking-terms",
+      "authority_id": "north-lanarkshire",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": "pay for your ceremony when you book it",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "We cannot refund this fee.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Weekdays\t£155 to £246\t£348",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-approved-venue-weekdays-81c733b0",
+      "authority_id": "north-lanarkshire",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "248",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Saturday\t£405 to £494\t£503",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-approved-venue-saturday-d3a22126",
+      "authority_id": "north-lanarkshire",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "403",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies",
+      "source_snippet": "Sunday (and public holidays)\t£467 to £558\t£574",
+      "fetched_at": "2026-12-24T10:04:11.541503Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-lanarkshire-approved-venue-sunday-and-public-holidays-bc091ad8",
+      "authority_id": "north-lanarkshire",
+      "day_type": "Sunday (and public holidays)",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "474",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Weekdays' for 'Ceremony suite - Motherwell': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday' for 'Ceremony suite - Motherwell': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Sunday (and public holidays)' for 'Ceremony suite - Motherwell': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Weekdays': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Sunday (and public holidays)': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "room 'Ceremony suite - Motherwell' enriched with fields from https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/ceremony-suites"
+  ]
+}

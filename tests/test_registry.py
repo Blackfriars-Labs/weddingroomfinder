@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from londonrooms.regions import MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST
+from londonrooms.regions import MIDLANDS, NORTH, SCOTLAND, SOUTH_EAST, SOUTH_WEST
 from londonrooms.registry import (
     EXPECTED_AUTHORITY_IDS,
     Registry,
@@ -39,7 +39,7 @@ def test_expected_ids_are_the_33_london_authorities() -> None:
 
 def test_committed_registry_loads_and_is_valid() -> None:
     registry = load_registry(REGISTRY_PATH)
-    assert len(registry.authorities) == 175  # London 33, Midlands 24, North 51, SE 30, SW 37
+    assert len(registry.authorities) == 207  # London 33, Mids 24, North 51, SE 30, SW 37, Scot 32
 
 
 def test_committed_registry_covers_all_33_with_no_structural_problems() -> None:
@@ -51,6 +51,7 @@ def test_committed_registry_covers_all_33_with_no_structural_problems() -> None:
         | NORTH.authority_ids
         | SOUTH_EAST.authority_ids
         | SOUTH_WEST.authority_ids
+        | SCOTLAND.authority_ids
     )
     assert {a.id for a in registry.authorities if a.region == "london"} == EXPECTED_AUTHORITY_IDS
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-region="{{ region.name }}">
+<html lang="en" data-region="{{ region.name }}" data-holidays="{{ region.holidays }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -57,7 +57,7 @@
       <nav class="site-nav" aria-label="Main">
         <a href="{{ region_prefix }}/" data-keeps-search>Compare rooms</a>
         <a href="{{ region_prefix }}/map/" data-keeps-search>Map</a>
-        <a href="{{ static_prefix }}/guide/" data-keeps-search>How it works</a>
+        <a href="{{ region_prefix }}/guide/" data-keeps-search>How it works</a>
         <a href="{{ static_prefix }}/about/" data-keeps-search>About</a>
         <a href="{{ static_prefix }}/shortlist/" data-keeps-search class="nav-shortlist">Shortlist<span class="nav-count" id="nav-shortlist-count" hidden></span></a>
       </nav>
@@ -82,8 +82,13 @@
       <div>
         <p class="footer-title">Official guidance</p>
         <ul class="footer-links">
+          {% if region.id == "scotland" %}
+          <li><a href="{{ nrs_sending_documents_url }}">NRS: giving notice in Scotland</a></li>
+          <li><a href="{{ mygov_getting_married_url }}">mygov.scot: getting married</a></li>
+          {% else %}
           <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
           <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>
+          {% endif %}
         </ul>
       </div>
     </div>

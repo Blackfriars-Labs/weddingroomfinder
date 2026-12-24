@@ -1,0 +1,325 @@
+{
+  "authority_id": "east-dunbartonshire",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.eastdunbarton.gov.uk/residents/registration-services/marriages",
+      "final_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/marriages/",
+      "fetched_at": "2026-12-24T09:34:16.334455+00:00",
+      "relative_path": "east-dunbartonshire/2026-12-24/registration_service-residents-registration-services-marriages-867cbfe9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "37310f26c5963d334001b169b499b35a0d1b5dd777a1a664083313caf80b12dd"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "final_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "fetched_at": "2026-12-24T09:34:18.786664+00:00",
+      "relative_path": "east-dunbartonshire/2026-12-24/fees_page-services-a-z-of-services-births-deaths-marriages-citizenship-807d5808.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "159bd1eaa75ae06ea22fdc9acc045f73281407d6173fdfe92cc244888826a54b"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (max four people): £155.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony",
+      "authority_id": "east-dunbartonshire",
+      "room_name": "Council premises ceremony",
+      "building_name": "East Dunbartonshire Council premises",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "Within Council premises during normal working hours (41-50 guests): £310.00",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (max four people): £155.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-during-normal-wo-0d78f279-79eb844d",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "55",
+      "time_band": "normal working hours",
+      "includes": "max four people; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (up to 10 guests): £200.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-during-normal-wo-0d78f279-46bd1561",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "100",
+      "time_band": "normal working hours",
+      "includes": "up to 10 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (11-25 guests): £240.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-during-normal-wo-0d78f279-e3163777",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "140",
+      "time_band": "normal working hours",
+      "includes": "11-25 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (26-40 guests): £280.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-during-normal-wo-0d78f279-5a92120e",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "180",
+      "time_band": "normal working hours",
+      "includes": "26-40 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises during normal working hours (41-50 guests): £310.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-during-normal-wo-0d78f279-2fd7d13f",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "210",
+      "time_band": "normal working hours",
+      "includes": "41-50 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises out with normal working hours (max four people): £300.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-out-with-normal-578d07aa-9ae017b2",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises out with normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "200",
+      "time_band": "out with normal working hours",
+      "includes": "max four people; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Within Council premises out with normal working hours (up to 50 guests) £440.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-room-council-premises-ceremony-within-council-premises-out-with-normal-578d07aa-491ed4f2",
+      "room_id": "east-dunbartonshire-room-council-premises-ceremony",
+      "day_type": "Within Council premises out with normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "340",
+      "time_band": "out with normal working hours",
+      "includes": "up to 50 guests; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "Please note that a non-refundable deposit of £100 is required for ceremonies of four or more. This amount is deducted from the fees above",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-booking-terms",
+      "authority_id": "east-dunbartonshire",
+      "deposit_gbp_or_pct": "£100 non-refundable, for ceremonies of four or more; deducted from the fees",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "At a place agreed between the local authority and the couple during normal working hours: £362.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-approved-venue-during-normal-working-hours-370f3105",
+      "authority_id": "east-dunbartonshire",
+      "day_type": "during normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "262",
+      "time_band": "normal working hours",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastdunbarton.gov.uk/services/a-z-of-services/births-deaths-marriages-citizenship/birth-death-marriage-and-civil-partnership-registration-fees-and-charges",
+      "source_snippet": "At a place agreed between the local authority and the couple out with normal working hours: £470.00",
+      "fetched_at": "2026-12-24T09:34:18.786664Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-dunbartonshire-approved-venue-out-with-normal-working-hours-89340846",
+      "authority_id": "east-dunbartonshire",
+      "day_type": "out with normal working hours",
+      "day_type_normalised": null,
+      "amount_gbp": "370",
+      "time_band": "out with normal working hours",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Within Council premises during normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises during normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises during normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises during normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises during normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises out with normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Within Council premises out with normal working hours' for 'Council premises ceremony': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'during normal working hours': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'out with normal working hours': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

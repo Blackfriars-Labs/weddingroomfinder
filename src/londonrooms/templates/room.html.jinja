@@ -120,7 +120,7 @@
       <p>At the register office where <em>you live</em> (it may be a different council), at least 29 days before the ceremony and no more than 12 months before.
         {% set nf = authority.notice_fees | selectattr("day_type", "none") | list %}
         {% if nf %}If you live in {{ a.name | short_council }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/#notice">all notice fees</a>.{% endif %}
-        <a href="{{ static_prefix }}/guide/#timeline">Work out your dates</a>.</p>
+        <a href="{{ region_prefix }}/guide/#timeline">Work out your dates</a>.</p>
     </li>
     <li class="card">
       <h3>Ask what you need to know</h3>

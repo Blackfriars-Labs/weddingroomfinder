@@ -1,0 +1,269 @@
+{
+  "authority_id": "scottish-borders",
+  "extracted_at": "2026-12-24T10:49:00.364424+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees",
+      "final_url": "https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees",
+      "fetched_at": "2026-12-24T09:37:14.592856+00:00",
+      "relative_path": "scottish-borders/2026-12-24/fees_page-marriage-civil-partnership-registration-service-fees-03e5d9f7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c8d6a1f4879c5bfa22efde31ddc0173a7d22896d6884a3a00416a4b04aa6d622"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "final_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "fetched_at": "2026-12-24T10:48:35.285435+00:00",
+      "relative_path": "scottish-borders/2026-12-24/fees_page-downloads-file-12676-fees-and-charges-2024-25-cd217a4a.pdf",
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "sha256": "049772ede2dc08673ca777e12edd73c098b8226e735938e5ff5e58af29ddb139"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees",
+      "source_snippet": "Registrars Office\nCivil Marriage/Civil Partnership in office during office hours - (Monday to Thursday) max 4 people*: £155.00",
+      "fetched_at": "2026-12-24T09:37:14.592856Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-room-registrar-s-office",
+      "authority_id": "scottish-borders",
+      "room_name": "Registrar's office",
+      "building_name": "Scottish Borders registration offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Civil Marriage/Civil Partnership Statutory Ceremony \n(Monday to Thursday) max 4 people 1 £155.00 £155.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-room-registrar-s-office-statutory-ceremony-monday-to-thursday-max-4-people-629ec817",
+      "room_id": "scottish-borders-room-registrar-s-office",
+      "day_type": "Statutory Ceremony (Monday to Thursday) max 4 people",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Civil Marriage/Civil Partnership (Monday to Friday)2 £357.00 £377.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-room-registrar-s-office-monday-to-friday-bb3d628a",
+      "room_id": "scottish-borders-room-registrar-s-office",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "277",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Civil Marriage/Civil Partnership (Saturday)2 £483.00 £516.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-room-registrar-s-office-saturday-42498ccd",
+      "room_id": "scottish-borders-room-registrar-s-office",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "416",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Registration Office ... Civil Marriage/Civil Partnership (Sunday/Public Holiday & \nFestive Period)2 £518.00 £554.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-room-registrar-s-office-sunday-public-holiday-festive-period-d6949b1e",
+      "room_id": "scottish-borders-room-registrar-s-office",
+      "day_type": "Sunday/Public Holiday & Festive Period",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "454",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.scotborders.gov.uk/marriage-civil-partnership/registration-service-fees",
+      "source_snippet": "*Note: A non-refundable booking deposit of £100.00 is required for civil marriage, civil partnership ceremonies and non-religious ceremonies outwith 3 months. This is included in the pricing shown above.",
+      "fetched_at": "2026-12-24T09:37:14.592856Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-booking-terms",
+      "authority_id": "scottish-borders",
+      "deposit_gbp_or_pct": "£100.00 non-refundable booking deposit for ceremonies booked outwith 3 months; included in the prices",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Other Venue\nCivil Marriage/Civil Partnership (Monday to Saturday) 2 £483.00 £516.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-approved-venue-monday-to-saturday-e1120b73",
+      "authority_id": "scottish-borders",
+      "day_type": "Monday to Saturday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday"
+      ],
+      "amount_gbp": "416",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.scotborders.gov.uk/downloads/file/12676/fees-and-charges-2024-25",
+      "source_snippet": "Other Venue ... Civil Marriage/Civil Partnership (Sunday/Public Holiday & \nFestive Period)2 £518.00 £554.00",
+      "fetched_at": "2026-12-24T10:48:35.285435Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "scottish-borders-approved-venue-sunday-public-holiday-festive-period-88944feb",
+      "authority_id": "scottish-borders",
+      "day_type": "Sunday/Public Holiday & Festive Period",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "454",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": "2027-03-31",
+      "validity_text": "FEES AND CHARGES 2026/27, 2026/27 Charge column",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": []
+}

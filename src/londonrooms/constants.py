@@ -18,6 +18,18 @@ GOV_UK_FROM_ABROAD_URL = (
 #: GOV.UK pages above. Re-check them and update this when revising the guide.
 GUIDE_CHECKED_ON = "18 December 2026"
 
+# Scotland: National Records of Scotland and mygov.scot, the official sources
+# for the Scottish guide (checked on SCOTLAND_GUIDE_CHECKED_ON).
+NRS_REGISTERING_URL = (
+    "https://www.nrscotland.gov.uk/registration/registering-a-marriage-or-civil-partnership/"
+)
+NRS_SENDING_DOCUMENTS_URL = NRS_REGISTERING_URL + "?section=sending-your-documents"
+NRS_FEES_DOCUMENTS_URL = NRS_REGISTERING_URL + "?section=fees-forms-and-documents-youll-need"
+NRS_NON_UK_URL = NRS_REGISTERING_URL + "?section=if-you-re-a-non-uk-national"
+NRS_ARRANGEMENTS_URL = "https://www.nrscotland.gov.uk/registration/making-arrangements-for-a-marriage-or-civil-partnership/"
+MYGOV_GETTING_MARRIED_URL = "https://www.mygov.scot/getting-married"
+SCOTLAND_GUIDE_CHECKED_ON = "24 December 2026"
+
 #: Shown on every published page; ``{councils}`` names the page's region.
 SITE_DISCLAIMER_TEMPLATE = (
     "This is an independent comparison of information published by {councils} "

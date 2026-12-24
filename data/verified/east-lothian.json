@@ -1,0 +1,629 @@
+{
+  "authority_id": "east-lothian",
+  "rooms": [
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room",
+      "authority_id": "east-lothian",
+      "room_name": "The Adam Room",
+      "building_name": "John Muir House (former Sheriff Court)",
+      "address": "Court Street, Haddington",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "seating for 40 - including the happy couple",
+      "capacity_includes": "including the couple",
+      "image_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Adam_Room_Haddington_.png",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": "photographs can be taken both inside and outside the room",
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "French windows open onto landscaped courtyard gardens. Lift access, ramp to the gardens and a hearing loop. Access from Court Street; parking on Court Street for up to an hour and a half."
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "authority_id": "east-lothian",
+      "room_name": "Council Chamber, Dunbar Town House",
+      "building_name": "Dunbar Town House",
+      "address": "Dunbar",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "seating for up to 30 including the happy couple",
+      "capacity_includes": "including the couple",
+      "image_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Townhouse_Dunbar.png",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Wood-panelled Council Chamber in a 400-year-old town house. Lift access and accessible toilets; biodegradable confetti only."
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Haddington\nStatutory ceremony Monday mornings only = £155",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-haddington-statutory-ceremony",
+      "authority_id": "east-lothian",
+      "room_name": "Haddington statutory ceremony",
+      "building_name": "John Muir House",
+      "address": "Brewery Park, Haddington",
+      "postcode": "EH41 3HA",
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "The basic statutory ceremony, Monday mornings only."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms\nMonday to Thursday: morning = £320, afternoon = £370",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-monday-to-thursday-morning-bde49b4a",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Monday to Thursday morning",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "220",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms\nMonday to Thursday: morning = £320, afternoon = £370",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-monday-to-thursday-afternoon-11224974",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Monday to Thursday afternoon",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Friday: morning = £400, afternoon = £475",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-friday-morning-a65bcc0a",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Friday morning",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "300",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Friday: morning = £400, afternoon = £475",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-friday-afternoon-5db80c5d",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Friday afternoon",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday: morning = £500, afternoon = £525",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-saturday-morning-0ff60a8b",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday: morning = £500, afternoon = £525",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-saturday-afternoon-32f6c400",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms ... Sunday or public holiday = £590",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-the-adam-room-sunday-or-public-holiday-d5c70d3a",
+      "room_id": "east-lothian-room-the-adam-room",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms\nMonday to Thursday: morning = £320, afternoon = £370",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-monday-to-thursday-morning-4f75820e",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Monday to Thursday morning",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "220",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms\nMonday to Thursday: morning = £320, afternoon = £370",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-monday-to-thursday-afternoon-b07d158f",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Monday to Thursday afternoon",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday"
+      ],
+      "amount_gbp": "270",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Friday: morning = £400, afternoon = £475",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-friday-morning-f0b229e0",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Friday morning",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "300",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Friday: morning = £400, afternoon = £475",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-friday-afternoon-3981f9ee",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Friday afternoon",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "375",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday: morning = £500, afternoon = £525",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-saturday-morning-5e926f4f",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Saturday morning",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday: morning = £500, afternoon = £525",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-saturday-afternoon-5fad3616",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Saturday afternoon",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "425",
+      "time_band": "afternoon",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Council marriage rooms ... Sunday or public holiday = £590",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-council-chamber-dunbar-town-house-sunday-or-public-holiday-b21b6f0f",
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "490",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Haddington\nStatutory ceremony Monday mornings only = £155",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-room-haddington-statutory-ceremony-monday-mornings-only-d6bcf518",
+      "room_id": "east-lothian-room-haddington-statutory-ceremony",
+      "day_type": "Monday mornings only",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "morning",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Outwith council venues\nMonday to Friday 9am to 5pm = £500",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-approved-venue-monday-to-friday-9am-to-5pm-56a34e13",
+      "authority_id": "east-lothian",
+      "day_type": "Monday to Friday 9am to 5pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "400",
+      "time_band": "9am to 5pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Monday to Friday 5pm to 7pm = £650",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-approved-venue-monday-to-friday-5pm-to-7pm-ee301eb0",
+      "authority_id": "east-lothian",
+      "day_type": "Monday to Friday 5pm to 7pm",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "550",
+      "time_band": "5pm to 7pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Outwith council venues ... Saturday = £650",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-approved-venue-saturday-f2b7db8d",
+      "authority_id": "east-lothian",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "550",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees",
+      "source_snippet": "Sunday or public holiday = £675",
+      "fetched_at": "2026-12-24T10:21:33.591182Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-24T11:00:13.524353Z",
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "east-lothian-approved-venue-sunday-or-public-holiday-d96c14f2",
+      "authority_id": "east-lothian",
+      "day_type": "Sunday or public holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "575",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "council_facts": [],
+  "room_facts": []
+}
