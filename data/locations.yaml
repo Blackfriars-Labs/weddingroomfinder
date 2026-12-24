@@ -2648,11 +2648,11 @@ locations:
   - caerphilly-room-statutory-register-office
   - caerphilly-room-craig-penallta
   postcode: CF82 7PG
-  source_url: https://www.caerphilly.gov.uk/ceremonies-at-penallta-house
+  source_url: https://www.caerphilly.gov.uk/register-office-opening-times?lang=en
   approved_by: Project owner
   approved_at: '2026-12-23'
-  note: Penallta House, Tredomen Park, Ystrad Mynach CF82 7PG. Not confirmed by any search result; check
-    carefully. Found by a web search on 2026-12-23 (not on the council's saved pages); check before approving.
+  note: Penallta House, Tredomen Park, Ystrad Mynach CF82 7PG, as given on the council's register office
+    opening times page (found by the project owner on 2026-12-24).
 - id: cardiff-glamorgan-archives-leckwith-cardiff
   authority_id: cardiff
   building: Glamorgan Archives, Leckwith, Cardiff
@@ -2757,11 +2757,12 @@ locations:
   building: Ystafell Glan y Môr, Rhyl
   rooms:
   - denbighshire-room-ystafell-glan-y-m-r
-  postcode: null
-  source_url: null
-  approved_by: null
-  approved_at: null
-  note: null
+  postcode: LL18 1BA
+  source_url: https://www.sirddinbych.gov.uk/en/contact-us/council-offices/register-offices.aspx
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The project owner confirmed on 2026-12-24 that Ystafell Glan y Môr is an approved ceremony room
+    at Rhyl Town Hall, Wellington Road, Rhyl LL18 1BA; the source page gives the town hall's address.
 - id: denbighshire-ystafell-menlli-ruthin
   authority_id: denbighshire
   building: Ystafell Menlli, Ruthin
