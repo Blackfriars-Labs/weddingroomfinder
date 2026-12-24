@@ -3357,3 +3357,413 @@ locations:
   approved_at: '2026-12-23'
   note: The Guildhall, Wrexham LL11 1AY (the council gives LL13 8BG for sat nav). Found by a web search
     on 2026-12-23 (not on the council's saved pages); check before approving.
+- id: aberdeen-marischal-college
+  authority_id: aberdeen
+  building: Marischal College
+  rooms:
+  - aberdeen-room-grant-room
+  postcode: AB10 1AB
+  source_url: https://www.aberdeencity.gov.uk/Council-Services/have-your-say/contact-us/visit-us/local-area/marischal-college/marischal-college-customer-service-centre/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Marischal College, Broad Street, Aberdeen AB10 1AB,
+    from the council''s page.'
+- id: aberdeenshire-aberdeenshire-registration-offices
+  authority_id: aberdeenshire
+  building: Aberdeenshire registration offices
+  rooms:
+  - aberdeenshire-room-aberdeenshire-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: angus-arbroath-library
+  authority_id: angus
+  building: Arbroath Library, Hill Terrace
+  rooms:
+  - angus-room-brothock-gallery
+  postcode: DD11 1AH
+  source_url: https://angusalive.scot/libraries/visit-a-library/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Arbroath Library, Hill Terrace, Arbroath DD11 1AH, from
+    ANGUSalive and the council''s property list.'
+- id: angus-montrose-library
+  authority_id: angus
+  building: Montrose Library, High Street
+  rooms:
+  - angus-room-rose-room
+  postcode: DD10 8PJ
+  source_url: https://angusalive.scot/libraries/visit-a-library/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Montrose Library, 214 High Street, Montrose DD10 8PJ,
+    from ANGUSalive and the council''s property list (one council page says DD10 8PH).'
+- id: angus-municipal-buildings
+  authority_id: angus
+  building: Municipal Buildings
+  rooms:
+  - angus-room-canmore-room
+  postcode: DD8 1BX
+  source_url: https://www.angus.gov.uk/sites/default/files/2021-05/List_of_council_land_and_property.pdf
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Council property list gives the Municipal Buildings,
+    The Cross, Forfar DD8 1BX; the room record says Castle Street (the building stands at the corner).
+    Less certain than the others.'
+- id: argyll-and-bute-argyll-and-bute-registration-offices
+  authority_id: argyll-and-bute
+  building: Argyll and Bute registration offices
+  rooms:
+  - argyll-and-bute-room-registration-office-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: dumfries-and-galloway-gretna-registration-office
+  authority_id: dumfries-and-galloway
+  building: Gretna Registration Office
+  rooms:
+  - dumfries-and-galloway-room-solway-suite
+  postcode: DG16 5AQ
+  source_url: https://www.dumgal.gov.uk/article/15378/DG-Customer-Services-Gretna-Registration-Office
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Gretna Registration Office, Central Avenue, Gretna DG16
+    5AQ, from the council''s page.'
+- id: dundee-1-shore-terrace
+  authority_id: dundee
+  building: 1 Shore Terrace
+  rooms:
+  - dundee-room-the-hollins-room
+  postcode: DD1 3AH
+  source_url: https://www.dundeecity.gov.uk/service-area/neighbourhood-services/housing-construction-and-community-services/community-councils-and-community-groups
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: 1 Shore Terrace, Dundee DD1 3AH, from a council page;
+    the registrars'' main office is at 20 City Square.'
+- id: east-dunbartonshire-east-dunbartonshire-council-premises
+  authority_id: east-dunbartonshire
+  building: East Dunbartonshire Council premises
+  rooms:
+  - east-dunbartonshire-room-council-premises-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: east-lothian-john-muir-house-former-sheriff-court
+  authority_id: east-lothian
+  building: John Muir House (former Sheriff Court)
+  rooms:
+  - east-lothian-room-the-adam-room
+  postcode: EH41 3HA
+  source_url: https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: John Muir House, Brewery Park, Haddington EH41 3HA,
+    from the council''s saved fees page.'
+- id: east-lothian-dunbar-town-house
+  authority_id: east-lothian
+  building: Dunbar Town House
+  rooms:
+  - east-lothian-room-council-chamber-dunbar-town-house
+  postcode: EH42 1ER
+  source_url: https://www.eastlothian.gov.uk/safety-and-community/your-community/community-information/community-centres-halls-and-venues/dunbar-town-house
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Dunbar Town House, High Street, Dunbar EH42 1ER, from
+    the council''s venue page.'
+- id: east-renfrewshire-registration-office-ceremony
+  authority_id: east-renfrewshire
+  building: Registration office ceremony
+  rooms:
+  - east-renfrewshire-room-registration-office-ceremony
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: falkirk-callendar-house
+  authority_id: falkirk
+  building: Callendar House
+  rooms:
+  - falkirk-room-the-study
+  - falkirk-room-the-queen-s-room
+  postcode: FK1 1YR
+  source_url: https://streets.falkirk.gov.uk/uprn/136089303
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Callendar House, Callendar Park, Falkirk FK1 1YR, from
+    the council''s address records.'
+- id: fife-registrar-s-ceremony-room
+  authority_id: fife
+  building: Registrar's ceremony room
+  rooms:
+  - fife-room-registrar-s-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: fife-st-andrews-burgh-chambers
+  authority_id: fife
+  building: St Andrews Burgh Chambers
+  rooms:
+  - fife-room-st-andrews-burgh-chambers
+  postcode: KY16 9TA
+  source_url: https://www.fife.gov.uk/facilities/hall/st-andrews-town-hall
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Burgh Chambers, Queens Gardens, St Andrews KY16 9TA,
+    from the council''s page.'
+- id: glasgow-23-montrose-street
+  authority_id: glasgow
+  building: 23 Montrose Street
+  rooms:
+  - glasgow-room-kelvin-room
+  - glasgow-room-clyde-room
+  - glasgow-room-montrose-street-ceremony-for-four
+  postcode: G2 1DU
+  source_url: https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: No postcode published for 23 Montrose Street; the council
+    says it is on the east side of the City Chambers complex, so the City Chambers postcode G2 1DU is
+    used (pin within about 100 m).'
+- id: glasgow-city-chambers
+  authority_id: glasgow
+  building: City Chambers
+  rooms:
+  - glasgow-room-satinwood-suite
+  - glasgow-room-banqueting-hall
+  postcode: G2 1DU
+  source_url: https://www.glasgow.gov.uk/Registrars
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Registration Office, City Chambers, George Square, Glasgow
+    G2 1DU, from the council''s page.'
+- id: highland-highland-council-registration-offices
+  authority_id: highland
+  building: Highland Council registration offices
+  rooms:
+  - highland-room-registration-office-ceremony-room
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: north-ayrshire-arran-registration-office
+  authority_id: north-ayrshire
+  building: Arran Registration Office
+  rooms:
+  - north-ayrshire-room-old-court-room
+  - north-ayrshire-room-kilbride-room
+  postcode: KA27 8JY
+  source_url: https://www.north-ayrshire.gov.uk/birth-deaths-marriages/registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: North Ayrshire Council Offices, Lamlash, Arran KA27
+    8JY, from the council''s registration offices page.'
+- id: north-ayrshire-irvine-townhouse
+  authority_id: north-ayrshire
+  building: Irvine Townhouse
+  rooms:
+  - north-ayrshire-room-burns-suite
+  postcode: KA12 0AX
+  source_url: https://www.north-ayrshire.gov.uk/Document-library/asset-register.pdf
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: The Townhouse, 66 High Street, Irvine; the council''s
+    asset register gives KA12 0AZ, retired in 2015; KA12 0AX is the nearest live postcode (24 m from it).'
+- id: north-ayrshire-kilbirnie-library
+  authority_id: north-ayrshire
+  building: Kilbirnie Library
+  rooms:
+  - north-ayrshire-room-kilbirnie-ceremony-room
+  - north-ayrshire-room-registrar-s-working-office-kilbirnie
+  postcode: KA25 6BL
+  source_url: https://www.north-ayrshire.gov.uk/Document-library/asset-register.pdf
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Kilbirnie Branch Library and Registration Office, Avils
+    Place, Kilbirnie KA25 6BL, from the council''s asset register.'
+- id: north-ayrshire-brooksby-house-largs
+  authority_id: north-ayrshire
+  building: Brooksby House, Largs
+  rooms:
+  - north-ayrshire-room-brooksby-house-ceremony-room
+  postcode: KA30 8LH
+  source_url: https://www.north-ayrshire.gov.uk/documents/scheme-of-assistance
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Brooksby Medical and Resource Centre, 31 Brisbane Road,
+    Largs KA30 8LH, from a council page. Less certain than the others.'
+- id: north-ayrshire-saltcoats-town-hall
+  authority_id: north-ayrshire
+  building: Saltcoats Town Hall
+  rooms:
+  - north-ayrshire-room-harbour-suite
+  - north-ayrshire-room-sir-john-lavery-suite
+  postcode: KA21 5HW
+  source_url: https://www.north-ayrshire.gov.uk/bins-litter-and-recycling/bin-services/order-a-bin
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: The Town Hall, Countess Street, Saltcoats KA21 5HW,
+    from council pages (the AED register says KA21 5HP).'
+- id: north-lanarkshire-civic-centre-motherwell
+  authority_id: north-lanarkshire
+  building: Civic Centre, Motherwell
+  rooms:
+  - north-lanarkshire-room-ceremony-suite-motherwell
+  postcode: ML1 1AB
+  source_url: https://www.northlanarkshire.gov.uk/directories/free-period-products-locations/motherwell-civic-centre-
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Civic Centre, Windmillhill Street, Motherwell ML1 1AB,
+    from the council''s page.'
+- id: perth-and-kinross-2-high-street-perth
+  authority_id: perth-and-kinross
+  building: 2 High Street, Perth
+  rooms:
+  - perth-and-kinross-room-civic-meeting-room
+  - perth-and-kinross-room-civic-lounge
+  postcode: PH1 5PH
+  source_url: https://www.pkc.gov.uk/article/15031/Registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: 2 High Street, Perth PH1 5PH, from the council''s registration
+    offices page.'
+- id: perth-and-kinross-civic-hall
+  authority_id: perth-and-kinross
+  building: Civic Hall
+  rooms:
+  - perth-and-kinross-room-civic-hall
+  postcode: PH1 5PH
+  source_url: https://www.pkc.gov.uk/article/15031/Registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: The Civic Hall is at 2 High Street, Perth (council pages);
+    postcode PH1 5PH from the registration offices page.'
+- id: perth-and-kinross-breadalbane-campus
+  authority_id: perth-and-kinross
+  building: Breadalbane Campus
+  rooms:
+  - perth-and-kinross-room-breadalbane-campus-aberfeldy
+  postcode: PH15 2FJ
+  source_url: https://www.pkc.gov.uk/article/15031/Registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Breadalbane Community Campus, Crieff Road, Aberfeldy;
+    the council''s page gives PH15 2DU, retired in 2021; PH15 2FJ is the live code at the same spot.'
+- id: perth-and-kinross-blairgowrie-registration-office
+  authority_id: perth-and-kinross
+  building: Blairgowrie registration office
+  rooms:
+  - perth-and-kinross-room-46-leslie-street-blairgowrie
+  postcode: PH10 6AW
+  source_url: https://www.pkc.gov.uk/article/15031/Registration-offices
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: 46 Leslie Street, Blairgowrie PH10 6AW, from the council''s
+    registration offices page.'
+- id: renfrewshire-paisley
+  authority_id: renfrewshire
+  building: Paisley
+  rooms:
+  - renfrewshire-room-paisley-marriage-suite
+  postcode: PA1 1AN
+  source_url: https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/paisley-marriage-suite
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Paisley Marriage Suite, Renfrewshire House, Cotton Street,
+    Paisley PA1 1AN, from the council''s page.'
+- id: scottish-borders-scottish-borders-registration-offices
+  authority_id: scottish-borders
+  building: Scottish Borders registration offices
+  rooms:
+  - scottish-borders-room-registrar-s-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: shetland-islands-registration-offices-all-districts-except-lerwick
+  authority_id: shetland-islands
+  building: Registration Offices - All Districts (except Lerwick)
+  rooms:
+  - shetland-islands-room-district-registration-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: shetland-islands-lerwick-registration-office
+  authority_id: shetland-islands
+  building: Lerwick Registration Office
+  rooms:
+  - shetland-islands-room-meeting-room
+  postcode: ZE1 0HB
+  source_url: https://www.shetland.gov.uk/births-marriages-deaths/registrar-details
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Lerwick Town Hall, Hillhead, Lerwick ZE1 0HB, from the
+    council''s page.'
+- id: south-lanarkshire-any-registration-office
+  authority_id: south-lanarkshire
+  building: Any Registration office
+  rooms:
+  - south-lanarkshire-room-registration-office
+  postcode: null
+  source_url: null
+  approved_by: null
+  approved_at: null
+  note: null
+- id: south-lanarkshire-hamilton-town-house
+  authority_id: south-lanarkshire
+  building: Hamilton Town House
+  rooms:
+  - south-lanarkshire-room-netherton-room
+  - south-lanarkshire-room-brandon-or-clyde-room
+  - south-lanarkshire-room-cadzow-room
+  postcode: ML3 6HH
+  source_url: https://www.southlanarkshire.gov.uk/weddings/info/4/the_town_house_hamilton
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: The Town House, 102 Cadzow Street, Hamilton ML3 6HH,
+    from the council''s weddings page.'
+- id: stirling-bruce-room
+  authority_id: stirling
+  building: Bruce Room
+  rooms:
+  - stirling-room-bruce-room
+  postcode: FK8 2ET
+  source_url: https://my.stirling.gov.uk/licensing-legal/births-marriages-death/find-a-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: The registration office is Old Viewforth, 14-20 Pitt
+    Terrace, Stirling FK8 2ET; the Bruce Room is assumed to be there (the council does not say).'
+- id: stirling-council-chambers
+  authority_id: stirling
+  building: Council chambers
+  rooms:
+  - stirling-room-council-chambers
+  postcode: FK8 2ET
+  source_url: https://my.stirling.gov.uk/licensing-legal/births-marriages-death/find-a-registration-office/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Council chambers at Old Viewforth, 14-20 Pitt Terrace,
+    Stirling FK8 2ET (assumed: the fees page lists it with the office''s rooms).'
+- id: west-lothian-livingston-registration-office
+  authority_id: west-lothian
+  building: Livingston Registration Office
+  rooms:
+  - west-lothian-room-almond-suite
+  postcode: EH54 6FF
+  source_url: https://www.westlothian.gov.uk/article/44782/Livingston-Registration-Office
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: 'Candidate found by Claude on 2026-12-24: Livingston Registration Office, Howden South Road, Livingston
+    EH54 6FF, from the council''s page.'
