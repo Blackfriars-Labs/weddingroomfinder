@@ -1348,7 +1348,7 @@ def test_an_extra_region_gets_its_own_home_map_and_guides(
 
     home = (out_dir / "midlands" / "index.html").read_text(encoding="utf-8")
     assert '<html lang="en" data-region="the Midlands" data-holidays="england-wales">' in home
-    assert "Midlands register office rooms, compared" in home
+    assert "UK register office rooms, compared" in home  # one tagline for every region
     assert 'href="https://example.org/midlands/"' in home  # canonical
     assert (out_dir / "midlands" / "map" / "index.html").exists()
     assert (out_dir / "midlands" / "guides" / "index.html").exists()
