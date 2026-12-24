@@ -1,6 +1,6 @@
 {
   "authority_id": "lisburn-and-castlereagh",
-  "extracted_at": "2026-12-24T12:02:49.868002+00:00",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -87,7 +87,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-weekdays-50eb796f",
+      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-weekdays-07dd903a",
       "room_id": "lisburn-and-castlereagh-room-lisburn-registration-office",
       "day_type": "Weekdays",
       "day_type_normalised": [
@@ -97,9 +97,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "205",
+      "amount_gbp": "161",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £125, registrar's attendance free",
+      "includes": "ceremony £36, room hire £125, registrar's attendance free; page total £205 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -117,15 +117,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-saturdays-d1d130a4",
+      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-saturdays-b2845665",
       "room_id": "lisburn-and-castlereagh-room-lisburn-registration-office",
       "day_type": "Saturdays",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "331",
+      "amount_gbp": "287",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £125, registrar's attendance £126",
+      "includes": "ceremony £36, room hire £125, registrar's attendance £126; page total £331 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -147,7 +147,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "lisburn-and-castlereagh-approved-venue-weekdays-f72798b5",
+      "id": "lisburn-and-castlereagh-approved-venue-weekdays-b8810dfd",
       "authority_id": "lisburn-and-castlereagh",
       "day_type": "Weekdays",
       "day_type_normalised": [
@@ -157,9 +157,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "230",
+      "amount_gbp": "186",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £150",
+      "includes": "ceremony £36, registrar's attendance £150; page total £230 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -177,15 +177,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "lisburn-and-castlereagh-approved-venue-saturdays-327bb8c7",
+      "id": "lisburn-and-castlereagh-approved-venue-saturdays-21ba0f9b",
       "authority_id": "lisburn-and-castlereagh",
       "day_type": "Saturdays",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "340",
+      "amount_gbp": "296",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £260",
+      "includes": "ceremony £36, registrar's attendance £260; page total £340 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,

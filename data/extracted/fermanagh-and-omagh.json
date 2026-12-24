@@ -1,6 +1,6 @@
 {
   "authority_id": "fermanagh-and-omagh",
-  "extracted_at": "2026-12-24T12:02:49.868002+00:00",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -87,7 +87,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-monday-friday-up-to-20-guests-6b0ddc37",
+      "id": "fermanagh-and-omagh-room-registry-office-monday-friday-up-to-20-guests-6cfaa1d3",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Monday – Friday, up to 20 guests",
       "day_type_normalised": [
@@ -97,9 +97,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "163",
+      "amount_gbp": "111",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -117,7 +117,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-monday-friday-20-40-guests-6cf0692f",
+      "id": "fermanagh-and-omagh-room-registry-office-monday-friday-20-40-guests-86cce430",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Monday – Friday, 20 – 40 guests",
       "day_type_normalised": [
@@ -127,9 +127,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "188",
+      "amount_gbp": "136",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -147,15 +147,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-saturday-up-to-20-guests-5c67bfc6",
+      "id": "fermanagh-and-omagh-room-registry-office-saturday-up-to-20-guests-30a0f023",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Saturday, up to 20 guests",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "360",
+      "amount_gbp": "308",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -173,15 +173,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-saturday-20-40-guests-6afafa6c",
+      "id": "fermanagh-and-omagh-room-registry-office-saturday-20-40-guests-f6ed8521",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Saturday, 20 – 40 guests",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "385",
+      "amount_gbp": "333",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -199,13 +199,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-bank-holidays-all-other-times-up-to-20-guests-b526b9f7",
+      "id": "fermanagh-and-omagh-room-registry-office-bank-holidays-all-other-times-up-to-20-guests-47f9b610",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Bank Holidays & All Other Times, up to 20 guests",
       "day_type_normalised": null,
-      "amount_gbp": "425",
+      "amount_gbp": "373",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -223,13 +223,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-room-registry-office-bank-holidays-all-other-times-20-40-guests-c55c0be5",
+      "id": "fermanagh-and-omagh-room-registry-office-bank-holidays-all-other-times-20-40-guests-53c0eda0",
       "room_id": "fermanagh-and-omagh-room-registry-office",
       "day_type": "Bank Holidays & All Other Times, 20 – 40 guests",
       "day_type_normalised": null,
-      "amount_gbp": "450",
+      "amount_gbp": "398",
       "time_band": null,
-      "includes": "fees include the notice, ceremony, travel costs and marriage/civil partnership certificate",
+      "includes": "ceremony and travel costs; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -242,7 +242,7 @@
   "approved_venue_fees": [
     {
       "source_url": "https://www.fermanaghomagh.com/app/uploads/2026/02/Marriage-and-Civil-Partnership-Fees.pdf",
-      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Monday – Friday £250.00",
+      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Monday – Friday £250.00. These fees include the notice, ceremony, travel costs and marriage/civil partnership certificate.",
       "fetched_at": "2026-12-24T12:00:48.131706Z",
       "meta": {
         "status": "unverified",
@@ -251,7 +251,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-approved-venue-monday-friday-3246b502",
+      "id": "fermanagh-and-omagh-approved-venue-monday-friday-8badf042",
       "authority_id": "fermanagh-and-omagh",
       "day_type": "Monday – Friday",
       "day_type_normalised": [
@@ -261,9 +261,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "250",
+      "amount_gbp": "198",
       "time_band": null,
-      "includes": "the approved venue may charge for room hire",
+      "includes": "the approved venue may charge for room hire; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -272,7 +272,7 @@
     },
     {
       "source_url": "https://www.fermanaghomagh.com/app/uploads/2026/02/Marriage-and-Civil-Partnership-Fees.pdf",
-      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Saturday £300.00",
+      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Saturday £300.00. These fees include the notice, ceremony, travel costs and marriage/civil partnership certificate.",
       "fetched_at": "2026-12-24T12:00:48.131706Z",
       "meta": {
         "status": "unverified",
@@ -281,15 +281,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-approved-venue-saturday-463c7e3c",
+      "id": "fermanagh-and-omagh-approved-venue-saturday-e22f4684",
       "authority_id": "fermanagh-and-omagh",
       "day_type": "Saturday",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "300",
+      "amount_gbp": "248",
       "time_band": null,
-      "includes": "the approved venue may charge for room hire",
+      "includes": "the approved venue may charge for room hire; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,
@@ -298,7 +298,7 @@
     },
     {
       "source_url": "https://www.fermanaghomagh.com/app/uploads/2026/02/Marriage-and-Civil-Partnership-Fees.pdf",
-      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Bank Holidays & All Other Times £350.00",
+      "source_snippet": "Approved Venue Ceremonies (Between 12 noon & 3pm) Bank Holidays & All Other Times £350.00. These fees include the notice, ceremony, travel costs and marriage/civil partnership certificate.",
       "fetched_at": "2026-12-24T12:00:48.131706Z",
       "meta": {
         "status": "unverified",
@@ -307,13 +307,13 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "fermanagh-and-omagh-approved-venue-bank-holidays-all-other-times-f6f705a3",
+      "id": "fermanagh-and-omagh-approved-venue-bank-holidays-all-other-times-1d07eb3d",
       "authority_id": "fermanagh-and-omagh",
       "day_type": "Bank Holidays & All Other Times",
       "day_type_normalised": null,
-      "amount_gbp": "350",
+      "amount_gbp": "298",
       "time_band": null,
-      "includes": "the approved venue may charge for room hire",
+      "includes": "the approved venue may charge for room hire; page price includes the notice (£44) and certificate (£8), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2026-12-24",
       "valid_to": null,

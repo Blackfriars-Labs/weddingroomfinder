@@ -1,6 +1,6 @@
 {
   "authority_id": "belfast",
-  "extracted_at": "2026-12-24T12:02:49.868002+00:00",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -77,7 +77,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-room-belfast-city-hall-registrar-s-office-weekdays-1ffc609b",
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-weekdays-7458912e",
       "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
       "day_type": "Weekdays",
       "day_type_normalised": [
@@ -87,9 +87,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "430",
+      "amount_gbp": "386",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £350, registrar's attendance free",
+      "includes": "ceremony £36, room hire £350, registrar's attendance free; page total £430 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
@@ -107,15 +107,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-room-belfast-city-hall-registrar-s-office-saturdays-678758a0",
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-saturdays-85a79065",
       "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
       "day_type": "Saturdays",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "706",
+      "amount_gbp": "662",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £500, registrar's attendance £126",
+      "includes": "ceremony £36, room hire £500, registrar's attendance £126; page total £706 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
@@ -133,15 +133,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-room-belfast-city-hall-registrar-s-office-bank-holidays-f0188d49",
+      "id": "belfast-room-belfast-city-hall-registrar-s-office-bank-holidays-51caf7d8",
       "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
       "day_type": "Bank holidays",
       "day_type_normalised": [
         "bank_holiday"
       ],
-      "amount_gbp": "760",
+      "amount_gbp": "716",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, room hire £500, registrar's attendance £180",
+      "includes": "ceremony £36, room hire £500, registrar's attendance £180; page total £760 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
@@ -163,7 +163,7 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-approved-venue-weekdays-1b9cd504",
+      "id": "belfast-approved-venue-weekdays-d955976d",
       "authority_id": "belfast",
       "day_type": "Weekdays",
       "day_type_normalised": [
@@ -173,9 +173,9 @@
         "thursday",
         "friday"
       ],
-      "amount_gbp": "463",
+      "amount_gbp": "419",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £383",
+      "includes": "ceremony £36, registrar's attendance £383; page total £463 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
@@ -193,15 +193,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-approved-venue-saturdays-23ee2a59",
+      "id": "belfast-approved-venue-saturdays-3bf35b08",
       "authority_id": "belfast",
       "day_type": "Saturdays",
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "680",
+      "amount_gbp": "636",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £600",
+      "includes": "ceremony £36, registrar's attendance £600; page total £680 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
@@ -219,15 +219,15 @@
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
-      "id": "belfast-approved-venue-bank-holidays-efe747e1",
+      "id": "belfast-approved-venue-bank-holidays-a6174b64",
       "authority_id": "belfast",
       "day_type": "Bank Holidays",
       "day_type_normalised": [
         "bank_holiday"
       ],
-      "amount_gbp": "712",
+      "amount_gbp": "668",
       "time_band": null,
-      "includes": "page total: two notice fees (£22 each) £44, ceremony £36, registrar's attendance £632",
+      "includes": "ceremony £36, registrar's attendance £632; page total £712 includes the two notice fees (£44), taken off here",
       "certificate_fee_gbp": null,
       "valid_from": "2024-07-01",
       "valid_to": null,
