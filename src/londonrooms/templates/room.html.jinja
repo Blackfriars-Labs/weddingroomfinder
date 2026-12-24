@@ -45,12 +45,17 @@
 {% set row = site.row_by_id[r.id] %}
 {% set a = authority.authority %}
 {% set booking_url = a.booking_page_urls[0] if a.booking_page_urls else a.registration_service_url %}
-<div class="room-layout{% if not r.image_url %} no-photo{% endif %}">
+<div class="room-layout">
   {% if r.image_url %}
   <figure class="room-photo-frame">
-    <img src="{{ photo_src(r.id, r.image_url, static_prefix) }}" alt="Photo of {{ r.room_name }}" class="room-photo" data-council-photo>
+    <img src="{{ photo_src(r.id, r.image_url, static_prefix) }}" alt="Photo of {{ r.room_name }}" class="room-photo" data-council-photo data-placeholder="{{ placeholder_src(static_prefix) }}">
     {% set credit_url, credit_host = photo_credit(r.id, r.image_url) %}
     <figcaption class="photo-credit"><a href="{{ credit_url }}">Photo source</a> ({{ credit_host }}){% if photo_attribution(r.id) %}: {{ photo_attribution(r.id) }}{% endif %}</figcaption>
+  </figure>
+  {% else %}
+  <figure class="room-photo-frame is-placeholder">
+    <img src="{{ placeholder_src(static_prefix) }}" alt="Illustration of a ceremony room" class="room-photo">
+    <figcaption class="photo-credit">Illustration: no photo of this room yet</figcaption>
   </figure>
   {% endif %}
 

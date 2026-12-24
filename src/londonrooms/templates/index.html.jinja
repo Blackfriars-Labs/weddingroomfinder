@@ -238,11 +238,13 @@
             {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
           </td>
           <td class="picture-cell" data-label="Picture">
-            {% if row.image_url %}
             <a href="{{ root_dir }}rooms/{{ row.room_id }}/" tabindex="-1" aria-hidden="true">
-              <img src="{{ photo_src(row.room_id, row.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo>
+              {% if row.image_url %}
+              <img src="{{ photo_src(row.room_id, row.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo data-placeholder="{{ placeholder_src(static_prefix, small=True) }}">
+              {% else %}
+              <img src="{{ placeholder_src(static_prefix, small=True) }}" alt="" loading="lazy" class="is-placeholder">
+              {% endif %}
             </a>
-            {% endif %}
           </td>
           <td class="num" data-label="Capacity" data-sort="{{ row.capacity_total if row.capacity_total is not none else '' }}">
             {% if row.capacity_total is not none %}{{ row.capacity_total }}{% else %}<span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>{% endif %}
