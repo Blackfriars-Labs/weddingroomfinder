@@ -215,7 +215,22 @@ def room_postcode(room: Room, approved_by_room: dict[str, LocationEntry]) -> Roo
 
 
 def approved_entries_by_room(entries: list[LocationEntry]) -> dict[str, LocationEntry]:
-    return {room_id: entry for entry in entries if entry.approved for room_id in entry.rooms}
+    """Each room's main approved entry: the first one in the file that lists it."""
+    return {room_id: found[0] for room_id, found in approved_sites_by_room(entries).items()}
+
+
+def approved_sites_by_room(entries: list[LocationEntry]) -> dict[str, list[LocationEntry]]:
+    """Every approved entry listing each room, in file order.
+
+    A room offered at several offices (one price, any of a council's register
+    offices) is listed by one entry per office; the first is its main site.
+    """
+    result: dict[str, list[LocationEntry]] = {}
+    for entry in entries:
+        if entry.approved:
+            for room_id in entry.rooms:
+                result.setdefault(room_id, []).append(entry)
+    return result
 
 
 # --------------------------------------------------------------------------- #

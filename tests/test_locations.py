@@ -19,6 +19,7 @@ from londonrooms.locations import (
     approve_location,
     approve_locations,
     approved_entries_by_room,
+    approved_sites_by_room,
     geocode_postcodes,
     load_locations,
     normalise_postcode,
@@ -247,3 +248,13 @@ def test_geocode_places_a_retired_postcode_at_its_last_known_spot(settings: Sett
     assert report.retired == ["DN35 8LN"]
     assert report.not_found == ["ZZ9 9ZZ"]
     assert cache.get("DN35 8LN") == GeoPoint(53.558, -0.027)
+
+
+def test_a_room_can_be_listed_by_several_approved_offices() -> None:
+    first = _approved()
+    second = _approved(id="example-borough-annexe", postcode="EX3 3CC")
+    unapproved = _entry(id="example-borough-pending")
+    sites = approved_sites_by_room([first, unapproved, second])
+    assert [entry.id for entry in sites["example-borough-no-postcode"]] == [first.id, second.id]
+    # The main site is the first approved entry in the file.
+    assert approved_entries_by_room([first, second])["example-borough-no-postcode"] == first

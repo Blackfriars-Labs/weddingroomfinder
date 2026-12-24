@@ -52,7 +52,18 @@
       <tbody>
         {# A postcode the council does not give on the room page comes from the reviewed location file; its source is linked. #}
         {% set reviewed_postcode = row.postcode if (not r.postcode and row.location_basis == "location_file" and (not r.address or row.postcode not in r.address)) else none %}
-        {% if r.address or r.postcode or reviewed_postcode or row.lat is not none %}
+        {% if row.other_sites %}
+        {# One price at any of several offices: list each office with its postcode's source. #}
+        <tr><th scope="row">Offices</th><td>
+          <ul class="room-offices">
+            <li>{{ row.site_building }}, {{ row.postcode }} <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a></li>
+            {% for site in row.other_sites %}
+            <li>{{ site.building }}, {{ site.postcode }} <a class="source-mini" href="{{ site.source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a></li>
+            {% endfor %}
+          </ul>
+          <a class="view-on-map" href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
+        </td></tr>
+        {% elif r.address or r.postcode or reviewed_postcode or row.lat is not none %}
         <tr><th scope="row">Address</th><td>
           {% if r.address or r.postcode %}{{ [r.address, r.postcode] | select | join(", ") }}{% endif %}
           {% if reviewed_postcode %}

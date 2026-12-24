@@ -60,6 +60,8 @@ from londonrooms.locations import (
     GeocodeCache,
     LocationEntry,
     approved_entries_by_room,
+    approved_sites_by_room,
+    normalise_postcode,
     room_postcode,
 )
 from londonrooms.models import (
@@ -233,6 +235,17 @@ class AuthorityPage:
         return self.authority.id
 
 
+@dataclass(frozen=True)
+class OtherSite:
+    """Another office where a room is offered at the same price, with its pin."""
+
+    building: str
+    postcode: str
+    lat: float
+    lng: float
+    source_url: str
+
+
 @dataclass
 class IndexRow:
     """One row of the index's room comparison table."""
@@ -264,6 +277,11 @@ class IndexRow:
     #: (approved entry in data/locations.yaml).
     location_basis: str | None = None
     location_source_url: str | None = None
+    #: The main site's building, when the room is offered at several offices.
+    site_building: str | None = None
+    #: The room's other offices (approved location entries after the first),
+    #: each pinned on the map and counted for "nearest first".
+    other_sites: list[OtherSite] = field(default_factory=list)
     #: Approved entry in data/room_types.yaml; None until a human approves one.
     room_type: RoomType | None = None
     #: Where to check a date and book: the council's booking page, else its
@@ -277,6 +295,11 @@ class IndexRow:
     @property
     def available_days(self) -> list[str]:
         return self.open.days
+
+    @property
+    def other_points(self) -> str:
+        """The other offices' pins as "lat,lng;lat,lng" for the table's distance sort."""
+        return ";".join(f"{site.lat},{site.lng}" for site in self.other_sites)
 
     @property
     def options_json(self) -> list[list[Any]]:
@@ -707,6 +730,7 @@ def _build_index_rows(
     today: date,
 ) -> list[IndexRow]:
     approved = approved_entries_by_room(locations)
+    all_sites = approved_sites_by_room(locations)
     types = approved_types_by_room(room_types)
     rows: list[IndexRow] = []
     for page in authorities:
@@ -720,6 +744,10 @@ def _build_index_rows(
                 table_cell(options, col_days, today, days.unclear) for _, col_days in TABLE_COLUMNS
             ]
             point = geocode.get(located.postcode) if located else None
+            sites = (
+                all_sites.get(room.id, []) if located and located.basis == "location_file" else []
+            )
+            other_sites = _other_sites(sites[1:], geocode) if point else []
             rows.append(
                 IndexRow(
                     authority_name=page.authority.name,
@@ -743,11 +771,26 @@ def _build_index_rows(
                     lng=point.lng if point else None,
                     location_basis=located.basis if located else None,
                     location_source_url=located.source_url if located else None,
+                    site_building=sites[0].building if other_sites else None,
+                    other_sites=other_sites,
                     room_type=types.get(room.id),
                     booking_url=_booking_url(page.authority),
                 )
             )
     return rows
+
+
+def _other_sites(entries: list[LocationEntry], geocode: GeocodeCache) -> list[OtherSite]:
+    """Pins for a room's extra offices; an office whose postcode isn't geocoded is left out."""
+    result: list[OtherSite] = []
+    for entry in entries:
+        postcode = normalise_postcode(entry.postcode) if entry.postcode else None
+        point = geocode.get(postcode) if postcode else None
+        if postcode and point:
+            result.append(
+                OtherSite(entry.building, postcode, point.lat, point.lng, str(entry.source_url))
+            )
+    return result
 
 
 def _assert_verified(authority_id: str, records: list[Any]) -> None:
@@ -1380,7 +1423,7 @@ def _room_json(
 ) -> dict[str, Any]:
     """One room for the pages' scripts (map pop-ups, shortlist): stated values only."""
     money = _money_text
-    return {
+    card: dict[str, Any] = {
         "room_id": row.room_id,
         "room_name": row.room_name,
         "authority_id": row.authority_id,
@@ -1421,6 +1464,9 @@ def _room_json(
         "location_basis": row.location_basis,
         "location_source_url": row.location_source_url,
     }
+    if row.other_sites:  # only rooms offered at several offices carry this key
+        card["other_postcodes"] = [site.postcode for site in row.other_sites]
+    return card
 
 
 def _map_sites(
@@ -1431,6 +1477,11 @@ def _map_sites(
     for row in rows:
         if row.lat is not None and row.lng is not None:
             sites[(round(row.lat, 5), round(row.lng, 5))].append(row)
+            # A room offered at several offices is shown at each of them.
+            for other in row.other_sites:
+                at = sites[(round(other.lat, 5), round(other.lng, 5))]
+                if row not in at:
+                    at.append(row)
 
     def money(value: Decimal | None) -> str | None:
         if value is None:
@@ -1715,6 +1766,7 @@ def build_site(
         authorities=len(data.authorities),
         rooms=sum(len(page.rooms) for page in data.authorities),
         fees=sum(len(room.fees) for page in data.authorities for room in page.rooms),
-        pinned_rooms=sum(len(site["rooms"]) for site in map_sites),
+        # Rooms, not pins: a room shown at several offices counts once.
+        pinned_rooms=len({room["room_id"] for site in map_sites for room in site["rooms"]}),
         map_sites=len(map_sites),
     )

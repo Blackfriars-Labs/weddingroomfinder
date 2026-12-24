@@ -228,7 +228,8 @@
             data-area="{{ row.area }}"
             data-lat="{{ row.lat if row.lat is not none else '' }}"
             data-lng="{{ row.lng if row.lng is not none else '' }}"
-            data-room-type="{{ row.room_type.value if row.room_type else '' }}"
+            {%+ if row.other_sites %}data-other-points="{{ row.other_points }}"
+            {%+ endif %}data-room-type="{{ row.room_type.value if row.room_type else '' }}"
             data-options="{{ row.options_json | tojson | forceescape }}">
           <td class="cell-authority" data-label="Council" data-value="{{ row.authority_name | short_council }}"><a href="{{ root_dir }}authorities/{{ row.authority_id }}/" title="{{ row.authority_name }}">{{ row.authority_name | short_council }}</a></td>
           <td class="cell-room" data-label="Room" data-value="{{ row.room_name }}"><a href="{{ root_dir }}rooms/{{ row.room_id }}/" data-keeps-search>{{ row.room_name }}</a>
