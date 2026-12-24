@@ -2109,9 +2109,12 @@
   name: Dundee City Council
   region: scotland
   registration_service_url: https://www.dundeecity.gov.uk/registrars/marriage
+  fees_page_urls:
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland
   info_page_urls:
     - https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee
-  notes: Fees page NOT FOUND (2026-12-24); the venue page loads as an empty shell without a browser.
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee
+    - https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace
 
 - id: east-ayrshire
   name: East Ayrshire Council

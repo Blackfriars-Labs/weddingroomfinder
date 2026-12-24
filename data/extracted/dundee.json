@@ -1,12 +1,12 @@
 {
   "authority_id": "dundee",
-  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "extracted_at": "2026-12-24T10:29:13.526654+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
     "output_tokens": 0
   },
-  "pages_extracted": 2,
+  "pages_extracted": 5,
   "snapshots": [
     {
       "kind": "registration_service",
@@ -19,21 +19,433 @@
       "sha256": "024e0986f78a9e36da8a31f5a99eab5d583bfc31f718de178e5d2dac31f6ea7c"
     },
     {
+      "kind": "fees_page",
+      "url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "fetched_at": "2026-12-24T10:28:49.184486+00:00",
+      "relative_path": "dundee/2026-12-24/fees_page-dundee-registrars-office-who-can-be-married-in-scotland-b8a0d5cd.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ca5c6e4d739435cec637c8b541b5956855eb4aac9c7753006b4e856b0a650ecc"
+    },
+    {
       "kind": "info_page",
       "url": "https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee",
       "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee",
-      "fetched_at": "2026-12-24T09:33:57.044135+00:00",
+      "fetched_at": "2026-12-24T10:28:51.644244+00:00",
       "relative_path": "dundee/2026-12-24/info_page-dundee-registrars-office-civil-marriage-venues-in-dundee-200dada2.html",
       "status_code": 200,
       "content_type": "text/html",
-      "sha256": "e17a50e3a2747d4d92df93458c9878d16716f1a5eb61b527f471a5a945b4fcb3"
+      "sha256": "fb0122997e9276c822c19d4468a36fee30e433470e6d9528b27010f0948244e1"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee",
+      "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee",
+      "fetched_at": "2026-12-24T10:28:50.015494+00:00",
+      "relative_path": "dundee/2026-12-24/info_page-dundee-registrars-office-arranging-a-civil-marriage-in-dunde-dedcebc0.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "f74456d7e24876c70fb5a8379f251dd2d5113ba416c4dae1463df897d67343b9"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace",
+      "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace",
+      "fetched_at": "2026-12-24T10:28:50.823601+00:00",
+      "relative_path": "dundee/2026-12-24/info_page-dundee-registrars-office-marriages-the-hollins-room-1-shore--84f930ab.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8c81ab858c403d52efa93562765fd903a272cfd4fdd96207a4dc0b6ca293c62c"
     }
   ],
   "failed_pages": [],
-  "rooms": [],
-  "fees": [],
-  "booking_terms": [],
+  "rooms": [
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "at The Hollins Room (1 Shore Terrace, Dundee)",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room",
+      "authority_id": "dundee",
+      "room_name": "The Hollins Room",
+      "building_name": "1 Shore Terrace",
+      "address": "1 Shore Terrace, Dundee",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 58,
+      "capacity_source_snippet": "The Hollins Room, situated at 1 Shore Terrace, comfortably seats up to 58 guests",
+      "capacity_includes": "guests",
+      "image_url": "https://www.dundeecity.gov.uk/sites/default/files/styles/large/public/imagebank/hollinsphoto.jpg.webp?itok=rPpcb4pg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": true,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Silk flower arrangements are provided; fresh flowers by arrangement with the registrar."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "Monday to Friday 09:00 - 17:00 at The Hollins Room (1 Shore Terrace, Dundee) (couple and 2 witnesses present only) - £155",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-monday-to-friday-09-00-17-00-couple-and-2-witnesses-present-only-cf8f0683",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Monday to Friday 09:00 - 17:00 (couple and 2 witnesses present only)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "09:00 - 17:00",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "Monday to Friday 09:00 - 17:00 at The Hollins Room ... As above but up to 58 guests - £335",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-monday-to-friday-09-00-17-00-up-to-58-guests-0cbbe541",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Monday to Friday 09:00 - 17:00, up to 58 guests",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "235",
+      "time_band": "09:00 - 17:00",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "Monday to Friday (outwith normal hours) at The Hollins Room (1 Shore Terrace, Dundee) - £550",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-monday-to-friday-outwith-normal-hours-35fb614d",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Monday to Friday (outwith normal hours)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "outwith normal hours",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "The total fees for a Civil Wedding or Civil Partnership within Registration Premises: ... Saturdays - £550",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-saturdays-b1c4b645",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "within Registration Premises: ... Sundays- £580",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-sundays-bdf987df",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "within Registration Premises: ... Public Holidays - £735",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-room-the-hollins-room-public-holidays-d6321024",
+      "room_id": "dundee-room-the-hollins-room",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "We look for a non-refundable deposit fee of £136 to be paid within a month of booking, to confirm the date. This will, of course be taken off your overall fee.",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-booking-terms",
+      "authority_id": "dundee",
+      "deposit_gbp_or_pct": "£136 non-refundable deposit within a month of booking, taken off the overall fee",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
   "notice_guidance": [],
-  "approved_venue_fees": [],
-  "warnings": []
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "Civil Weddings or Civil Partnerships outwith Registration Premises:\nMonday — Friday 09:00 - 17:00 - £465",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-approved-venue-monday-friday-09-00-17-00-1ef7d96a",
+      "authority_id": "dundee",
+      "day_type": "Monday — Friday 09:00 - 17:00",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "365",
+      "time_band": "09:00 - 17:00",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "Monday — Friday (outwith normal hours) - £550",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-approved-venue-monday-friday-outwith-normal-hours-5980a099",
+      "authority_id": "dundee",
+      "day_type": "Monday — Friday (outwith normal hours)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "450",
+      "time_band": "outwith normal hours",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "outwith Registration Premises: ... Saturdays - £550",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-approved-venue-saturdays-0cf1faf9",
+      "authority_id": "dundee",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "450",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "outwith Registration Premises: ... Sundays - £580",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-approved-venue-sundays-122ed621",
+      "authority_id": "dundee",
+      "day_type": "Sundays",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "480",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland",
+      "source_snippet": "outwith Registration Premises: ... Public Holidays - £735",
+      "fetched_at": "2026-12-24T10:28:49.184486Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "dundee-approved-venue-public-holidays-e3cff809",
+      "authority_id": "dundee",
+      "day_type": "Public Holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "635",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Friday 09:00 - 17:00 (couple and 2 witnesses present only)' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday to Friday 09:00 - 17:00, up to 58 guests' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday to Friday (outwith normal hours)' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturdays' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Sundays' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Public Holidays' for 'The Hollins Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday — Friday 09:00 - 17:00': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday — Friday (outwith normal hours)': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturdays': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Sundays': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Public Holidays': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "room 'The Hollins Room' enriched with fields from https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee",
+    "duplicate booking terms from https://www.dundeecity.gov.uk/dundee-registrars-office/arranging-a-civil-marriage-in-dundee; kept the existing record",
+    "room 'The Hollins Room': 'notes' differs between https://www.dundeecity.gov.uk/dundee-registrars-office/who-can-be-married-in-scotland ('Silk flower arrangements are provided; fresh flowers by arrangement with the registrar.') and https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace ('Overlooks Slessor Gardens; parking at Gellatly Street and the foot of Castle Street. Guests should arrive about 15 minutes early.'); kept the first value",
+    "room 'The Hollins Room' enriched with fields from https://www.dundeecity.gov.uk/dundee-registrars-office/marriages-the-hollins-room-1-shore-terrace"
+  ]
 }
