@@ -1,0 +1,75 @@
+{
+  "authority_id": "edinburgh",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "final_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "fetched_at": "2026-12-24T09:34:31.466608+00:00",
+      "relative_path": "edinburgh/2026-12-24/registration_service-marriages-civil-partnerships-registrars-offices-53eb4949.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "c7693885fa0888589286b89a6e317c9f6b81a9b28db0ffaf2f6a3a99d2894d3a"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.edinburgh.gov.uk/downloads/download/12988/marriage-and-civil-partnership-fees",
+      "final_url": "https://www.edinburgh.gov.uk/downloads/download/12988/marriage-and-civil-partnership-fees",
+      "fetched_at": "2026-12-24T09:34:33.847367+00:00",
+      "relative_path": "edinburgh/2026-12-24/fees_page-downloads-download-12988-marriage-and-civil-partnership-fees-a2b3ba40.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "8cf86b6f394e9cc5bf01c7c501821bae55e120474a39ce1a3ed39b1e7c498bf0"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices",
+      "source_snippet": "City Chambers – Alexander suite\nThe Alexander suite is on the ground floor within the main entrance to Edinburgh City Chambers. The ceremony room can host up to 36 guests with the couple standing ... The suite of rooms has full disabled access.",
+      "fetched_at": "2026-12-24T09:34:31.466608Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "edinburgh-room-alexander-suite",
+      "authority_id": "edinburgh",
+      "room_name": "Alexander suite",
+      "building_name": "Edinburgh City Chambers",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 36,
+      "capacity_source_snippet": "The ceremony room can host up to 36 guests with the couple standing",
+      "capacity_includes": "guests, with the couple standing",
+      "image_url": "https://www.edinburgh.gov.uk/images/Alexander_Suite_Photo_2_4.jpg",
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": [
+    "skipped https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees: unsupported content type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "authority_id": "dundee",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.dundeecity.gov.uk/registrars/marriage",
+      "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/marriage-and-civil-partnerships",
+      "fetched_at": "2026-12-24T09:33:54.280833+00:00",
+      "relative_path": "dundee/2026-12-24/registration_service-registrars-marriage-07e5243d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "024e0986f78a9e36da8a31f5a99eab5d583bfc31f718de178e5d2dac31f6ea7c"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee",
+      "final_url": "https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee",
+      "fetched_at": "2026-12-24T09:33:57.044135+00:00",
+      "relative_path": "dundee/2026-12-24/info_page-dundee-registrars-office-civil-marriage-venues-in-dundee-200dada2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e17a50e3a2747d4d92df93458c9878d16716f1a5eb61b527f471a5a945b4fcb3"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

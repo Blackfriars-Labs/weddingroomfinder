@@ -1,0 +1,73 @@
+{
+  "authority_id": "west-lothian",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.westlothian.gov.uk/marriage",
+      "final_url": "https://www.westlothian.gov.uk/marriage",
+      "fetched_at": "2026-12-24T09:37:41.036331+00:00",
+      "relative_path": "west-lothian/2026-12-24/registration_service-marriage-0becdb1d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "923f5375cb1817231ca08179fa315c9dc14c156515ae4074efb188a37ff9bb54"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.westlothian.gov.uk/article/50516/Wedding-Fees",
+      "final_url": "https://www.westlothian.gov.uk/article/50516/Wedding-Fees",
+      "fetched_at": "2026-12-24T09:37:43.536743+00:00",
+      "relative_path": "west-lothian/2026-12-24/fees_page-article-50516-wedding-fees-46a374dd.html",
+      "status_code": 404,
+      "content_type": "text/html",
+      "sha256": "36e066f7d255e3540e37be2f60bba5c1f71da791111c42a33b010109140c6e4a"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.westlothian.gov.uk/marriage",
+      "source_snippet": "A maximum number of\n50 plus bridal party\npeople may attend a ceremony within our\nAlmond Suite, Livingston Registration Office.",
+      "fetched_at": "2026-12-24T09:37:41.036331Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "west-lothian-room-almond-suite",
+      "authority_id": "west-lothian",
+      "room_name": "Almond Suite",
+      "building_name": "Livingston Registration Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "A maximum number of\n50 plus bridal party\npeople may attend a ceremony within our\nAlmond Suite, Livingston Registration Office.\nThe maximum figure\nencompasses all those at the ceremony\n, including Registrar, children, carer's supporting attendees and photographers.",
+      "capacity_includes": "plus bridal party; includes registrar, children, carers and photographers",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

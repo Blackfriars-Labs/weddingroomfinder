@@ -1,0 +1,281 @@
+{
+  "authority_id": "falkirk",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/civil-marriages",
+      "final_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/civil-marriages",
+      "fetched_at": "2026-12-24T09:34:39.692342+00:00",
+      "relative_path": "falkirk/2026-12-24/registration_service-marriages-and-civil-partnerships-marriage-registration-cerem-9cb3b2b7.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "a2d76f09efe806b367c2ab6792c6d3c80f8cd7a0e620eee8d1cbc2a219491151"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "final_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "fetched_at": "2026-12-24T09:34:41.913481+00:00",
+      "relative_path": "falkirk/2026-12-24/fees_page-marriages-and-civil-partnerships-marriage-registration-cerem-1fddefe5.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "08ca72d2e939dbe43e35806ba9e78abcc43ae840542f66f4718c41f4c8747c42"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/civil-marriages",
+      "source_snippet": "Monday ceremonies – The Study\nSmall statutory weddings will be held in The Study at Callendar House. These ceremonies are limited to the couple and 2 witnesses only.",
+      "fetched_at": "2026-12-24T09:34:39.692342Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-room-the-study",
+      "authority_id": "falkirk",
+      "room_name": "The Study",
+      "building_name": "Callendar House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "These ceremonies are limited to the couple and 2 witnesses only.",
+      "capacity_includes": "the couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Monday"
+      ],
+      "booking_method": null,
+      "notes": "First floor; the door into the Study is only 25 inches wide. Lift to all floors."
+    },
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/civil-marriages",
+      "source_snippet": "Friday, Saturday and Sunday ceremonies – The Queen's Room\nLarger ceremonies can be held in The Queen's Room and include the couple and up to 32 guests.",
+      "fetched_at": "2026-12-24T09:34:39.692342Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-room-the-queen-s-room",
+      "authority_id": "falkirk",
+      "room_name": "The Queen's Room",
+      "building_name": "Callendar House",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 34,
+      "capacity_source_snippet": "Larger ceremonies can be held in The Queen's Room and include the couple and up to 32 guests.",
+      "capacity_includes": "the couple and up to 32 guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": [
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "booking_method": null,
+      "notes": "Second floor; lift to all floors."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "Monday Ceremonies: Study (couple and 2 witnesses)\t£155",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-room-the-study-monday-ceremonies-c12b71d3",
+      "room_id": "falkirk-room-the-study",
+      "day_type": "Monday Ceremonies",
+      "day_type_normalised": [
+        "monday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "11am, 1pm, 3pm",
+      "includes": "couple and 2 witnesses; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "Friday Ceremonies: Queen's Room (couple and up to 32 guests)\t£317",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-room-the-queen-s-room-friday-ceremonies-97c83049",
+      "room_id": "falkirk-room-the-queen-s-room",
+      "day_type": "Friday Ceremonies",
+      "day_type_normalised": [
+        "friday"
+      ],
+      "amount_gbp": "217",
+      "time_band": "11am, 1pm, 3pm",
+      "includes": "couple and up to 32 guests, room hire; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "Saturday or Sunday Ceremonies: Queen's Room (couple and up to 32 guests)\t£680*",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-room-the-queen-s-room-saturday-or-sunday-ceremonies-f5ad3961",
+      "room_id": "falkirk-room-the-queen-s-room",
+      "day_type": "Saturday or Sunday Ceremonies",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "580",
+      "time_band": "1pm",
+      "includes": "couple and up to 32 guests, room hire; statutory £100 (two notices £90, one certificate £10) taken off the page total; concession for means-tested benefits",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "A non-refundable deposit of £20 is payable at the time of booking, this deposit is deducted from the above fees. ... A non-refundable deposit of £100 is payable at the time of booking ... * A concession is available for customers receiving means tested income related benefits",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-booking-terms",
+      "authority_id": "falkirk",
+      "deposit_gbp_or_pct": "£20 non-refundable for weekday office ceremonies; £100 for weekend and venue ceremonies; deducted from the fees",
+      "balance_due_rule": null,
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": "A concession is available for customers receiving means tested income related benefits",
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "Civil marriage ceremonies at a venue of your choice in the Falkirk Council area ... Monday - Friday\t£417",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-approved-venue-monday-friday-e0c33922",
+      "authority_id": "falkirk",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "317",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees",
+      "source_snippet": "Saturday, Sunday and Public Holidays\t£518*",
+      "fetched_at": "2026-12-24T09:34:41.913481Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "falkirk-approved-venue-saturday-sunday-and-public-holidays-75adf77e",
+      "authority_id": "falkirk",
+      "day_type": "Saturday, Sunday and Public Holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "418",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total; concession for means-tested benefits",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "falkirk-room-the-study: image_url was not found among this page's <img> URLs; dropped",
+    "falkirk-room-the-queen-s-room: image_url was not found among this page's <img> URLs; dropped",
+    "falkirk-room-the-study: image_url was not found among this page's <img> URLs; dropped",
+    "falkirk-room-the-queen-s-room: image_url was not found among this page's <img> URLs; dropped",
+    "fee 'Monday Ceremonies' for 'The Study': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Friday Ceremonies' for 'The Queen's Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday or Sunday Ceremonies' for 'The Queen's Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday - Friday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday, Sunday and Public Holidays': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

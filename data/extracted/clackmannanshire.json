@@ -1,0 +1,372 @@
+{
+  "authority_id": "clackmannanshire",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.clacks.gov.uk/regulation/marriages/",
+      "final_url": "https://www.clacks.gov.uk/regulation/marriages/",
+      "fetched_at": "2026-12-24T09:33:43.730444+00:00",
+      "relative_path": "clackmannanshire/2026-12-24/registration_service-regulation-marriages-f2ecc359.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "5464f29d55386755df0706f04196e38ca6e1a2f42893257f6ad8748250697545"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "final_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "fetched_at": "2026-12-24T09:33:46.045565+00:00",
+      "relative_path": "clackmannanshire/2026-12-24/fees_page-regulation-ceremonyfees-a27ea73f.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "6047f375604dc3adc28a2dedc9ff33575746b7926de6cfe2f16f5fa461742545"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.clacks.gov.uk/regulation/civilmarriagefacilities/",
+      "final_url": "https://www.clacks.gov.uk/regulation/civilmarriagefacilities/",
+      "fetched_at": "2026-12-24T09:33:47.922892+00:00",
+      "relative_path": "clackmannanshire/2026-12-24/info_page-regulation-civilmarriagefacilities-42d9cdb1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "410c2fd4c56eeb0535ed2d5f58de56de89642033c330bc7f627e539f69886d1c"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Registration office - ceremonies of up to 4 people ... up to 50 people ... The Registrar\nSpeirs Centre, Primrose Place, Alloa, FK10 1AD",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room",
+      "authority_id": "clackmannanshire",
+      "room_name": "Speirs Ceremony Room",
+      "building_name": "Registration office at the Speirs Centre",
+      "address": "Speirs Centre, Primrose Place, Alloa",
+      "postcode": "FK10 1AD",
+      "nearest_station": null,
+      "capacity_total": 50,
+      "capacity_source_snippet": "The Speirs Ceremony Room can cater for ceremonies of up to a maximum of 50 people (including the couple and their two witnesses).",
+      "capacity_includes": "including the couple and their two witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Registration office - ceremonies of up to 4 people\nMonday - Friday 10.00 am - 4.00 pm\n£155",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-monday-friday-27755832",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "10.00 am - 4.00 pm",
+      "includes": "ceremonies of up to 4 people; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Registration office - ceremonies of up to 30 people\nMonday - Friday 10.00 am - 4.00 pm\n£280",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-monday-friday-25f287aa",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "180",
+      "time_band": "10.00 am - 4.00 pm",
+      "includes": "ceremonies of up to 30 people; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Registration office - ceremonies of up to 50 people\nMonday - Friday 10.00 am - 4.00 pm\n£380",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-monday-friday-1dbdc1b2",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "280",
+      "time_band": "10.00 am - 4.00 pm",
+      "includes": "ceremonies of up to 50 people; statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Registration office or other non-religious venues\nSaturday 10.00 am - 4.30 pm\n£440.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-saturday-859ce97f",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "340",
+      "time_band": "10.00 am - 4.30 pm",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Saturday after 4.30 pm\n£540.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-saturday-bdf94659",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "440",
+      "time_band": "after 4.30 pm",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Sunday\n£540.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-sunday-e0065397",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Sunday",
+      "day_type_normalised": [
+        "sunday"
+      ],
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Public holidays/premier times\nRegistration office or other non-religious venues\n£540.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-room-speirs-ceremony-room-public-holidays-premier-times-1af279df",
+      "room_id": "clackmannanshire-room-speirs-ceremony-room",
+      "day_type": "Public holidays/premier times",
+      "day_type_normalised": null,
+      "amount_gbp": "440",
+      "time_band": null,
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "These fees are fully inclusive of the non-refundable deposit of £50.00 (to be paid within one week of booking) ... Any outstanding balance must be paid at least 7 days before your wedding or civil partnership.",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-booking-terms",
+      "authority_id": "clackmannanshire",
+      "deposit_gbp_or_pct": "£50.00 non-refundable, paid within one week of booking (included in the fees)",
+      "balance_due_rule": "Any outstanding balance must be paid at least 7 days before your wedding or civil partnership.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": null,
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Other non-religious venues\nMonday - Friday 10.00 am - 5.30 pm\n£440.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-approved-venue-monday-friday-0bc675ba",
+      "authority_id": "clackmannanshire",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "340",
+      "time_band": "10.00 am - 5.30 pm",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.clacks.gov.uk/regulation/ceremonyfees/",
+      "source_snippet": "Monday - Friday after 5.30 pm\n£540.00",
+      "fetched_at": "2026-12-24T09:33:46.045565Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "clackmannanshire-approved-venue-monday-friday-04fb5634",
+      "authority_id": "clackmannanshire",
+      "day_type": "Monday - Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "440",
+      "time_band": "after 5.30 pm",
+      "includes": "statutory £100 (two notices £90, one certificate £10) taken off the page total",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday - Friday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday - Friday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday - Friday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Sunday' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Public holidays/premier times' for 'Speirs Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday - Friday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday - Friday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "room 'Speirs Ceremony Room' enriched with fields from https://www.clacks.gov.uk/regulation/civilmarriagefacilities/"
+  ]
+}

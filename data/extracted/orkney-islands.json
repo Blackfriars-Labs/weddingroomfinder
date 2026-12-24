@@ -1,0 +1,29 @@
+{
+  "authority_id": "orkney-islands",
+  "extracted_at": "2026-12-24T09:44:01.976751+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.orkney.gov.uk/our-services/law-and-licensing/births-marriages-deaths-and-burials/marriages",
+      "final_url": "https://www.orkney.gov.uk/births-marriages-deaths-and-burials/marriages",
+      "fetched_at": "2026-12-24T09:36:54.593709+00:00",
+      "relative_path": "orkney-islands/2026-12-24/registration_service-our-services-law-and-licensing-births-marriages-deaths-and-b-fa72d6d4.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "135df3a81b0a2b14fe75f18d36ac4f196a73928632c678954fde029b8d31d2e1"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

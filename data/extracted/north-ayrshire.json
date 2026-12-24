@@ -1,0 +1,63 @@
+{
+  "authority_id": "north-ayrshire",
+  "extracted_at": "2026-12-24T09:44:01.976751+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/getting-married",
+      "final_url": "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/getting-married",
+      "fetched_at": "2026-12-24T09:36:44.957320+00:00",
+      "relative_path": "north-ayrshire/2026-12-24/registration_service-birth-deaths-marriages-getting-married-bf0e9de1.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "64880fc9c2d1d97846dda75de3b6d21cd28f3857dee10eac228782803df3f507"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/ceremony-fees",
+      "final_url": "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/ceremony-fees",
+      "fetched_at": "2026-12-24T09:36:48.502340+00:00",
+      "relative_path": "north-ayrshire/2026-12-24/fees_page-birth-deaths-marriages-ceremony-fees-f5eb3e01.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "2a50dc3097aacd031d22f30245d274c02f2df84bfca2ec017f25c67c98903f2d"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [
+    {
+      "source_url": "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/ceremony-fees",
+      "source_snippet": "All bookings are subject to a\n£55 non-refundable\nbooking fee. This is not an additional charge and will be deducted from the final account. If the booking is cancelled, the booking fee will not be refunded.\nFees can be paid by credit or debit card. All fees must be paid in full\nno later than 4 weeks\nprior to the ceremony date.",
+      "fetched_at": "2026-12-24T09:36:48.502340Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "north-ayrshire-booking-terms",
+      "authority_id": "north-ayrshire",
+      "deposit_gbp_or_pct": "£55 non-refundable booking fee, deducted from the final account",
+      "balance_due_rule": "All fees must be paid in full no later than 4 weeks prior to the ceremony date.",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "If the booking is cancelled, the booking fee will not be refunded.",
+      "discount_schemes": null,
+      "valid_from": null,
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": null
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

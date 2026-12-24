@@ -1,0 +1,39 @@
+{
+  "authority_id": "east-lothian",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.eastlothian.gov.uk/info/210565/birth_marriage_and_death/12113/marriage_registration",
+      "final_url": "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage",
+      "fetched_at": "2026-12-24T09:34:20.949124+00:00",
+      "relative_path": "east-lothian/2026-12-24/registration_service-info-210565-birth-marriage-and-death-12113-marriage-registra-35f4a053.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0ecebc50e5996093f547fc1b34d5dd37e0a560c4e24236191c712fd267e31e08"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.eastlothian.gov.uk/info/210565/birth_marriage_and_death/12113/marriage_registration/5",
+      "final_url": "https://www.eastlothian.gov.uk/info/210565/birth_marriage_and_death/12113/marriage_registration/5",
+      "fetched_at": "2026-12-24T09:34:23.724490+00:00",
+      "relative_path": "east-lothian/2026-12-24/fees_page-info-210565-birth-marriage-and-death-12113-marriage-registra-c6dc66f1.html",
+      "status_code": 404,
+      "content_type": "text/html",
+      "sha256": "768cc194d03b00ad5e1f960242a4c4747b6560d89d5e3d7546d10661d50d8a2e"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "warnings": []
+}

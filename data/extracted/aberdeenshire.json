@@ -1,0 +1,206 @@
+{
+  "authority_id": "aberdeenshire",
+  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.aberdeenshire.gov.uk/registrars/marriages/",
+      "final_url": "https://www.aberdeenshire.gov.uk/registrars",
+      "fetched_at": "2026-12-24T09:33:29.378306+00:00",
+      "relative_path": "aberdeenshire/2026-12-24/registration_service-registrars-marriages-8b76538e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "d25ddce9f6342f90a895550ec2dc0835a1f3e5fa82af99433a6a2b66bdcee8ee"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "final_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "fetched_at": "2026-12-24T09:33:31.689496+00:00",
+      "relative_path": "aberdeenshire/2026-12-24/fees_page-registrars-registrars-fees-f57414b2.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ce9b540e666a1f48fcf0f91d1fa58ac963abf8eeb9065ec4aa38f0bb40a36db4"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.aberdeenshire.gov.uk/registrars/ceremonies",
+      "final_url": "https://www.aberdeenshire.gov.uk/registrars/ceremonies",
+      "fetched_at": "2026-12-24T09:33:33.525447+00:00",
+      "relative_path": "aberdeenshire/2026-12-24/info_page-registrars-ceremonies-ba01541a.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9092798bf07d840b2c398e8672d440e73ec8be031602dac82635f19f9aa83aa8"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Aberdeenshire Ceremony Room\nA small ceremony refers to a maximum of the two parties to their ceremony and two witnesses. ... Please note that room sizes will vary.",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "authority_id": "aberdeenshire",
+      "room_name": "Aberdeenshire Ceremony Room",
+      "building_name": "Aberdeenshire registration offices",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Room sizes vary between offices; bookings subject to confirmation that the party can be safely accommodated."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Monday to Friday / Small ceremony\t£55",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-monday-to-friday-small-ceremony-76378328",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Monday to Friday / Small ceremony",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "maximum of the two parties and two witnesses; page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Monday to Friday / Large ceremony\t£265.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-monday-to-friday-large-ceremony-ebcdadb7",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Monday to Friday / Large ceremony",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "265.82",
+      "time_band": null,
+      "includes": "more than the two parties and two witnesses; page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "Saturday, Sunday and public holidays\t£463.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-room-aberdeenshire-ceremony-room-saturday-sunday-and-public-holidays-1b06d616",
+      "room_id": "aberdeenshire-room-aberdeenshire-ceremony-room",
+      "day_type": "Saturday, Sunday and public holidays",
+      "day_type_normalised": null,
+      "amount_gbp": "463.82",
+      "time_band": null,
+      "includes": "page fee excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.aberdeenshire.gov.uk/registrars/registrars-fees",
+      "source_snippet": "External venues and locations ... Monday to Sunday\t£463.82",
+      "fetched_at": "2026-12-24T09:33:31.689496Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "aberdeenshire-approved-venue-monday-to-sunday-94b0b202",
+      "authority_id": "aberdeenshire",
+      "day_type": "Monday to Sunday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "463.82",
+      "time_band": null,
+      "includes": "plus travel at 53.65 pence per mile; excludes the £100 statutory notice fee",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday to Friday / Small ceremony' for 'Aberdeenshire Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday to Friday / Large ceremony' for 'Aberdeenshire Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday, Sunday and public holidays' for 'Aberdeenshire Ceremony Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday to Sunday': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}
