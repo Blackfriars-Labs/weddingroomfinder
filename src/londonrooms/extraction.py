@@ -706,11 +706,7 @@ def extract_registry(
             if limit is not None and pages_done >= limit:
                 result.warnings.append("page limit reached; remaining pages not extracted")
                 break
-            meta = None
-            for candidate in candidates:
-                meta = snapshot_store.latest(authority.id, url, candidate)
-                if meta is not None:
-                    break
+            meta = snapshot_store.latest_of_kinds(authority.id, url, candidates)
             if meta is None:
                 result.warnings.append(f"no snapshot for {url}")
                 continue

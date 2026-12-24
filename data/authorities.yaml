@@ -2111,6 +2111,7 @@
   registration_service_url: https://www.dundeecity.gov.uk/registrars/marriage
   info_page_urls:
     - https://www.dundeecity.gov.uk/dundee-registrars-office/civil-marriage-venues-in-dundee
+  notes: Fees page NOT FOUND (2026-12-24); the venue page loads as an empty shell without a browser.
 
 - id: east-ayrshire
   name: East Ayrshire Council
@@ -2208,6 +2209,7 @@
   name: Comhairle nan Eilean Siar
   region: scotland
   registration_service_url: https://www.cne-siar.gov.uk/more-services/births-marriages-and-deaths
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
 
 - id: north-ayrshire
   name: North Ayrshire Council
@@ -2220,6 +2222,8 @@
   name: North Lanarkshire Council
   region: scotland
   registration_service_url: https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies
+  fees_page_urls:
+    - https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/civil-ceremonies
   info_page_urls:
     - https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/ceremony-suites
 
@@ -2227,6 +2231,7 @@
   name: Orkney Islands Council
   region: scotland
   registration_service_url: https://www.orkney.gov.uk/our-services/law-and-licensing/births-marriages-deaths-and-burials/marriages
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
 
 - id: perth-and-kinross
   name: Perth and Kinross Council
