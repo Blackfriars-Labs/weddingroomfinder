@@ -1332,6 +1332,39 @@
       "resized_to": 1600
     },
     {
+      "room_id": "dundee-room-the-hollins-room",
+      "source_url": "https://www.dundeecity.gov.uk/sites/default/files/styles/large/public/imagebank/hollinsphoto.jpg.webp?itok=rPpcb4pg",
+      "file": "dundee-room-the-hollins-room.webp",
+      "content_type": "image/webp",
+      "sha256": "031a7920ba404f7397ee629c43db91ad59bc4df10906a1a752ad57cd7016058c",
+      "bytes": 13094,
+      "fetched_at": "2026-12-24T11:21:47.652049Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "east-lothian-room-council-chamber-dunbar-town-house",
+      "source_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Townhouse_Dunbar.png",
+      "file": "east-lothian-room-council-chamber-dunbar-town-house.png",
+      "content_type": "image/png",
+      "sha256": "e6a85be9136cf75531294707bb4f23cb6b9e57a55174d8b9278be3363d8b61e2",
+      "bytes": 236353,
+      "fetched_at": "2026-12-24T11:21:52.532854Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "east-lothian-room-the-adam-room",
+      "source_url": "https://www.eastlothian.gov.uk/sites/default/files/2026-02/The_Adam_Room_Haddington_.png",
+      "file": "east-lothian-room-the-adam-room.png",
+      "content_type": "image/png",
+      "sha256": "6e5923658ec68922374a40f64d01e9e8c8c0bd064316d370436bf5e8c6b19fb4",
+      "bytes": 260029,
+      "fetched_at": "2026-12-24T11:21:50.694345Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
       "room_id": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bridlington_Town_Hall_-_geograph.org.uk_-_1427256.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "file": "east-riding-of-yorkshire-room-bridlington-register-office-style-ceremony.jpg",
@@ -1495,6 +1528,28 @@
       "fetched_at": "2026-12-23T21:03:24.884207Z",
       "note": null,
       "resized_to": 1600
+    },
+    {
+      "room_id": "falkirk-room-the-queen-s-room",
+      "source_url": "https://fcwebsites.blob.core.windows.net/www/media/faa22d5a-5907-42d5-8766-67e154603732/The%20Queen%E2%80%99s%20Room.jpg",
+      "file": "falkirk-room-the-queen-s-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c240ebcd71eb57c0506d995ac3a0c3895d342dbba4567a1ec0796e2943e702f1",
+      "bytes": 139721,
+      "fetched_at": "2026-12-24T11:22:00.023155Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "falkirk-room-the-study",
+      "source_url": "https://fcwebsites.blob.core.windows.net/www/media/a1f4955e-e218-455f-8074-09bd2f23c68c/The%20Study.jpg",
+      "file": "falkirk-room-the-study.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "a084acf79a0e1e8440958ae0d3d935e58cd377937262fb75a9c47778f0e065ad",
+      "bytes": 121197,
+      "fetched_at": "2026-12-24T11:21:57.418508Z",
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "flintshire-room-the-ceremony-room-llwynegrin-hall",
@@ -4267,6 +4322,17 @@
       "fetched_at": "2026-12-23T21:06:57.117216Z",
       "note": null,
       "resized_to": 1600
+    },
+    {
+      "room_id": "west-dunbartonshire-room-chambers",
+      "source_url": "https://www.west-dunbarton.gov.uk/media/cifbyzem/the-chambers-front-view.jpg?width=607&height=455&mode=max",
+      "file": "west-dunbartonshire-room-chambers.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "0c2e7b1375f4f48288593f709b8b30626831e60b265c123f4e3041b5c745b792",
+      "bytes": 45802,
+      "fetched_at": "2026-12-24T11:22:18.974293Z",
+      "note": null,
+      "resized_to": null
     },
     {
       "room_id": "west-northamptonshire-room-the-forum-towcester-simple-ceremonies",
