@@ -10,10 +10,11 @@
 {% from "_budget.html.jinja" import budget_field with context %}
 {% block content %}
 {% set pinned = map_sites | map(attribute="rooms") | map("length") | sum %}
-<section class="hero hero-compact">
+<section class="hero hero-compact{% if region_map %} hero-with-map{% endif %}">
   <p class="eyebrow">Map</p>
   <h1>Ceremony rooms on the map</h1>
   <p class="lede">Each pin is a venue with its lowest fee. Click a pin to see each room there.</p>
+  {% if region_map %}{% include "_region_map.html.jinja" %}{% endif %}
 </section>
 
 <section class="panel">
@@ -107,6 +108,7 @@
 <script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="></script>
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
+{% if region_map %}<script src="{{ static_prefix }}/static/region-map.js" defer></script>{% endif %}
 <script src="{{ static_prefix }}/static/budget.js" defer></script>
 <script src="{{ static_prefix }}/static/near.js" defer></script>
 <script src="{{ static_prefix }}/static/map.js" defer></script>

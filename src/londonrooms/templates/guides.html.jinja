@@ -1,18 +1,62 @@
 {% extends "base.html.jinja" %}
 {% block title %}Guides — WeddingRoomFinder{% endblock %}
-{% block description %}Guides to {{ region.adjective }} register office weddings: the lowest fees, Saturday ceremonies, rooms for larger groups and what a ceremony costs, from councils' own pages.{% endblock %}
+{% block description %}Guides to register office weddings: how they work, the lowest fees, weekend ceremonies, rooms for larger groups and what a ceremony costs.{% endblock %}
 {% block content %}
+{# Every built region's guides as cards (guide_cards, see site.guide_cards):
+   this region's own first, the first of them shown large. The topic and
+   region buttons filter the cards (static script below); without the
+   script every card shows. #}
+{% set own = guide_cards | selectattr("region_id", "equalto", region.id) | list %}
+{% set cards = own + (guide_cards | rejectattr("region_id", "equalto", region.id) | list) %}
 <section class="hero hero-compact">
   <p class="eyebrow">Guides</p>
-  <h1>Guides to {{ region.adjective }} register office weddings</h1>
-  <p class="lede">Short lists built from the fees and rooms {{ region.adjective }} councils publish.</p>
+  <h1>Guides to register office weddings</h1>
+  <p class="lede">How civil weddings work, and short lists built from the fees and rooms councils publish:
+    the lowest fees, Saturday and Sunday ceremonies, rooms for larger weddings and what a ceremony costs.</p>
 </section>
-<section class="section guide">
-  <ul class="guide-list">
-    {% for guide in guides %}
-    <li><a href="{{ region_prefix }}/guides/{{ guide.slug }}/">{{ guide.title }}</a><br><span class="muted">{{ guide.description }}</span></li>
-    {% endfor %}
-    <li><a href="{{ region_prefix }}/guide/">How civil weddings work</a><br><span class="muted">Giving notice, kinds of ceremony and your dates, step by step.</span></li>
-  </ul>
-</section>
+
+<div class="guides-layout">
+  <aside class="guides-aside" aria-label="Filter the guides">
+    <div class="card guides-filters">
+      <h2 class="guides-filter-title" id="guides-topics">Topics</h2>
+      <div class="guides-filter" role="group" aria-labelledby="guides-topics" data-filter="topic">
+        <button type="button" data-value="" aria-pressed="true">All</button>
+        {% for topic in topics %}<button type="button" data-value="{{ topic }}" aria-pressed="false">{{ topic }}</button>
+        {% endfor %}
+      </div>
+      {% if guide_regions | length > 1 %}
+      <h2 class="guides-filter-title" id="guides-regions">Regions</h2>
+      <div class="guides-filter" role="group" aria-labelledby="guides-regions" data-filter="region">
+        <button type="button" data-value="" aria-pressed="true">All regions</button>
+        {% for id, name in guide_regions %}<button type="button" data-value="{{ id }}" aria-pressed="false">{{ name }}</button>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+  </aside>
+
+  <div class="guides-main">
+    <ul class="guide-cards" id="guide-cards">
+      {% for card in cards %}
+      {% set src = photo_src(card.room_id, None, static_prefix, small=not loop.first) if card.room_id else None %}
+      <li class="guide-card{% if loop.first %} is-featured{% endif %}" data-topic="{{ card.topic }}" data-region="{{ card.region_id }}">
+        <a class="guide-card-link" href="{{ static_prefix }}/{{ card.href }}">
+          {% if src %}<img class="guide-card-img" src="{{ src }}" alt="" loading="{{ 'eager' if loop.first else 'lazy' }}">{% else %}<span class="guide-card-img guide-card-blank" aria-hidden="true"></span>{% endif %}
+          <span class="guide-card-text">
+            <span class="guide-card-tag">{{ card.topic }}{% if guide_regions | length > 1 %} · {{ card.region_name }}{% endif %}</span>
+            {% if loop.first %}<h2 class="guide-card-title">{{ card.title }}</h2>{% else %}<h3 class="guide-card-title">{{ card.title }}</h3>{% endif %}
+            <span class="guide-card-desc">{{ card.description }}</span>
+            <span class="guide-card-date">{{ card.date }}</span>
+          </span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="muted" id="guide-cards-none" hidden>No guide matches these choices.</p>
+    <p class="muted guides-photo-note">Pictures show rooms the guide lists; each room's page credits its photo.</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/guides.js" defer></script>
 {% endblock %}

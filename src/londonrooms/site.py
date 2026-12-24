@@ -122,10 +122,13 @@ _MAP_SHAPE = {
 }
 
 
-def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, Any] | None:
-    """The UK map beside a region's home page heading: every region of the
-    UK, the page's own highlighted, the others built into this site as
-    links, the rest marked "coming soon". ``prefix`` leads to the site root.
+def region_map(
+    current: Region, built: list[Region], prefix: str, page: str = ""
+) -> dict[str, Any] | None:
+    """The UK map beside a region's home (or map) page heading: every region
+    of the UK, the page's own highlighted, the others built into this site as
+    links, the rest marked "coming soon". ``prefix`` leads to the site root;
+    ``page`` (e.g. "map/") makes each link go to that page of the region.
     None while the site has a single region."""
     if len(built) < 2:
         return None
@@ -147,7 +150,7 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
             "name": one.name.removeprefix("the "),
             "label": f"{one.name[0].upper()}{one.name[1:]}",
             "state": "current" if one is current else "live",
-            "href": None if one is current else _region_home(one, prefix),
+            "href": None if one is current else _region_home(one, prefix) + page,
         }
 
     shapes = [shape(item["id"], item["d"], item["name"]) for item in outlines["regions"]]
@@ -576,7 +579,7 @@ def all_page_dates(
     everything = [record for page in data.authorities for record in page.records]
     whole = page_dates(everything, confirmed)
     if whole is not None:
-        for path in ("/", "/map/", "/guides/", "/data/", *(f"/guides/{g.slug}/" for g in GUIDES)):
+        for path in ("/", "/map/", "/guides/", *(f"/guides/{g.slug}/" for g in GUIDES)):
             dates[path] = whole
     for page in data.authorities:
         council = page_dates(page.records, confirmed)
@@ -1083,11 +1086,125 @@ def _guide_template(region: Region) -> str:
     return own.get(region.id, "guide.html.jinja")
 
 
+#: The topic each kind of guide is filed under on the Guides page.
+_GUIDE_TOPICS = {
+    "how": "How it works",
+    "cheapest": "Fees and costs",
+    "cost": "Fees and costs",
+    "area": "Fees and costs",
+    "saturday": "Weekend weddings",
+    "sunday": "Weekend weddings",
+    "large": "Larger weddings",
+}
+GUIDE_TOPIC_ORDER = ["How it works", "Fees and costs", "Weekend weddings", "Larger weddings"]
+
+
+def _guide_checked_on(region: Region) -> str:
+    """When the region's "how civil weddings work" guide was last checked."""
+    return {
+        "scotland": SCOTLAND_GUIDE_CHECKED_ON,
+        "northern-ireland": NI_GUIDE_CHECKED_ON,
+    }.get(region.id, GUIDE_CHECKED_ON)
+
+
+def _guide_content(
+    kind: str, data: SiteData, on: date
+) -> tuple[list[Any], list[Any], list[tuple[str, list[Any]]]]:
+    """The rows, council costs and area rows one kind of guide lists."""
+    from londonrooms import guides
+
+    rows_for = {
+        "cheapest": guides.cheapest_rows,
+        "saturday": guides.saturday_rows,
+        "sunday": guides.sunday_rows,
+        "large": guides.large_rows,
+    }.get(kind)
+    rows = rows_for(data, on) if rows_for else []
+    costs = guides.council_costs(data, on) if kind == "cost" else []
+    areas = guides.area_rows(data, on) if kind == "area" else []
+    return rows, costs, areas
+
+
+def guide_cards(data: SiteData, region: Region, photos: dict[str, str]) -> list[dict[str, Any]]:
+    """The region's guides as cards for the Guides page: "how civil weddings
+    work" first, then the guides for common searches. Each card's picture is
+    the site's own photo of a room the guide lists (the first whose picture is
+    not already on another card of the region: rooms in one building can share
+    a photo), so nothing is shown that the guide does not cover; ``href`` is
+    relative to the site root."""
+    from londonrooms import guides
+
+    region_guides = guides.GUIDES if region is LONDON else guides.guides_for(region)
+    on = data.built_on or data.generated_at.date()
+    base = "" if region is LONDON else f"{region.id}/"
+    short = region.name.removeprefix("the ")
+    used: set[str] = set()
+
+    def pick(room_ids: list[str]) -> str | None:
+        with_photo = [room_id for room_id in room_ids if room_id in photos]
+        chosen = next((r for r in with_photo if photos[r] not in used), None) or next(
+            iter(with_photo), None
+        )
+        if chosen:
+            used.add(photos[chosen])
+        return chosen
+
+    cards = []
+    for guide in region_guides:
+        rows, costs, areas = _guide_content(guide.kind, data, on)
+        room_ids = (
+            [r.room.id for r in rows]
+            + [c.lowest.room.id for c in costs]
+            + [r.room.id for _, area in areas for r in area]
+        )
+        cards.append(
+            {
+                "href": f"{base}guides/{guide.slug}/",
+                "title": guide.title,
+                "description": guide.description,
+                "topic": _GUIDE_TOPICS[guide.kind],
+                "region_id": region.id,
+                "region_name": short,
+                "room_id": pick(room_ids),
+                "date": f"Updated {_nice_date(on)}",
+            }
+        )
+    how = {
+        "href": f"{base}guide/",
+        "title": f"How civil weddings work in {region.name}",
+        "description": (
+            "Giving notice, the fees every couple pays, kinds of ceremony and your dates, "
+            "step by step, with links to the official guidance."
+        ),
+        "topic": _GUIDE_TOPICS["how"],
+        "region_id": region.id,
+        "region_name": short,
+        "room_id": pick([row.room_id for row in data.index_rows]),
+        "date": f"Checked {_guide_checked_on(region)}",
+    }
+    return [how, *cards]
+
+
+#: The files the withdrawn data downloads wrote under /data/.
+_OLD_DOWNLOADS = ("rooms.csv", "fees.csv", "weddingroomfinder.json", "index.html")
+
+
+def _remove_old_downloads(out_dir: Path) -> None:
+    """Remove the data download files a previous build wrote, and their
+    folder if it is then empty: never anything else in it."""
+    folder = out_dir / "data"
+    for name in _OLD_DOWNLOADS:
+        (folder / name).unlink(missing_ok=True)
+    if folder.is_dir() and not any(folder.iterdir()):
+        folder.rmdir()
+
+
 def _render_guides(
     env: Environment, data: SiteData, out_dir: Path, region: Region = LONDON, up: str = ".."
 ) -> None:
     """The guide pages for common searches (see londonrooms.guides), written
-    under ``out_dir``; ``up`` leads from ``out_dir`` back to the site root."""
+    under ``out_dir``; ``up`` leads from ``out_dir`` back to the site root.
+    The Guides page lists every built region's guides (``guide_cards``)."""
     from londonrooms import guides
 
     region_guides = guides.GUIDES if region is LONDON else guides.guides_for(region)
@@ -1098,18 +1215,11 @@ def _render_guides(
         out_dir / "guides" / "index.html",
         site=data,
         guides=region_guides,
+        topics=GUIDE_TOPIC_ORDER,
         static_prefix=up,
     )
     for guide in region_guides:
-        rows_for = {
-            "cheapest": guides.cheapest_rows,
-            "saturday": guides.saturday_rows,
-            "sunday": guides.sunday_rows,
-            "large": guides.large_rows,
-        }.get(guide.kind)
-        rows = rows_for(data, on) if rows_for else []
-        costs = guides.council_costs(data, on) if guide.kind == "cost" else []
-        areas = guides.area_rows(data, on) if guide.kind == "area" else []
+        rows, costs, areas = _guide_content(guide.kind, data, on)
         answer = _guide_answer(guide.kind, rows, costs, areas, region)
         _render(
             env,
@@ -1274,8 +1384,6 @@ def llms_txt(site_url: str, data: SiteData) -> str:
         f"- [All rooms]({site_url}/): every room in one table, with a search by date, "
         "budget and guests",
         f"- [Map]({site_url}/map/): the rooms on a map of {LONDON.name}",
-        f"- [Download the data]({site_url}/data/): every room and fee as CSV and JSON, "
-        "each with its source page (all rights reserved: cite with a link)",
         f"- [About]({site_url}/about/): what the site is, and where the room photos come from",
         f"- [Sitemap]({site_url}/sitemap.xml): every page",
     ]
@@ -1421,9 +1529,6 @@ def write_headers_file(
         "",
         "/llms.txt",
         "  Content-Type: text/plain; charset=utf-8",
-        "",
-        "/data/*.csv",
-        "  Content-Type: text/csv; charset=utf-8",
         "",
     ]
     path = out_dir / "_headers"
@@ -1689,6 +1794,7 @@ def build_site(
         out_dir / "map" / "index.html",
         site=data,
         map_sites=map_sites,
+        region_map=region_map(region, built, "..", "map/"),
         unmapped_rows=[row for row in data.index_rows if row.lat is None],
         unmapped_json=[_room_json(row, local_photos) for row in data.index_rows if row.lat is None],
         static_prefix="..",
@@ -1710,32 +1816,16 @@ def build_site(
     _render(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
+    env.globals["guide_cards"] = [
+        card
+        for one, one_data in [(region, data), *extras]
+        for card in guide_cards(one_data, one, local_photos)
+    ]
+    env.globals["guide_regions"] = [(one.id, one.name.removeprefix("the ")) for one in built]
     _render_guides(env, data, out_dir)
-    from londonrooms import opendata
-
-    # Only the files the build writes are removed: never a whole "data" folder.
-    opendata.remove_downloads(out_dir)
-    if site_url:
-        base = site_url.rstrip("/")
-        downloads = opendata.collect(data, base, confirmed)
-        opendata.write_downloads(out_dir, downloads, base)
-        env.globals["dataset_structured_data"] = opendata.dataset_structured_data
-        _render(
-            env,
-            "data.html.jinja",
-            out_dir / "data" / "index.html",
-            site=data,
-            downloads=downloads,
-            files={
-                "rooms": opendata.ROOMS_CSV,
-                "fees": opendata.FEES_CSV,
-                "all": opendata.ALL_JSON,
-            },
-            rights=opendata.RIGHTS,
-            room_columns=opendata.ROOM_COLUMNS,
-            fee_columns=opendata.FEE_COLUMNS,
-            static_prefix="..",
-        )
+    # The data downloads were withdrawn (owner decision, 24 December 2026):
+    # remove any a previous build left behind.
+    _remove_old_downloads(out_dir)
     # Served by the host for any missing address, at any depth: root-absolute links.
     _render(env, "404.html.jinja", out_dir / "404.html", site=data, static_prefix="")
     _render(
@@ -1777,6 +1867,7 @@ def build_site(
             ],
             static_prefix="../..",
             map_root="../..",
+            region_map=region_map(one, built, "../..", "map/"),
         )
         _render_guides(env, more, region_dir, one, up="../..")
         _render(
