@@ -5764,3 +5764,76 @@ rooms:
   reason: Not marked statutory and no venue-hire wording in its fees.
   approved_by: Project owner
   approved_at: '2026-12-24'
+- room_id: antrim-and-newtownabbey-room-dorsten-room
+  authority_id: antrim-and-newtownabbey
+  room_name: Dorsten Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: antrim-and-newtownabbey-room-ollar-room
+  authority_id: antrim-and-newtownabbey
+  room_name: Ollar Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: antrim-and-newtownabbey-room-whinstone-marriage-suite
+  authority_id: antrim-and-newtownabbey
+  room_name: Whinstone Marriage Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: belfast-room-belfast-city-hall-registrar-s-office
+  authority_id: belfast
+  room_name: Belfast City Hall Registrar's Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: causeway-coast-and-glens-room-registrar-s-office
+  authority_id: causeway-coast-and-glens
+  room_name: Registrar's Office
+  type: statutory
+  basis: price_pattern
+  reason: Cheapest fee £88.00, in line with the statutory register office fee; not labelled as statutory
+    by the council.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: derry-and-strabane-room-strabane-registry-office
+  authority_id: derry-and-strabane
+  room_name: Strabane Registry Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: derry-and-strabane-room-the-guildhall
+  authority_id: derry-and-strabane
+  room_name: The Guildhall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: fermanagh-and-omagh-room-registry-office
+  authority_id: fermanagh-and-omagh
+  room_name: Registry Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: lisburn-and-castlereagh-room-lisburn-registration-office
+  authority_id: lisburn-and-castlereagh
+  room_name: Lisburn Registration Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
