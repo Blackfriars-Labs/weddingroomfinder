@@ -369,6 +369,13 @@ def test_map_rooms_carry_search_data_and_room_page_links_to_its_pin(
 
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert f"map/#room={room.id}" in room_page
+    # At the bottom of the room page, a zoomable map of where the room is.
+    where = room_page.index('<h2 id="location-title">Where it is</h2>')
+    assert where > room_page.index("Room details")
+    pins_tag = '<script id="location-pins" type="application/json">'
+    pins = room_page.split(pins_tag)[1].split("</script>")[0]
+    assert json.loads(pins) == [{"lat": 51.5, "lng": -0.1, "label": room.room_name}]
+    assert "leaflet.js" in room_page and "location-map.js" in room_page
 
 
 def test_room_page_has_no_map_link_when_the_room_is_not_pinned(
@@ -378,6 +385,7 @@ def test_room_page_has_no_map_link_when_the_room_is_not_pinned(
     build_site(verified_dir, registry, out_dir)
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert "View on map" not in room_page
+    assert "Where it is" not in room_page and "leaflet" not in room_page
 
 
 def test_index_rows_carry_quick_search_data(

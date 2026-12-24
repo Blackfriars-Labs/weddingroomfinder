@@ -1,6 +1,14 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ room.room.room_name }} — {{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block description %}{{ room_description(room.room, authority.authority.name) }}{% endblock %}
+{% block head %}
+{% set pin_row = site.row_by_id.get(room.room.id) %}
+{% if pin_row and pin_row.lat is not none %}
+{# Leaflet 1.9.4 (BSD-2-Clause, see vendor/leaflet-1.9.4/LICENSE), served from this site. #}
+<link rel="stylesheet" href="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=">
+{% endif %}
+{% endblock %}
 {% block share_image %}
 {% if photo_file(room.room.id) %}
 <meta property="og:image" content="{{ site_url }}/photos/share/{{ room.room.id }}.jpg">
@@ -267,8 +275,33 @@
   </p>
 </section>
 {% endif %}
+
+{% if row.lat is not none and row.lng is not none %}
+{# Where the room is: a zoomable map of its office (or each of its offices). #}
+{% set pins = [{"lat": row.lat, "lng": row.lng, "label": row.site_building if row.other_sites else room.room.room_name}] %}
+{% for other in row.other_sites %}{% set _ = pins.append({"lat": other.lat, "lng": other.lng, "label": other.building}) %}{% endfor %}
+<section class="section" id="location" aria-labelledby="location-title">
+  <h2 id="location-title">Where it is</h2>
+  {% if row.other_sites %}
+  <p class="section-lede">This room's price applies at {{ pins | length }} offices.</p>
+  {% elif r.address or r.postcode or row.postcode %}
+  <p class="section-lede">{{ [r.address, r.postcode] | select | join(", ") if (r.address or r.postcode) else row.postcode }}</p>
+  {% endif %}
+  <div class="location-map" id="location-map" role="region" aria-label="Map showing where {{ room.room.room_name }} is"></div>
+  <p class="location-map-links">
+    <a href="{{ region_prefix }}/map/#room={{ r.id }}">See it among other rooms on the map</a>
+  </p>
+  <script id="location-pins" type="application/json">{{ pins | tojson }}</script>
+</section>
+{% endif %}
 {% endblock %}
 {% block scripts %}
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
 <script src="{{ static_prefix }}/static/estimate.js" defer></script>
+{% set pin_row = site.row_by_id.get(room.room.id) %}
+{% if pin_row and pin_row.lat is not none %}
+<script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="></script>
+<script src="{{ static_prefix }}/static/location-map.js" defer></script>
+{% endif %}
 {% endblock %}
