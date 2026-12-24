@@ -52,6 +52,7 @@ from londonrooms.photos import (
     PhotoStore,
     approve_photo_sources,
     fetch_photos,
+    import_photo,
     load_photo_sources,
     with_photo_sources,
 )
@@ -1421,6 +1422,33 @@ def photos_fetch(
         console.print(
             f"  [yellow]skipped[/yellow] {room_id}: {reason} (still linked to the original)"
         )
+
+
+@photos_app.command("import")
+def photos_import(
+    room_id: Annotated[str, typer.Argument(help="Room id, e.g. belfast-room-...")],
+    file: Annotated[Path, typer.Argument(help="The picture (JPEG or PNG).")],
+    note: Annotated[
+        str, typer.Option("--note", help="How the picture was taken from its document.")
+    ],
+) -> None:
+    """Save a picture taken from a document (such as a council PDF) as a room's
+    photo. The room's approved photo source must name that document."""
+    settings = get_settings()
+    try:
+        store = PhotoStore.load(settings.photos_manifest_path, settings.photos_dir)
+        sources = load_photo_sources(settings.photo_sources_path)
+        rooms = {
+            r.id: r for r in with_photo_sources(_verified_rooms(settings.verified_dir), sources)
+        }
+        if room_id not in rooms:
+            raise PhotoError(f"no verified room {room_id}")
+        entry = import_photo(rooms[room_id], file.read_bytes(), store, note=note)
+    except (PhotoError, OSError) as exc:
+        console.print(f"[red]{exc}[/red]")
+        raise typer.Exit(code=1) from exc
+    store.save(settings.photos_manifest_path)
+    console.print(f"[green]saved[/green] {entry.file} for {room_id} (source {entry.source_url})")
 
 
 @photos_app.command("shrink")
