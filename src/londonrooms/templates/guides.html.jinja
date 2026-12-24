@@ -38,7 +38,7 @@
   <div class="guides-main">
     <ul class="guide-cards" id="guide-cards">
       {% for card in cards %}
-      {% set src = photo_src(card.room_id, None, static_prefix, small=not loop.first) if card.room_id else None %}
+      {% set src = (photo_src(card.room_id, None, static_prefix, small=not loop.first) or placeholder_src(static_prefix, small=not loop.first)) if card.room_id else None %}
       <li class="guide-card{% if loop.first %} is-featured{% endif %}" data-topic="{{ card.topic }}" data-region="{{ card.region_id }}">
         <a class="guide-card-link" href="{{ static_prefix }}/{{ card.href }}">
           {% if src %}<img class="guide-card-img" src="{{ src }}" alt="" loading="{{ 'eager' if loop.first else 'lazy' }}">{% else %}<span class="guide-card-img guide-card-blank" aria-hidden="true"></span>{% endif %}

@@ -97,7 +97,10 @@
         img.src = room.image_url;
         img.alt = "";
         img.loading = "lazy";
-        img.addEventListener("error", function () { img.remove(); });
+        img.addEventListener("error", function () {
+          if (room.placeholder_url && img.src.indexOf(room.placeholder_url.replace(/^(\.\.\/)+/, "")) === -1) img.src = room.placeholder_url;
+          else img.remove();
+        });
         th.appendChild(img);
       }
       th.appendChild(el("span", "shortlist-council", room.authority_name.replace(/^(London|Royal) Borough of /, "")));

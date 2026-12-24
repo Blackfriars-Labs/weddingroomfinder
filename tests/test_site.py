@@ -1645,3 +1645,53 @@ def test_room_details_price_falls_back_to_a_fee_with_no_day(
     build_site(verified_dir, registry, out_dir)
     page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert '<tr><th scope="row">Price</th><td>' in page
+
+
+def test_a_room_without_a_photo_shows_the_illustrated_placeholder(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    bare = records.rooms[0].model_copy(update={"image_url": None})
+    records.rooms = [bare]
+    write_verified(verified_dir, records)
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+
+    page = (out_dir / "rooms" / bare.id / "index.html").read_text(encoding="utf-8")
+    frame = page.split('<figure class="room-photo-frame is-placeholder">', 1)[1].split(
+        "</figure>", 1
+    )[0]
+    assert 'src="../../static/placeholder-room.jpg"' in frame
+    assert 'alt="Illustration of a ceremony room"' in frame
+    assert "Illustration: no photo of this room yet" in frame
+    assert "no-photo" not in page
+
+    index = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert "static/placeholder-room-thumb.jpg" in index
+    council = next((out_dir / "authorities").glob("*/index.html")).read_text(encoding="utf-8")
+    assert "static/placeholder-room-thumb.jpg" in council
+    assert 'class="room-card-placeholder"' not in council
+    for name in ("placeholder-room.jpg", "placeholder-room-thumb.jpg"):
+        assert (out_dir / "static" / name).stat().st_size > 0
+
+
+def test_room_data_for_scripts_falls_back_to_the_placeholder(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    from londonrooms.locations import GeocodeCache, GeoPoint
+    from londonrooms.review import load_verified
+
+    records = load_verified(verified_dir, AUTHORITY_ID)
+    records.rooms = [records.rooms[0].model_copy(update={"image_url": None})]
+    write_verified(verified_dir, records)
+    out_dir = tmp_path / "site"
+    cache = GeocodeCache(points={"EX1 1AA": GeoPoint(51.5, -0.1)})
+    build_site(verified_dir, registry, out_dir, geocode=cache)
+
+    page = (out_dir / "map" / "index.html").read_text(encoding="utf-8")
+    payload = page.split('<script id="map-data" type="application/json">')[1].split("</script>")[0]
+    card = json.loads(payload)[0]["rooms"][0]
+    assert card["image_url"] == "../static/placeholder-room-thumb.jpg"
+    assert card["placeholder_url"] == "../static/placeholder-room-thumb.jpg"
