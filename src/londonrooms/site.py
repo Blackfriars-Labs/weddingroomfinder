@@ -40,6 +40,12 @@ from londonrooms.constants import (
     GOV_UK_NOTICE_DOCUMENTS_URL,
     GOV_UK_PLAN_CEREMONY_URL,
     GUIDE_CHECKED_ON,
+    MYGOV_GETTING_MARRIED_URL,
+    NRS_ARRANGEMENTS_URL,
+    NRS_FEES_DOCUMENTS_URL,
+    NRS_NON_UK_URL,
+    NRS_SENDING_DOCUMENTS_URL,
+    SCOTLAND_GUIDE_CHECKED_ON,
     SITE_DISCLAIMER,
     SITE_DISCLAIMER_TEMPLATE,
 )
@@ -941,6 +947,12 @@ def _environment() -> Environment:
         gov_uk_notice_documents_url=GOV_UK_NOTICE_DOCUMENTS_URL,
         gov_uk_from_abroad_url=GOV_UK_FROM_ABROAD_URL,
         guide_checked_on=GUIDE_CHECKED_ON,
+        nrs_arrangements_url=NRS_ARRANGEMENTS_URL,
+        nrs_sending_documents_url=NRS_SENDING_DOCUMENTS_URL,
+        nrs_fees_documents_url=NRS_FEES_DOCUMENTS_URL,
+        nrs_non_uk_url=NRS_NON_UK_URL,
+        mygov_getting_married_url=MYGOV_GETTING_MARRIED_URL,
+        scotland_guide_checked_on=SCOTLAND_GUIDE_CHECKED_ON,
         region=LONDON,
     )
     return env
@@ -1052,6 +1064,11 @@ def _render_council_pages(env: Environment, data: SiteData, out_dir: Path) -> No
                 room=room_page,
                 static_prefix="../..",
             )
+
+
+def _guide_template(region: Region) -> str:
+    """The beginner's guide for ``region``: Scotland has its own marriage law."""
+    return "guide_scotland.html.jinja" if region.id == "scotland" else "guide.html.jinja"
 
 
 def _render_guides(
@@ -1666,7 +1683,11 @@ def build_site(
     )
 
     _render(
-        env, "guide.html.jinja", out_dir / "guide" / "index.html", site=data, static_prefix=".."
+        env,
+        _guide_template(region),
+        out_dir / "guide" / "index.html",
+        site=data,
+        static_prefix="..",
     )
     _render(
         env, "about.html.jinja", out_dir / "about" / "index.html", site=data, static_prefix=".."
@@ -1746,6 +1767,13 @@ def build_site(
             map_root="../..",
         )
         _render_guides(env, more, region_dir, one, up="../..")
+        _render(
+            env,
+            _guide_template(one),
+            region_dir / "guide" / "index.html",
+            site=more,
+            static_prefix="../..",
+        )
         _render_council_pages(env, more, out_dir)
     env.globals["region"] = region
 

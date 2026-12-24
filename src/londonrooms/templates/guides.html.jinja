@@ -12,7 +12,7 @@
     {% for guide in guides %}
     <li><a href="{{ region_prefix }}/guides/{{ guide.slug }}/">{{ guide.title }}</a><br><span class="muted">{{ guide.description }}</span></li>
     {% endfor %}
-    <li><a href="{{ static_prefix }}/guide/">How civil weddings work</a><br><span class="muted">Giving notice, kinds of ceremony and your dates, step by step.</span></li>
+    <li><a href="{{ region_prefix }}/guide/">How civil weddings work</a><br><span class="muted">Giving notice, kinds of ceremony and your dates, step by step.</span></li>
   </ul>
 </section>
 {% endblock %}

@@ -38,6 +38,8 @@ class Region:
     possessive: str = "London's"
     #: Words added after an area's name to say it in full ("Central" + " London").
     area_suffix: str = ""
+    #: Which bank holidays the site's date tools use ("england-wales" or "scotland").
+    holidays: str = "england-wales"
 
     def area_of(self, authority_id: str) -> str:
         for area, ids in self.areas.items():
@@ -357,6 +359,7 @@ SCOTLAND = Region(
     map_centre=(57.0, -4.3, 6),
     adjective="Scotland",
     possessive="Scotland's",
+    holidays="scotland",
 )
 
 REGIONS: dict[str, Region] = {
