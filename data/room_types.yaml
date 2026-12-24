@@ -5276,3 +5276,491 @@ rooms:
   reason: Not marked statutory and no venue-hire wording in its fees.
   approved_by: Project owner
   approved_at: '2026-12-23'
+- room_id: aberdeen-room-grant-room
+  authority_id: aberdeen
+  room_name: Grant Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: aberdeenshire-room-aberdeenshire-ceremony-room
+  authority_id: aberdeenshire
+  room_name: Aberdeenshire Ceremony Room
+  type: ceremony_room
+  basis: price_pattern
+  reason: Has a £55 couple-and-witnesses price but also prices for guests, so an ordinary ceremony room
+    (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: angus-room-brothock-gallery
+  authority_id: angus
+  room_name: Brothock Gallery
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: angus-room-canmore-room
+  authority_id: angus
+  room_name: Canmore Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: angus-room-rose-room
+  authority_id: angus
+  room_name: Rose Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: argyll-and-bute-room-registration-office-ceremony
+  authority_id: argyll-and-bute
+  room_name: Registration office ceremony
+  type: ceremony_room
+  basis: price_pattern
+  reason: Has a £55 couple-and-witnesses price but also prices for guests, so an ordinary ceremony room
+    (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: edinburgh-room-alexander-suite
+  authority_id: edinburgh
+  room_name: Alexander suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: edinburgh-room-council-chamber
+  authority_id: edinburgh
+  room_name: Council Chamber
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: edinburgh-room-european-suite
+  authority_id: edinburgh
+  room_name: European suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: edinburgh-room-the-wee-neuk
+  authority_id: edinburgh
+  room_name: The Wee Neuk
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: clackmannanshire-room-speirs-ceremony-room
+  authority_id: clackmannanshire
+  room_name: Speirs Ceremony Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: dumfries-and-galloway-room-solway-suite
+  authority_id: dumfries-and-galloway
+  room_name: Solway Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: dundee-room-the-hollins-room
+  authority_id: dundee
+  room_name: The Hollins Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-ayrshire-room-burns-monument-centre
+  authority_id: east-ayrshire
+  room_name: Burns Monument Centre
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-dunbartonshire-room-council-premises-ceremony
+  authority_id: east-dunbartonshire
+  room_name: Council premises ceremony
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-lothian-room-council-chamber-dunbar-town-house
+  authority_id: east-lothian
+  room_name: Council Chamber, Dunbar Town House
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-lothian-room-haddington-statutory-ceremony
+  authority_id: east-lothian
+  room_name: Haddington statutory ceremony
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-lothian-room-the-adam-room
+  authority_id: east-lothian
+  room_name: The Adam Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: east-renfrewshire-room-registration-office-ceremony
+  authority_id: east-renfrewshire
+  room_name: Registration office ceremony
+  type: ceremony_room
+  basis: price_pattern
+  reason: Has a £55 couple-and-witnesses price but also prices for guests, so an ordinary ceremony room
+    (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: falkirk-room-the-queen-s-room
+  authority_id: falkirk
+  room_name: The Queen's Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: falkirk-room-the-study
+  authority_id: falkirk
+  room_name: The Study
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: fife-room-registrar-s-ceremony-room
+  authority_id: fife
+  room_name: Registrar's ceremony room
+  type: statutory
+  basis: price_pattern
+  reason: Cheapest fee £55.00, in line with the statutory register office fee; not labelled as statutory
+    by the council.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: fife-room-st-andrews-burgh-chambers
+  authority_id: fife
+  room_name: St Andrews Burgh Chambers
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: glasgow-room-banqueting-hall
+  authority_id: glasgow
+  room_name: Banqueting Hall
+  type: venue_hire
+  basis: default
+  reason: Fees combine the registrar's fee with a separate City Chambers venue fee (£605 to £1,320), so
+    venue hire (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: glasgow-room-clyde-room
+  authority_id: glasgow
+  room_name: Clyde Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: glasgow-room-kelvin-room
+  authority_id: glasgow
+  room_name: Kelvin Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: glasgow-room-montrose-street-ceremony-for-four
+  authority_id: glasgow
+  room_name: Montrose Street ceremony for four
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: glasgow-room-satinwood-suite
+  authority_id: glasgow
+  room_name: Satinwood Suite
+  type: venue_hire
+  basis: default
+  reason: Fees combine the registrar's fee with a separate City Chambers venue fee (£605 to £1,320), so
+    venue hire (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: midlothian-room-ceremony-room
+  authority_id: midlothian
+  room_name: Ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: midlothian-room-interview-room
+  authority_id: midlothian
+  room_name: Interview room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-brooksby-house-ceremony-room
+  authority_id: north-ayrshire
+  room_name: Brooksby House ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-burns-suite
+  authority_id: north-ayrshire
+  room_name: Burns Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-harbour-suite
+  authority_id: north-ayrshire
+  room_name: Harbour Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-kilbirnie-ceremony-room
+  authority_id: north-ayrshire
+  room_name: Kilbirnie ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-kilbride-room
+  authority_id: north-ayrshire
+  room_name: Kilbride room
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-old-court-room
+  authority_id: north-ayrshire
+  room_name: Old Court Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-registrar-s-working-office-kilbirnie
+  authority_id: north-ayrshire
+  room_name: Registrar's working office, Kilbirnie
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-ayrshire-room-sir-john-lavery-suite
+  authority_id: north-ayrshire
+  room_name: Sir John Lavery suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: north-lanarkshire-room-ceremony-suite-motherwell
+  authority_id: north-lanarkshire
+  room_name: Ceremony suite - Motherwell
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: perth-and-kinross-room-46-leslie-street-blairgowrie
+  authority_id: perth-and-kinross
+  room_name: 46 Leslie Street, Blairgowrie
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: perth-and-kinross-room-breadalbane-campus-aberfeldy
+  authority_id: perth-and-kinross
+  room_name: Breadalbane Campus, Aberfeldy
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: perth-and-kinross-room-civic-hall
+  authority_id: perth-and-kinross
+  room_name: Civic Hall
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: perth-and-kinross-room-civic-lounge
+  authority_id: perth-and-kinross
+  room_name: Civic Lounge
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: perth-and-kinross-room-civic-meeting-room
+  authority_id: perth-and-kinross
+  room_name: Civic Meeting Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: renfrewshire-room-paisley-marriage-suite
+  authority_id: renfrewshire
+  room_name: Paisley Marriage Suite
+  type: ceremony_room
+  basis: price_pattern
+  reason: Has a £55 couple-and-witnesses price but also prices for guests, so an ordinary ceremony room
+    (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: scottish-borders-room-registrar-s-office
+  authority_id: scottish-borders
+  room_name: Registrar's office
+  type: ceremony_room
+  basis: price_pattern
+  reason: Has a £55 couple-and-witnesses price but also prices for guests, so an ordinary ceremony room
+    (corrected by Claude on 2026-12-24).
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: shetland-islands-room-district-registration-office
+  authority_id: shetland-islands
+  room_name: District registration office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: shetland-islands-room-meeting-room
+  authority_id: shetland-islands
+  room_name: Meeting Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: south-ayrshire-room-ayr-registration-office
+  authority_id: south-ayrshire
+  room_name: Ayr Registration Office
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: south-lanarkshire-room-brandon-or-clyde-room
+  authority_id: south-lanarkshire
+  room_name: Brandon or Clyde room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: south-lanarkshire-room-cadzow-room
+  authority_id: south-lanarkshire
+  room_name: Cadzow room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: south-lanarkshire-room-netherton-room
+  authority_id: south-lanarkshire
+  room_name: Netherton room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: south-lanarkshire-room-registration-office
+  authority_id: south-lanarkshire
+  room_name: Registration office
+  type: statutory
+  basis: council_flag
+  reason: The council describes it as a simple/statutory ceremony room.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: stirling-room-bruce-room
+  authority_id: stirling
+  room_name: Bruce Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: stirling-room-council-chambers
+  authority_id: stirling
+  room_name: Council chambers
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: highland-room-registration-office-ceremony-room
+  authority_id: highland
+  room_name: Registration office ceremony room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: moray-room-elgin-marriage-room
+  authority_id: moray
+  room_name: Elgin Marriage Room
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: west-dunbartonshire-room-chambers
+  authority_id: west-dunbartonshire
+  room_name: Chambers
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: west-dunbartonshire-room-leven-suite
+  authority_id: west-dunbartonshire
+  room_name: Leven Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+- room_id: west-lothian-room-almond-suite
+  authority_id: west-lothian
+  room_name: Almond Suite
+  type: ceremony_room
+  basis: default
+  reason: Not marked statutory and no venue-hire wording in its fees.
+  approved_by: Project owner
+  approved_at: '2026-12-24'
