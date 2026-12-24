@@ -2327,3 +2327,79 @@
   notes: >-
     Wedding fees are only published in Appendix 5 of the council's 2026/27 revenue
     budget report (page 86); the snapshot is a transcription of that table.
+
+- id: antrim-and-newtownabbey
+  name: Antrim and Newtownabbey Borough Council
+  region: northern-ireland
+  registration_service_url: https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/marriages/
+  fees_page_urls:
+    - https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/
+
+- id: ards-and-north-down
+  name: Ards and North Down Borough Council
+  region: northern-ireland
+  registration_service_url: https://www.ardsandnorthdown.gov.uk/article/1899/Marriages
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
+
+- id: armagh-banbridge-and-craigavon
+  name: Armagh City, Banbridge and Craigavon Borough Council
+  region: northern-ireland
+  registration_service_url: https://www.armaghbanbridgecraigavon.gov.uk/resident/register-a-marriage/
+  notes: Fees page NOT FOUND (2026-12-24); the marriage page gives only the religious/belief notice fee and asks couples to contact the registration office about civil ceremonies.
+
+- id: belfast
+  name: Belfast City Council
+  region: northern-ireland
+  registration_service_url: https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony
+  info_page_urls:
+    - https://www.belfastcity.gov.uk/Documents/Marriages-civil-partnerships-guidance-advice/Locations-for-your-civil-ceremony
+  notes: "Separate fees page NOT FOUND (2026-12-24): the civil ceremony page itself lists the City Hall and approved-venue fees."
+
+- id: causeway-coast-and-glens
+  name: Causeway Coast and Glens Borough Council
+  region: northern-ireland
+  registration_service_url: https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration
+  notes: "Separate fees page NOT FOUND (2026-12-24): the marriage registration page itself lists the ceremony fees."
+
+- id: derry-and-strabane
+  name: Derry City and Strabane District Council
+  region: northern-ireland
+  registration_service_url: https://www.derrystrabane.com/services/district-registration-service/marriage-services/civil-marriage-or-civil-partnership
+  fees_page_urls:
+    - https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees
+
+- id: fermanagh-and-omagh
+  name: Fermanagh and Omagh District Council
+  region: northern-ireland
+  registration_service_url: https://www.fermanaghomagh.com/services/registrations/marriages-civil-partnerships/registrar-led-civil-marriage-ceremonies/
+  fees_page_urls:
+    - https://www.fermanaghomagh.com/services/registrations/marriages-civil-partnerships/registrar-led-civil-marriage-ceremonies/?download=file&file=97972
+  info_page_urls:
+    - https://www.fermanaghomagh.com/app/uploads/2026/02/Civil-Marriage-Partnership-Information.pdf
+
+- id: lisburn-and-castlereagh
+  name: Lisburn and Castlereagh City Council
+  region: northern-ireland
+  registration_service_url: https://www.lisburncastlereagh.gov.uk/w/civil-wedding-ceremonies
+  fees_page_urls:
+    - https://www.lisburncastlereagh.gov.uk/w/registration-fees
+  info_page_urls:
+    - https://www.lisburncastlereagh.gov.uk/w/ceremony-venues
+
+- id: mid-and-east-antrim
+  name: Mid and East Antrim Borough Council
+  region: northern-ireland
+  registration_service_url: https://www.midandeastantrim.gov.uk/article/1450/Marriages
+  notes: "Separate fees page NOT FOUND (2026-12-24): the marriages page lists approved-venue fees and says to check registry office prices with the office. The older /resident/bdmcp/ pages return 404 (2026-12-24); this page was read in a browser because the site redirects automated visitors to a cookie prompt."
+
+- id: mid-ulster
+  name: Mid Ulster District Council
+  region: northern-ireland
+  registration_service_url: https://www.midulstercouncil.org/gettingmarried
+  notes: Fees page NOT FOUND (2026-12-24); the marriages page says "Civil Ceremonies - please contact the Registrar".
+
+- id: newry-mourne-and-down
+  name: Newry, Mourne and Down District Council
+  region: northern-ireland
+  registration_service_url: https://www.newrymournedown.org/civil-marriages
+  notes: Fees page NOT FOUND (2026-12-24); the council asks couples to contact the registrar for fees.
