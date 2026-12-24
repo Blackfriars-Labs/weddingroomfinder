@@ -3767,3 +3767,128 @@ locations:
   approved_at: '2026-12-24'
   note: 'Candidate found by Claude on 2026-12-24: Livingston Registration Office, Howden South Road, Livingston
     EH54 6FF, from the council''s page.'
+- id: antrim-and-newtownabbey-antrim-civic-centre
+  authority_id: antrim-and-newtownabbey
+  building: Antrim Civic Centre
+  rooms:
+  - antrim-and-newtownabbey-room-whinstone-marriage-suite
+  postcode: BT41 2UB
+  source_url: https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/marriages/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Antrim Civic Centre, 50 Stiles Way, Antrim BT41 2UB (council's registrar contact details).
+- id: antrim-and-newtownabbey-ballyclare-town-hall
+  authority_id: antrim-and-newtownabbey
+  building: Ballyclare Town Hall
+  rooms:
+  - antrim-and-newtownabbey-room-ollar-room
+  - antrim-and-newtownabbey-room-dorsten-room
+  postcode: BT39 9BB
+  source_url: https://antrimandnewtownabbey.gov.uk/business/support-for-businesses/conferencing-facilities/conferencing-at-ballyclare-town-hall/ballyclare-town-hall/
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The Square, Ballyclare, BT39 9BB (council's Ballyclare Town Hall page, found by web search 2026-12-24).
+- id: belfast-belfast-city-hall
+  authority_id: belfast
+  building: Belfast City Hall
+  rooms:
+  - belfast-room-belfast-city-hall-registrar-s-office
+  postcode: BT1 5GS
+  source_url: https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Belfast City Hall, Belfast BT1 5GS (council page footer).
+- id: causeway-coast-and-glens-ballycastle
+  authority_id: causeway-coast-and-glens
+  building: Ballycastle registration office, Sheskburn House, 7 Mary Street
+  rooms:
+  - causeway-coast-and-glens-room-registrar-s-office
+  postcode: BT54 6QH
+  source_url: https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Listed under "Registration office based ceremonies" in the council's November 2026 venues list.
+- id: causeway-coast-and-glens-ballymoney
+  authority_id: causeway-coast-and-glens
+  building: Ballymoney registration office, Riada House, 14 Charles Street
+  rooms:
+  - causeway-coast-and-glens-room-registrar-s-office
+  postcode: BT53 6DZ
+  source_url: https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Listed under "Registration office based ceremonies" in the council's November 2026 venues list.
+- id: causeway-coast-and-glens-coleraine
+  authority_id: causeway-coast-and-glens
+  building: Coleraine registration office, Cloonavin, 66 Portstewart Road
+  rooms:
+  - causeway-coast-and-glens-room-registrar-s-office
+  postcode: BT52 1EY
+  source_url: https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The marriage page and council footer give BT52 1EY; the November 2026 venues list gives BT52 1EU
+    (1.6 km away). BT52 1EY used.
+- id: causeway-coast-and-glens-limavady
+  authority_id: causeway-coast-and-glens
+  building: Limavady registration office, Council Offices, 7 Connell Street
+  rooms:
+  - causeway-coast-and-glens-room-registrar-s-office
+  postcode: BT49 0HA
+  source_url: https://causewaycoastandglens.gov.uk/assets/files/CCGs-Venues-November-2026.docx
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The marriage page prints the postcode as "Bt49 OHA"; the venues list gives BT49 0HA.
+- id: derry-and-strabane-the-guildhall-derry
+  authority_id: derry-and-strabane
+  building: The Guildhall, Derry
+  rooms:
+  - derry-and-strabane-room-the-guildhall
+  postcode: BT48 6DQ
+  source_url: https://www.visitderry.com/things-to-do/the-guildhall-p676211
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Guildhall Square, BT48 6DQ (found by web search 2026-12-24; not on the council's saved pages,
+    which give its Strand Road office).
+- id: derry-and-strabane-strabane-registry-office
+  authority_id: derry-and-strabane
+  building: Strabane Registry Office
+  rooms:
+  - derry-and-strabane-room-strabane-registry-office
+  postcode: BT82 8DY
+  source_url: https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Strabane Office, 47 Derry Rd, Strabane BT82 8DY (council page footer).
+- id: fermanagh-and-omagh-enniskillen-townhall
+  authority_id: fermanagh-and-omagh
+  building: Townhall, Enniskillen
+  rooms:
+  - fermanagh-and-omagh-room-registry-office
+  postcode: BT74 7BA
+  source_url: https://www.nidirect.gov.uk/contacts/fermanagh-and-omagh-district-council-enniskillen-office
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The council's information sheet names the registrar's office at the Townhall, Enniskillen; 2 Townhall
+    Street, BT74 7BA from nidirect (web search 2026-12-24).
+- id: fermanagh-and-omagh-the-grange-omagh
+  authority_id: fermanagh-and-omagh
+  building: The Grange, Mountjoy Road, Omagh
+  rooms:
+  - fermanagh-and-omagh-room-registry-office
+  postcode: BT79 7BL
+  source_url: https://www.fermanaghomagh.com/app/uploads/2026/02/Civil-Marriage-Partnership-Information.pdf
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: The council's information sheet names The Grange, Omagh, and gives Mountjoy Road, Omagh BT79 7BL.
+- id: lisburn-and-castlereagh-lagan-valley-island
+  authority_id: lisburn-and-castlereagh
+  building: Lagan Valley Island
+  rooms:
+  - lisburn-and-castlereagh-room-lisburn-registration-office
+  postcode: BT27 4RL
+  source_url: https://www.lisburncastlereagh.gov.uk/w/lisburn-registration-office-contact-details-
+  approved_by: Project owner
+  approved_at: '2026-12-24'
+  note: Lisburn Registration Office, Lagan Valley Island, 1 The Island, Lisburn BT27 4RL (found by web
+    search 2026-12-24).
