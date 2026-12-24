@@ -1086,11 +1086,111 @@ def _guide_template(region: Region) -> str:
     return own.get(region.id, "guide.html.jinja")
 
 
+#: The topic each kind of guide is filed under on the Guides page.
+_GUIDE_TOPICS = {
+    "how": "How it works",
+    "cheapest": "Fees and costs",
+    "cost": "Fees and costs",
+    "area": "Fees and costs",
+    "saturday": "Weekend weddings",
+    "sunday": "Weekend weddings",
+    "large": "Larger weddings",
+}
+GUIDE_TOPIC_ORDER = ["How it works", "Fees and costs", "Weekend weddings", "Larger weddings"]
+
+
+def _guide_checked_on(region: Region) -> str:
+    """When the region's "how civil weddings work" guide was last checked."""
+    return {
+        "scotland": SCOTLAND_GUIDE_CHECKED_ON,
+        "northern-ireland": NI_GUIDE_CHECKED_ON,
+    }.get(region.id, GUIDE_CHECKED_ON)
+
+
+def _guide_content(
+    kind: str, data: SiteData, on: date
+) -> tuple[list[Any], list[Any], list[tuple[str, list[Any]]]]:
+    """The rows, council costs and area rows one kind of guide lists."""
+    from londonrooms import guides
+
+    rows_for = {
+        "cheapest": guides.cheapest_rows,
+        "saturday": guides.saturday_rows,
+        "sunday": guides.sunday_rows,
+        "large": guides.large_rows,
+    }.get(kind)
+    rows = rows_for(data, on) if rows_for else []
+    costs = guides.council_costs(data, on) if kind == "cost" else []
+    areas = guides.area_rows(data, on) if kind == "area" else []
+    return rows, costs, areas
+
+
+def guide_cards(data: SiteData, region: Region, photos: dict[str, str]) -> list[dict[str, Any]]:
+    """The region's guides as cards for the Guides page: "how civil weddings
+    work" first, then the guides for common searches. Each card's picture is
+    the site's own photo of a room the guide lists (the first whose picture is
+    not already on another card of the region: rooms in one building can share
+    a photo), so nothing is shown that the guide does not cover; ``href`` is
+    relative to the site root."""
+    from londonrooms import guides
+
+    region_guides = guides.GUIDES if region is LONDON else guides.guides_for(region)
+    on = data.built_on or data.generated_at.date()
+    base = "" if region is LONDON else f"{region.id}/"
+    short = region.name.removeprefix("the ")
+    used: set[str] = set()
+
+    def pick(room_ids: list[str]) -> str | None:
+        with_photo = [room_id for room_id in room_ids if room_id in photos]
+        chosen = next((r for r in with_photo if photos[r] not in used), None) or next(
+            iter(with_photo), None
+        )
+        if chosen:
+            used.add(photos[chosen])
+        return chosen
+
+    cards = []
+    for guide in region_guides:
+        rows, costs, areas = _guide_content(guide.kind, data, on)
+        room_ids = (
+            [r.room.id for r in rows]
+            + [c.lowest.room.id for c in costs]
+            + [r.room.id for _, area in areas for r in area]
+        )
+        cards.append(
+            {
+                "href": f"{base}guides/{guide.slug}/",
+                "title": guide.title,
+                "description": guide.description,
+                "topic": _GUIDE_TOPICS[guide.kind],
+                "region_id": region.id,
+                "region_name": short,
+                "room_id": pick(room_ids),
+                "date": f"Updated {_nice_date(on)}",
+            }
+        )
+    how = {
+        "href": f"{base}guide/",
+        "title": f"How civil weddings work in {region.name}",
+        "description": (
+            "Giving notice, the fees every couple pays, kinds of ceremony and your dates, "
+            "step by step, with links to the official guidance."
+        ),
+        "topic": _GUIDE_TOPICS["how"],
+        "region_id": region.id,
+        "region_name": short,
+        "room_id": pick([row.room_id for row in data.index_rows]),
+        "date": f"Checked {_guide_checked_on(region)}",
+    }
+    return [how, *cards]
+
+
 def _render_guides(
     env: Environment, data: SiteData, out_dir: Path, region: Region = LONDON, up: str = ".."
 ) -> None:
     """The guide pages for common searches (see londonrooms.guides), written
-    under ``out_dir``; ``up`` leads from ``out_dir`` back to the site root."""
+    under ``out_dir``; ``up`` leads from ``out_dir`` back to the site root.
+    The Guides page lists every built region's guides (``guide_cards``)."""
     from londonrooms import guides
 
     region_guides = guides.GUIDES if region is LONDON else guides.guides_for(region)
@@ -1101,18 +1201,11 @@ def _render_guides(
         out_dir / "guides" / "index.html",
         site=data,
         guides=region_guides,
+        topics=GUIDE_TOPIC_ORDER,
         static_prefix=up,
     )
     for guide in region_guides:
-        rows_for = {
-            "cheapest": guides.cheapest_rows,
-            "saturday": guides.saturday_rows,
-            "sunday": guides.sunday_rows,
-            "large": guides.large_rows,
-        }.get(guide.kind)
-        rows = rows_for(data, on) if rows_for else []
-        costs = guides.council_costs(data, on) if guide.kind == "cost" else []
-        areas = guides.area_rows(data, on) if guide.kind == "area" else []
+        rows, costs, areas = _guide_content(guide.kind, data, on)
         answer = _guide_answer(guide.kind, rows, costs, areas, region)
         _render(
             env,
@@ -1714,6 +1807,12 @@ def build_site(
     _render(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
     )
+    env.globals["guide_cards"] = [
+        card
+        for one, one_data in [(region, data), *extras]
+        for card in guide_cards(one_data, one, local_photos)
+    ]
+    env.globals["guide_regions"] = [(one.id, one.name.removeprefix("the ")) for one in built]
     _render_guides(env, data, out_dir)
     from londonrooms import opendata
 

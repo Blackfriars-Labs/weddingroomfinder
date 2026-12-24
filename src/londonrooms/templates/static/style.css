@@ -2135,3 +2135,77 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
 .data-columns dt { margin: 0; }
 .data-columns dd { margin: 0; }
 @media (max-width: 600px) { .data-columns { grid-template-columns: 1fr; } .data-columns dd { margin-bottom: 0.5rem; } }
+
+/* Guides page: a featured guide, then cards with a picture, topic, title,
+   summary and date; topic and region filters beside them. */
+.guides-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 2.5rem;
+}
+.guides-main { grid-column: 1; grid-row: 1; }
+.guides-aside { grid-column: 2; grid-row: 1; position: sticky; top: 1rem; }
+.guides-filters { padding: 1.1rem 1.25rem; }
+.guides-filter-title { font-size: 1rem; margin: 0 0 0.5rem; }
+.guides-filter + .guides-filter-title { margin-top: 1.1rem; }
+.guides-filter { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; }
+.guides-filter button {
+  border: 0; background: none; padding: 0.3rem 0; font: inherit; font-size: 0.95rem;
+  color: var(--fg); cursor: pointer; text-align: left;
+}
+.guides-filter button:hover { color: var(--accent); text-decoration: underline; }
+.guides-filter button[aria-pressed="true"] { color: var(--accent); font-weight: 600; }
+
+.guide-cards {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem;
+}
+.guide-card[hidden] { display: none; }
+.guide-card-link { display: flex; flex-direction: column; gap: 0.75rem; color: inherit; text-decoration: none; height: 100%; }
+.guide-card-img {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 12px; background: var(--surface-2);
+}
+.guide-card-blank {
+  background: var(--accent-soft) url("weddingroomfinder-logo.svg") center / 30% no-repeat;
+}
+.guide-card-text { display: flex; flex-direction: column; gap: 0.35rem; }
+.guide-card-tag {
+  align-self: flex-start; font-size: 0.75rem; font-weight: 600; color: var(--accent);
+  background: var(--accent-soft); border-radius: 999px; padding: 0.15rem 0.6rem;
+}
+.guide-card-title { font-size: 1.1rem; line-height: 1.3; margin: 0; }
+.guide-card-link:hover .guide-card-title { text-decoration: underline; }
+.guide-card-desc {
+  color: var(--muted); font-size: 0.9rem; line-height: 1.45;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.guide-card-date { color: var(--faint); font-size: 0.8rem; }
+
+/* The first guide: a large picture with its text in a card over it. */
+.guide-card.is-featured { grid-column: 1 / -1; }
+.guide-card.is-featured .guide-card-link { display: grid; grid-template-columns: 18rem minmax(0, 1fr); gap: 0; align-items: center; }
+.guide-card.is-featured .guide-card-img { grid-column: 2; grid-row: 1; aspect-ratio: 16 / 8; border-radius: 16px; }
+.guide-card.is-featured .guide-card-text {
+  grid-column: 1 / span 2; grid-row: 1; width: 21rem; z-index: 1;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+  padding: 1.25rem 1.4rem; box-shadow: 0 6px 24px rgba(31, 47, 42, 0.12);
+}
+.guide-card.is-featured .guide-card-title { font-size: 1.45rem; }
+.guides-photo-note { font-size: 0.8rem; margin-top: 2rem; }
+
+@media (max-width: 1000px) {
+  .guide-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .guides-layout { display: block; }
+  .guides-aside { position: static; margin-bottom: 1.5rem; }
+  .guides-filter { flex-direction: row; flex-wrap: wrap; gap: 0.4rem; }
+  .guides-filter button { border: 1px solid var(--border-strong); border-radius: 999px; padding: 0.25rem 0.75rem; }
+  .guide-cards { grid-template-columns: minmax(0, 1fr); }
+  .guide-card.is-featured .guide-card-link { display: flex; }
+  .guide-card.is-featured .guide-card-text { width: auto; box-shadow: none; border: 0; padding: 0; }
+  .guide-card.is-featured .guide-card-img { aspect-ratio: 4 / 3; }
+}

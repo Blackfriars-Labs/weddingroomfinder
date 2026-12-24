@@ -912,7 +912,18 @@ def test_guide_pages_list_dated_fees_from_the_data(
         assert page.count('class="num strong"') == page.count('class="cell-valid"')
     cheapest = (out_dir / "guides" / GUIDES[0].slug / "index.html").read_text(encoding="utf-8")
     assert "council page" in cheapest and "£" in cheapest
-    assert 'href="./guides/"' in (out_dir / "index.html").read_text(encoding="utf-8")
+    home = (out_dir / "index.html").read_text(encoding="utf-8")
+    assert 'href="./guides/"' in home and ">Guides</a>" in home  # in the header
+    # The Guides page: "how civil weddings work" first and large, then every
+    # guide as a card filed under a topic.
+    assert index.count('<li class="guide-card') == len(GUIDES) + 1
+    assert (
+        '<li class="guide-card is-featured" data-topic="How it works" data-region="london">'
+        in index
+    )
+    assert 'href="../guide/"' in index
+    assert 'data-topic="Weekend weddings"' in index and "static/guides.js" in index
+    assert 'data-filter="region"' not in index  # one region: no region filter
 
 
 def test_guides_leave_out_fees_not_valid_on_the_day_or_without_hire() -> None:
