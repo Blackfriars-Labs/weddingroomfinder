@@ -2256,6 +2256,28 @@
       "resized_to": null
     },
     {
+      "room_id": "gwynedd-room-dolgellau-ceremonies-room",
+      "source_url": "https://weddingroomfinder.co.uk/about/#gwynedd-room-dolgellau-ceremonies-room-picture",
+      "file": "gwynedd-room-dolgellau-ceremonies-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "fee57266247113623c4425b3ffd2650704ef9ad2361dfe5267d0f27092e90064",
+      "bytes": 853321,
+      "fetched_at": "2026-12-24T20:04:05.765217Z",
+      "note": "AI-generated picture supplied by the project owner, made from a street-level view of the building with people removed.",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "gwynedd-room-pwllheli-ceremonies-room",
+      "source_url": "https://weddingroomfinder.co.uk/about/#gwynedd-room-pwllheli-ceremonies-room-picture",
+      "file": "gwynedd-room-pwllheli-ceremonies-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "456d25c6dc4b267183e7db03c9f272164bf600250d20c5654845caefc7d82b3e",
+      "bytes": 660818,
+      "fetched_at": "2026-12-24T20:04:11.248353Z",
+      "note": "AI-generated picture supplied by the project owner, made from a street-level view of the building with people removed.",
+      "resized_to": 1600
+    },
+    {
       "room_id": "gwynedd-room-the-chairman-s-room",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Council_Offices%2C_Caernarfon_-_geograph.org.uk_-_807039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "file": "gwynedd-room-the-chairman-s-room.jpg",
@@ -4863,6 +4885,17 @@
       "resized_to": null
     },
     {
+      "room_id": "somerset-room-bridgwater-registration-office",
+      "source_url": "https://weddingroomfinder.co.uk/about/#somerset-room-bridgwater-registration-office-picture",
+      "file": "somerset-room-bridgwater-registration-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "b984f32b1415fc58dfc49f20680210ca594c0cdb2ed3f42b2b102c8656fc5c00",
+      "bytes": 725566,
+      "fetched_at": "2026-12-24T20:04:09.449170Z",
+      "note": "AI-generated picture supplied by the project owner, made from a street-level view of the building with people removed.",
+      "resized_to": 1600
+    },
+    {
       "room_id": "somerset-room-taunton-register-office",
       "source_url": "https://weddingroomfinder.co.uk/about/#somerset-room-taunton-register-office-picture",
       "file": "somerset-room-taunton-register-office.jpg",
@@ -4872,6 +4905,17 @@
       "fetched_at": "2026-12-24T19:23:36.647670Z",
       "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
       "resized_to": null
+    },
+    {
+      "room_id": "somerset-room-williton-registration-office",
+      "source_url": "https://weddingroomfinder.co.uk/about/#somerset-room-williton-registration-office-picture",
+      "file": "somerset-room-williton-registration-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "3fbc8a6285b2f7f20110211d4b536b4195a26ad8528adb2e9cfe76f16d559811",
+      "bytes": 632847,
+      "fetched_at": "2026-12-24T20:04:07.602808Z",
+      "note": "AI-generated picture supplied by the project owner, made from a street-level view of the building with people removed.",
+      "resized_to": 1600
     },
     {
       "room_id": "south-lanarkshire-room-brandon-or-clyde-room",
@@ -5586,6 +5630,39 @@
       "bytes": 123264,
       "fetched_at": "2026-12-23T23:28:21.691578Z",
       "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "torfaen-room-large-ceremony-room",
+      "source_url": "https://weddingroomfinder.co.uk/about/#torfaen-room-large-ceremony-room-picture",
+      "file": "torfaen-room-large-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4f5d1249c74ef4a85e3f2829003cb1883ea15fc35cbde02cae42862a54f8a973",
+      "bytes": 75221,
+      "fetched_at": "2026-12-24T20:04:16.414036Z",
+      "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
+      "resized_to": null
+    },
+    {
+      "room_id": "torfaen-room-register-office",
+      "source_url": "https://weddingroomfinder.co.uk/about/#torfaen-room-register-office-picture",
+      "file": "torfaen-room-register-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4f5d1249c74ef4a85e3f2829003cb1883ea15fc35cbde02cae42862a54f8a973",
+      "bytes": 75221,
+      "fetched_at": "2026-12-24T20:04:12.963621Z",
+      "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
+      "resized_to": null
+    },
+    {
+      "room_id": "torfaen-room-small-ceremony-room",
+      "source_url": "https://weddingroomfinder.co.uk/about/#torfaen-room-small-ceremony-room-picture",
+      "file": "torfaen-room-small-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4f5d1249c74ef4a85e3f2829003cb1883ea15fc35cbde02cae42862a54f8a973",
+      "bytes": 75221,
+      "fetched_at": "2026-12-24T20:04:14.695851Z",
+      "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
       "resized_to": null
     },
     {
