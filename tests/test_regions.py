@@ -10,6 +10,7 @@ from londonrooms.regions import (
     NORTH,
     OTHER_AREA,
     REGIONS,
+    SCOTLAND,
     SOUTH_EAST,
     SOUTH_WEST,
     region_of_authority,
@@ -39,7 +40,9 @@ def test_regions_do_not_share_councils() -> None:
     assert not NORTH.authority_ids & SOUTH_EAST.authority_ids
     for other in (LONDON, MIDLANDS, NORTH, SOUTH_EAST):
         assert not other.authority_ids & SOUTH_WEST.authority_ids
-    assert set(REGIONS) == {"london", "midlands", "north", "south-east", "south-west"}
+    for other in (LONDON, MIDLANDS, NORTH, SOUTH_EAST, SOUTH_WEST):
+        assert not other.authority_ids & SCOTLAND.authority_ids
+    assert set(REGIONS) == {"london", "midlands", "north", "south-east", "south-west", "scotland"}
 
 
 def test_london_is_the_33_councils_and_the_default() -> None:
@@ -118,8 +121,8 @@ def test_a_council_filed_under_the_wrong_region_is_caught() -> None:
 
 
 def test_an_unknown_region_is_caught() -> None:
-    registry = Registry([*_london(), _council("glasgow", "scotland")])
-    assert registry.coverage_problems() == ["glasgow: unknown region scotland"]
+    registry = Registry([*_london(), _council("belfast", "northern-ireland")])
+    assert registry.coverage_problems() == ["belfast: unknown region northern-ireland"]
 
 
 def test_london_must_stay_complete_even_when_another_region_is_present() -> None:
@@ -193,3 +196,10 @@ def test_regions_with_files_lists_each_region_once_in_order(tmp_path):
 
 def test_regions_with_files_is_empty_for_an_empty_folder(tmp_path):
     assert regions_with_files(tmp_path) == []
+
+
+def test_scotland_is_its_32_council_areas() -> None:
+    assert len(SCOTLAND.authority_ids) == 32
+    assert {"edinburgh", "glasgow", "highland", "na-h-eileanan-siar"} < SCOTLAND.authority_ids
+    assert region_of_authority("shetland-islands") is SCOTLAND
+    assert SCOTLAND.name == "Scotland"

@@ -104,6 +104,7 @@ _MAP_SHAPE = {
     "north": "north",
     "south-east": "south-east",
     "south-west": "south-west",
+    "scotland": "scotland",
 }
 
 
