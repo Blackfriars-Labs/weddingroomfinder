@@ -1,6 +1,6 @@
 {
   "authority_id": "falkirk",
-  "extracted_at": "2026-12-24T09:44:12.961806+00:00",
+  "extracted_at": "2026-12-24T10:52:00.160162+00:00",
   "model": "claude-sonnet-5-5",
   "usage": {
     "input_tokens": 0,
@@ -52,7 +52,7 @@
       "capacity_total": 4,
       "capacity_source_snippet": "These ceremonies are limited to the couple and 2 witnesses only.",
       "capacity_includes": "the couple and 2 witnesses",
-      "image_url": null,
+      "image_url": "https://fcwebsites.blob.core.windows.net/www/media/a1f4955e-e218-455f-8074-09bd2f23c68c/The%20Study.jpg",
       "is_simple_ceremony_room": true,
       "step_free_access": null,
       "music_allowed": null,
@@ -87,7 +87,7 @@
       "capacity_total": 34,
       "capacity_source_snippet": "Larger ceremonies can be held in The Queen's Room and include the couple and up to 32 guests.",
       "capacity_includes": "the couple and up to 32 guests",
-      "image_url": null,
+      "image_url": "https://fcwebsites.blob.core.windows.net/www/media/faa22d5a-5907-42d5-8766-67e154603732/The%20Queen%E2%80%99s%20Room.jpg",
       "is_simple_ceremony_room": null,
       "step_free_access": null,
       "music_allowed": null,
@@ -268,10 +268,6 @@
     }
   ],
   "warnings": [
-    "falkirk-room-the-study: image_url was not found among this page's <img> URLs; dropped",
-    "falkirk-room-the-queen-s-room: image_url was not found among this page's <img> URLs; dropped",
-    "falkirk-room-the-study: image_url was not found among this page's <img> URLs; dropped",
-    "falkirk-room-the-queen-s-room: image_url was not found among this page's <img> URLs; dropped",
     "fee 'Monday Ceremonies' for 'The Study': page states no validity date; recorded as valid from today's date (2026-12-24)",
     "fee 'Friday Ceremonies' for 'The Queen's Room': page states no validity date; recorded as valid from today's date (2026-12-24)",
     "fee 'Saturday or Sunday Ceremonies' for 'The Queen's Room': page states no validity date; recorded as valid from today's date (2026-12-24)",

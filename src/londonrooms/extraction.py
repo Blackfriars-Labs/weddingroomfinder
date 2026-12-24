@@ -25,7 +25,7 @@ from datetime import UTC, date, datetime
 from decimal import Decimal
 from pathlib import Path
 from typing import TYPE_CHECKING, Annotated, Any, Protocol
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, ValidationError
@@ -856,7 +856,10 @@ def _verify(
 
 
 def _normalise_image_url(value: str) -> str:
-    return value.rstrip("/")
+    # A validated room URL is percent-encoded (a space becomes "%20", a curly
+    # apostrophe "%E2%80%99") while the page's <img> URLs are kept as written,
+    # so compare both decoded.
+    return unquote(value).rstrip("/")
 
 
 def _verify_image_url(room: Room, document: PageDocument, warnings: list[str]) -> Room:
