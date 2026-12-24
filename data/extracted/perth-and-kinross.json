@@ -1,0 +1,789 @@
+{
+  "authority_id": "perth-and-kinross",
+  "extracted_at": "2026-12-24T10:18:58.440843+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "fees_page",
+      "url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "final_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "fetched_at": "2026-12-24T10:04:59.099253+00:00",
+      "relative_path": "perth-and-kinross/2026-12-24/fees_page-article-15029-marriage-and-civil-partnership-fees-c4e6a0b9.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ec87b49b5dd7bf9dce80986c3901a602b7d61821656f85e0af3da8df0332cb1d"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships",
+      "final_url": "https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships",
+      "fetched_at": "2026-12-24T10:05:17.478427+00:00",
+      "relative_path": "perth-and-kinross/2026-12-24/info_page-article-15030-venues-for-marriages-and-civil-partnerships-3946de6e.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "60e7e5eaa0a311e8221ca3641905bfd7e49951dd2929a48c43c7b7f850e9bc05"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 6 guests)\t£155.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-meeting-room",
+      "authority_id": "perth-and-kinross",
+      "room_name": "Civic Meeting Room",
+      "building_name": "2 High Street, Perth",
+      "address": "2 High Street, Perth",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 6,
+      "capacity_source_snippet": "2 High Street, Perth - Civic Meeting Room\nAccommodates 6",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "First floor, with a lift."
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-lounge",
+      "authority_id": "perth-and-kinross",
+      "room_name": "Civic Lounge",
+      "building_name": "2 High Street, Perth",
+      "address": "2 High Street, Perth",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 30,
+      "capacity_source_snippet": "2 High Street, Perth - Civic Lounge\nAccommodates 30",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": true,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "First floor, with a lift."
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Civic Hall (up to 40 guests)\t£300.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-hall",
+      "authority_id": "perth-and-kinross",
+      "room_name": "Civic Hall",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Civic Hall (up to 40 guests)\t£300.00",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "authority_id": "perth-and-kinross",
+      "room_name": "Breadalbane Campus, Aberfeldy",
+      "building_name": "Breadalbane Campus",
+      "address": "Aberfeldy",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Breadalbane Campus, Aberfeldy\nAccommodates 40",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-46-leslie-street-blairgowrie",
+      "authority_id": "perth-and-kinross",
+      "room_name": "46 Leslie Street, Blairgowrie",
+      "building_name": "Blairgowrie registration office",
+      "address": "46 Leslie Street, Blairgowrie",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 20,
+      "capacity_source_snippet": "46 Leslie Street, Blairgowrie\nAccommodates 20",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": false,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Upstairs, with no lift."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Within normal office hours - Monday to Friday ... Registration Offices (up to 6 guests)\t£155.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-meeting-room-monday-to-friday-office-hours-up-to-6-guests-2c6f2e3b",
+      "room_id": "perth-and-kinross-room-civic-meeting-room",
+      "day_type": "Monday to Friday, office hours (up to 6 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Within normal office hours - Monday to Friday ... Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-lounge-monday-to-friday-office-hours-up-to-30-guests-8c687963",
+      "room_id": "perth-and-kinross-room-civic-lounge",
+      "day_type": "Monday to Friday, office hours (up to 30 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "135",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Within normal office hours - Monday to Friday ... Civic Hall (up to 40 guests)\t£300.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-hall-monday-to-friday-office-hours-up-to-40-guests-9a97f56a",
+      "room_id": "perth-and-kinross-room-civic-hall",
+      "day_type": "Monday to Friday, office hours (up to 40 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "200",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 6 guests)\t£155.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-breadalbane-campus-aberfeldy-monday-to-friday-office-hours-up-to-6-guests-009639ec",
+      "room_id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "day_type": "Monday to Friday, office hours (up to 6 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-breadalbane-campus-aberfeldy-monday-to-friday-office-hours-up-to-30-guests-7715fcb3",
+      "room_id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "day_type": "Monday to Friday, office hours (up to 30 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "135",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 6 guests)\t£155.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-46-leslie-street-blairgowrie-monday-to-friday-office-hours-up-to-6-guests-28a36826",
+      "room_id": "perth-and-kinross-room-46-leslie-street-blairgowrie",
+      "day_type": "Monday to Friday, office hours (up to 6 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration Offices (up to 30 guests)\t£235.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-46-leslie-street-blairgowrie-monday-to-friday-office-hours-up-to-30-guests-fb5f4067",
+      "room_id": "perth-and-kinross-room-46-leslie-street-blairgowrie",
+      "day_type": "Monday to Friday, office hours (up to 30 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "135",
+      "time_band": "9.30am to 11.30am and 2.30pm to 3.30pm",
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-meeting-room-monday-to-friday-outwith-office-hours-572da6de",
+      "room_id": "perth-and-kinross-room-civic-meeting-room",
+      "day_type": "Monday to Friday, outwith office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues ... Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-meeting-room-saturday-and-sunday-3a65e5b8",
+      "room_id": "perth-and-kinross-room-civic-meeting-room",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-lounge-monday-to-friday-outwith-office-hours-2b4372ae",
+      "room_id": "perth-and-kinross-room-civic-lounge",
+      "day_type": "Monday to Friday, outwith office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues ... Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-lounge-saturday-and-sunday-3a9a1fdf",
+      "room_id": "perth-and-kinross-room-civic-lounge",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-hall-monday-to-friday-outwith-office-hours-90556c4d",
+      "room_id": "perth-and-kinross-room-civic-hall",
+      "day_type": "Monday to Friday, outwith office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues ... Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-civic-hall-saturday-and-sunday-229dd0b6",
+      "room_id": "perth-and-kinross-room-civic-hall",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-breadalbane-campus-aberfeldy-monday-to-friday-outwith-office-hours-e2ede354",
+      "room_id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "day_type": "Monday to Friday, outwith office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues ... Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-breadalbane-campus-aberfeldy-saturday-and-sunday-8e14a044",
+      "room_id": "perth-and-kinross-room-breadalbane-campus-aberfeldy",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-46-leslie-street-blairgowrie-monday-to-friday-outwith-office-hours-98c82593",
+      "room_id": "perth-and-kinross-room-46-leslie-street-blairgowrie",
+      "day_type": "Monday to Friday, outwith office hours",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues ... Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-room-46-leslie-street-blairgowrie-saturday-and-sunday-a158eb94",
+      "room_id": "perth-and-kinross-room-46-leslie-street-blairgowrie",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "For advance bookings prior to the 3 month notice period, a non-refundable deposit of £50 is payable, please contact the office to make payment. ... In the event of a cancellation, £90 notice fees are non-refundable.",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-booking-terms",
+      "authority_id": "perth-and-kinross",
+      "deposit_gbp_or_pct": "£50 non-refundable deposit for bookings made before the 3 month notice period",
+      "balance_due_rule": "full payment or balance when you submit your marriage notice forms",
+      "amendment_fee_gbp": null,
+      "cancellation_rules": "In the event of a cancellation, £90 notice fees are non-refundable.",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Registration offices outwith office hours and other venues\nDay\tFees from 1 April 2026\nMonday to Friday\t£395.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-approved-venue-monday-to-friday-ae4be49e",
+      "authority_id": "perth-and-kinross",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "295",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.pkc.gov.uk/article/15029/Marriage-and-civil-partnership-fees",
+      "source_snippet": "Saturday and Sunday\t£420.00",
+      "fetched_at": "2026-12-24T10:04:59.099253Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "perth-and-kinross-approved-venue-saturday-and-sunday-6d4c0570",
+      "authority_id": "perth-and-kinross",
+      "day_type": "Saturday and Sunday",
+      "day_type_normalised": [
+        "saturday",
+        "sunday"
+      ],
+      "amount_gbp": "320",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "Fees from 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "skipped https://www.pkc.gov.uk/article/20900/Marriages: bot protection",
+    "room 'Civic Meeting Room' enriched with fields from https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships",
+    "room 'Civic Lounge' enriched with fields from https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships",
+    "room 'Breadalbane Campus, Aberfeldy' enriched with fields from https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships",
+    "room '46 Leslie Street, Blairgowrie' enriched with fields from https://www.pkc.gov.uk/article/15030/Venues-for-marriages-and-civil-partnerships"
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "authority_id": "glasgow",
+  "extracted_at": "2026-12-24T10:18:58.440843+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 4,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "final_url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "fetched_at": "2026-12-24T10:02:26.677621+00:00",
+      "relative_path": "glasgow/2026-12-24/registration_service-article-1021-civil-marriage-and-civil-partnership-ceremonies-b2b50f03.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "68c7256e84b9c6a1ef94d1df348c065673163778a294d6415b3d3aeaba5a4485"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "final_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "fetched_at": "2026-12-24T10:03:34.924214+00:00",
+      "relative_path": "glasgow/2026-12-24/fees_page-media-18844-civil-ceremony-fees-23-montrose-st-pdf-civil-cer-8df24b21.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "0d33f35e3f023df32fa0f0ee8e11206d57ef3770157b04cec1e0979c6b574bd9"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "final_url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "fetched_at": "2026-12-24T10:03:35.836390+00:00",
+      "relative_path": "glasgow/2026-12-24/fees_page-media-18845-civil-ceremony-fees-the-city-chambers-pdf-city-c-c07bcd57.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b6e51926f8ff0212236b3b400210e0020326ddb81fb33b668e10a3140fd6ad01"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf",
+      "final_url": "https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf",
+      "fetched_at": "2026-12-24T10:03:36.954818+00:00",
+      "relative_path": "glasgow/2026-12-24/fees_page-media-18846-civil-ceremony-fees-outside-venues-pdf-civil-mar-390cbd21.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "9d7752d452a49a39ddadd48ae25bdfa5290db1055ae7d832db317869e6c5cb15"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "source_snippet": "ceremony rooms we have available at 23 Montrose Street - The Kelvin Room (up to 33 guests/35 including the couple)",
+      "fetched_at": "2026-12-24T10:02:26.677621Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-kelvin-room",
+      "authority_id": "glasgow",
+      "room_name": "Kelvin Room",
+      "building_name": "23 Montrose Street",
+      "address": "23 Montrose Street, Glasgow",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 35,
+      "capacity_source_snippet": "The Kelvin Room (up to 33 guests/35 including the couple)",
+      "capacity_includes": "33 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "source_snippet": "the Clyde Room (up to 15 guests/17 including the couple)",
+      "fetched_at": "2026-12-24T10:02:26.677621Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-clyde-room",
+      "authority_id": "glasgow",
+      "room_name": "Clyde Room",
+      "building_name": "23 Montrose Street",
+      "address": "23 Montrose Street, Glasgow",
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 17,
+      "capacity_source_snippet": "the Clyde Room (up to 15 guests/17 including the couple)",
+      "capacity_includes": "15 guests plus the couple",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "source_snippet": "the Suites available in the City Chambers - the Satinwood Suite (up to 100 people)",
+      "fetched_at": "2026-12-24T10:02:26.677621Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-satinwood-suite",
+      "authority_id": "glasgow",
+      "room_name": "Satinwood Suite",
+      "building_name": "City Chambers",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 100,
+      "capacity_source_snippet": "the Satinwood Suite (up to 100 people)",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/article/1021/Civil-Marriage-and-Civil-Partnership-Ceremonies-in-Glasgow",
+      "source_snippet": "the Banqueting Hall (up to 350 people)",
+      "fetched_at": "2026-12-24T10:02:26.677621Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-banqueting-hall",
+      "authority_id": "glasgow",
+      "room_name": "Banqueting Hall",
+      "building_name": "City Chambers",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 350,
+      "capacity_source_snippet": "the Banqueting Hall (up to 350 people)",
+      "capacity_includes": "max capacity",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "City Chambers ceremonies are on Saturdays, Sundays and public holidays only, bookable up to one year ahead."
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "1\tMon-Fri\tMontrose Street\t(4 Only) *Only bookable within three months upon receipt of marriage/civil partnership notices, subject to availability*",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-montrose-street-ceremony-for-four",
+      "authority_id": "glasgow",
+      "room_name": "Montrose Street ceremony for four",
+      "building_name": "23 Montrose Street",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 4,
+      "capacity_source_snippet": "Montrose Street\t(4 Only)",
+      "capacity_includes": "couple and 2 witnesses",
+      "image_url": null,
+      "is_simple_ceremony_room": true,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "Only bookable within three months, once marriage or civil partnership notices are in."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "1\tMon-Fri\tMontrose Street\t(4 Only) *Only bookable within three months upon receipt of marriage/civil partnership notices, subject to availability*\t£90\t£55\t£10\t---\t---\t£155",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-montrose-street-ceremony-for-four-mon-fri-e7457fe4",
+      "room_id": "glasgow-room-montrose-street-ceremony-for-four",
+      "day_type": "Mon-Fri",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "55",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "2\tMon-Fri\tMontrose Street\tClyde (17 Max)\t£90\t£55\t£10\t£107\t---\t£262",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-clyde-room-mon-fri-0554745c",
+      "room_id": "glasgow-room-clyde-room",
+      "day_type": "Mon-Fri",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "162",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "3\tSaturday\tMontrose Street\tClyde (17 Max)\t£90\t£55\t£10\t£107\t£169\t£431",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-clyde-room-saturday-407d8bdc",
+      "room_id": "glasgow-room-clyde-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "331",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "4\tMon-Fri\tMontrose Street\tKelvin (35 Max)\t£90\t£55\t£10\t£163\t---\t£318",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-kelvin-room-mon-fri-373cf988",
+      "room_id": "glasgow-room-kelvin-room",
+      "day_type": "Mon-Fri",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "218",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "5\tSaturday\tMontrose Street\tKelvin (35 Max)\t£90\t£55\t£10\t£163\t£169\t£487",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-kelvin-room-saturday-79264e3a",
+      "room_id": "glasgow-room-kelvin-room",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "387",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "source_snippet": "Saturday Satinwood Suite (Up to 100 guests)\t£481\t£605\t£155\t£1,241",
+      "fetched_at": "2026-12-24T10:03:35.836390Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-satinwood-suite-saturday-9195e09f",
+      "room_id": "glasgow-room-satinwood-suite",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1141",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); registrar's fee £481 and venue fee £605",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "source_snippet": "Saturday Banqueting Hall (Up to 350 guests)\t£481\t£1,100\t£155\t£1,736",
+      "fetched_at": "2026-12-24T10:03:35.836390Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-banqueting-hall-saturday-da490083",
+      "room_id": "glasgow-room-banqueting-hall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1636",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); registrar's fee £481 and venue fee £1,100",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "source_snippet": "Sunday & Public Holiday Satinwood Suite (Up to 100 guests)\t£481\t£880\t£155\t£1,516",
+      "fetched_at": "2026-12-24T10:03:35.836390Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-satinwood-suite-sunday-public-holiday-070e6e7e",
+      "room_id": "glasgow-room-satinwood-suite",
+      "day_type": "Sunday & Public Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1416",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); registrar's fee £481 and venue fee £880",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf",
+      "source_snippet": "Sunday & Public Holiday Banqueting Hall (Up to 350 guests)\t£481\t£1,320\t£155\t£1,956",
+      "fetched_at": "2026-12-24T10:03:35.836390Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-room-banqueting-hall-sunday-public-holiday-be471543",
+      "room_id": "glasgow-room-banqueting-hall",
+      "day_type": "Sunday & Public Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "1856",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone); registrar's fee £481 and venue fee £1,320",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "booking_terms": [
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18844/Civil-Ceremony-Fees-23-Montrose-St/pdf/Civil_Ceremony_Current_Fees__From_1_April_2026_.pdf",
+      "source_snippet": "Administration Fee for changes made to original date: £45 ... Please note that the Accommodation and Saturday Fees are payable at the time of booking and are NON-REFUNDABLE & NON-TRANSFERABLE TO FORM PART OF ANY OTHER FEE",
+      "fetched_at": "2026-12-24T10:03:34.924214Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-booking-terms",
+      "authority_id": "glasgow",
+      "deposit_gbp_or_pct": null,
+      "balance_due_rule": null,
+      "amendment_fee_gbp": "45",
+      "cancellation_rules": "Accommodation and Saturday fees are payable at the time of booking and are non-refundable and non-transferable.",
+      "discount_schemes": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf",
+      "source_snippet": "Monday to Friday\t£294\t£155\t£449",
+      "fetched_at": "2026-12-24T10:03:36.954818Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-approved-venue-monday-to-friday-876c6f02",
+      "authority_id": "glasgow",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "349",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf",
+      "source_snippet": "Saturday\t£384\t£155\t£539",
+      "fetched_at": "2026-12-24T10:03:36.954818Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-approved-venue-saturday-fd962b02",
+      "authority_id": "glasgow",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "439",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf",
+      "source_snippet": "Sunday and Public Holidays\t£475\t£155\t£630",
+      "fetched_at": "2026-12-24T10:03:36.954818Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "glasgow-approved-venue-sunday-and-public-holidays-2f2fc371",
+      "authority_id": "glasgow",
+      "day_type": "Sunday and Public Holidays",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "530",
+      "time_band": null,
+      "includes": "page total includes the statutory fees; the £100 notices and certificate taken off (ceremony fee alone)",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-04-01",
+      "valid_to": null,
+      "validity_text": "From 1 April 2026",
+      "validity_basis": "stated_date"
+    }
+  ],
+  "warnings": [
+    "duplicate booking terms from https://www.glasgow.gov.uk/media/18845/Civil-Ceremony-Fees-The-City-Chambers/pdf/City_Chambers_Ceremonies_Sat_Sun__Public_Holidays_only__From_1_April_2026.pdf; kept the existing record",
+    "duplicate booking terms from https://www.glasgow.gov.uk/media/18846/Civil-Ceremony-Fees-Outside-Venues/pdf/Civil_Marriage_and_Partnership_Fees_for_Outside_Venues__From_1_April_2026_.pdf; kept the existing record"
+  ]
+}
