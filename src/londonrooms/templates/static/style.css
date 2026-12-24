@@ -2209,3 +2209,15 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
   .guide-card.is-featured .guide-card-text { width: auto; box-shadow: none; border: 0; padding: 0; }
   .guide-card.is-featured .guide-card-img { aspect-ratio: 4 / 3; }
 }
+
+/* Room page: "Where it is" map. */
+.location-map {
+  height: clamp(280px, 45vh, 420px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.location-map .leaflet-tile-pane { filter: grayscale(0.75) brightness(1.06) contrast(0.92); }
+.location-map .fee-pin { cursor: default; }
+.location-map-links { margin: 0.6rem 0 0; font-size: 0.9rem; }
