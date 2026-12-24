@@ -60,9 +60,11 @@ from londonrooms.fee_notes import FeeNote, approved_fee_notes
 from londonrooms.fee_view import (
     ALL_DAYS,
     TABLE_COLUMNS,
+    DaylessPrice,
     FeeOption,
     OpenDays,
     TableCell,
+    dayless_price,
     fee_options,
     money,
     open_days,
@@ -282,6 +284,8 @@ class IndexRow:
     options: list[FeeOption] = field(default_factory=list)
     #: The four day-column cells (Mon–Thu, Fri, Sat, Sun / bank holiday).
     cells: list[TableCell] = field(default_factory=list)
+    #: The cheapest fee that names no day, for rooms with no day prices.
+    dayless: DaylessPrice | None = None
     #: Map pin, only when a postcode is known *and* geocoded; never guessed.
     postcode: str | None = None
     lat: float | None = None
@@ -332,7 +336,14 @@ class IndexRow:
         """The cheapest price in the table cells, for cards: "from £X"."""
         priced = [cell for cell in self.cells if cell.amount is not None]
         if not priced:
-            return None
+            if self.dayless is None:
+                return None
+            return PriceFrom(
+                amount=self.dayless.amount,
+                several=self.dayless.several,
+                excludes_hire=self.dayless.excludes_hire,
+                stale=self.dayless.stale,
+            )
         amounts = {cell.amount for cell in priced}
         lowest = min(amounts)  # type: ignore[type-var]
         return PriceFrom(
@@ -779,6 +790,7 @@ def _build_index_rows(
                     open=days,
                     options=options,
                     cells=cells,
+                    dayless=dayless_price(fees, today),
                     postcode=located.postcode if located else None,
                     lat=point.lat if point else None,
                     lng=point.lng if point else None,
