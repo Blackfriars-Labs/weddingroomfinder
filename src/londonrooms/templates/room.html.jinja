@@ -76,6 +76,9 @@
         </td></tr>
         {% endif %}
         {% if r.capacity_total is not none %}<tr><th scope="row">Capacity</th><td>{{ r.capacity_total }}{% if r.capacity_includes %} ({{ r.capacity_includes }}){% endif %}</td></tr>{% endif %}
+        {# The same cheapest price the room cards show; the full table is under Fees. #}
+        {% set pf = row.price_from %}
+        {% if pf %}<tr><th scope="row">Price</th><td>{% if pf.several %}from {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} + venue hire{% endif %}{% if pf.stale %} (last published){% endif %}{% if room.fees %} <a class="source-mini" href="#fees">all fees</a>{% endif %}</td></tr>{% endif %}
         {% if r.bookable_days or row.open.unclear %}
         <tr><th scope="row">Days</th><td>
           {% if r.bookable_days %}{{ r.bookable_days | join(", ") }}{% endif %}
@@ -144,7 +147,7 @@
 </section>
 
 {% if room.fees %}
-<section class="section">
+<section class="section" id="fees">
   <h2>Fees</h2>
   {# A detail that is the same on every row is said once above the table, not repeated per row. #}
   {% set today = site.generated_at.date() %}
