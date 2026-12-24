@@ -155,11 +155,6 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
         "view_box": outlines["view_box"],
         "shapes": shapes,
         "ring": next((_ring(item["d"]) for item in shapes if item["state"] == "current"), None),
-        "others": [
-            {"name": one.name.removeprefix("the "), "href": _region_home(one, prefix)}
-            for one in built
-            if one is not current
-        ],
     }
 
 

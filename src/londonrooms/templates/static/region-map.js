@@ -1,20 +1,23 @@
 (function () {
   "use strict";
 
-  // The UK region map on a region's home page: while the pointer is over a
-  // region, "Go to:" names it (a link for regions on the site); moving off
-  // the map brings back the list of the site's other regions.
+  // The UK region map on a region's home page: while the pointer is over
+  // another region, "Go to:" names it (a link for regions on the site);
+  // over the page's own region or off the map, only "You're looking at"
+  // shows.
   var map = document.querySelector(".uk-map");
+  var line = document.querySelector(".region-go-line");
   var slot = document.querySelector(".region-go");
-  if (!map || !slot) return;
-  var original = Array.prototype.slice.call(slot.childNodes);
+  if (!map || !line || !slot) return;
 
   function restore() {
-    slot.replaceChildren.apply(slot, original);
+    line.hidden = true;
+    slot.replaceChildren();
   }
 
   function show(path) {
     if (path.classList.contains("is-current")) return restore();
+    line.hidden = false;
     var name = path.getAttribute("data-name");
     var href = path.getAttribute("data-href");
     if (href) {
