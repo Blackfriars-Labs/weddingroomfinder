@@ -19,6 +19,7 @@ from londonrooms.photos import (
     PhotoStore,
     approve_photo_sources,
     fetch_photos,
+    import_photo,
     load_photo_sources,
     with_photo_sources,
     write_photo_sources,
@@ -223,3 +224,28 @@ def test_shrinking_saved_photos_keeps_the_original_fingerprint(tmp_path: Path) -
     assert (entry.sha256, entry.bytes) == ("abc", 123)
     assert not (tmp_path / "r.png").exists() and after < before
     assert shrink_saved_photos(store) == []  # already done
+
+
+def test_a_picture_from_a_document_is_saved_under_the_documents_address(
+    room: Room, tmp_path: Path
+) -> None:
+    pdf = "https://council.example/brochure.pdf#page=3"
+    store = PhotoStore(directory=tmp_path)
+    entry = import_photo(
+        _with_image(room, pdf), _png(SMALL), store, note="From page 3 of the brochure.", now=NOW
+    )
+    assert entry.source_url == pdf and entry.note == "From page 3 of the brochure."
+    assert store.local_files([_with_image(room, pdf)]) == {room.id: entry.file}
+
+
+def test_a_picture_is_only_imported_for_a_room_with_an_approved_source(
+    room: Room, tmp_path: Path
+) -> None:
+    store = PhotoStore(directory=tmp_path)
+    with pytest.raises(PhotoError):
+        import_photo(room.model_copy(update={"image_url": None}), _png(SMALL), store, note="x")
+    with pytest.raises(PhotoError):
+        import_photo(
+            _with_image(room, "https://council.example/a.pdf"), b"not a picture", store, note="x"
+        )
+    assert store.entries == {}

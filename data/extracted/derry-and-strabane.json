@@ -1,0 +1,398 @@
+{
+  "authority_id": "derry-and-strabane",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 2,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/civil-marriage-or-civil-partnership",
+      "final_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/civil-marriage-or-civil-partnership",
+      "fetched_at": "2026-12-24T11:57:48.681493+00:00",
+      "relative_path": "derry-and-strabane/2026-12-24/registration_service-services-district-registration-service-marriage-services-civ-156ec035.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "ff34bc04cf3cf0b81dd64bd89628d48bcd0838aa0f4951df68db8faa1f4c07dc"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "final_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "fetched_at": "2026-12-24T11:57:50.874057+00:00",
+      "relative_path": "derry-and-strabane/2026-12-24/fees_page-services-district-registration-service-marriage-services-fee-476279cb.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e22cf3f11bf90c966c61b98adb9504248de8dbd053d9237493e4aab67e7936df"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Civil Marriage & Civil Partnership Fees at The Guildhall & at an Approved Venue",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-the-guildhall",
+      "authority_id": "derry-and-strabane",
+      "room_name": "The Guildhall",
+      "building_name": "The Guildhall, Derry",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Civil Marriage & Civil Partnership Fees at Strabane Regsitry Office",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-strabane-registry-office",
+      "authority_id": "derry-and-strabane",
+      "room_name": "Strabane Registry Office",
+      "building_name": "Strabane Registry Office",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 40,
+      "capacity_source_snippet": "Monday ~ Friday: £163.00 (with up to 40 guests)",
+      "capacity_includes": "guests",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Monday ~ Friday: £193.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-the-guildhall-monday-friday-e7a87778",
+      "room_id": "derry-and-strabane-room-the-guildhall",
+      "day_type": "Monday ~ Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "193",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Saturday: £313.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-the-guildhall-saturday-a1ccd320",
+      "room_id": "derry-and-strabane-room-the-guildhall",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "313",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Sunday & Bank Holiday: £364.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-the-guildhall-sunday-bank-holiday-cfb48b49",
+      "room_id": "derry-and-strabane-room-the-guildhall",
+      "day_type": "Sunday & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "364",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at Strabane Regsitry Office Monday ~ Friday (with no guests): £88.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-strabane-registry-office-monday-friday-with-no-guests-0edc9375",
+      "room_id": "derry-and-strabane-room-strabane-registry-office",
+      "day_type": "Monday ~ Friday (with no guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "88",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at Strabane Regsitry Office Monday ~ Friday (with up to 40 guests): £163.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-strabane-registry-office-monday-friday-with-up-to-40-guests-dca99839",
+      "room_id": "derry-and-strabane-room-strabane-registry-office",
+      "day_type": "Monday ~ Friday (with up to 40 guests)",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "163",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at Strabane Regsitry Office Saturday: £313.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-strabane-registry-office-saturday-4884cb7f",
+      "room_id": "derry-and-strabane-room-strabane-registry-office",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "313",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at Strabane Regsitry Office Sunday & Bank Holiday: £364.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-room-strabane-registry-office-sunday-bank-holiday-8e992f64",
+      "room_id": "derry-and-strabane-room-strabane-registry-office",
+      "day_type": "Sunday & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "364",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Monday ~ Friday: £193.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-approved-venue-monday-friday-6bacde25",
+      "authority_id": "derry-and-strabane",
+      "day_type": "Monday ~ Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "193",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Saturday: £313.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-approved-venue-saturday-03e9a432",
+      "authority_id": "derry-and-strabane",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "313",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.derrystrabane.com/services/district-registration-service/marriage-services/fees",
+      "source_snippet": "Fees at The Guildhall & at an Approved Venue Sunday & Bank Holiday: £364.00",
+      "fetched_at": "2026-12-24T11:57:50.874057Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "derry-and-strabane-approved-venue-sunday-bank-holiday-65325639",
+      "authority_id": "derry-and-strabane",
+      "day_type": "Sunday & Bank Holiday",
+      "day_type_normalised": [
+        "sunday",
+        "bank_holiday"
+      ],
+      "amount_gbp": "364",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday ~ Friday' for 'The Guildhall': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday' for 'The Guildhall': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Sunday & Bank Holiday' for 'The Guildhall': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday ~ Friday (with no guests)' for 'Strabane Registry Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Monday ~ Friday (with up to 40 guests)' for 'Strabane Registry Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday' for 'Strabane Registry Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Sunday & Bank Holiday' for 'Strabane Registry Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday ~ Friday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Sunday & Bank Holiday': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

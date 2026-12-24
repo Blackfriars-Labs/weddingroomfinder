@@ -41,6 +41,13 @@ from londonrooms.constants import (
     GOV_UK_PLAN_CEREMONY_URL,
     GUIDE_CHECKED_ON,
     MYGOV_GETTING_MARRIED_URL,
+    NI_GUIDE_CHECKED_ON,
+    NIDIRECT_CIVIL_CEREMONY_URL,
+    NIDIRECT_CIVIL_PARTNERSHIP_URL,
+    NIDIRECT_GIVE_NOTICE_URL,
+    NIDIRECT_IMMIGRATION_URL,
+    NIDIRECT_MARRIAGE_GUIDANCE_URL,
+    NIDIRECT_RELIGIOUS_URL,
     NRS_ARRANGEMENTS_URL,
     NRS_FEES_DOCUMENTS_URL,
     NRS_NON_UK_URL,
@@ -111,6 +118,7 @@ _MAP_SHAPE = {
     "south-east": "south-east",
     "south-west": "south-west",
     "scotland": "scotland",
+    "northern-ireland": "northern-ireland",
 }
 
 
@@ -953,6 +961,13 @@ def _environment() -> Environment:
         nrs_non_uk_url=NRS_NON_UK_URL,
         mygov_getting_married_url=MYGOV_GETTING_MARRIED_URL,
         scotland_guide_checked_on=SCOTLAND_GUIDE_CHECKED_ON,
+        nidirect_civil_ceremony_url=NIDIRECT_CIVIL_CEREMONY_URL,
+        nidirect_give_notice_url=NIDIRECT_GIVE_NOTICE_URL,
+        nidirect_marriage_guidance_url=NIDIRECT_MARRIAGE_GUIDANCE_URL,
+        nidirect_civil_partnership_url=NIDIRECT_CIVIL_PARTNERSHIP_URL,
+        nidirect_immigration_url=NIDIRECT_IMMIGRATION_URL,
+        nidirect_religious_url=NIDIRECT_RELIGIOUS_URL,
+        ni_guide_checked_on=NI_GUIDE_CHECKED_ON,
         region=LONDON,
     )
     return env
@@ -1067,8 +1082,10 @@ def _render_council_pages(env: Environment, data: SiteData, out_dir: Path) -> No
 
 
 def _guide_template(region: Region) -> str:
-    """The beginner's guide for ``region``: Scotland has its own marriage law."""
-    return "guide_scotland.html.jinja" if region.id == "scotland" else "guide.html.jinja"
+    """The beginner's guide for ``region``: Scotland and Northern Ireland have
+    their own marriage law."""
+    own = {"scotland": "guide_scotland.html.jinja", "northern-ireland": "guide_ni.html.jinja"}
+    return own.get(region.id, "guide.html.jinja")
 
 
 def _render_guides(

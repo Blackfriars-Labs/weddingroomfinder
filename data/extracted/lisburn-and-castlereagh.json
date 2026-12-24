@@ -1,0 +1,202 @@
+{
+  "authority_id": "lisburn-and-castlereagh",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 3,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.lisburncastlereagh.gov.uk/w/civil-wedding-ceremonies",
+      "final_url": "https://www.lisburncastlereagh.gov.uk/w/civil-wedding-ceremonies",
+      "fetched_at": "2026-12-24T11:57:57.180604+00:00",
+      "relative_path": "lisburn-and-castlereagh/2026-12-24/registration_service-w-civil-wedding-ceremonies-eb55de64.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b786fee89cd39631a941c66963b281f6aeda0724db40b5b60df0aabba44d2db0"
+    },
+    {
+      "kind": "fees_page",
+      "url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "final_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "fetched_at": "2026-12-24T11:57:59.568113+00:00",
+      "relative_path": "lisburn-and-castlereagh/2026-12-24/fees_page-w-registration-fees-9a096d13.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e6aa8bedea922ec34c27239f66cfb1273a46221bffa54bdd776db7ba33cc2573"
+    },
+    {
+      "kind": "info_page",
+      "url": "https://www.lisburncastlereagh.gov.uk/w/ceremony-venues",
+      "final_url": "https://www.lisburncastlereagh.gov.uk/w/approved-venues",
+      "fetched_at": "2026-12-24T11:58:01.632278+00:00",
+      "relative_path": "lisburn-and-castlereagh/2026-12-24/info_page-w-ceremony-venues-d1c35a3d.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "e0329de7bc1dced17f565adcb0596b0f8c2d0712732ce62ad9b5c11b4efc2226"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "source_snippet": "Civil Wedding Fees to be married in Lisburn Registration Office ... Room hire - holds up to 70 people",
+      "fetched_at": "2026-12-24T11:57:59.568113Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lisburn-and-castlereagh-room-lisburn-registration-office",
+      "authority_id": "lisburn-and-castlereagh",
+      "room_name": "Lisburn Registration Office",
+      "building_name": "Lagan Valley Island",
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": 70,
+      "capacity_source_snippet": "Room hire - holds up to 70 people",
+      "capacity_includes": "people",
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "source_snippet": "Registrar's office fees Weekdays: Two notice fees (£22 each) £44; Ceremony £36; Room hire - holds up to 70 people £125; Registrar's attendance Free; TOTAL £205",
+      "fetched_at": "2026-12-24T11:57:59.568113Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-weekdays-07dd903a",
+      "room_id": "lisburn-and-castlereagh-room-lisburn-registration-office",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "161",
+      "time_band": null,
+      "includes": "ceremony £36, room hire £125, registrar's attendance free; page total £205 includes the two notice fees (£44), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "source_snippet": "Registrar's office fees Saturdays: Two notice fees (£22 each) £44; Ceremony £36; Room hire - holds up to 70 people £125; Registrar's attendance £126; TOTAL £331",
+      "fetched_at": "2026-12-24T11:57:59.568113Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lisburn-and-castlereagh-room-lisburn-registration-office-saturdays-b2845665",
+      "room_id": "lisburn-and-castlereagh-room-lisburn-registration-office",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "287",
+      "time_band": null,
+      "includes": "ceremony £36, room hire £125, registrar's attendance £126; page total £331 includes the two notice fees (£44), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "source_snippet": "Approved venue fees Weekdays: Two notice fees (£22 each) £44; Ceremony £36; Registrar's attendance £150; TOTAL £230",
+      "fetched_at": "2026-12-24T11:57:59.568113Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lisburn-and-castlereagh-approved-venue-weekdays-b8810dfd",
+      "authority_id": "lisburn-and-castlereagh",
+      "day_type": "Weekdays",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "186",
+      "time_band": null,
+      "includes": "ceremony £36, registrar's attendance £150; page total £230 includes the two notice fees (£44), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.lisburncastlereagh.gov.uk/w/registration-fees",
+      "source_snippet": "Approved venue fees Saturdays: Two notice fees (£22 each) £44; Ceremony £36; Registrar's attendance £260; TOTAL £340",
+      "fetched_at": "2026-12-24T11:57:59.568113Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "lisburn-and-castlereagh-approved-venue-saturdays-21ba0f9b",
+      "authority_id": "lisburn-and-castlereagh",
+      "day_type": "Saturdays",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "296",
+      "time_band": null,
+      "includes": "ceremony £36, registrar's attendance £260; page total £340 includes the two notice fees (£44), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Weekdays' for 'Lisburn Registration Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturdays' for 'Lisburn Registration Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Weekdays': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturdays': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

@@ -264,6 +264,62 @@ def fetch_photos(
     return report
 
 
+#: Pillow's format name -> the content type saved for an imported picture.
+_IMPORT_TYPES = {"JPEG": "image/jpeg", "PNG": "image/png", "WEBP": "image/webp", "GIF": "image/gif"}
+
+
+def import_photo(
+    room: Room,
+    content: bytes,
+    store: PhotoStore,
+    *,
+    note: str,
+    now: datetime | None = None,
+) -> PhotoEntry:
+    """Save a picture supplied by hand as ``room``'s local photo.
+
+    For a photo that has no address of its own, such as a picture inside a
+    council PDF: the room's approved photo source names the document, and the
+    saved copy is recorded under that address, with ``note`` saying how the
+    picture was taken from it. The room must already have that image_url (an
+    approved photo source), so nothing unreviewed reaches the site.
+    """
+    from io import BytesIO
+
+    from PIL import Image, UnidentifiedImageError
+
+    if room.image_url is None:
+        raise PhotoError(f"{room.id}: no approved photo source names this picture's document")
+    try:
+        with Image.open(BytesIO(content)) as image:
+            content_type = _IMPORT_TYPES.get(image.format or "")
+    except (UnidentifiedImageError, OSError) as exc:
+        raise PhotoError(f"{room.id}: not an image ({exc})") from exc
+    if content_type is None:
+        raise PhotoError(f"{room.id}: save the picture as JPEG or PNG first")
+    if len(content) > MAX_PHOTO_BYTES:
+        raise PhotoError(f"{room.id}: too large ({len(content):,} bytes)")
+    store.directory.mkdir(parents=True, exist_ok=True)
+    smaller = shrink_image(content)
+    file_name = f"{room.id}.{'jpg' if smaller is not None else IMAGE_EXTENSIONS[content_type]}"
+    for old in store.directory.glob(f"{room.id}.*"):
+        old.unlink()
+    (store.directory / file_name).write_bytes(smaller or content)
+    entry = PhotoEntry(
+        room_id=room.id,
+        source_url=str(room.image_url),
+        file=file_name,
+        content_type=content_type,
+        sha256=hashlib.sha256(content).hexdigest(),
+        bytes=len(content),
+        fetched_at=now or datetime.now(UTC),
+        note=note,
+        resized_to=STORE_MAX_SIDE if smaller is not None else None,
+    )
+    store.entries[room.id] = entry
+    return entry
+
+
 #: Saved photos are kept no larger than the biggest copy the site publishes
 #: (WEB_MAX_SIDE), as JPEG: a large download is shrunk before it is stored.
 STORE_MAX_SIDE = 1600

@@ -1,0 +1,116 @@
+{
+  "authority_id": "mid-and-east-antrim",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://www.midandeastantrim.gov.uk/article/1450/Marriages",
+      "final_url": "https://www.midandeastantrim.gov.uk/article/1450/Marriages",
+      "fetched_at": "2026-12-24T12:00:45.535345+00:00",
+      "relative_path": "mid-and-east-antrim/2026-12-24/registration_service-article-1450-marriages-fcfecd07.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "b4d0d277a0ba902c0b16a667208278a6eb918419ac5a5023613e6afb6c2ecda6"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://www.midandeastantrim.gov.uk/article/1450/Marriages",
+      "source_snippet": "Fees for a civil registrar ceremony in an approved venue (full fee, no hidden extras): Monday to Friday £204. The price includes one certificate. ... a £44 notice fee is non-refundable",
+      "fetched_at": "2026-12-24T12:00:45.535345Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "mid-and-east-antrim-approved-venue-monday-to-friday-0babaa06",
+      "authority_id": "mid-and-east-antrim",
+      "day_type": "Monday to Friday",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "152",
+      "time_band": null,
+      "includes": "page price (full fee, no hidden extras) includes the £44 notice fee and one certificate (£8), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midandeastantrim.gov.uk/article/1450/Marriages",
+      "source_snippet": "Fees for a civil registrar ceremony in an approved venue (full fee, no hidden extras): Saturday £245. The price includes one certificate. ... a £44 notice fee is non-refundable",
+      "fetched_at": "2026-12-24T12:00:45.535345Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "mid-and-east-antrim-approved-venue-saturday-8a570de8",
+      "authority_id": "mid-and-east-antrim",
+      "day_type": "Saturday",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "193",
+      "time_band": null,
+      "includes": "page price (full fee, no hidden extras) includes the £44 notice fee and one certificate (£8), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://www.midandeastantrim.gov.uk/article/1450/Marriages",
+      "source_snippet": "Fees for a civil registrar ceremony in an approved venue (full fee, no hidden extras): Bank holidays £303. The price includes one certificate. ... a £44 notice fee is non-refundable",
+      "fetched_at": "2026-12-24T12:00:45.535345Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "mid-and-east-antrim-approved-venue-bank-holidays-aef36a60",
+      "authority_id": "mid-and-east-antrim",
+      "day_type": "Bank holidays",
+      "day_type_normalised": [
+        "bank_holiday"
+      ],
+      "amount_gbp": "251",
+      "time_band": null,
+      "includes": "page price (full fee, no hidden extras) includes the £44 notice fee and one certificate (£8), taken off here",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "approved-venue registrar fee 'Monday to Friday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Bank holidays': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

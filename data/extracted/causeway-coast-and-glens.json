@@ -1,0 +1,182 @@
+{
+  "authority_id": "causeway-coast-and-glens",
+  "extracted_at": "2026-12-24T12:37:42.152623+00:00",
+  "model": "claude-sonnet-5-5",
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "pages_extracted": 1,
+  "snapshots": [
+    {
+      "kind": "registration_service",
+      "url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "final_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "fetched_at": "2026-12-24T11:57:46.575659+00:00",
+      "relative_path": "causeway-coast-and-glens/2026-12-24/registration_service-live-births-deaths-and-marriages-marriage-and-civil-partners-d9d06ee4.html",
+      "status_code": 200,
+      "content_type": "text/html",
+      "sha256": "cc056ebb4443fbd30d356b7fae6fcc66fa5d354a7abb3a35dfd515fa314b40f2"
+    }
+  ],
+  "failed_pages": [],
+  "rooms": [
+    {
+      "source_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "source_snippet": "Fees for Marriage/Civil Partnership in Registrar's Offices ... A room hire charge will apply when more than 4 people attending",
+      "fetched_at": "2026-12-24T11:57:46.575659Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "causeway-coast-and-glens-room-registrar-s-office",
+      "authority_id": "causeway-coast-and-glens",
+      "room_name": "Registrar's Office",
+      "building_name": null,
+      "address": null,
+      "postcode": null,
+      "nearest_station": null,
+      "capacity_total": null,
+      "capacity_source_snippet": null,
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": "A room hire charge applies when more than 4 people attend."
+    }
+  ],
+  "fees": [
+    {
+      "source_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "source_snippet": "Monday - Friday 10:00-16:00 £88.00 (time slots: 10:00, 12:00, 14:00, 16:00)",
+      "fetched_at": "2026-12-24T11:57:46.575659Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "causeway-coast-and-glens-room-registrar-s-office-monday-friday-10-00-16-00-bd00c1bb",
+      "room_id": "causeway-coast-and-glens-room-registrar-s-office",
+      "day_type": "Monday - Friday 10:00-16:00",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "88",
+      "time_band": null,
+      "includes": "room hire charge extra when more than 4 people attend",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "source_snippet": "Saturday - 11:00-15.00 £214.00 (time slots: 11:00, 13:00, 15:00)",
+      "fetched_at": "2026-12-24T11:57:46.575659Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "causeway-coast-and-glens-room-registrar-s-office-saturday-11-00-15-00-a5c530c8",
+      "room_id": "causeway-coast-and-glens-room-registrar-s-office",
+      "day_type": "Saturday - 11:00-15.00",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "214",
+      "time_band": null,
+      "includes": "room hire charge extra when more than 4 people attend",
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [
+    {
+      "source_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "source_snippet": "Fees for Marriage/Civil Partnership in Approved Places Monday - Friday 10:00-16:00 £213.00",
+      "fetched_at": "2026-12-24T11:57:46.575659Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "causeway-coast-and-glens-approved-venue-monday-friday-10-00-16-00-5e207cc0",
+      "authority_id": "causeway-coast-and-glens",
+      "day_type": "Monday - Friday 10:00-16:00",
+      "day_type_normalised": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "amount_gbp": "213",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    },
+    {
+      "source_url": "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration",
+      "source_snippet": "Fees for Marriage/Civil Partnership in Approved Places Saturday - 11:00-15:00 £263.00",
+      "fetched_at": "2026-12-24T11:57:46.575659Z",
+      "meta": {
+        "status": "unverified",
+        "verified_by": null,
+        "verified_at": null,
+        "extraction_model": "claude-sonnet-5-5",
+        "extraction_confidence": "medium"
+      },
+      "id": "causeway-coast-and-glens-approved-venue-saturday-11-00-15-00-f73cd3a4",
+      "authority_id": "causeway-coast-and-glens",
+      "day_type": "Saturday - 11:00-15:00",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "263",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2026-12-24",
+      "valid_to": null,
+      "validity_text": null,
+      "validity_basis": "as_verified"
+    }
+  ],
+  "warnings": [
+    "fee 'Monday - Friday 10:00-16:00' for 'Registrar's Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "fee 'Saturday - 11:00-15.00' for 'Registrar's Office': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Monday - Friday 10:00-16:00': page states no validity date; recorded as valid from today's date (2026-12-24)",
+    "approved-venue registrar fee 'Saturday - 11:00-15:00': page states no validity date; recorded as valid from today's date (2026-12-24)"
+  ]
+}

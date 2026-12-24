@@ -45,6 +45,39 @@
       "resized_to": 1600
     },
     {
+      "room_id": "antrim-and-newtownabbey-room-dorsten-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ballyclare_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "antrim-and-newtownabbey-room-dorsten-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "73b08f662ca5b6abf4ed08dc234de583c74da7fe6b89dce6362d146883bea7c4",
+      "bytes": 2048873,
+      "fetched_at": "2026-12-24T13:04:07.474928Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "antrim-and-newtownabbey-room-ollar-room",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Ballyclare_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "antrim-and-newtownabbey-room-ollar-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "73b08f662ca5b6abf4ed08dc234de583c74da7fe6b89dce6362d146883bea7c4",
+      "bytes": 2048873,
+      "fetched_at": "2026-12-24T13:04:04.943310Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "antrim-and-newtownabbey-room-whinstone-marriage-suite",
+      "source_url": "https://antrimandnewtownabbey.gov.uk/getmedia/340f1023-f732-47c1-a186-a50b8da361ef/Antrim-Civic-Centre-Conference-Information-2018-2019.pdf.aspx?ext=.pdf#page=3",
+      "file": "antrim-and-newtownabbey-room-whinstone-marriage-suite.png",
+      "content_type": "image/png",
+      "sha256": "5e5b1095021c82c0ae8f66f98dde8d3ebf5ead67f048528f3e27d0011f8e5311",
+      "bytes": 230564,
+      "fetched_at": "2026-12-24T13:03:57.870300Z",
+      "note": "Picture of the Whinstone Suite taken from page 3 of the council's 2018-2019 Antrim Civic Centre conference brochure (PDF supplied by the project owner, identical to the one at this address).",
+      "resized_to": null
+    },
+    {
       "room_id": "barking-and-dagenham-room-register-office",
       "source_url": "https://thevenueatwoodlands.com/wp-content/uploads/2022/02/Registrars-Woodlands-exterior-Autumn-2.jpg",
       "file": "barking-and-dagenham-room-register-office.jpg",
@@ -217,6 +250,17 @@
       "sha256": "10ca6d83adeac2052f66a016bc9c60e17c30dedadb47461c511da7e2ce4e88e3",
       "bytes": 1335090,
       "fetched_at": "2026-12-23T21:02:39.917071Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
+      "room_id": "belfast-room-belfast-city-hall-registrar-s-office",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Belfast_City_Hall_-_Belfast%2C_Northern_Ireland%2C_UK_-_August_13%2C_2017_-_01.jpg/1920px-Belfast_City_Hall_-_Belfast%2C_Northern_Ireland%2C_UK_-_August_13%2C_2017_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "file": "belfast-room-belfast-city-hall-registrar-s-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "572b61ece280a0a8b23938e7d85c18db397f735b49e8d2d7a0bc6a21b85fe663",
+      "bytes": 384196,
+      "fetched_at": "2026-12-24T13:08:47.103496Z",
       "note": null,
       "resized_to": 1600
     },
@@ -1266,6 +1310,28 @@
       "resized_to": 1600
     },
     {
+      "room_id": "derry-and-strabane-room-strabane-registry-office",
+      "source_url": "https://weddingroomfinder.co.uk/about/#strabane-registry-office-picture",
+      "file": "derry-and-strabane-room-strabane-registry-office.webp",
+      "content_type": "image/webp",
+      "sha256": "76e26383f00988a98d3400a538cb96ec0f08f2998ff1dd93ec3bf7087a8ca173",
+      "bytes": 248370,
+      "fetched_at": "2026-12-24T13:15:51.434256Z",
+      "note": "AI-generated picture of the Strabane Registry Office building, made and supplied by the project owner.",
+      "resized_to": null
+    },
+    {
+      "room_id": "derry-and-strabane-room-the-guildhall",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Guildhall%2CDerry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "derry-and-strabane-room-the-guildhall.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ecfea453b059117718ce6fe539ad1dd1746d34567e3f999134c907e98c6d8631",
+      "bytes": 7551544,
+      "fetched_at": "2026-12-24T13:05:42.365013Z",
+      "note": null,
+      "resized_to": 1600
+    },
+    {
       "room_id": "devon-room-large-ceremony-room-in-bellair",
       "source_url": "https://www.devon.gov.uk/registration-service/wp-content/uploads/sites/158/2023/07/Bellair-large-ceremony-room-800x533.jpg",
       "file": "devon-room-large-ceremony-room-in-bellair.jpg",
@@ -1614,6 +1680,17 @@
       "sha256": "a084acf79a0e1e8440958ae0d3d935e58cd377937262fb75a9c47778f0e065ad",
       "bytes": 121197,
       "fetched_at": "2026-12-24T11:21:57.418508Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "fermanagh-and-omagh-room-registry-office",
+      "source_url": "https://www.fermanaghomagh.com/app/uploads/2024/02/IMG_7868-1.jpeg",
+      "file": "fermanagh-and-omagh-room-registry-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "6f6709681fc22e6eaa19a02fd499628ee14242aaedd4d7e587b3a6ea341470c3",
+      "bytes": 261207,
+      "fetched_at": "2026-12-24T13:05:48.246448Z",
       "note": null,
       "resized_to": null
     },
@@ -2604,6 +2681,17 @@
       "sha256": "b07da8127912af9c3a8746cec980aa62dfd815a50a45f75079b391c761152f3b",
       "bytes": 102508,
       "fetched_at": "2026-12-23T13:39:13.094002Z",
+      "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "lisburn-and-castlereagh-room-lisburn-registration-office",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Lisburn_Civic_Centre_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "file": "lisburn-and-castlereagh-room-lisburn-registration-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "0c9a13d55de7719e6363871b53719566a29369e9c915ee746eb427d04eba8ea5",
+      "bytes": 191034,
+      "fetched_at": "2026-12-24T13:05:52.972811Z",
       "note": null,
       "resized_to": null
     },

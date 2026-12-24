@@ -70,7 +70,7 @@
 <section class="section" id="notice">
   <h2>Giving notice</h2>
   <p class="section-lede">
-    {% if region.id == "scotland" %}In Scotland you send your notices to the registration office for the district where you will marry, so these fees apply if you marry in this council's area.{% else %}You give notice at the register office where you live, so these fees apply if you live in this council's area.{% endif %}
+    {% if region.id == "scotland" %}In Scotland you send your notices to the registration office for the district where you will marry, so these fees apply if you marry in this council's area.{% elif region.id == "northern-ireland" %}In Northern Ireland you send your notices to the registrar for the council district where you will marry, so these fees apply if you marry in this council's area.{% else %}You give notice at the register office where you live, so these fees apply if you live in this council's area.{% endif %}
     <a href="{{ region_prefix }}/guide/#timeline">When to give notice</a>.
   </p>
   <div class="card card-flush">
@@ -102,7 +102,9 @@
   <p class="section-lede">
     {% if region.id == "scotland" %}In Scotland a civil ceremony can take place at almost any place, indoors or
     outdoors, that the registrar agrees to, such as a hotel, a castle or a beach. The council charges the fees
-    below for its registrars to attend.{% else %}You can also marry at a private venue that the council has licensed for ceremonies
+    below for its registrars to attend.{% elif region.id == "northern-ireland" %}You can also marry at a place the council has approved
+    for civil ceremonies (an "approved place", such as a hotel), or ask the council about a temporary approval for a
+    place of your own choice. The council charges the fees below for its registrars to attend.{% else %}You can also marry at a private venue that the council has licensed for ceremonies
     (an "approved premises", such as a hotel or livery hall). The council charges the fees
     below for its registrars to attend.{% endif %} <strong>Hiring the venue is a separate cost</strong>,
     paid to the venue.
