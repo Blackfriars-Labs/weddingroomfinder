@@ -2130,9 +2130,13 @@
 - id: east-lothian
   name: East Lothian Council
   region: scotland
-  registration_service_url: https://www.eastlothian.gov.uk/info/210565/birth_marriage_and_death/12113/marriage_registration
+  registration_service_url: https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage
   fees_page_urls:
-    - https://www.eastlothian.gov.uk/info/210565/birth_marriage_and_death/12113/marriage_registration/5
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/marriage-and-civil-partnership-fees
+  info_page_urls:
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage/types-ceremonies
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/our-marriage-venues-east-lothian/adam-room-marriage-venue-haddington
+    - https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/our-marriage-venues-east-lothian/dunbar-town-house-marriage-venue-dunbar
 
 - id: east-renfrewshire
   name: East Renfrewshire Council
@@ -2298,4 +2302,9 @@
   region: scotland
   registration_service_url: https://www.westlothian.gov.uk/marriage
   fees_page_urls:
-    - https://www.westlothian.gov.uk/article/50516/Wedding-Fees
+    - https://www.westlothian.gov.uk/media/69088/Revenue-Budget/pdf/Revenue_budget.pdf
+  info_page_urls:
+    - https://www.westlothian.gov.uk/article/44715/Marriage-Ceremonies
+  notes: >-
+    Wedding fees are only published in Appendix 5 of the council's 2026/27 revenue
+    budget report (page 86); the snapshot is a transcription of that table.
