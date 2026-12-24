@@ -122,10 +122,13 @@ _MAP_SHAPE = {
 }
 
 
-def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, Any] | None:
-    """The UK map beside a region's home page heading: every region of the
-    UK, the page's own highlighted, the others built into this site as
-    links, the rest marked "coming soon". ``prefix`` leads to the site root.
+def region_map(
+    current: Region, built: list[Region], prefix: str, page: str = ""
+) -> dict[str, Any] | None:
+    """The UK map beside a region's home (or map) page heading: every region
+    of the UK, the page's own highlighted, the others built into this site as
+    links, the rest marked "coming soon". ``prefix`` leads to the site root;
+    ``page`` (e.g. "map/") makes each link go to that page of the region.
     None while the site has a single region."""
     if len(built) < 2:
         return None
@@ -147,7 +150,7 @@ def region_map(current: Region, built: list[Region], prefix: str) -> dict[str, A
             "name": one.name.removeprefix("the "),
             "label": f"{one.name[0].upper()}{one.name[1:]}",
             "state": "current" if one is current else "live",
-            "href": None if one is current else _region_home(one, prefix),
+            "href": None if one is current else _region_home(one, prefix) + page,
         }
 
     shapes = [shape(item["id"], item["d"], item["name"]) for item in outlines["regions"]]
@@ -1689,6 +1692,7 @@ def build_site(
         out_dir / "map" / "index.html",
         site=data,
         map_sites=map_sites,
+        region_map=region_map(region, built, "..", "map/"),
         unmapped_rows=[row for row in data.index_rows if row.lat is None],
         unmapped_json=[_room_json(row, local_photos) for row in data.index_rows if row.lat is None],
         static_prefix="..",
@@ -1777,6 +1781,7 @@ def build_site(
             ],
             static_prefix="../..",
             map_root="../..",
+            region_map=region_map(one, built, "../..", "map/"),
         )
         _render_guides(env, more, region_dir, one, up="../..")
         _render(

@@ -1429,6 +1429,13 @@ def test_the_region_map_shows_once_the_site_has_two_regions(
     assert "coming soon." not in west.lower().replace("(coming soon)", "")
     assert 'data-name="Scotland (coming soon)"' in west
     assert "static/region-map.js" in west
+    # The map pages carry the same picker, switching to the other region's map.
+    london_map = (both / "map" / "index.html").read_text("utf-8")
+    west_map = (both / "midlands" / "map" / "index.html").read_text("utf-8")
+    assert '<a href="../midlands/map/" aria-label="The Midlands">' in london_map
+    assert '<a href="../../map/" aria-label="London">' in west_map
+    assert "static/region-map.js" in west_map
+    assert "region-picker" not in (alone / "map" / "index.html").read_text("utf-8")
     # A small region (London) gets a ring so it stands out; the Midlands is big enough.
     assert 'class="uk-ring"' in london
     assert 'class="uk-ring"' not in west
