@@ -30,6 +30,24 @@ NRS_ARRANGEMENTS_URL = "https://www.nrscotland.gov.uk/registration/making-arrang
 MYGOV_GETTING_MARRIED_URL = "https://www.mygov.scot/getting-married"
 SCOTLAND_GUIDE_CHECKED_ON = "24 December 2026"
 
+# nidirect (the Northern Ireland government's site) pages for the Northern
+# Ireland guide (checked on NI_GUIDE_CHECKED_ON).
+NIDIRECT_CIVIL_CEREMONY_URL = "https://www.nidirect.gov.uk/articles/getting-married-civil-ceremony"
+NIDIRECT_GIVE_NOTICE_URL = "https://www.nidirect.gov.uk/articles/how-and-when-give-notice-marriage"
+NIDIRECT_MARRIAGE_GUIDANCE_URL = (
+    "https://www.nidirect.gov.uk/articles/guidance-marriage-procedures-northern-ireland"
+)
+NIDIRECT_CIVIL_PARTNERSHIP_URL = (
+    "https://www.nidirect.gov.uk/articles/registering-civil-partnership"
+)
+NIDIRECT_IMMIGRATION_URL = (
+    "https://www.nidirect.gov.uk/articles/marriagecivil-partnership-and-immigration-control"
+)
+NIDIRECT_RELIGIOUS_URL = (
+    "https://www.nidirect.gov.uk/articles/getting-married-religiousbelief-ceremony"
+)
+NI_GUIDE_CHECKED_ON = "24 December 2026"
+
 #: Shown on every published page; ``{councils}`` names the page's region.
 SITE_DISCLAIMER_TEMPLATE = (
     "This is an independent comparison of information published by {councils} "

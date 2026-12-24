@@ -85,6 +85,9 @@
           {% if region.id == "scotland" %}
           <li><a href="{{ nrs_sending_documents_url }}">NRS: giving notice in Scotland</a></li>
           <li><a href="{{ mygov_getting_married_url }}">mygov.scot: getting married</a></li>
+          {% elif region.id == "northern-ireland" %}
+          <li><a href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a></li>
+          <li><a href="{{ nidirect_civil_ceremony_url }}">nidirect: civil ceremonies</a></li>
           {% else %}
           <li><a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a></li>
           <li><a href="{{ gov_uk_marriage_venues_url }}">GOV.UK: marriages and civil partnerships</a></li>

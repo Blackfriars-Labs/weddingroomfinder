@@ -7,8 +7,11 @@
   // spring, late summer (last Monday of August), Christmas, Boxing Day.
   // Scotland (pages with <html data-holidays="scotland">): 1 and 2 January,
   // Good Friday, early May, spring, summer (first Monday of August),
-  // St Andrew's Day, Christmas, Boxing Day; no Easter Monday. Councils add
-  // local holidays of their own, which are not covered. ---
+  // St Andrew's Day, Christmas, Boxing Day; no Easter Monday.
+  // Northern Ireland (<html data-holidays="northern-ireland">): England and
+  // Wales's days plus St Patrick's Day (17 March) and the Battle of the Boyne
+  // (12 July), each moved to the Monday after when it falls on a weekend.
+  // Councils add local holidays of their own, which are not covered. ---
 
   function easterSunday(year) {
     var a = year % 19;
@@ -95,6 +98,14 @@
     return d;
   }
 
+  // A single fixed-date holiday: on a weekend it moves to the next Monday.
+  function nextMondayIfWeekend(year, monthIndex, day) {
+    var d = new Date(year, monthIndex, day);
+    if (d.getDay() === 6) return addDays(d, 2);
+    if (d.getDay() === 0) return addDays(d, 1);
+    return d;
+  }
+
   function holidayCalendar() {
     var root = typeof document !== "undefined" ? document.documentElement : null;
     return (root && root.getAttribute("data-holidays")) || "england-wales";
@@ -112,16 +123,20 @@
   }
 
   function bankHolidays(year) {
-    if (holidayCalendar() === "scotland") return scottishBankHolidays(year);
+    var calendar = holidayCalendar();
+    if (calendar === "scotland") return scottishBankHolidays(year);
     var easter = easterSunday(year);
-    return [
+    var regional = calendar === "northern-ireland"
+      ? [nextMondayIfWeekend(year, 2, 17), nextMondayIfWeekend(year, 6, 12)]
+      : [];
+    return regional.concat([
       newYearsDayObserved(year),
       addDays(easter, -2),
       addDays(easter, 1),
       firstMondayOfMonth(year, 4),
       lastMondayOfMonth(year, 4),
       lastMondayOfMonth(year, 7),
-    ].concat(christmasAndBoxingDayObserved(year));
+    ]).concat(christmasAndBoxingDayObserved(year));
   }
 
   function isSameDate(a, b) {

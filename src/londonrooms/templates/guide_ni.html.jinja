@@ -1,0 +1,330 @@
+{% extends "base.html.jinja" %}
+{% block title %}How civil weddings work in Northern Ireland — WeddingRoomFinder{% endblock %}
+{% block description %}How civil weddings and civil partnerships work in Northern Ireland, step by step: giving notice, the fees every couple pays, kinds of ceremony and your dates, with links to nidirect.{% endblock %}
+{% block content %}
+{% set types = site.index_rows | selectattr("room_type") | map(attribute="room_type") | map(attribute="value") | list %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Beginner's guide</p>
+  <h1>How civil weddings work in Northern Ireland</h1>
+  <p class="lede">
+    The basics of getting married or forming a civil partnership with a Northern Ireland council's registrar,
+    in plain words. Northern Ireland has its own marriage law, which differs from England's, Wales's and
+    Scotland's. This page is general information, not legal advice: the General Register Office for Northern
+    Ireland (GRONI) and your council have the final word, and every point below links to the official nidirect
+    page it comes from.
+  </p>
+</section>
+
+<section class="section guide">
+  <p class="guide-note">
+    <strong>For every couple.</strong> Any two people can marry in Northern Ireland, and civil partnership is
+    open to all couples: every room on this site can be booked by either.
+    <a class="guide-source" href="{{ nidirect_marriage_guidance_url }}">nidirect: marriage procedures</a>
+  </p>
+  <h2>The steps, in order</h2>
+  <ol class="guide-steps">
+    <li class="card">
+      <h3>1. Choose a room and book the registrar</h3>
+      <p>
+        <a href="../">Compare rooms</a> or browse the <a href="../map/">map</a>, then ask the
+        council whether your date is free. This site shows which days of the week a room holds ceremonies,
+        not which dates are still available. Booking the registrar is not the same as giving notice: you
+        still need step 2.
+        <a class="guide-source" href="{{ nidirect_civil_ceremony_url }}">nidirect: civil ceremonies</a>
+      </p>
+    </li>
+    <li class="card">
+      <h3>2. Send your notices to the council where you will marry</h3>
+      <p>
+        You each fill in a marriage notice form and send it, with your documents and fees, to the registrar for
+        the council district where the ceremony will take place, not where you live. You can hand them in or post
+        them. Notice can be given at most 12 months before the ceremony.
+        <a class="guide-source" href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a>
+      </p>
+    </li>
+    <li class="card">
+      <h3>3. About 8 weeks before, and at least 28 days</h3>
+      <p>
+        Your notices should normally be with the registrar about 8 weeks before the ceremony, or 10 weeks if
+        either of you has been married or in a civil partnership before. The legal minimum is 28 days, but
+        leaving it that late risks having to postpone.
+        <a class="guide-source" href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a>
+      </p>
+    </li>
+    <li class="card">
+      <h3>4. The ceremony</h3>
+      <p>
+        You need 2 witnesses, each aged 16 or over. A civil ceremony is held at the registrar's office or at an
+        approved place; a place of your own choice, such as your home, can be approved for the day.
+        <a class="guide-source" href="{{ nidirect_civil_ceremony_url }}">nidirect: civil ceremonies</a>
+      </p>
+    </li>
+  </ol>
+</section>
+
+<section class="section guide" id="fees">
+  <h2>What every couple pays, and what this site shows</h2>
+  <div class="card">
+    <p>
+      Every couple pays £22 each to give notice, so £44 for the two of you. A civil ceremony also has a national
+      fee of £36 on weekdays between 9am and 5pm (£162 on weekday evenings and Saturdays, £216 on Sundays and bank
+      holidays). Councils then add their own charges for the room or for the registrar's attendance.
+      <a class="guide-source" href="{{ nidirect_civil_ceremony_url }}">nidirect: civil ceremonies</a>
+    </p>
+    <p>
+      <strong>The fees on this site leave out the £44 for your notices</strong>, so you can compare what each council
+      charges for the ceremony itself. Where a council quotes a total that includes the notices, and the £8 marriage
+      certificate some councils add, we take them off and say so next to the fee. Where a council does not say what
+      its price includes, the fee is shown as the council gives it.
+    </p>
+  </div>
+</section>
+
+<section class="section guide">
+  <h2>Kinds of ceremony</h2>
+  <p class="section-lede">
+    Councils offer very different things under similar names. This site labels each room so you can compare
+    like with like.
+  </p>
+  <dl class="guide-kinds">
+    <div class="card">
+      <dt><span class="guide-kind-title">Statutory</span></dt>
+      <dd>
+        {{ room_type_descriptions["statutory"] }}
+        {% if "statutory" in types %}<span class="guide-kind-count">{{ types | select("equalto", "statutory") | list | length }} rooms on this site, labelled <span class="type-badge type-statutory">Statutory</span></span>{% endif %}
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Ceremony room</span></dt>
+      <dd>
+        {{ room_type_descriptions["ceremony_room"] }} Usually a room at a council's offices, a town hall or a
+        historic council building, with guests; prices vary by day.
+        {% if "ceremony_room" in types %}<span class="guide-kind-count">{{ types | select("equalto", "ceremony_room") | list | length }} rooms on this site, labelled <span class="type-badge type-ceremony_room">Ceremony room</span></span>{% endif %}
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Venue hire</span></dt>
+      <dd>
+        {{ room_type_descriptions["venue_hire"] }} The price includes hiring the room, not only the ceremony.
+        {% if "venue_hire" in types %}<span class="guide-kind-count">{{ types | select("equalto", "venue_hire") | list | length }} rooms on this site, labelled <span class="type-badge type-venue_hire">Venue hire</span></span>{% endif %}
+      </dd>
+    </div>
+  </dl>
+  <h3 class="guide-kinds-heading">Also possible, but not compared on this site</h3>
+  <dl class="guide-kinds guide-kinds-other">
+    <div class="card">
+      <dt><span class="guide-kind-title">An approved place</span></dt>
+      <dd>
+        Hotels and other venues the council has approved for civil ceremonies, or a place of your own choice with a
+        temporary approval. You book the place yourself and the council's registrar attends. Where a council
+        publishes its fee for this, it is on that council's page here, under "Ceremonies at an approved venue".
+        <a class="guide-source" href="{{ nidirect_civil_ceremony_url }}">nidirect: civil ceremonies</a>
+      </dd>
+    </div>
+    <div class="card">
+      <dt><span class="guide-kind-title">Religious or belief ceremony</span></dt>
+      <dd>
+        Led by a minister, priest, pastor or other officiant registered with the Registrar General, such as a
+        humanist celebrant, rather than by a council registrar, and with the officiant's agreement it can take place
+        anywhere in Northern Ireland. You still give notice to the registrar. These ceremonies are not covered by
+        this site.
+        <a class="guide-source" href="{{ nidirect_religious_url }}">nidirect: religious or belief ceremonies</a>
+      </dd>
+    </div>
+  </dl>
+</section>
+
+<section class="section guide" id="timeline">
+  <h2>Your dates</h2>
+  <div class="card timeline-card">
+    <div class="field">
+      <label class="field-label" for="timeline-date">Your ceremony date</label>
+      <input type="date" id="timeline-date" aria-describedby="timeline-status">
+    </div>
+    <div aria-live="polite">
+      <p class="timeline-status" id="timeline-status" hidden></p>
+      <dl class="timeline" id="timeline-result" hidden>
+        <div><dt>Earliest you can give notice</dt><dd id="t-earliest"></dd></div>
+        <div><dt>Suggested: notices with the registrar by</dt><dd id="t-suggested"></dd></div>
+        <div><dt>If either of you was married before</dt><dd id="t-married"></dd></div>
+        <div><dt>Legal minimum: 28 days before</dt><dd id="t-latest"></dd></div>
+      </dl>
+    </div>
+    <p class="muted">Based on the 12-month window, the 8 weeks (10 if either of you was married or in a civil
+      partnership before) nidirect gives as normal, and the 28-day minimum. Councils also close on local holidays
+      of their own, so check with yours.
+      <a class="guide-source" href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a></p>
+  </div>
+</section>
+
+<section class="section guide">
+  <h2>Before you send your notices</h2>
+  <div class="guide-columns">
+    <div class="card">
+      <h3>What to send</h3>
+      <p>Each of you sends:</p>
+      <ul>
+        <li>your marriage notice form (each of you fills in your own)</li>
+        <li>your long (full) birth or adoption certificate: photocopies are not accepted unless certified by the
+          office that issued them</li>
+        <li>your passport</li>
+        <li>if you were married or in a civil partnership before: the documents showing it has ended, such as a
+          decree absolute or a death certificate</li>
+        <li>a certified English translation of any document not in English</li>
+      </ul>
+      <p><a class="guide-source" href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a></p>
+    </div>
+    <div class="card">
+      <h3>If one of you is not a British or Irish citizen</h3>
+      <ul>
+        <li>Unless you have leave under the EU Settlement Scheme, you also fill in an immigration status statement
+          and send it, with its evidence, together with your notice.</li>
+        <li>If you do not have the right immigration status, visa or evidence, you will be referred to the Home
+          Office, and the notice period may be extended to 70 days.</li>
+        <li>If you are visiting to marry, you need the right visa before you travel and before you give notice.</li>
+      </ul>
+      <p class="muted">Whether your own visa or status allows you to marry is a question for the Home Office or an
+        immigration adviser: this site cannot answer it.</p>
+      <p><a class="guide-source" href="{{ nidirect_immigration_url }}">nidirect: marriage and immigration control</a></p>
+    </div>
+    <div class="card">
+      <h3>Who can marry</h3>
+      <p>Any two people can marry in Northern Ireland, if neither is already married or in a civil partnership and
+        they are not closely related. If either of you is under 18, ask the registrar before you plan anything:
+        the official pages do not all give the same rules on age.</p>
+      <p><a class="guide-source" href="{{ nidirect_marriage_guidance_url }}">nidirect: marriage procedures</a></p>
+    </div>
+  </div>
+</section>
+
+{% if site.uncovered or site.served_elsewhere %}
+<section class="section guide">
+  <h2>{% if site.uncovered %}Councils not covered yet{% else %}Councils served by another registrar{% endif %}</h2>
+  {% for name, served_by in site.served_elsewhere %}
+  <p>{{ name | short_council }}: ceremonies are held by {{ served_by | short_council }}'s registrars, so its rooms are listed under {{ served_by | short_council }}.</p>
+  {% endfor %}
+  {% if site.uncovered %}
+  <p>{{ site.uncovered | join(", ") }}. Their rooms are not on this site yet: check those councils' websites.</p>
+  {% endif %}
+</section>
+{% endif %}
+
+<p class="callout">
+  Checked against nidirect on {{ ni_guide_checked_on }}. Rules can change, and councils add their own booking
+  terms and fees, so always confirm with your council's registrar. This is not legal advice.
+</p>
+{% endblock %}
+{% block scripts %}
+<script src="{{ static_prefix }}/static/dates.js"></script>
+<script>
+  (function () {
+    "use strict";
+    var input = document.getElementById("timeline-date");
+    var result = document.getElementById("timeline-result");
+    var status = document.getElementById("timeline-status");
+    if (!input || !result || !status) return;
+    var Dates = window.LondonRoomsDates;
+    var months = ["January", "February", "March", "April", "May", "June", "July", "August",
+      "September", "October", "November", "December"];
+    var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    function nice(d) {
+      return days[d.getDay()] + " " + d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+    }
+    function iso(d) {
+      return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" +
+        String(d.getDate()).padStart(2, "0");
+    }
+    function plusDays(d, n) { var r = new Date(d); r.setDate(r.getDate() + n); return r; }
+    function daysBetween(a, b) { return Math.round((b - a) / 86400000); }
+    function closed(d) { return d.getDay() === 0 || d.getDay() === 6 || Dates.isBankHoliday(d); }
+    function whyClosed(d) { return Dates.isBankHoliday(d) ? "a bank holiday" : "a " + days[d.getDay()]; }
+    function workingDay(d, step) { while (closed(d)) d = plusDays(d, step); return d; }
+
+    var today = new Date();
+    today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    var maxDate = new Date(today.getFullYear() + 2, today.getMonth(), today.getDate());
+    input.min = iso(today);
+    input.max = iso(maxDate);
+
+    function show(statusText, tone) {
+      status.textContent = statusText;
+      status.className = "timeline-status" + (tone ? " is-" + tone : "");
+      status.hidden = !statusText;
+    }
+    function set(id, text, warn) {
+      var dd = document.getElementById(id);
+      dd.textContent = "";
+      dd.appendChild(document.createTextNode(text));
+      if (warn) {
+        var note = document.createElement("span");
+        note.className = "timeline-note";
+        note.textContent = warn;
+        dd.appendChild(note);
+      }
+    }
+    // A deadline on a closed day: say so and name the working day before.
+    function deadline(d) {
+      if (!closed(d) || d < today) return [nice(d), ""];
+      return [nice(d), "That is " + whyClosed(d) + ", when registration offices are usually closed: " +
+        "aim for " + nice(workingDay(d, -1)) + " or earlier."];
+    }
+
+    function update() {
+      var ceremony = input.value ? Dates.parseDateInputValue(input.value) : null;
+      if (!ceremony || isNaN(ceremony)) {
+        result.hidden = true;
+        show(input.validity && input.validity.badInput ? "Enter the full date: day, month and year." : "", "warn");
+        return;
+      }
+      if (ceremony < today) {
+        result.hidden = true;
+        show("That date has already passed. Check the year.", "warn");
+        return;
+      }
+      if (ceremony > maxDate) {
+        result.hidden = true;
+        show("That date is more than two years away. Check the year.", "warn");
+        return;
+      }
+      // Notice can be given in the 12 months before the ceremony; nidirect
+      // says notices should normally be in 8 weeks ahead (10 if either party
+      // was married or in a civil partnership before); the minimum is 28 days.
+      var earliest = new Date(ceremony.getFullYear() - 1, ceremony.getMonth(), ceremony.getDate());
+      var latest = plusDays(ceremony, -28);
+      var suggested = plusDays(ceremony, -56);
+      var married = plusDays(ceremony, -70);
+
+      set("t-earliest", earliest <= today ? "Now" : nice(earliest), "");
+      var s = deadline(suggested);
+      set("t-suggested", suggested < today ? "Now" : s[0], suggested < today ? "" : s[1]);
+      var m = deadline(married);
+      set("t-married", married < today ? "Now" : m[0], married < today ? "" : m[1]);
+      var l = deadline(latest);
+      set("t-latest", l[0], l[1]);
+
+      if (latest < today) {
+        var noticeDay = workingDay(today, 1);
+        show("Too late for this date: the registrar had to have your notices by " + nice(latest) +
+          ". If they receive them " + (noticeDay.getTime() === today.getTime() ? "today" : "on " + nice(noticeDay)) +
+          ", the earliest possible ceremony is " + nice(plusDays(noticeDay, 28)) + ".", "danger");
+      } else {
+        var left = daysBetween(today, latest);
+        if (left === 0) show("Today is the last day the registrar can receive your notices for this date.", "warn");
+        else if (left <= 21) {
+          show("Only " + left + " day" + (left === 1 ? "" : "s") + " left: send your notices to the council now.", "warn");
+        } else if (suggested < today) {
+          show("You are inside the 8 weeks nidirect gives as normal: send your notices soon.", "");
+        } else {
+          show("", "");
+        }
+      }
+      result.hidden = false;
+    }
+    input.addEventListener("input", update);
+    input.addEventListener("change", update);
+    input.addEventListener("blur", update);
+    var saved = new URLSearchParams(window.location.search).get("date");
+    if (saved) { input.value = saved; update(); }
+  })();
+</script>
+{% endblock %}

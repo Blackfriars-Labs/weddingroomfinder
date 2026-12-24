@@ -1563,3 +1563,30 @@ def test_scotland_gets_its_own_guide_holidays_and_venue_wording(
     london_guide = (out_dir / "guide" / "index.html").read_text(encoding="utf-8")
     assert 'data-holidays="england-wales"' in london_guide
     assert "GOV.UK: giving notice" in london_guide
+
+
+def test_northern_ireland_gets_its_own_guide_holidays_and_notice_wording(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    from londonrooms.regions import NORTHERN_IRELAND
+
+    belfast = Authority.model_validate(
+        {"id": "belfast", "name": "Belfast City Council", "region": "northern-ireland"}
+    )
+    source = verified_dir / f"{AUTHORITY_ID}.json"
+    (verified_dir / "belfast.json").write_text(
+        source.read_text(encoding="utf-8").replace(AUTHORITY_ID, "belfast"), encoding="utf-8"
+    )
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, Registry([authority, belfast]), out_dir, extra_regions=(NORTHERN_IRELAND,)
+    )
+
+    guide = (out_dir / "northern-ireland" / "guide" / "index.html").read_text(encoding="utf-8")
+    assert 'data-holidays="northern-ireland"' in guide
+    assert "How civil weddings work in Northern Ireland" in guide
+    assert "at least 28 days" in guide and "nidirect.gov.uk" in guide
+    assert "The fees on this site leave out the £44 for your notices" in guide
+    assert "GOV.UK: giving notice" not in guide and "NRS" not in guide
+    council = (out_dir / "authorities" / "belfast" / "index.html").read_text(encoding="utf-8")
+    assert "nidirect: giving notice" in council
