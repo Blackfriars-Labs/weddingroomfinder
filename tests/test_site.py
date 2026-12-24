@@ -1586,3 +1586,18 @@ def test_northern_ireland_gets_its_own_guide_holidays_and_notice_wording(
     assert "GOV.UK: giving notice" not in guide and "NRS" not in guide
     council = (out_dir / "authorities" / "belfast" / "index.html").read_text(encoding="utf-8")
     assert "nidirect: giving notice" in council
+
+
+def test_room_details_show_the_cheapest_price_below_the_capacity(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    details = page.split('<h2 class="card-title">Room details</h2>', 1)[1].split("</table>", 1)[0]
+    price = '<tr><th scope="row">Price</th><td>'
+    assert price in details
+    assert details.index('<th scope="row">Capacity</th>') < details.index(price)
+    assert "£180" in details.split(price, 1)[1].split("</td>", 1)[0]
+    assert '<a class="source-mini" href="#fees">all fees</a>' in details
+    assert '<section class="section" id="fees">' in page
