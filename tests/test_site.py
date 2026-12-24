@@ -1609,3 +1609,39 @@ def test_room_details_show_the_cheapest_price_below_the_capacity(
     assert "£180" in details.split(price, 1)[1].split("</td>", 1)[0]
     assert '<a class="source-mini" href="#fees">all fees</a>' in details
     assert '<section class="section" id="fees">' in page
+
+
+def test_a_fee_that_names_no_day_still_gives_the_room_a_price(fee: FeeEntry) -> None:
+    from datetime import date
+    from decimal import Decimal
+
+    from londonrooms.fee_view import dayless_price
+
+    any_day = fee.model_copy(
+        update={"day_type": "Statutory ceremony", "day_type_normalised": None, "valid_to": None}
+    )
+    on = date(2027, 1, 1)
+    price = dayless_price([any_day], on)
+    assert price is not None and price.amount == Decimal("180") and not price.several
+    # A dearer second fee makes it "from"; a surcharge and a fee with days don't count.
+    dearer = any_day.model_copy(update={"amount_gbp": Decimal("250")})
+    surcharge = any_day.model_copy(
+        update={"amount_gbp": Decimal("20"), "includes": "an additional charge on top of"}
+    )
+    price = dayless_price([any_day, dearer, surcharge, fee], on)
+    assert price is not None and price.amount == Decimal("180") and price.several
+    assert dayless_price([fee], on) is None
+
+
+def test_room_details_price_falls_back_to_a_fee_with_no_day(
+    verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
+) -> None:
+    (path,) = verified_dir.glob("*.json")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for item in data["fees"]:
+        item["day_type"], item["day_type_normalised"] = "Any day", None
+    path.write_text(json.dumps(data), encoding="utf-8")
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
+    assert '<tr><th scope="row">Price</th><td>' in page

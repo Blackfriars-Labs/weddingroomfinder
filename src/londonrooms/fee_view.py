@@ -167,6 +167,53 @@ def fee_options(fees: Iterable[FeeEntry]) -> list[FeeOption]:
     ]
 
 
+@dataclass(frozen=True)
+class DaylessPrice:
+    """The cheapest ceremony price among a room's fees that name no day."""
+
+    amount: Decimal
+    several: bool
+    excludes_hire: bool
+    #: Only fees that have ended or not yet started are known.
+    stale: bool
+
+
+def dayless_price(fees: Iterable[FeeEntry], on: date) -> DaylessPrice | None:
+    """For rooms whose fees can't be put on a day ("Any day", a statutory
+    ceremony, a package named per day but not read as days): their cheapest
+    fee valid on ``on``, else the latest published. Surcharges and
+    registrar-attendance fees are not ceremony prices and are left out."""
+    priced = [
+        fee
+        for fee in fees
+        if fee.amount_gbp is not None
+        and not fee.day_type_normalised
+        and not is_surcharge(fee)
+        and not (fee.day_type and "registrar" in fee.day_type.lower())
+    ]
+    if not priced:
+        return None
+
+    def valid(fee: FeeEntry) -> bool:
+        return (fee.valid_from is None or fee.valid_from <= on) and (
+            fee.valid_to is None or on <= fee.valid_to
+        )
+
+    current = [fee for fee in priced if valid(fee)]
+    stale = not current
+    if stale:
+        latest = max(fee.valid_from or date.min for fee in priced)
+        current = [fee for fee in priced if (fee.valid_from or date.min) == latest]
+    amounts = {fee.amount_gbp for fee in current}
+    lowest = min(amounts)  # type: ignore[type-var]
+    return DaylessPrice(
+        amount=lowest,  # type: ignore[arg-type]
+        several=len(amounts) > 1,
+        excludes_hire=any(excludes_hire(fee) for fee in current if fee.amount_gbp == lowest),
+        stale=stale,
+    )
+
+
 def options_on(options: list[FeeOption], day: str, on: date) -> list[FeeOption]:
     """Options for ``day`` valid on ``on``; a later fee year replaces an earlier one."""
     valid = [o for o in options if day in o.days and o.valid_on(on)]
