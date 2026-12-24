@@ -2153,8 +2153,18 @@
   region: scotland
   registration_service_url: https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices
   fees_page_urls:
-    - https://www.edinburgh.gov.uk/downloads/download/12988/marriage-and-civil-partnership-fees
+    - https://www.edinburgh.gov.uk/downloads/file/27128/fees-and-charges-for-2026-to-2027
     - https://www.edinburgh.gov.uk/downloads/file/33408/2025-alexander-suite-european-room-and-cc-fees
+    - https://www.edinburgh.gov.uk/downloads/file/33418/2025-the-wee-neuk-fees
+  info_page_urls:
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/2
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/3
+    - https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices/4
+  notes: >-
+    The ceremony fee sheets (Word files) still show 2025 prices; the 2026/27 fees come
+    from the council's spreadsheet of all its charges, transcribed for the registrar rows.
+    The Word sheets are kept for the Council Chamber and the Wee Neuk, which the
+    spreadsheet does not list.
 
 - id: falkirk
   name: Falkirk Council
