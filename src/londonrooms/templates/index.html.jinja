@@ -263,7 +263,7 @@
           {{ day_cell(row.cells[2], "Saturday", 2) }}
           {{ day_cell(row.cells[3], "Sun / bank hol.", 3) }}
           <td class="cell-address" data-label="Address">{{ row.address }}</td>
-          <td class="cell-available" data-label="On your date"{% if row.booking_url %} data-booking-url="{{ row.booking_url }}"{% endif %}>–</td>
+          <td class="cell-available" data-label="On your date">–</td>
           {# Cards only: the cheapest price and the capacity in one line. #}
           {% set pf = row.price_from %}
           <td class="cell-summary" data-sort="{{ pf.amount if pf else '' }}">

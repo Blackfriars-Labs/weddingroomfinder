@@ -139,7 +139,10 @@
       estimate.value = Dates.isoOf(date);
       estimate.dispatchEvent(new Event("change"));
     }
-    if (form) fillMessage();
+    if (form) {
+      fillMessage();
+      showSent();
+    }
   }
 
   for (var m = 0; m < MONTHS; m++) {
@@ -159,7 +162,16 @@
 
   // --- The form: "ask the council if this date is free" ---
   var message, email, status, send, written = "";
-  var sentKey = ""; // what was last sent, so a second click does not send it twice
+  var sentBox = document.getElementById("enquiry-sent");
+  var sentDate = ""; // the date last asked about: its form stays closed, so it is not sent twice
+
+  /** The date just asked about shows "Success!"; any other date can still be asked about. */
+  function showSent() {
+    var isSent = sentDate === Dates.isoOf(chosen);
+    if (isSent) form.hidden = true;
+    ask.hidden = isSent;
+    sentBox.hidden = !isSent;
+  }
 
   function fillMessage() {
     // Never overwrite words the couple typed themselves.
@@ -220,6 +232,7 @@
     ask.addEventListener("click", function () {
       form.hidden = false;
       loadCheck();
+      if (!pass && checkState === "ready") newPass(); // the last one was used
       form.scrollIntoView({ block: "nearest" });
       email.focus({ preventScroll: true });
     });
@@ -236,11 +249,6 @@
         message.focus();
         return;
       }
-      var key = JSON.stringify([Dates.isoOf(chosen), email.value.trim(), message.value.trim()]);
-      if (key === sentKey) {
-        say("You have already sent this message. The council will reply to " + email.value.trim() + ".");
-        return;
-      }
       if (!pass) {
         if (checkState === "failed") { say(CHECK_FAILED, true); if (widget === null) loadCheck(); }
         else say(CHECK_FIRST, true);
@@ -248,13 +256,15 @@
       }
       send.setAttribute("aria-disabled", "true");
       say("Sending…");
+      var date = Dates.isoOf(chosen);
+      var address = email.value.trim();
       fetch(form.action, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           room: form.getAttribute("data-room-id"),
-          date: Dates.isoOf(chosen),
-          email: email.value.trim(),
+          date: date,
+          email: address,
           message: message.value.trim(),
           website: form.elements.website.value,
           check: pass,
@@ -263,21 +273,28 @@
         .then(function (response) {
           return response.json().catch(function () { return {}; }).then(function (reply) {
             if (!response.ok || !reply.ok) throw new Error(reply.error || "");
-            sentKey = key;
-            say("Sent to " + form.getAttribute("data-council") + ". They will reply to " + email.value.trim() +
+            var done = "Sent to " + form.getAttribute("data-council") + ". They will reply to " + address +
               (reply.ref ? " (reference " + reply.ref + ")" : "") +
-              ". Your date is not booked until the council confirms it.");
+              ". Your date is not booked until the council confirms it.";
+            pass = ""; // each pass works once
+            sentDate = date;
+            document.getElementById("enquiry-sent-text").textContent = done;
+            // Another date was picked while this one was being sent: its form stays open.
+            if (date !== Dates.isoOf(chosen)) { say(done); newPass(); return; }
+            say("");
+            message.value = ""; // written afresh for the next date
+            showSent();
+            sentBox.focus({ preventScroll: true });
+            sentBox.scrollIntoView({ block: "nearest" });
           });
         })
         .catch(function (error) {
           // The server's own words when it gave a reason; not a browser error.
           var known = error && !(error instanceof TypeError) && error.message;
           say(known || "Sorry, your message could not be sent. Please try again in a few minutes.", true);
-        })
-        .then(function () {
-          send.removeAttribute("aria-disabled");
           newPass(); // each pass works once
-        });
+        })
+        .then(function () { send.removeAttribute("aria-disabled"); });
     });
   }
 
@@ -291,4 +308,6 @@
   } else {
     render();
   }
+  // Hidden until now, so the browser could not go to it itself.
+  if (window.location.hash === "#calendar") section.scrollIntoView();
 })();

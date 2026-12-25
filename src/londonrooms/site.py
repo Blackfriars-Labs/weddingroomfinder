@@ -345,9 +345,6 @@ class IndexRow:
     other_sites: list[OtherSite] = field(default_factory=list)
     #: Approved entry in data/room_types.yaml; None until a human approves one.
     room_type: RoomType | None = None
-    #: Where to check a date and book: the council's booking page, else its
-    #: registration service page.
-    booking_url: str | None = None
 
     @property
     def area(self) -> str:
@@ -822,14 +819,6 @@ def _format_room_address(room: Room) -> str:
     return text
 
 
-def _booking_url(authority: Authority) -> str | None:
-    if authority.booking_page_urls:
-        return str(authority.booking_page_urls[0])
-    if authority.registration_service_url:
-        return str(authority.registration_service_url)
-    return None
-
-
 def _build_index_rows(
     authorities: list[AuthorityPage],
     locations: list[LocationEntry],
@@ -887,7 +876,6 @@ def _build_index_rows(
                     site_building=sites[0].building if other_sites else None,
                     other_sites=other_sites,
                     room_type=types.get(room.id),
-                    booking_url=_booking_url(page.authority),
                 )
             )
     return rows
@@ -1784,7 +1772,6 @@ def _room_json(
         "registrar_fee": money(row.registrar_fee),
         "room_type": row.room_type.value if row.room_type else None,
         "room_type_label": row.room_type.label if row.room_type else None,
-        "booking_url": row.booking_url,
         "address": row.address,
         "postcode": row.postcode,
         "location_basis": row.location_basis,

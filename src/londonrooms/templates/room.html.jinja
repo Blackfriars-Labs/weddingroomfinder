@@ -46,6 +46,7 @@
 {% set a = authority.authority %}
 {% set rating = room_ratings.get(r.id) %}
 {% set booking_url = a.booking_page_urls[0] if a.booking_page_urls else a.registration_service_url %}
+{% set enquiry_to = enquiry_rooms.get(r.id) %}
 <div class="room-layout">
   {% if r.image_url %}
   <figure class="room-photo-frame">
@@ -117,8 +118,7 @@
         {% if r.ceremony_length_minutes is not none %}<tr><th scope="row">Ceremony length</th><td>{{ r.ceremony_length_minutes }} minutes</td></tr>{% endif %}
         {% if r.photography_rules %}<tr><th scope="row">Photography</th><td>{{ r.photography_rules }}</td></tr>{% endif %}
         {% if r.nearest_station %}<tr><th scope="row">Nearest station</th><td>{{ r.nearest_station }}</td></tr>{% endif %}
-        {% if r.booking_method %}<tr><th scope="row">How to book</th><td>{{ r.booking_method }}</td></tr>{% endif %}
-        <tr><th scope="row">Council page</th><td><a class="room-source-link" href="{{ r.source_url }}">This room on the council's website</a></td></tr>
+        <tr><th scope="row">How to book</th><td><a href="#calendar">Pick a date below{% if enquiry_to %} and ask {{ a.name | short_council }}{% endif %}</a>{% if r.booking_method %}<br>The council says: {{ r.booking_method }}{% endif %}</td></tr>
       </tbody>
     </table>
     <p class="provenance">
@@ -129,7 +129,6 @@
 </div>
 
 {# Days and prices for the next two years, drawn by calendar.js. #}
-{% set enquiry_to = enquiry_rooms.get(r.id) %}
 <section class="section" id="calendar" aria-labelledby="calendar-title" hidden
          data-options="{{ row.options_json | tojson | forceescape }}"
          data-days="{{ row.available_days | join(' ') }}"
@@ -173,7 +172,8 @@
         <input type="text" name="website" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field">
           <label class="field-label" for="enquiry-email">Your email address</label>
-          <input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="200" required>
+          <input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="200" required aria-describedby="enquiry-email-hint">
+          <span class="field-hint" id="enquiry-email-hint">Needed so that {{ a.name | short_council }} can reply to you directly.</span>
         </div>
         <div class="field">
           <label class="field-label" for="enquiry-message">Message to {{ a.name | short_council }}</label>
@@ -189,6 +189,11 @@
         <button type="submit" class="button">Send to the council</button>
         <p class="contact-status" id="enquiry-status" role="status" aria-live="polite"></p>
       </form>
+      {# Takes the form's place once the message is sent. #}
+      <div class="enquiry-sent" id="enquiry-sent" tabindex="-1" hidden>
+        <h3>Success!</h3>
+        <p id="enquiry-sent-text"></p>
+      </div>
       {% elif booking_url %}
       <a class="button" id="cal-ask" href="{{ booking_url }}">Check this date with {{ a.name | short_council }}</a>
       {% endif %}
@@ -202,7 +207,9 @@
     <li class="card">
       <h3>Check your date</h3>
       <p>This site shows the days the room holds ceremonies, not which dates are free.
-        {% if booking_url %}<a class="room-source-link" href="{{ booking_url }}">Check availability and book with {{ a.name | short_council }}</a>{% else %}Ask the council.{% endif %}</p>
+        <a href="#calendar">{% if enquiry_to %}Pick a date and ask {{ a.name | short_council }} if it is free{% else %}Pick a date in Days and prices{% endif %}</a>.
+        {# The calendar needs JavaScript: without it, the council's page. #}
+        {% if booking_url %}<noscript><a class="room-source-link" href="{{ booking_url }}">Check availability with {{ a.name | short_council }}</a></noscript>{% endif %}</p>
     </li>
     <li class="card">
       <h3>Give notice</h3>

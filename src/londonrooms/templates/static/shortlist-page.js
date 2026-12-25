@@ -189,9 +189,8 @@
       else if (room.postcode) td.textContent = room.postcode;
     });
     row("Check a date", list, function (room, td) {
-      if (!room.booking_url) return;
-      var a = el("a", "external-icon", "Council booking page");
-      a.href = room.booking_url;
+      var a = el("a", null, "Check your date");
+      a.href = ROOT + "/rooms/" + room.room_id + "/" + (dateInput.value ? "?date=" + dateInput.value : "") + "#calendar";
       td.appendChild(a);
     });
   }
