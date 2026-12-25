@@ -119,7 +119,6 @@
         {% if r.photography_rules %}<tr><th scope="row">Photography</th><td>{{ r.photography_rules }}</td></tr>{% endif %}
         {% if r.nearest_station %}<tr><th scope="row">Nearest station</th><td>{{ r.nearest_station }}</td></tr>{% endif %}
         <tr><th scope="row">How to book</th><td><a href="#calendar">Pick a date below{% if enquiry_to %} and ask {{ a.name | short_council }}{% endif %}</a>{% if r.booking_method %}<br>The council says: {{ r.booking_method }}{% endif %}</td></tr>
-        <tr><th scope="row">Council page</th><td><a class="room-source-link" href="{{ r.source_url }}">This room on the council's website</a></td></tr>
       </tbody>
     </table>
     <p class="provenance">

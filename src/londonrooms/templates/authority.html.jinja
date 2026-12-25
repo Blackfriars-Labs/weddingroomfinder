@@ -16,11 +16,6 @@
   <p class="eyebrow">Council</p>
   <h1>{{ authority.authority.name }}</h1>
   {% if answer %}<p class="answer">{{ answer }}</p>{% endif %}
-  {% if authority.authority.registration_service_url %}
-  <p class="page-actions">
-    <a class="button" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page<span class="external-icon" aria-hidden="true"></span></a>
-  </p>
-  {% endif %}
 </header>
 
 {% if authority.rooms %}
@@ -169,5 +164,9 @@
     {% endfor %}
   </div>
 </section>
+{% endif %}
+
+{% if authority.authority.registration_service_url %}
+<p class="provenance council-link"><a class="external-icon" href="{{ authority.authority.registration_service_url }}">The council's ceremonies page</a></p>
 {% endif %}
 {% endblock %}

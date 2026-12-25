@@ -316,6 +316,12 @@ def test_index_and_room_page_show_an_approved_room_type_and_lead_to_the_calendar
     # Couples are sent to the calendar on this page, not to the council's website.
     assert '<a href="#calendar">Pick a date in Days and prices</a>' in room_page
     assert 'How to book</th><td><a href="#calendar">Pick a date below' in room_page
+    assert "This room on the council's website" not in room_page
+    # The council's own page is a quiet link at the end of its page here.
+    council_page = (out_dir / "authorities" / room.authority_id / "index.html").read_text(
+        encoding="utf-8"
+    )
+    assert "The council's ceremonies page" in council_page.split("</section>")[-1]
 
 
 def test_unapproved_room_types_are_not_shown(
