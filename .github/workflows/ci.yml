@@ -51,6 +51,14 @@ jobs:
       - name: Tests
         run: pytest --cov=londonrooms --cov-report=term-missing
 
+      # The enquiry Worker's tests use Node's built-in database.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Enquiry Worker tests
+        run: node --test enquiry/worker.test.js
+
   deploy:
     needs: check
     if: >-
@@ -79,6 +87,10 @@ jobs:
         env:
           LONDONROOMS_CONTACT_FORM_URL: https://api.web3forms.com/submit
           LONDONROOMS_CONTACT_FORM_ACCESS_KEY: ${{ secrets.CONTACT_FORM_ACCESS_KEY }}
+          # "true" shows the "ask the council" form; needs the Worker in enquiry/.
+          LONDONROOMS_ENQUIRY_FORM: ${{ vars.ENQUIRY_FORM || 'false' }}
+          # Its robot check (Cloudflare Turnstile); the build refuses the form without it.
+          LONDONROOMS_TURNSTILE_SITE_KEY: ${{ vars.TURNSTILE_SITE_KEY }}
           # Public Cloudflare Web Analytics token; unset means no analytics.
           LONDONROOMS_ANALYTICS_TOKEN: ${{ vars.ANALYTICS_TOKEN }}
         run: |

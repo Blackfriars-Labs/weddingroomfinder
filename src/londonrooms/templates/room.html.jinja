@@ -123,6 +123,74 @@
   </div>
 </div>
 
+{# Days and prices for the next two years, drawn by calendar.js. #}
+{% set enquiry_to = enquiry_rooms.get(r.id) %}
+<section class="section" id="calendar" aria-labelledby="calendar-title" hidden
+         data-options="{{ row.options_json | tojson | forceescape }}"
+         data-days="{{ row.available_days | join(' ') }}"
+         data-unclear="{{ row.open.unclear | join(' ') }}"
+         data-some-weeks="{{ row.open.now_and_then | join(' ') }}"
+         data-notice-days="{{ 28 if region.id == 'northern-ireland' else 29 }}">
+  <h2 id="calendar-title">Days and prices</h2>
+  <p class="section-lede">
+    {% if row.available_days or row.open.unclear or row.open.now_and_then %}The days this room normally holds ceremonies, and what each costs.
+    {% else %}The council does not say which days this room holds ceremonies.
+    {% endif %}
+    <strong>This does not show which dates are free:</strong> pick a date, then ask the council.
+  </p>
+  <div class="card">
+    <div class="cal-bar">
+      <button type="button" class="cal-step" id="cal-prev" aria-controls="cal-months">Earlier</button>
+      <select id="cal-jump" aria-label="Go to month"></select>
+      <button type="button" class="cal-step" id="cal-next" aria-controls="cal-months">Later</button>
+    </div>
+    <div class="cal-months" id="cal-months"></div>
+    <ul class="cal-key">
+      {% if row.available_days or row.open.unclear or row.open.now_and_then %}
+      <li><span class="cal-swatch is-yes"></span>Holds ceremonies</li>
+      <li><span class="cal-swatch is-check"></span>Ask: bank holiday or unclear</li>
+      <li><span class="cal-swatch"></span>Not normally open</li>
+      {% else %}
+      <li><span class="cal-swatch is-unknown"></span>Open days not published</li>
+      {% endif %}
+      {% if row.options_json %}<li><em>~£</em> guide price: that year's fee is not published yet</li>{% endif %}
+    </ul>
+    <div class="cal-picked" id="cal-picked" hidden>
+      <div aria-live="polite">
+        <p class="cal-picked-date" id="cal-picked-date"></p>
+        <p id="cal-picked-text"></p>
+      </div>
+      {% if enquiry_to %}
+      <button type="button" class="button" id="cal-ask">Ask {{ a.name | short_council }} if this date is free</button>
+      <form class="contact-form enquiry-form" id="enquiry-form" method="post" action="{{ static_prefix }}/api/enquiry" novalidate hidden
+            data-room-id="{{ r.id }}" data-room="{{ enquiry_to.place }}" data-council="{{ a.name | short_council }}" data-turnstile="{{ turnstile_site_key }}">
+        {# Spam trap: people never see or fill it; bots that fill every field do. #}
+        <input type="text" name="website" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label class="field-label" for="enquiry-email">Your email address</label>
+          <input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="200" required>
+        </div>
+        <div class="field">
+          <label class="field-label" for="enquiry-message">Message to {{ a.name | short_council }}</label>
+          <textarea id="enquiry-message" name="message" rows="9" maxlength="2000" required aria-describedby="enquiry-hint"></textarea>
+          <span class="field-hint" id="enquiry-hint">Change anything you like, and add your names if you wish. Links are not allowed.</span>
+        </div>
+        <p class="contact-privacy">
+          We email your message and your address to the council, which replies straight to you. This site does not
+          keep either. See <a href="{{ static_prefix }}/privacy/#ask-a-council">privacy</a>.
+        </p>
+        {# Cloudflare Turnstile, drawn by calendar.js once the form is opened. #}
+        <div class="robot-check" id="enquiry-check"></div>
+        <button type="submit" class="button">Send to the council</button>
+        <p class="contact-status" id="enquiry-status" role="status" aria-live="polite"></p>
+      </form>
+      {% elif booking_url %}
+      <a class="button" id="cal-ask" href="{{ booking_url }}">Check this date with {{ a.name | short_council }}</a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
 <section class="section next-steps" aria-labelledby="next-steps-title">
   <h2 id="next-steps-title">Next steps</h2>
   <ol class="steps">
@@ -315,6 +383,7 @@
 {% block scripts %}
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
 <script src="{{ static_prefix }}/static/estimate.js" defer></script>
+<script src="{{ static_prefix }}/static/calendar.js" defer></script>
 {% set pin_row = site.row_by_id.get(room.room.id) %}
 {% if pin_row and pin_row.lat is not none %}
 <script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"

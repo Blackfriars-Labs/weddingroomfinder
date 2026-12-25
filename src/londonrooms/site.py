@@ -21,7 +21,7 @@ import math
 import re
 import shutil
 from collections import defaultdict
-from collections.abc import Sequence
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
@@ -57,6 +57,7 @@ from londonrooms.constants import (
     SITE_DISCLAIMER,
     SITE_DISCLAIMER_TEMPLATE,
 )
+from londonrooms.council_emails import CouncilEmail, approved_council_emails
 from londonrooms.fee_notes import FeeNote, approved_fee_notes
 from londonrooms.fee_view import (
     ALL_DAYS,
@@ -1607,11 +1608,16 @@ _CONNECT_HOSTS = ("https://api.postcodes.io",)
 #: Cloudflare Web Analytics: the counting script, and where it reports.
 ANALYTICS_SCRIPT = "https://static.cloudflareinsights.com/beacon.min.js"
 _ANALYTICS_REPORT_HOST = "https://cloudflareinsights.com"
+_TURNSTILE_HOST = "https://challenges.cloudflare.com"
 _INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
 
 
 def write_headers_file(
-    out_dir: Path, contact: ContactForm | None, *, analytics: bool = False
+    out_dir: Path,
+    contact: ContactForm | None,
+    *,
+    analytics: bool = False,
+    robot_check: bool = False,
 ) -> Path:
     """Write ``_headers`` for Cloudflare Pages: security headers, and long
     caching only for files whose names change when they do (fonts, Leaflet).
@@ -1633,11 +1639,14 @@ def write_headers_file(
     if contact is not None:
         parts = urlsplit(contact.url)
         form_origin = f"{parts.scheme}://{parts.netloc}"
+    turnstile = [_TURNSTILE_HOST] if robot_check else []
     policy = "; ".join(
         [
             "default-src 'self'",
             "script-src "
-            + " ".join(["'self'", *([ANALYTICS_SCRIPT] if analytics else []), *hashes]),
+            + " ".join(["'self'", *([ANALYTICS_SCRIPT] if analytics else []), *turnstile, *hashes]),
+            # The robot check on the enquiry form runs in a frame of its own.
+            "frame-src " + " ".join(turnstile or ["'none'"]),
             # Leaflet positions the map with style attributes.
             "style-src 'self' 'unsafe-inline'",
             # Map tiles, and a council's own photo when no copy is saved.
@@ -1829,6 +1838,40 @@ def _map_sites(
     return result
 
 
+#: Which council address each room's enquiries go to. Read by the Worker in
+#: enquiry/, so a page can never choose who receives an email.
+ENQUIRY_DIRECTORY = "enquiry-rooms.json"
+
+
+def enquiry_directory(
+    regions: Iterable[SiteData], council_emails: dict[str, str] | None = None
+) -> dict[str, dict[str, str]]:
+    """Rooms couples can ask about: those whose council has an approved email.
+
+    The verified email comes first, then the owner's approved list.
+    """
+    listed = council_emails or {}
+    return {
+        room_page.room.id: {
+            "place": ", ".join(
+                dict.fromkeys(
+                    filter(None, [room_page.room.room_name, room_page.room.building_name])
+                )
+            ),
+            "council_id": page.authority_id,
+            "council": page.authority.name,
+            "email": email,
+        }
+        for site_data in regions
+        for page in site_data.authorities
+        if (
+            email := (page.emails[0].value if page.emails else None)
+            or listed.get(page.authority_id, "")
+        )
+        for room_page in page.rooms
+    }
+
+
 def build_site(
     verified_dir: Path,
     registry: Registry,
@@ -1843,6 +1886,9 @@ def build_site(
     today: date | None = None,
     contact: ContactForm | None = None,
     guided_start: bool = GUIDED_START,
+    enquiry_form: bool = False,
+    turnstile_site_key: str | None = None,
+    council_emails: list[CouncilEmail] | None = None,
     site_url: str | None = None,
     checked: dict[str, date] | None = None,
     analytics_token: str | None = None,
@@ -1858,6 +1904,10 @@ def build_site(
     Each of ``extra_regions`` gets its own home page, map and guides under
     /<region id>/; its council and room pages sit beside the first region's,
     and the shared pages (about, contact, shortlist, sitemap...) cover all."""
+    if enquiry_form and not turnstile_site_key:
+        raise SiteError(
+            "the enquiry form needs its robot check: set LONDONROOMS_TURNSTILE_SITE_KEY"
+        )
     full_registry = registry
 
     def region_data(one: Region) -> SiteData:
@@ -1979,6 +2029,23 @@ def build_site(
     env.globals["faq_structured_data"] = faq_structured_data
     env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
+    enquiry_rooms = (
+        enquiry_directory(
+            [data, *(more for _, more in extras)], approved_council_emails(council_emails or [])
+        )
+        if enquiry_form
+        else {}
+    )
+    env.globals["enquiry_form"] = enquiry_form
+    env.globals["turnstile_site_key"] = turnstile_site_key
+    env.globals["enquiry_rooms"] = enquiry_rooms
+    directory_path = out_dir / ENQUIRY_DIRECTORY
+    if enquiry_form:
+        directory_path.write_text(
+            json.dumps(enquiry_rooms, ensure_ascii=False, indent=1), encoding="utf-8"
+        )
+    else:
+        directory_path.unlink(missing_ok=True)
     env.globals["analytics_token"] = analytics_token
     env.globals["analytics_script"] = ANALYTICS_SCRIPT
     confirmed = checked or {}
@@ -2106,7 +2173,7 @@ def build_site(
     if static_out.exists():
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
-    write_headers_file(out_dir, contact, analytics=bool(analytics_token))
+    write_headers_file(out_dir, contact, analytics=bool(analytics_token), robot_check=enquiry_form)
     write_sitemap_and_robots(out_dir, site_url, dates)
     if site_url:
         write_llms_txt(out_dir, site_url.rstrip("/"), data, extras)

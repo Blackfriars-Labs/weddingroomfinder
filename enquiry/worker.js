@@ -1,0 +1,155 @@
+/*
+ * "Ask the council if this date is free": the site's only server code.
+ *
+ *   POST /api/enquiry   a couple's message -> an email to the council
+ *
+ * The email comes from this site's own address, so the council sees who sent
+ * the couple, and a reply goes straight to the couple. Nothing personal is
+ * stored: the database counts which council and room was asked about, for
+ * which date, and when. Never add an email address, name or message to it.
+ */
+
+const DAY = 86400000;
+// Resend's free plan allows 100 emails a day; each enquiry uses one.
+const MAX_PER_DAY = 25;
+const MAX_PER_COUNCIL = 5;
+const FAILED = "Sorry, your message could not be sent. Please try again in a few minutes.";
+
+export default {
+  async fetch(request, env) {
+    if (new URL(request.url).pathname !== "/api/enquiry") return json(404, { error: "Not found" });
+    if (request.method !== "POST") return json(405, { error: "Not allowed" });
+    // Without its robot check the form stays shut, rather than open to bots.
+    if (!env.RESEND_API_KEY || !env.TURNSTILE_SECRET_KEY) return json(503, { error: FAILED });
+    try {
+      return await enquire(request, env);
+    } catch (error) {
+      console.error(error.message);
+      return json(500, { error: FAILED });
+    }
+  },
+};
+
+function json(status, body) {
+  return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
+}
+
+async function enquire(request, env) {
+  if (request.headers.get("Origin") !== env.SITE_URL) return json(403, { error: FAILED });
+  if (Number(request.headers.get("Content-Length") || 0) > 10000) return json(413, { error: FAILED });
+  if (env.LIMITER) {
+    const { success } = await env.LIMITER.limit({ key: request.headers.get("CF-Connecting-IP") || "" });
+    if (!success) return json(429, { error: "Please wait a minute before sending another message." });
+  }
+  const input = await request.json().catch(() => null);
+  if (!input || typeof input !== "object") return json(400, { error: FAILED });
+  // The spam trap: a person never fills this field. Say all is well, send nothing.
+  if (input.website) return json(200, { ok: true });
+
+  const email = String(input.email || "").trim();
+  const message = String(input.message || "").replace(/\r\n?/g, "\n").trim();
+  const date = parseDate(input.date);
+  if (email.length > 200 || !/^[^\s@<>",;:]+@[^\s@<>",;:]+\.[^\s@<>",;:.]{2,}$/.test(email)) {
+    return json(400, { error: "Please check your email address." });
+  }
+  const now = Date.now();
+  if (!date || date.getTime() < now - DAY || date.getTime() > now + 2 * 366 * DAY) {
+    return json(400, { error: "Please pick a date in the next two years." });
+  }
+  if (message.length < 10 || message.length > 2000) {
+    return json(400, { error: "Please write a message of up to 2,000 characters." });
+  }
+  if (/https?:|www\./i.test(message)) return json(400, { error: "Please remove any links from your message." });
+
+  const rooms = await directory(env);
+  const room = typeof input.room === "string" && Object.hasOwn(rooms, input.room) ? rooms[input.room] : null;
+  if (!room) return json(400, { error: "Sorry, this room cannot be asked about here. Please contact the council." });
+
+  if (!(await isPerson(env, input.check))) {
+    return json(403, { error: "We could not check that you are not a robot. Please try again." });
+  }
+
+  const used = await env.DB.prepare(
+    `SELECT COUNT(*) AS everyone, COALESCE(SUM(council_id = ?1), 0) AS council FROM enquiries WHERE sent_at > ?2`
+  ).bind(room.council_id, now - DAY).first();
+  if (used.everyone >= MAX_PER_DAY || used.council >= MAX_PER_COUNCIL) {
+    return json(429, { error: "Too many messages have been sent today. Please try again tomorrow, or contact the council directly." });
+  }
+
+  // Counted before sending, so a burst cannot slip past the limits.
+  const ref = reference();
+  await env.DB.prepare(`INSERT INTO enquiries (ref, council_id, room_id, wedding_date, sent_at) VALUES (?, ?, ?, ?, ?)`)
+    .bind(ref, room.council_id, input.room, input.date, now).run();
+
+  const day = date.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  try {
+    await sendEmail(env, {
+      from: `WeddingRoomFinder <enquiries@${env.MAIL_DOMAIN}>`,
+      // While testing, ENQUIRY_TEST_TO receives every message instead of the council.
+      to: [env.ENQUIRY_TEST_TO || room.email],
+      reply_to: email,
+      subject: `WeddingRoomFinder enquiry: ${room.place}, ${day} (ref ${ref})`,
+      text: [
+        `A couple found this room on WeddingRoomFinder (${env.SITE_URL}) and is asking about a date.`,
+        `Room: ${room.place}\nDate: ${day}\nReply to: ${email}\nReference: ${ref}`,
+        "Their message:",
+        message,
+        "----",
+        "To answer the couple, just reply to this email: your reply goes straight to them.",
+        `WeddingRoomFinder is a free, independent site that compares council ceremony rooms.\nThis room's page: ${env.SITE_URL}/rooms/${input.room}/`,
+      ].join("\n\n"),
+    }, `enquiry-${ref}`);
+  } catch (error) {
+    // Not sent, so not a lead: the couple can try again.
+    await env.DB.prepare(`DELETE FROM enquiries WHERE ref = ?`).bind(ref).run();
+    throw error;
+  }
+  return json(200, { ok: true, ref });
+}
+
+/** Asks Cloudflare Turnstile whether the page's one-time pass is real and was made on this form. */
+async function isPerson(env, pass) {
+  if (typeof pass !== "string" || !pass || pass.length > 2048) return false;
+  const response = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ secret: env.TURNSTILE_SECRET_KEY, response: pass }),
+  });
+  // Cloudflare answers 400 for some bad passes, with the same JSON body.
+  if (response.status >= 500) throw new Error(`Turnstile: ${response.status}`);
+  const result = await response.json();
+  return result.success === true && result.action === "enquiry" && result.hostname === new URL(env.SITE_URL).hostname;
+}
+
+async function directory(env) {
+  const response = await env.SITE.fetch(`${env.SITE_URL}/enquiry-rooms.json`);
+  if (!response.ok) throw new Error(`room directory: ${response.status}`);
+  return response.json();
+}
+
+function parseDate(text) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(text))) return null;
+  const date = new Date(`${text}T00:00:00Z`);
+  // 2027-02-30 is not a date: JavaScript refuses it or rolls it over.
+  return !isNaN(date) && date.toISOString().startsWith(text) ? date : null;
+}
+
+function reference() {
+  // 32 letters and digits, without the look-alikes I, L, O and U.
+  const letters = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+  return Array.from(crypto.getRandomValues(new Uint8Array(8)), (byte) => letters[byte % 32]).join("");
+}
+
+async function sendEmail(env, email, idempotencyKey) {
+  const response = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${env.RESEND_API_KEY}`,
+      "Content-Type": "application/json",
+      "Idempotency-Key": idempotencyKey,
+    },
+    body: JSON.stringify(email),
+  });
+  // Only the status is reported: the answer could repeat a couple's address.
+  if (!response.ok) throw new Error(`Resend: ${response.status}`);
+}

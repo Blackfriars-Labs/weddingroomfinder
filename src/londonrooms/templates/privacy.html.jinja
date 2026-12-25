@@ -7,7 +7,8 @@
   <h1>Your privacy</h1>
   <p class="lede">
     WeddingRoomFinder uses no cookies, no advertising and no tracking{% if analytics_token %} that follows you
-    from site to site{% endif %}. You do not need an account, and the site does not know who you are.
+    from site to site{% endif %}. You do not need an account{% if enquiry_form %}, and the site never keeps your
+    name or email address{% else %}, and the site does not know who you are{% endif %}.
   </p>
 </section>
 
@@ -61,6 +62,29 @@
     the site, never publish them, sell them or pass them on, and delete them when they are no longer needed.
     Web3Forms, which delivers them, receives your IP address as for any web request.
   </p>
+  {% endif %}
+
+  {% if enquiry_form %}
+  <h2 id="ask-a-council">If you ask a council about a date</h2>
+  <p>
+    The form on a room's page emails your message to that council, with your email address so it can reply straight
+    to you. This site does not keep your address or your message.
+  </p>
+  <ul class="guide-list">
+    <li><strong>What we do keep</strong>: which council and room was asked about, the date asked for, a reference and
+      when the message was sent. It does not say who asked. We use it to count how many enquiries the site brings
+      to councils, and may share those counts with them.</li>
+    <li><strong>Who handles your message</strong>: the council, which has its own privacy policy, and Resend, the
+      service that sends the email and keeps its own record of it for 30 days. Cloudflare, which runs the
+      form, uses your IP address for a moment to stop floods of messages.</li>
+    <li><strong>The robot check</strong>: when you open the form, Cloudflare Turnstile checks that you are a person.
+      It looks at your IP address and technical details of your browser, and we only learn whether you passed.
+      It does not load unless you open the form. See
+      <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare's Turnstile privacy notice</a>.</li>
+    <li><strong>What it is never used for</strong>: marketing or selling. We never contact you ourselves.</li>
+    <li><strong>If something is wrong</strong>: you can complain to the
+      <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</li>
+  </ul>
   {% endif %}
 
   <h2>Changes</h2>

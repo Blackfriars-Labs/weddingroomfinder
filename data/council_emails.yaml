@@ -1,0 +1,794 @@
+# Council addresses the enquiry form may write to, for councils with no email in
+# data/verified/. source_url is the page that shows the address. Only entries
+# with approved_by and approved_at are used.
+emails:
+- council_id: aberdeen
+  email: registrars@aberdeencity.gov.uk
+  source_url: "https://www.aberdeencity.gov.uk/services/births-deaths-and-ceremonies/our-wedding-venues"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: aberdeenshire
+  email: registrars@aberdeenshire.gov.uk
+  source_url: "https://www.aberdeenshire.gov.uk/registrars/registrars-fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: antrim-and-newtownabbey
+  email: registrar@antrimandnewtownabbey.gov.uk
+  source_url: "https://antrimandnewtownabbey.gov.uk/residents/births-deaths-marriages-civil-partnerships/where-to-have-a-ceremony/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: argyll-and-bute
+  email: registrationenquiries@argyll-bute.gov.uk
+  source_url: "https://www.argyll-bute.gov.uk/marriage/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: barnet
+  email: barnetceremonies@barnet.gov.uk
+  source_url: "https://www.barnet.gov.uk/ceremonies-and-venues/ceremony-venues-barnet/hendon-town-hall-ceremony-venue"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: barnsley
+  email: registrationservices@barnsley.gov.uk
+  source_url: "https://barnsley.gov.uk/services/births-deaths-and-marriages/marriages-and-civil-partnerships/useful-information-about-marriages-and-civil-partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bath-and-north-east-somerset
+  email: register_office@bathnes.gov.uk
+  source_url: "https://www.bathnes.gov.uk/approved-wedding-venues/jane-austen-room-guildhall"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bedford
+  email: civil.registration@bedford.gov.uk
+  source_url: "https://www.bedford.gov.uk/files/ceremony-and-formation-terms-and-conditions.pdf/download"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: belfast
+  email: registrar@belfastcity.gov.uk
+  source_url: "https://www.belfastcity.gov.uk/births-deaths-and-ceremonies/births-deaths-marriages-and-civil-partnerships/marriages/getting-married-in-a-civil-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bexley
+  email: registerofficebexley@kent.gov.uk
+  source_url: "https://akentishceremony.com/register-offices/danson-house"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: blaenau-gwent
+  email: registrars@blaenau-gwent.gov.uk
+  source_url: "https://www.blaenau-gwent.gov.uk/en/resident/births-deaths-marriages/opening-times-contact-details/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bolton
+  email: registrars@bolton.gov.uk
+  source_url: "https://www.bolton.gov.uk/marriages-civil-partnerships/marriages-civil-partnerships-1"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bracknell-forest
+  email: registrars@bracknell-forest.gov.uk
+  source_url: "https://www.bracknell-forest.gov.uk/births-deaths-and-ceremonies/ceremonies/terms-and-conditions-booking-registration-services-appointments"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bradford
+  email: registrar@bradford.gov.uk
+  source_url: "https://www.bradford.gov.uk/births-deaths-marriages-and-civil-partnerships/births-and-naming/register-a-birth/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: brent
+  email: reg@brent.gov.uk
+  source_url: "https://www.brent.gov.uk/births-deaths-marriages-nationality/marriages-civil-partnerships-and-ceremonies/terms-and-conditions"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bridgend
+  email: registrar@bridgend.gov.uk
+  source_url: "https://www.bridgend.gov.uk/residents/births-deaths-and-marriages/current-fees/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: brighton-and-hove
+  email: ceremonies@brighton-hove.gov.uk
+  source_url: "https://www.brighton-hove.gov.uk/ceremonies-and-approved-venues/plan-your-wedding-or-civil-partnership-ceremony/book-your-wedding-or-civil-partnership-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: bristol
+  email: register.office@bristol.gov.uk
+  source_url: "https://www.bristol.gov.uk/licences-permits/civil-ceremony-or-wedding-venue-licence"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: buckinghamshire
+  email: ceremonies@buckinghamshire.gov.uk
+  source_url: "https://ceremonies.buckinghamshire.gov.uk/contact-us/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: caerphilly
+  email: registrars@caerphilly.gov.uk
+  source_url: "https://www.caerphilly.gov.uk/contact-us/general-enquiries/registration-service.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: calderdale
+  email: ceremonies.team@calderdale.gov.uk
+  source_url: "https://new.calderdale.gov.uk/births-marriages-and-deaths/marriage-and-civil-partnership/booking"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cambridgeshire
+  email: regadmin@cambridgeshire.gov.uk
+  source_url: "https://www.cambridgeshire.gov.uk/residents/births-deaths-and-marriages/ceremonies/apply-to-become-a-ceremony-venue"
+  note: Published for venues applying for a licence.
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: camden
+  email: tietheknot@camden.gov.uk
+  source_url: "https://tietheknot.camden.gov.uk/fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cardiff
+  email: registrars@cardiff.gov.uk
+  source_url: "https://www.cardiffregisteroffice.co.uk/ceremony/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: carmarthenshire
+  email: registrars@carmarthenshire.gov.uk
+  source_url: "https://www.carmarthenshire.gov.wales/council-services/births-deaths-marriages-and-civil-partnerships/marriage-and-civil-partnerships/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: causeway-coast-and-glens
+  email: ballycastle.registrar@causewaycoastandglens.gov.uk
+  source_url: "https://causewaycoastandglens.gov.uk/live/births-deaths-and-marriages/marriage-and-civil-partnership-registration"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: central-bedfordshire
+  email: life.events@centralbedfordshire.gov.uk
+  source_url: "https://www.centralbedfordshire.gov.uk/marriages-and-civil-partnerships/terms-and-conditions-marriages-and-civil-partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: ceredigion
+  email: registrar@ceredigion.gov.uk
+  source_url: "https://www.ceredigion.gov.uk/resident/births-deaths-marriages-civil-partnerships/marriage-and-civil-partnership/book-a-registrar-for-your-ceremony/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cheshire-east
+  email: ceremonysupport@cheshireeast.gov.uk
+  source_url: "https://www.cheshireeast.gov.uk/register-office/marriages-and-civil-partnerships/booking-your-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cheshire-west-and-chester
+  email: ceremonies@cheshirewestandchester.gov.uk
+  source_url: "https://cheshirewestandchester.gov.uk/residents/births-deaths-and-marriage/marriage-and-civil-partnerships/how-to-book-your-marriage"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: clackmannanshire
+  email: registration@clacks.gov.uk
+  source_url: "https://www.clacks.gov.uk/regulation/marriages/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: conwy
+  email: registration.services@conwy.gov.uk
+  source_url: "https://www.conwy.gov.uk/en/Resident/Births-marriages-and-deaths/Contact-us-Births-Marriages-and-Deaths.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cornwall
+  email: mycornwallwedding@cornwall.gov.uk
+  source_url: "https://www.cornwall.gov.uk/births-marriages-deaths/my-cornwall-wedding/our-wedding-collection/prices-legal-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: county-durham
+  email: theregisteroffice@durham.gov.uk
+  source_url: "https://durham.gov.uk/article/2224/Getting-married"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: cumberland
+  email: registration.service@cumberland.gov.uk
+  source_url: "https://www.cumberland.gov.uk/births-deaths-marriages-and-ceremonies/cumberland-registration-service/cumberland-registration-offices/carlisle-register-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: darlington
+  email: registeroffice@darlington.gov.uk
+  source_url: "https://darlington.gov.uk/births-deaths-and-marriages/marriages-and-civil-partnerships/how-to-book-and-pay/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: derby
+  email: customerservices@derby.gov.uk
+  source_url: "https://derby.zipporah.co.uk/Registrars/"
+  note: General customer service address.
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: derry-and-strabane
+  email: marriage.registration@derrystrabane.com
+  source_url: "https://www.derrystrabane.com/services/district-registration-service/marriage-services/civil-marriage-or-civil-partnership"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: devon
+  email: register@devon.gov.uk
+  source_url: "https://www.devon.gov.uk/registration-service/marriages-and-civil-partnerships/book-a-registrar/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: dorset
+  email: registrars@dorsetcouncil.gov.uk
+  source_url: "https://www.dorsetcouncil.gov.uk/births-deaths-marriages/registration-offices-in-dorset.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: dumfries-and-galloway
+  email: weddings@dumgal.gov.uk
+  source_url: "https://www.dumfriesandgalloway.gov.uk/births-marriages-civil-partnerships-deaths/registration-offices"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: dundee
+  email: registrars@dundeecity.gov.uk
+  source_url: "https://www.dundeecity.gov.uk/registrars/contactus"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: ealing
+  email: registrars@ealing.gov.uk
+  source_url: "https://www.ealing.gov.uk/info/201037/marriages_and_civil_partnerships/2036/give_notice_of_a_marriage_or_civil_partnership"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-ayrshire
+  email: registrar@east-ayrshire.gov.uk
+  source_url: "https://www.east-ayrshire.gov.uk/CouncilAndGovernment/BirthMarriageAndDeath/Marriage-and-civil-ceremonies/Marriage-and-civil-partnership-fees.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-dunbartonshire
+  email: registration.services@eastdunbarton.gov.uk
+  source_url: "https://www.eastdunbarton.gov.uk/residents/registration-services/marriages"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-lothian
+  email: haddingtonregistrars@eastlothian.gov.uk
+  source_url: "https://www.eastlothian.gov.uk/births-ceremonies-and-deaths/marriage-and-civil-partnership/register-marriage"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-renfrewshire
+  email: registrars@eastrenfrewshire.gov.uk
+  source_url: "https://eastrenfrewshire.gov.uk/article/3231/Contact-the-Registrars-team"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-riding-of-yorkshire
+  email: registration.service@eastriding.gov.uk
+  source_url: "https://www.eastriding.gov.uk/business/licences-and-registrations/available-licences/other-licences/approved-premises-for-ceremonies/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: east-sussex
+  email: ceremonieshub@eastsussex.gov.uk
+  source_url: "https://www.eastsussex.gov.uk/registration/ceremonies/register-office-ceremonies/weddings-and-civil-partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: edinburgh
+  email: marriageandcp@edinburgh.gov.uk
+  source_url: "https://www.edinburgh.gov.uk/marriages-civil-partnerships/registrars-offices"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: enfield
+  email: register.office@enfield.gov.uk
+  source_url: "https://www.enfield.gov.uk/services/births-deaths-and-marriages/civil-partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: essex
+  email: registration@essex.gov.uk
+  source_url: "https://www.essex.gov.uk/births-ceremonies-and-deaths/registration-contacts"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: falkirk
+  email: registration@falkirk.gov.uk
+  source_url: "https://www.falkirk.gov.uk/marriages-and-civil-partnerships/marriage-registration-ceremonies/marriage-fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: fermanagh-and-omagh
+  email: registrar@fermanaghomagh.com
+  source_url: "https://www.fermanaghomagh.com/services/registrations/marriages-civil-partnerships/registrar-led-civil-marriage-ceremonies/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: fife
+  email: fife.registrars@fife.gov.uk
+  source_url: "https://www.fife.gov.uk/births,-deaths-and-marriages/ceremonies/marriage-and-civil-partnership-paperwork"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: flintshire
+  email: registrars@flintshire.gov.uk
+  source_url: "https://www.flintshire.gov.uk/en/Resident/Registration-Service/Marriages.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: gateshead
+  email: registeroffice@gateshead.gov.uk
+  source_url: "https://www.gateshead.gov.uk/article/6896/Contact-Gateshead-Register-Office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: glasgow
+  email: mar&cpr@glasgow.gov.uk
+  source_url: "https://www.glasgow.gov.uk/article/4221/Marriage"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: gloucestershire
+  email: ceremony@gloucestershire.gov.uk
+  source_url: "https://www.gloucestershire.gov.uk/celebrate-with-us/our-register-offices-in-gloucestershire/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: hartlepool
+  email: registrar@hartlepool.gov.uk
+  source_url: "https://www.hartlepool.gov.uk/info/20002/births_marriages_and_deaths/420/ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: havering
+  email: ceremonies@havering.gov.uk
+  source_url: "https://www.langtons-house.co.uk/contact/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: hertfordshire
+  email: registrars.admin@hertfordshire.gov.uk
+  source_url: "https://www.hertfordshire.gov.uk/services/births-deaths-marriages-and-citizenship/ceremonies/weddings.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: highland
+  email: inverness.registrars@highland.gov.uk
+  source_url: "https://www.highland.gov.uk/downloads/file/3563/marriage_and_civil_partnership_fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: isle-of-anglesey
+  email: registrars@anglesey.gov.wales
+  source_url: "https://www.anglesey.gov.wales/en/Residents/Births-marriages-and-deaths/Deaths/Tell-us-once.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: isle-of-wight
+  email: registrars@iow.gov.uk
+  source_url: "https://www.iow.gov.uk/article/1287/Book-a-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: isles-of-scilly
+  email: registration@scilly.gov.uk
+  source_url: "https://www.scilly.gov.uk/node/72"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: kensington-and-chelsea
+  email: registrars@rbkc.gov.uk
+  source_url: "https://www.rbkc.gov.uk/births-deaths-marriages-and-citizenship/certificates/general-search"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: kent
+  email: registerofficebexley@kent.gov.uk
+  source_url: "https://www.akentishceremony.com/contact/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: kirklees
+  email: kirklees.registrars@kirklees.gov.uk
+  source_url: "https://www.kirklees.gov.uk/beta/weddings/after-your-ceremony.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: knowsley
+  email: registrars@knowsley.gov.uk
+  source_url: "https://www.knowsley.gov.uk/births-deaths-marriages-and-ceremonies/marriages-and-civil-partnerships/marriage-and-civil"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: leeds
+  email: register.headoffice@leeds.gov.uk
+  source_url: "https://www.leeds.gov.uk/births-deaths-and-marriages/ceremonies/booking-a-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: lisburn-and-castlereagh
+  email: bdm.registration@lisburncastlereagh.gov.uk
+  source_url: "https://www.lisburncastlereagh.gov.uk/w/civil-wedding-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: liverpool
+  email: ceremonies@liverpool.gov.uk
+  source_url: "https://celebratein.co.uk/assets/files/Love-Liverpool2023.pdf"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: luton
+  email: marriageandcpinfo@luton.gov.uk
+  source_url: "https://www.luton.gov.uk/births-deaths-marriages-ceremonies/marriages-civil-partnerships/step-by-step/get-married-or-form-civil-partnership-step-step/check-if-you-can-get-married-or-form-civil"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: manchester
+  email: registeroffice@manchester.gov.uk
+  source_url: "https://www.manchester.gov.uk/births-marriages-deaths-and-nationality/marriages-and-civil-partnerships/civil-partnerships/ceremonies-at-the-register-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: medway
+  email: register.office@medway.gov.uk
+  source_url: "https://www.medway.gov.uk/info/200156/ceremonies/24/get_married_or_form_a_civil_partnership_step_by_step/2"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: merthyr-tydfil
+  email: registrars@merthyr.gov.uk
+  source_url: "https://www.merthyr.gov.uk/resident/births-deaths-marriages/marriages-and-civil-partnerships/marriage-arrangement-and-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: middlesbrough
+  email: register@middlesbrough.gov.uk
+  source_url: "https://middlesbrough.gov.uk/births-deaths-and-marriages/middlesbrough-register-office/visit-or-contact-middlesbrough-register-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: midlothian
+  email: registrar@midlothian.gov.uk
+  source_url: "https://www.midlothian.gov.uk/info/640/birth_marriage_and_death/51/registrar_fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: milton-keynes
+  email: registrars@milton-keynes.gov.uk
+  source_url: "https://www.milton-keynes.gov.uk/births-marriages-and-deaths/marriage-civil-partnerships-and-other-ceremonies/ceremony-rooms"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: monmouthshire
+  email: ceremonies@monmouthshire.gov.uk
+  source_url: "https://www.monmouthshire.gov.uk/services/the-register-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: moray
+  email: registrar@moray.gov.uk
+  source_url: "https://www.moray.gov.uk/law-and-licensing/registration-of-births-deaths-and-marriages/marriages/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: neath-port-talbot
+  email: registrars@npt.gov.uk
+  source_url: "https://www.npt.gov.uk/births-deaths-and-marriages/marriages-and-ceremonies/marriages"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: newcastle-upon-tyne
+  email: registrars@newcastle.gov.uk
+  source_url: "https://www.newcastle.gov.uk/services/general-register-office-privacy-notice-0"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: newport
+  email: ceremonies@newport.gov.uk
+  source_url: "https://www.newport.gov.uk/en/Council-Democracy/Registrar-service/Contact-details.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: norfolk
+  email: ceremonyenquiry@norfolk.gov.uk
+  source_url: "https://www.norfolk.gov.uk/42581"
+  note: The page gives this address for a form about changing your name.
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-ayrshire
+  email: registrarsgeneralenquiries@north-ayrshire.gov.uk
+  source_url: "https://www.north-ayrshire.gov.uk/birth-deaths-marriages/book-a-civil-marriage-or-partnership"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-east-lincolnshire
+  email: register.office@nelincs.gov.uk
+  source_url: "https://www.nelincs.gov.uk/births-marriages-and-deaths/marriage-and-civil-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-lanarkshire
+  email: registration@northlan.gov.uk
+  source_url: "https://www.northlanarkshire.gov.uk/births-marriages-and-deaths/registration-service"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-lincolnshire
+  email: registrars@northlincs.gov.uk
+  source_url: "https://www.northlincs.gov.uk/community-advice-and-support/ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-northamptonshire
+  email: registrationservice.ncc@northnorthants.gov.uk
+  source_url: "https://www.northnorthants.gov.uk/marriage-and-civil-partnerships/celebration-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-tyneside
+  email: registrars@northtyneside.gov.uk
+  source_url: "https://www.northtyneside.gov.uk/getting-married-maritime-chambers"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: north-yorkshire
+  email: ceremonies@northyorks.gov.uk
+  source_url: "https://www.northyorks.gov.uk/coronavirus-covid-19-service-disruption"
+  note: Shown on an old service notice; the booking page hides its address.
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: northumberland
+  email: alnwickreg@northumberland.gov.uk
+  source_url: "https://www.northumberland.gov.uk/NorthumberlandCountyCouncil/media/Campaigns/Weddings/Wedding-brochure.pdf"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: nottinghamshire
+  email: ceremonies@nottscc.gov.uk
+  source_url: "https://weddings.nottinghamshire.gov.uk/contact-us/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: oldham
+  email: registrars@oldham.gov.uk
+  source_url: "https://www.oldham.gov.uk/info/200130/marriages_and_civil_partnerships/634/how_to_get_married"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: pembrokeshire
+  email: ceremonies@pembrokeshire.gov.uk
+  source_url: "https://www.pembrokeshire.gov.uk/marriages-and-civil-partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: perth-and-kinross
+  email: perth-registrars@pkc.gov.uk
+  source_url: "https://www.pkc.gov.uk/article/15028/Marriage-legal-requirements"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: peterborough
+  email: peterboroughregisteroffice@peterborough.gov.uk
+  source_url: "https://www.peterborough.gov.uk/births-deaths-and-ceremonies/ceremonies/marriages-and-civil-partnerships/book-ceremony-and-registrars"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: plymouth
+  email: regoff@plymouth.gov.uk
+  source_url: "https://www.plymouth.gov.uk/convert-civil-partnership-marriage"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: portsmouth
+  email: ceremonies@portsmouthcc.gov.uk
+  source_url: "https://www.portsmouth.gov.uk/services/register-office/marriages-civil-partnerships/civil-ceremonies-venues/booking-your-civil-ceremony-at-the-register-office-venue"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: powys
+  email: registrars@powys.gov.uk
+  source_url: "https://en.powys.gov.uk/article/19512/Privacy-Notice---Registration-Services"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: reading
+  email: register.office@reading.gov.uk
+  source_url: "https://www.reading.gov.uk/life-events/ceremonies/marriages-civil-partnerships/approved-premises/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: renfrewshire
+  email: registrar.cs@renfrewshire.gov.uk
+  source_url: "https://www.renfrewshire.gov.uk/registrations/marriages-and-civil-partnerships/register-your-marriage-or-civil-partnership-give-notice"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: rhondda-cynon-taf
+  email: registrar@rctcbc.gov.uk
+  source_url: "https://www.rctcbc.gov.uk/EN/Resident/BirthsMarriagesandDeaths/Marriages/Ceremonyvenuespricesandbookinginformation.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: richmond-upon-thames
+  email: registeroffice@richmond.gov.uk
+  source_url: "https://online.flippingbook.com/view/293558174"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: rochdale
+  email: register.office@rochdale.gov.uk
+  source_url: "https://www.rochdale.gov.uk/marriages-civil-partnerships/book-registrar-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: rotherham
+  email: ceremonies@rotherham.gov.uk
+  source_url: "https://www.rotherham.gov.uk/ceremonies/premium-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: salford
+  email: marriages@salford.gov.uk
+  source_url: "https://www.salford.gov.uk/births-marriages-and-deaths/getting-married-and-civil-partnerships/where-to-get-married/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: sandwell
+  email: registrars_westbromwich@sandwell.gov.uk
+  source_url: "https://www.sandwell.gov.uk/sandwell-register-office/register-death"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: scottish-borders
+  email: registrationservice@scotborders.gov.uk
+  source_url: "https://www.scotborders.gov.uk/downloads/file/11415/civil_ceremonies.pdf"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: sefton
+  email: ceremonies@sefton.gov.uk
+  source_url: "https://sefton.gov.uk/births-marriages-and-deaths/getting-married/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: sheffield
+  email: ceremoniesteam@sheffield.gov.uk
+  source_url: "https://www.sheffield.gov.uk/births-deaths-marriages/marriage-civil-partnerships/booking"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: shetland-islands
+  email: registrar@shetland.gov.uk
+  source_url: "https://www.shetland.gov.uk/births-marriages-deaths/marriage-registration-civil-weddings"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: shropshire
+  email: registrars@shropshire.gov.uk
+  source_url: "https://next.shropshire.gov.uk/births-deaths-and-ceremonies/registration-services/terms-and-conditions/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: slough
+  email: registrars@slough.gov.uk
+  source_url: "https://www.slough.gov.uk/downloads/file/3889/registration-services-cancellation-and-refund-policy"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: solihull
+  email: eventscoord@solihull.gov.uk
+  source_url: "https://www.solihull.gov.uk/sites/default/files/2025-12/Ceremony-Suite-and-Venue-Terms-and-Conditions.pdf"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: somerset
+  email: somersetregistrations@somerset.gov.uk
+  source_url: "https://www.somerset.gov.uk/births-ceremonies-and-deaths/registration-contacts"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: south-ayrshire
+  email: ayr.registrars@south-ayrshire.gov.uk
+  source_url: "https://www.south-ayrshire.gov.uk/article/30002/Contact-the-Registrars-team"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: south-gloucestershire
+  email: registrationservice@southglos.gov.uk
+  source_url: "https://www.southglos.gov.uk/community-living/births-deaths-marriages-ceremonies/marriages-civil-partnerships/marriages-religious-building"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: south-lanarkshire
+  email: registration@southlanarkshire.gov.uk
+  source_url: "https://www.southlanarkshire.gov.uk/civil-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: south-tyneside
+  email: registrars@southtyneside.gov.uk
+  source_url: "https://www.southtyneside.gov.uk/article/8461/Contact-the-Register-Office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: southampton
+  email: registrars@southampton.gov.uk
+  source_url: "https://www.southampton.gov.uk/weddings-ceremonies-registrations/privacy-notice-registration"
+  note: The council prefers its online form.
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: southend-on-sea
+  email: registeroffice@southend.gov.uk
+  source_url: "https://www.southend.gov.uk/marriage-civil-partnerships/getting-married-registering-civil-partnership-1/1"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: st-helens
+  email: registryoffice@sthelens.gov.uk
+  source_url: "https://www.sthelens.gov.uk/townhallweddings"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: staffordshire
+  email: registrarsenquiries@staffordshire.gov.uk
+  source_url: "https://www.staffordshire.gov.uk/births-ceremonies-and-deaths/registration-offices/stafford-registration-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: stirling
+  email: registrar@stirling.gov.uk
+  source_url: "https://my.stirling.gov.uk/licensing-legal/births-marriages-death/find-a-registration-office/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: stockport
+  email: register.office@stockport.gov.uk
+  source_url: "https://www.stockport.gov.uk/explore-the-venue/robert-hyde-ceremony-room"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: stockton-on-tees
+  email: ceremonies@stockton.gov.uk
+  source_url: "https://www.stockton.gov.uk/register-office-ceremonies"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: suffolk
+  email: bury.ceremonies@suffolk.gov.uk
+  source_url: "https://www.weddings.suffolk.gov.uk/venues/our-register-offices/bury-st-edmunds"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: sunderland
+  email: registrars@sunderland.gov.uk
+  source_url: "https://sunderland.gov.uk/article/30016/FAQ-s-about-ceremonies-in-City-Hall"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: surrey
+  email: registration.ceremonies@surreycc.gov.uk
+  source_url: "https://www.surreycc.gov.uk/birth-death-and-ceremonies/registration-service-terms-and-conditions"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: swansea
+  email: registrars@swansea.gov.uk
+  source_url: "https://www.swansea.gov.uk/article/6487/How-to-contact-registrars"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: swindon
+  email: superintendentregistrar@swindon.gov.uk
+  source_url: "https://www.swindon.gov.uk/info/20052/marriage_and_civil_partnerships/1764/marriage_and_civil_partnership_fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: thurrock
+  email: register.office@thurrock.gov.uk
+  source_url: "https://www.thurrock.gov.uk/ceremonies-and-venues"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: torbay
+  email: ceremonies@torbay.gov.uk
+  source_url: "https://www.torbay.gov.uk/registrars/marriages/wedding-venue-licence/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: torfaen
+  email: registrars@torfaen.gov.uk
+  source_url: "https://www.torfaen.gov.uk/en/births-deaths-ceremonies/fees"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: tower-hamlets
+  email: ceremonies@towerhamlets.gov.uk
+  source_url: "https://www.towerhamlets.gov.uk/lgnl/advice_and_benefits/Births-deaths-and-marriages/Marriages/Marriages-and-Civil-Partnerships.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: trafford
+  email: ceremonies@trafford.gov.uk
+  source_url: "https://www.trafford.gov.uk/births-deaths-marriages-and-civil-partnerships/fees-and-charges/marriage-or-civil-partnership-ceremony-terms-and-conditions"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: vale-of-glamorgan
+  email: registrationservice@valeofglamorgan.gov.uk
+  source_url: "https://www.valeofglamorgan.gov.uk/en/living/Registration-Service/Marriage-and-Civil-Partnerships"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wakefield
+  email: wakefieldregistrars@wakefield.gov.uk
+  source_url: "https://www.wakefield.gov.uk/births-marriages-and-deaths/contact-our-register-offices"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: warrington
+  email: ceremonies@warrington.gov.uk
+  source_url: "https://www.warrington.gov.uk/book-your-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: warwickshire
+  email: registration@warwickshire.gov.uk
+  source_url: "https://ceremonies.warwickshire.gov.uk/contactus"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: west-berkshire
+  email: ceremonyenquiries@westberks.gov.uk
+  source_url: "https://www.westberks.gov.uk/article/41761/Marriages-and-Civil-Partnership-venues"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: west-dunbartonshire
+  email: dumbarton.registrars@west-dunbarton.gov.uk
+  source_url: "https://www.west-dunbarton.gov.uk/birth-marriage-death/marriage-and-civil-partnership/venues/dumbarton-registration-office-weddings"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: west-lothian
+  email: registration@westlothian.gov.uk
+  source_url: "https://www.westlothian.gov.uk/book-a-registrar"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: west-northamptonshire
+  email: registrationservice.ncc@westnorthants.gov.uk
+  source_url: "https://www.westnorthants.gov.uk/weddings-and-civil-partnerships/book-wedding-day-celebration-package"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: west-sussex
+  email: ceremonies@westsussex.gov.uk
+  source_url: "https://www.westsussex.gov.uk/births-ceremonies-and-deaths/west-sussex-ceremonies/marriage-and-civil-partnerships/ceremony-bookings-terms-and-conditions/"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: westminster
+  email: registeroffice@westminster.gov.uk
+  source_url: "https://www.westminster.gov.uk/registrars/ceremony-booking-terms-and-conditions"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: westmorland-and-furness
+  email: registration.service@westmorlandandfurness.gov.uk
+  source_url: "https://www.westmorlandandfurness.gov.uk/births-deaths-marriages-and-ceremonies/westmorland-and-furness-registration-service/westmorland-and-furness-registration-offices/barrow-registration-office"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wigan
+  email: ceremonies@wigan.gov.uk
+  source_url: "https://www.wigan.gov.uk/Resident/Births-Marriage-Deaths/Marriages-and-Civil-Partnerships/Giving-notice-of-marriage.aspx"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wiltshire
+  email: ceremonies@wiltshire.gov.uk
+  source_url: "https://apps.wiltshire.gov.uk/marriageceremony/Home/Contact"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: windsor-and-maidenhead
+  email: registrar@rbwm.gov.uk
+  source_url: "https://www.rbwm.gov.uk/home/community-and-living/births-deaths-and-ceremonies/registrars/ceremony-costs"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wirral
+  email: rbdm@wirral.gov.uk
+  source_url: "https://www.wirral.gov.uk/births-deaths-and-marriages/marriage-and-civil-partnership/marriage"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wokingham
+  email: registrars@wokingham.gov.uk
+  source_url: "https://www.wokingham.gov.uk/births-deaths-and-ceremonies/marriages-civil-partnerships-and-other-ceremonies/booking-ceremony-wokingham/step-1-choose-what-type-ceremony-you-would"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: wrexham
+  email: ceremonies@wrexham.gov.uk
+  source_url: "https://www.wrexham.gov.uk/service/marriage-and-civil-partnership/book-registrar-your-ceremony"
+  approved_by: Project owner
+  approved_at: 2026-12-25
+- council_id: york
+  email: ceremonies@york.gov.uk
+  source_url: "https://ceremonies.york.gov.uk/civil-partnerships-marriages"
+  approved_by: Project owner
+  approved_at: 2026-12-25

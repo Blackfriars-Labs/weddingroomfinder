@@ -38,6 +38,13 @@ class Settings(BaseSettings):
     #: The form service's public access key (Web3Forms puts it in the page by
     #: design; it can only send to the inbox it was issued for).
     contact_form_access_key: str | None = None
+    #: Show the "ask the council if this date is free" form on room pages. Its
+    #: messages go to the separate Worker in enquiry/, so turn this on only
+    #: once that Worker is live. Off: the calendar links to the council instead.
+    enquiry_form: bool = False
+    #: Cloudflare Turnstile's site key (public: it is in the page). The robot
+    #: check on that form; the form cannot be switched on without it.
+    turnstile_site_key: str | None = None
     #: Cloudflare Web Analytics site token (public: it is in every page). Set
     #: only for the published build, so local previews are never counted.
     #: Unset: no analytics.
@@ -96,6 +103,8 @@ class Settings(BaseSettings):
     #: Reviewed photos found outside the council pages (see londonrooms.photos).
     photo_sources_path: Path = Path("data/photo_sources.yaml")
     fee_notes_path: Path = Path("data/fee_notes.yaml")
+    #: Addresses the enquiry form may write to (see londonrooms.council_emails).
+    council_emails_path: Path = Path("data/council_emails.yaml")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")
