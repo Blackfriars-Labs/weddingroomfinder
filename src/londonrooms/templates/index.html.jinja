@@ -112,6 +112,11 @@
   <a class="skip-link" href="#results">Skip the search, go to the results</a>
   <div class="toolbar">
     <div class="quick-search" role="search" aria-label="Find a room">
+      <div class="field name-field">
+        <label class="field-label" for="name-input">Filter by council or room name</label>
+        <input type="search" id="name-input" data-region-id="{{ region.id }}" placeholder="Start typing to filter the rooms" maxlength="80"
+               autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="name-note">
+      </div>
       <div class="field">
         <label class="field-label" for="day-select">Ceremony date</label>
         <input type="date" id="day-select" aria-describedby="date-error">
@@ -129,24 +134,24 @@
           <input type="checkbox" id="open-only" checked>
           <span>Only rooms open that day</span>
         </label>
+        {% if has_types %}
+        <fieldset class="type-filter extra-filter">
+          <legend class="field-label">Kind of ceremony</legend>
+          <div class="type-chips">
+            {% for value, label in room_type_labels.items() %}
+            <span class="type-chip-wrap">
+              <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
+                <input type="checkbox" data-type-label="{{ label }}" data-room-type="{{ value }}" checked>
+                <span>{{ label }}</span>
+              </label>
+              <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
+            </span>
+            {% endfor %}
+          </div>
+        </fieldset>
+        {% endif %}
       </div>
     </div>
-    {% if has_types %}
-    <fieldset class="type-filter extra-filter">
-      <legend class="field-label">Kind of ceremony</legend>
-      <div class="type-chips">
-        {% for value, label in room_type_labels.items() %}
-        <span class="type-chip-wrap">
-          <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
-            <input type="checkbox" data-type-label="{{ label }}" data-room-type="{{ value }}" checked>
-            <span>{{ label }}</span>
-          </label>
-          <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
-        </span>
-        {% endfor %}
-      </div>
-    </fieldset>
-    {% endif %}
     <div class="mobile-tools">
       <button type="button" class="more-filters" id="more-filters" aria-expanded="false">More filters</button>
     </div>
@@ -155,6 +160,7 @@
       <button type="button" class="quick-clear" id="quick-clear" hidden>Clear search</button>
       <p class="quick-hidden" id="quick-hidden"></p>
     </div>
+    <p class="name-note" id="name-note" aria-live="polite"></p>
     <div class="active-filters" id="active-filters" hidden></div>
     <p class="quick-nudge" id="quick-nudge"></p>
     <details class="how-to">

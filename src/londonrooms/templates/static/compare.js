@@ -234,6 +234,10 @@
   var guestsInput = document.getElementById("guests-input");
   var budgetInput = document.getElementById("budget-input");
   var budgetMinInput = document.getElementById("budget-min-input");
+  var nameInput = document.getElementById("name-input");
+  var nameFilter = nameInput
+    ? window.LondonRoomsSearch.filterBox(nameInput, document.getElementById("name-note"), applyAllFilters)
+    : null;
   var councilSelect = document.getElementById("council-select");
   var openOnly = document.getElementById("open-only");
   var quickResult = document.getElementById("quick-result");
@@ -260,6 +264,7 @@
 
   function quickSearch() {
     return {
+      names: nameFilter && nameFilter.ids(),
       date: chosenDate(),
       guests: chosenGuests(),
       budget: numberFrom(budgetInput),
@@ -276,6 +281,7 @@
     if (!row.__room) {
       var cap = row.getAttribute("data-capacity");
       row.__room = {
+        id: row.querySelector("[data-save-room]").getAttribute("data-save-room"),
         council: row.getAttribute("data-council"),
         area: row.getAttribute("data-area"),
         type: row.getAttribute("data-room-type") || null,
@@ -342,6 +348,7 @@
     var sort = sortSelect ? sortSelect.value : "";
     if (sort === "custom" || sort === "distance:asc") sort = "";
     Dates.writeSearch({
+      q: nameInput ? nameInput.value.trim() : "",
       date: daySelect ? daySelect.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
@@ -1006,6 +1013,7 @@
   typeBoxes.forEach(function (box) { box.addEventListener("change", applyAllFilters); });
   if (quickClear) {
     quickClear.addEventListener("click", function () {
+      if (nameFilter) nameFilter.set("");
       if (daySelect) daySelect.value = "";
       if (guestsInput) guestsInput.value = "";
       if (budgetInput) budgetInput.value = "";
@@ -1107,7 +1115,9 @@
       var index = columnForKey(parts[0]);
       if (index !== -1) sortBy(index, parts[1] === "asc");
     }
+    if (nameInput && saved.q) nameInput.value = saved.q;
     restored = true;
     refresh();
+    if (nameFilter && saved.q) nameFilter.set(saved.q); // filters once the names arrive
   })();
 })();

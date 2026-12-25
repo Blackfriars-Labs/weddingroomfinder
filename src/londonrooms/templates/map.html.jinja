@@ -21,6 +21,11 @@
 <section class="panel">
   <div class="map-toolbar">
     <div class="map-filters" role="search" aria-label="Find a room on the map">
+      <div class="field name-field">
+        <label class="field-label" for="map-name">Filter by council or room name</label>
+        <input type="search" id="map-name" data-region-id="{{ region.id }}" data-map placeholder="Start typing to filter the rooms" maxlength="80"
+               autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="map-name-note">
+      </div>
       <div class="field">
         <label class="field-label" for="map-date">Ceremony date</label>
         <input type="date" id="map-date" aria-describedby="map-date-error">
@@ -38,26 +43,27 @@
           <input type="checkbox" id="map-open-only" checked>
           <span>Only rooms open that day</span>
         </label>
+        <fieldset class="type-filter">
+          <legend class="field-label">Kind of ceremony</legend>
+          <div class="type-chips">
+            {% for value, label in room_type_labels.items() %}
+            <span class="type-chip-wrap">
+              <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
+                <input type="checkbox" data-room-type="{{ value }}" checked>
+                <span>{{ label }}</span>
+              </label>
+              <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
+            </span>
+            {% endfor %}
+          </div>
+        </fieldset>
       </div>
-      <fieldset class="type-filter">
-        <legend class="field-label">Kind of ceremony</legend>
-        <div class="type-chips">
-          {% for value, label in room_type_labels.items() %}
-          <span class="type-chip-wrap">
-            <label class="type-chip type-{{ value }}" title="{{ room_type_descriptions[value] }}">
-              <input type="checkbox" data-room-type="{{ value }}" checked>
-              <span>{{ label }}</span>
-            </label>
-            <button type="button" class="chip-only" data-only="{{ value }}" aria-label="Show only {{ label }}">only</button>
-          </span>
-          {% endfor %}
-        </div>
-      </fieldset>
       <div class="map-summary" aria-live="polite">
         <p class="quick-result" id="map-result"></p>
         <button type="button" class="quick-clear" id="map-clear" hidden>Clear search</button>
         <p class="quick-hidden" id="map-hidden"></p>
       </div>
+      <p class="name-note" id="map-name-note" aria-live="polite"></p>
     </div>
     <details class="how-to">
       <summary>How the map works</summary>

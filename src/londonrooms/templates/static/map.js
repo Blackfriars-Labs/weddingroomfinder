@@ -160,6 +160,13 @@
   var guestsInput = document.getElementById("map-guests");
   var budgetInput = document.getElementById("map-budget");
   var budgetMinInput = document.getElementById("map-budget-min");
+  var nameInput = document.getElementById("map-name");
+  var nameFilter = nameInput
+    ? window.LondonRoomsSearch.filterBox(nameInput, document.getElementById("map-name-note"), function () {
+      onSearch();
+      if (!nearPoint && !isSearching(currentSearch())) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
+    })
+    : null;
   var typeBoxes = Array.prototype.slice.call(document.querySelectorAll("input[data-room-type]"));
   var resultEl = document.getElementById("map-result");
   var clearBtn = document.getElementById("map-clear");
@@ -204,6 +211,7 @@
       dateInput.setAttribute("aria-invalid", bad || past ? "true" : "false");
     }
     return {
+      names: nameFilter && nameFilter.ids(),
       council: councilSelect ? councilSelect.value : "",
       date: dateInput && dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null,
       guests: Dates.guestsFrom(guestsInput, document.getElementById("map-guests-error")),
@@ -224,6 +232,7 @@
   function asSearchRoom(room) {
     if (!room.__search) {
       room.__search = {
+        id: room.room_id,
         council: room.authority_name,
         area: room.area,
         type: room.room_type,
@@ -599,6 +608,7 @@
     Dates.writeSearch({
       // The table's order is kept for the way back.
       sort: Dates.readSearch().sort,
+      q: nameInput ? nameInput.value.trim() : "",
       date: dateInput ? dateInput.value : "",
       guests: guestsInput ? guestsInput.value : "",
       budget: budgetInput ? budgetInput.value : "",
@@ -640,8 +650,12 @@
     if (!point) map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
   });
   if (near && near.point) setNear(near.point);
+  // A link to one room ("#room=...") wins over a name typed earlier.
+  var savedName = window.location.hash ? "" : Dates.readSearch().q;
+  if (nameInput && savedName) nameInput.value = savedName;
   if (window.location.hash) render();
   else onSearch();
+  if (nameFilter && savedName) nameFilter.set(savedName);
   map.on("zoomend", render);
 
   [dateInput, guestsInput, budgetInput, budgetMinInput].forEach(function (input) {
@@ -653,6 +667,7 @@
   typeBoxes.forEach(function (box) { box.addEventListener("change", onSearch); });
   if (clearBtn) {
     clearBtn.addEventListener("click", function () {
+      if (nameFilter) nameFilter.set("");
       [dateInput, guestsInput, budgetInput, budgetMinInput].forEach(function (input) { if (input) input.value = ""; });
       if (window.LondonRoomsBudget) window.LondonRoomsBudget.sync();
       if (councilSelect) councilSelect.value = "";

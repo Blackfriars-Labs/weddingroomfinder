@@ -345,6 +345,7 @@
   function readSearch() {
     var params = new URLSearchParams(window.location.search);
     return {
+      q: params.get("q") || "",
       date: params.get("date") || "",
       guests: params.get("guests") || "",
       budget: params.get("budget") || "",
@@ -370,6 +371,7 @@
 
   function writeSearch(state) {
     var params = new URLSearchParams();
+    if (state.q) params.set("q", state.q);
     if (state.date) params.set("date", state.date);
     if (state.guests) params.set("guests", state.guests);
     if (state.budgetMin) params.set("budgetmin", state.budgetMin);
@@ -404,9 +406,10 @@
   }
 
   // --- One search rule for the table and the map ---
-  // room: {council, area, type, capacity (number|null), days, unclear, options}
+  // room: {id, council, area, type, capacity (number|null), days, unclear, options}
   // q: {date (Date|null), guests, budgetMin, budget (max) (numbers|null), council ("", "area:X"
-  // or a name), hide (room types unticked), openOnly}
+  // or a name), hide (room types unticked), openOnly,
+  // names (ids of the rooms a typed name leaves, or null)}
   // Returns why the room is not shown (a SEARCH_REASONS key), or null.
   // Unpublished values never pass a set criterion.
   var SEARCH_REASONS = {
@@ -425,6 +428,8 @@
   };
 
   function searchReason(room, q) {
+    // Not in SEARCH_REASONS: "125 with other names" would tell nobody anything.
+    if (q.names && !q.names[room.id]) return "name";
     if (q.council) {
       var inPlace = q.council.indexOf("area:") === 0
         ? room.area === q.council.slice(5)
@@ -454,7 +459,7 @@
   }
 
   function isSearching(q) {
-    return q.guests !== null || q.budget != null || q.budgetMin != null || !!q.council || q.hide.length > 0 || !!(q.date && q.openOnly);
+    return !!q.names || q.guests !== null || q.budget != null || q.budgetMin != null || !!q.council || q.hide.length > 0 || !!(q.date && q.openOnly);
   }
 
   // "Not shown: 3 too small for your guests · 2 over your budget." (or "")
