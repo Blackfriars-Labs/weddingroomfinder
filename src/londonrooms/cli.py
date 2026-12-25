@@ -19,6 +19,7 @@ from rich.console import Console
 
 from londonrooms import __version__
 from londonrooms.config import get_settings
+from londonrooms.council_emails import CouncilEmailError, load_council_emails
 from londonrooms.extraction import (
     AnthropicPageExtractor,
     PageExtractor,
@@ -1049,10 +1050,20 @@ def site_build(
             site_url=settings.site_url,
             checked=WatchBaseline.load(settings.data_dir / "watch_baseline.json").confirmed_dates(),
             analytics_token=settings.analytics_token,
+            enquiry_form=settings.enquiry_form,
+            turnstile_site_key=settings.turnstile_site_key,
+            council_emails=load_council_emails(settings.council_emails_path),
             indexnow_key=settings.indexnow_key,
             extra_regions=extra_regions,
         )
-    except (SiteError, LocationError, RoomTypeError, PhotoError, FeeNoteError) as exc:
+    except (
+        SiteError,
+        LocationError,
+        RoomTypeError,
+        PhotoError,
+        FeeNoteError,
+        CouncilEmailError,
+    ) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc
 

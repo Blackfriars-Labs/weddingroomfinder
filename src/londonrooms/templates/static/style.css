@@ -2280,3 +2280,48 @@ noscript .callout { margin: 0.75rem 1.25rem; }
   .shortlist-table th, .shortlist-table td { position: static !important; width: auto !important; min-width: 0 !important; padding: 0.3rem; font-size: 0.7rem; }
   .shortlist-table tr, .room-card, .card { break-inside: avoid; }
 }
+
+/* ==========================================================================
+   Room page: calendar of days and prices, and the enquiry form
+   ========================================================================== */
+.cal-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; }
+.cal-bar select { flex: 0 1 auto; min-width: 0; height: 2.5rem; padding: 0 0.65rem; font: inherit; color: inherit; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); }
+.cal-step { min-height: 2.5rem; padding: 0 0.9rem; font: inherit; font-weight: 600; color: var(--accent); background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-sm); cursor: pointer; }
+.cal-step:hover:not(:disabled) { border-color: var(--accent); }
+.cal-step:disabled { opacity: 0.45; cursor: default; }
+.cal-months { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.cal-month-name { margin: 0 0 0.5rem; font-size: 1rem; text-align: center; }
+.cal-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px; }
+.cal-weekday { padding: 0.2rem 0; font-size: 0.7rem; text-align: center; color: var(--muted); }
+.cal-day {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0;
+  font: inherit; font-size: 0.85rem; line-height: 1.2; color: var(--fg); background: none; border: 1px solid transparent; border-radius: var(--radius-sm);
+}
+button.cal-day { cursor: pointer; font-weight: 600; }
+.cal-day.is-yes { background: var(--yes-bg); }
+.cal-day.is-check { background: var(--warn-bg); }
+.cal-day.is-unknown { background: var(--surface-2); }
+.cal-day.is-closed { color: var(--faint); font-weight: 400; }
+button.cal-day:hover { border-color: var(--accent); }
+.cal-day[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+.cal-price { font-size: 0.62rem; font-weight: 500; letter-spacing: -0.02em; }
+.cal-price.is-guide { font-style: italic; }
+.cal-key { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: 0.82rem; color: var(--muted); }
+.cal-swatch { display: inline-block; width: 0.9rem; height: 0.9rem; margin-right: 0.35rem; border: 1px solid var(--border); border-radius: 3px; vertical-align: -0.12em; }
+.cal-swatch.is-yes { background: var(--yes-bg); }
+.cal-swatch.is-check { background: var(--warn-bg); }
+.cal-swatch.is-unknown { background: var(--surface-2); }
+.cal-picked { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+.cal-picked p { margin: 0 0 0.75rem; }
+.cal-picked .button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.cal-picked-date { font-size: 1.15rem; font-weight: 600; }
+.enquiry-form { max-width: none; margin-top: 1rem; padding: 1.25rem; background: var(--surface-2); border-radius: var(--radius); }
+.enquiry-form[hidden] { display: none; }
+.robot-check:not(:empty) { min-height: 65px; margin-bottom: 1rem; }
+@media (max-width: 760px) {
+  .cal-months { grid-template-columns: minmax(0, 1fr); }
+  .cal-day { min-height: 3rem; }
+  .cal-bar { gap: 0.5rem; }
+  .cal-step { padding: 0 0.7rem; }
+  .cal-price { font-size: 0.68rem; }
+}

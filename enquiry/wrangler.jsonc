@@ -1,0 +1,22 @@
+{
+  // The "ask the council" Worker. Separate from the site's own Worker
+  // (../wrangler.jsonc), so a fault here can never take the pages down.
+  "name": "weddingroomfinder-enquiry",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-16",
+  "routes": [{ "pattern": "weddingroomfinder.co.uk/api/enquiry", "zone_name": "weddingroomfinder.co.uk" }],
+  "workers_dev": false,
+  "preview_urls": false,
+  // No request logs are kept (the privacy page says so).
+  "observability": { "enabled": false },
+  "vars": { "SITE_URL": "https://weddingroomfinder.co.uk", "MAIL_DOMAIN": "weddingroomfinder.co.uk" },
+  // Secrets, set with `wrangler secret put`: RESEND_API_KEY, TURNSTILE_SECRET_KEY and,
+  // while testing, ENQUIRY_TEST_TO.
+  "services": [{ "binding": "SITE", "service": "weddingroomfinder" }],
+  "d1_databases": [
+    // database_id is added once the database exists (see README.md).
+    { "binding": "DB", "database_name": "weddingroomfinder-enquiries", "migrations_dir": "migrations" }
+  ],
+  // At most 3 messages a minute from one connection.
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 3, "period": 60 } }]
+}
