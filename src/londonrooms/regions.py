@@ -1,4 +1,4 @@
-"""The regions the site covers: London, and the Midlands and the North to come.
+"""The regions the site covers: London and six more, together the whole UK.
 
 Each authority in ``data/authorities.yaml`` belongs to one region (London when
 it does not say). A region lists every council it must cover, so a council left
@@ -406,7 +406,14 @@ REGIONS: dict[str, Region] = {
 
 #: Regions the live site publishes beside London. A region is added here on
 #: launch day; until then `londonrooms site build --region <id>` previews it.
-LIVE_EXTRA_REGIONS: tuple[str, ...] = ()
+LIVE_EXTRA_REGIONS: tuple[str, ...] = (
+    "midlands",
+    "north",
+    "south-east",
+    "south-west",
+    "scotland",
+    "northern-ireland",
+)
 
 
 def region_of_authority(authority_id: str) -> Region | None:
