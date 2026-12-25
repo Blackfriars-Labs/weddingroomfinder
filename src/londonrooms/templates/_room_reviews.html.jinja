@@ -1,0 +1,74 @@
+{# Below the map on a room page: the approved reviews, and the form to write one.
+   The form is delivered like the contact form (static/reviews.js). #}
+<section class="section" id="reviews" aria-labelledby="reviews-title">
+  <h2 id="reviews-title">Reviews</h2>
+  {% if rating %}
+  <p class="review-average"><span class="stars" aria-hidden="true">★</span> <strong>{{ rating.average }} out of 5</strong>
+    from {{ rating.count }} review{{ "s" if rating.count != 1 }}</p>
+  <ul class="review-list">
+    {% for one in rating.reviews %}
+    <li class="card">
+      <p class="review-head"><span class="stars" aria-hidden="true">{{ "★" * one.stars }}<span class="stars-off">{{ "★" * (5 - one.stars) }}</span></span>
+        <span class="visually-hidden">{{ one.stars }} out of 5 stars.</span>
+        <span class="muted">{{ "Married here" if one.who == "couple" else "Guest" }}, {{ one.ceremony_month }}</span></p>
+      <p class="review-text">{{ one.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="section-lede">No reviews yet.{% if contact_form %} Were you at a ceremony in this room? Yours would be the first.{% endif %}</p>
+  {% endif %}
+  <p class="review-note">Reviews come from visitors to this site. We read each one before it appears, but cannot confirm that the
+    writer was at a ceremony here. <a href="{{ static_prefix }}/reviews/{% if from_region %}?{{ from_region }}{% endif %}">How reviews work</a></p>
+  {% if contact_form %}
+  <details class="review-write">
+    <summary class="button">Write a review</summary>
+    <form class="panel contact-form" id="review-form" method="post" action="{{ contact_form.url }}">
+      {% if contact_form.access_key %}<input type="hidden" name="access_key" value="{{ contact_form.access_key }}">{% endif %}
+      <input type="hidden" name="subject" value="WeddingRoomFinder review: {{ r.room_name }}, {{ a.name }}">
+      <input type="hidden" name="from_name" value="WeddingRoomFinder reviews">
+      <input type="hidden" name="room_id" value="{{ r.id }}">
+      {# Spam trap: people never see or tick it; bots that fill every field do. #}
+      <input type="checkbox" name="botcheck" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <fieldset class="star-field">
+        <legend class="field-label">Your rating</legend>
+        <div class="star-pick">
+          {% for n in range(1, 6) %}<label title="{{ n }} star{{ 's' if n > 1 }}"><input type="radio" class="visually-hidden" name="stars" value="{{ n }}" required><span aria-hidden="true">★</span><span class="visually-hidden">{{ n }} star{{ "s" if n > 1 }}</span></label>{% endfor %}
+        </div>
+      </fieldset>
+      <div class="field">
+        <label class="field-label" for="review-who">You were</label>
+        <select id="review-who" name="who" required>
+          <option value="">Choose</option>
+          <option value="couple">Getting married or forming a civil partnership</option>
+          <option value="guest">A guest or witness</option>
+        </select>
+      </div>
+      <fieldset class="review-when">
+        <legend class="field-label">When was the ceremony?</legend>
+        <select name="ceremony_month" id="review-month" aria-label="Month" required>
+          <option value="">Month</option>
+          {% for month in month_names %}<option value="{{ '%02d' | format(loop.index) }}">{{ month }}</option>{% endfor %}
+        </select>
+        <select name="ceremony_year" id="review-year" aria-label="Year" required>
+          <option value="">Year</option>
+          {% for back in range(10) %}<option>{{ build_year - back }}</option>{% endfor %}
+        </select>
+      </fieldset>
+      <div class="field">
+        <label class="field-label" for="review-text">Your review of the room</label>
+        <textarea id="review-text" name="message" rows="6" minlength="20" maxlength="2000" required aria-describedby="review-hint"></textarea>
+        <span class="field-hint" id="review-hint">For example the space, the light, the seating, the welcome. Please leave out names, contact details and links.</span>
+      </div>
+      <label class="check-field review-confirm"><input type="checkbox" name="confirmed" value="yes" required>
+        <span>I was at a ceremony in this room, and I do not work for the council or the venue.</span></label>
+      <p class="contact-privacy">
+        We may publish your rating, your review, whether you were a guest, and the month. The form asks for no name
+        or contact details, so we cannot reply. See <a href="{{ static_prefix }}/privacy/#reviews">privacy</a>.
+      </p>
+      <button type="submit" class="button">Send review</button>
+      <p class="contact-status" id="review-status" role="status" aria-live="polite"></p>
+    </form>
+  </details>
+  {% endif %}
+</section>

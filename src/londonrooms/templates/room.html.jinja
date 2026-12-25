@@ -44,6 +44,7 @@
 {% set r = room.room %}
 {% set row = site.row_by_id[r.id] %}
 {% set a = authority.authority %}
+{% set rating = room_ratings.get(r.id) %}
 {% set booking_url = a.booking_page_urls[0] if a.booking_page_urls else a.registration_service_url %}
 <div class="room-layout">
   {% if r.image_url %}
@@ -100,6 +101,10 @@
           {% endif %}
         </td></tr>
         {% endif %}
+        <tr><th scope="row">Reviews</th><td>
+          {% if rating %}<a href="#reviews"><span class="stars" aria-hidden="true">★</span> {{ rating.average }} out of 5 · {{ rating.count }} review{{ "s" if rating.count != 1 }}</a>
+          {% else %}<a href="#reviews">No reviews yet</a>{% endif %}
+        </td></tr>
         {% if r.is_simple_ceremony_room is not none %}<tr><th scope="row">Simple (statutory) ceremony</th><td>{{ r.is_simple_ceremony_room | yesno }}</td></tr>{% endif %}
         {% for key, label, _ in room_facts %}{% set f = room.facts.get(key) %}{% if f %}
         <tr><th scope="row">{{ label }}</th><td>
@@ -379,11 +384,14 @@
   <script id="location-pins" type="application/json">{{ pins | tojson }}</script>
 </section>
 {% endif %}
+
+{% include "_room_reviews.html.jinja" %}
 {% endblock %}
 {% block scripts %}
 <script src="{{ static_prefix }}/static/dates.js" defer></script>
 <script src="{{ static_prefix }}/static/estimate.js" defer></script>
 <script src="{{ static_prefix }}/static/calendar.js" defer></script>
+{% if contact_form %}<script src="{{ static_prefix }}/static/reviews.js" defer></script>{% endif %}
 {% set pin_row = site.row_by_id.get(room.room.id) %}
 {% if pin_row and pin_row.lat is not none %}
 <script src="{{ static_prefix }}/static/vendor/leaflet-1.9.4/leaflet.js"

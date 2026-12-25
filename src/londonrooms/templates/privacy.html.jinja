@@ -48,8 +48,8 @@
       site, when a page shows one of those photos.</li>
     {% endif %}
     {% if contact_form %}
-    <li><strong>Web3Forms</strong> delivers messages sent with the <a href="../contact/">contact form</a>
-      to us by email.</li>
+    <li><strong>Web3Forms</strong> delivers messages sent with the <a href="../contact/">contact form</a>,
+      and room reviews, to us by email.</li>
     {% endif %}
   </ul>
   <p>Links to councils, venues and GOV.UK take you to their own websites, which have their own privacy policies.</p>
@@ -61,6 +61,17 @@
     itself. It asks for no name, email or other contact details, so we cannot reply. We use messages only to correct
     the site, never publish them, sell them or pass them on, and delete them when they are no longer needed.
     Web3Forms, which delivers them, receives your IP address as for any web request.
+  </p>
+  {% endif %}
+
+  {% if contact_form %}
+  <h2 id="reviews">If you review a room</h2>
+  <p>
+    The form sends us your rating, your review, whether you were the couple or a guest, and the month of the ceremony.
+    It asks for no name, email or other contact details. If we publish your review, all of this appears on the room's
+    page for anyone to read, and in the site's public list of reviews on GitHub, which also keeps past versions.
+    Web3Forms delivers it to us by email and receives your IP address as for any web request. To have a review
+    removed, use the <a href="../contact/">contact form</a>. See <a href="../reviews/">how reviews work</a>.
   </p>
   {% endif %}
 

@@ -87,6 +87,7 @@
         <p>{{ site_disclaimer_for(region, page_path) }}</p>
         <p><a href="{{ region_prefix }}/guides/">Guides: lowest fees, by area, Saturdays, Sundays, larger weddings, costs</a></p>
         <p><a href="{{ static_prefix }}/about/{% if from_region %}?{{ from_region }}{% endif %}">About WeddingRoomFinder</a></p>
+        <p><a href="{{ static_prefix }}/reviews/{% if from_region %}?{{ from_region }}{% endif %}">How reviews work</a></p>
         {% if contact_form %}<p><a href="{{ static_prefix }}/contact/{% if from_region %}?{{ from_region }}{% endif %}">Contact us or report a mistake</a></p>{% endif %}
         <p><a href="{{ static_prefix }}/privacy/{% if from_region %}?{{ from_region }}{% endif %}">Privacy: no cookies, no tracking</a></p>
       </div>

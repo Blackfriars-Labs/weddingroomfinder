@@ -105,6 +105,8 @@ class Settings(BaseSettings):
     fee_notes_path: Path = Path("data/fee_notes.yaml")
     #: Addresses the enquiry form may write to (see londonrooms.council_emails).
     council_emails_path: Path = Path("data/council_emails.yaml")
+    #: Visitors' reviews shown on room pages (see londonrooms.room_reviews).
+    reviews_path: Path = Path("data/reviews.yaml")
     schemas_dir: Path = Path("schemas")
 
     @field_validator("user_agent")
