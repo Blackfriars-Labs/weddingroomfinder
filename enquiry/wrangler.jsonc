@@ -14,8 +14,13 @@
   // ALERT_TO (who is told of each enquiry) and, while testing, ENQUIRY_TEST_TO.
   "services": [{ "binding": "SITE", "service": "weddingroomfinder" }],
   "d1_databases": [
-    // database_id is added once the database exists (see README.md).
-    { "binding": "DB", "database_name": "weddingroomfinder-enquiries", "migrations_dir": "migrations" }
+    // The ID is only a label: opening the database needs the Cloudflare account.
+    {
+      "binding": "DB",
+      "database_name": "weddingroomfinder-enquiries",
+      "database_id": "1249beba-c56f-4b54-8eb8-3c7b209421fd",
+      "migrations_dir": "migrations"
+    }
   ],
   // At most 3 messages a minute from one connection.
   "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 3, "period": 60 } }]
