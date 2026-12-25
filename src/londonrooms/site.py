@@ -1842,6 +1842,40 @@ def _map_sites(
 #: enquiry/, so a page can never choose who receives an email.
 ENQUIRY_DIRECTORY = "enquiry-rooms.json"
 
+#: Every council and room name, for the search box in the header (search.js).
+SEARCH_INDEX = "search-index.json"
+
+
+def search_index(regions: Iterable[tuple[Region, SiteData]]) -> dict[str, list[list[object]]]:
+    """Names to search, as short lists to keep the file small.
+
+    Regions: id, name, where its room list is. Councils: name, page id,
+    position of the region, number of rooms and, for a council whose
+    register office another one runs, that council's name (the page id is then
+    that council's). Rooms: name, building, position of the council, id.
+    """
+    listed: list[list[object]] = []
+    councils: list[list[object]] = []
+    rooms: list[list[object]] = []
+    served: list[list[object]] = []
+    for at, (region, data) in enumerate(regions):
+        # The first region's list is the site's home page.
+        listed.append([region.id, region.name, f"{region.id}/" if at else ""])
+        page_ids = {page.authority.name: page.authority_id for page in data.authorities}
+        for page in sorted(data.authorities, key=lambda one: one.authority.name):
+            rooms.extend(
+                [one.room.room_name, one.room.building_name or "", len(councils), one.room.id]
+                for one in page.rooms
+            )
+            councils.append([page.authority.name, page.authority_id, at, len(page.rooms)])
+        served.extend(
+            [council.name, page_ids[council.served_by], at, 0, council.served_by]
+            for area in data.areas
+            for council in area.councils
+            if not council.covered and council.served_by
+        )
+    return {"regions": listed, "councils": councils + served, "rooms": rooms}
+
 
 def enquiry_directory(
     regions: Iterable[SiteData], council_emails: dict[str, str] | None = None
@@ -2065,6 +2099,12 @@ def build_site(
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     built = [region, *(one for one, _ in extras)]
+    (out_dir / SEARCH_INDEX).write_text(
+        json.dumps(
+            search_index([(region, data), *extras]), ensure_ascii=False, separators=(",", ":")
+        ),
+        encoding="utf-8",
+    )
     env.globals["shared_pages"] = SHARED_PAGES
     env.globals["other_region_ids"] = " ".join(one.id for one in extra_regions)
     env.globals["region_map_shown"] = len(built) > 1

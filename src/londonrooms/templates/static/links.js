@@ -28,7 +28,7 @@
   // A search in the address (date, guests...) goes along to the pages that
   // use it, whichever page the visitor passes through. Pages with their own
   // search (home, map) keep these links up to date after this.
-  var SEARCH_KEYS = ["date", "guests", "budgetmin", "budget", "council", "hide", "sort", "open"];
+  var SEARCH_KEYS = ["q", "date", "guests", "budgetmin", "budget", "council", "hide", "sort", "open"];
   var here = new URLSearchParams(window.location.search);
 
   // One About, Contact, Privacy and Shortlist page serves every region. Reached
