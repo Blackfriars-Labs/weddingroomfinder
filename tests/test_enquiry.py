@@ -116,6 +116,8 @@ def test_the_form_never_goes_out_without_its_robot_check(
     pages = [page for page in _room_pages(out) if 'id="enquiry-form"' in page]
     assert pages
     assert all(f'data-turnstile="{SITE_KEY}"' in page for page in pages)
+    assert all("can reply to you directly." in page for page in pages)
+    assert all('id="enquiry-sent" tabindex="-1" hidden' in page for page in pages)
 
 
 def test_without_an_approved_email_the_calendar_links_to_the_council(

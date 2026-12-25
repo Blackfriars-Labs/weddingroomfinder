@@ -173,7 +173,8 @@
         <input type="text" name="website" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field">
           <label class="field-label" for="enquiry-email">Your email address</label>
-          <input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="200" required>
+          <input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="200" required aria-describedby="enquiry-email-hint">
+          <span class="field-hint" id="enquiry-email-hint">Needed so that {{ a.name | short_council }} can reply to you directly.</span>
         </div>
         <div class="field">
           <label class="field-label" for="enquiry-message">Message to {{ a.name | short_council }}</label>
@@ -189,6 +190,11 @@
         <button type="submit" class="button">Send to the council</button>
         <p class="contact-status" id="enquiry-status" role="status" aria-live="polite"></p>
       </form>
+      {# Takes the form's place once the message is sent. #}
+      <div class="enquiry-sent" id="enquiry-sent" tabindex="-1" hidden>
+        <h3>Success!</h3>
+        <p id="enquiry-sent-text"></p>
+      </div>
       {% elif booking_url %}
       <a class="button" id="cal-ask" href="{{ booking_url }}">Check this date with {{ a.name | short_council }}</a>
       {% endif %}

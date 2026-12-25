@@ -2359,7 +2359,10 @@ button.cal-day:hover { border-color: var(--accent); }
 .cal-picked .button { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 .cal-picked-date { font-size: 1.15rem; font-weight: 600; }
 .enquiry-form { max-width: none; margin-top: 1rem; padding: 1.25rem; background: var(--surface-2); border-radius: var(--radius); }
-.enquiry-form[hidden] { display: none; }
+.enquiry-form[hidden], .enquiry-sent[hidden], #cal-ask[hidden] { display: none; }
+.enquiry-sent { margin-top: 1rem; padding: 1.25rem; background: var(--surface-2); border-radius: var(--radius); overflow-wrap: anywhere; }
+.enquiry-sent h3 { margin: 0 0 0.5rem; }
+.enquiry-sent p { margin: 0; }
 .robot-check:not(:empty) { min-height: 65px; margin-bottom: 1rem; }
 @media (max-width: 760px) {
   .cal-months { grid-template-columns: minmax(0, 1fr); }
