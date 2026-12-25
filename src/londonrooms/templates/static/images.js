@@ -20,7 +20,7 @@
         frame.classList.add("is-placeholder");
         img.alt = "Illustration of a ceremony room";
         var caption = frame.querySelector("figcaption");
-        if (caption) caption.textContent = "Illustration: no photo of this room yet";
+        if (caption) caption.textContent = "Illustration: the photo of this room could not be loaded";
       }
       return;
     }

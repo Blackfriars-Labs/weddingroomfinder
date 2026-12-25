@@ -336,7 +336,7 @@ class _FeeRules(BaseModel):
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
         if self.validity_basis is ValidityBasis.AS_VERIFIED:
-            return f"no date published; recorded as valid from today's date ({self.valid_from})"
+            return f"no start date published; recorded from the day it was read ({self.valid_from})"
         return "not stated"
 
 
@@ -451,7 +451,7 @@ class BookingTerms(ExtractedRecord):
         if self.validity_basis is ValidityBasis.STATED_DATE:
             return "stated on the page"
         if self.validity_basis is ValidityBasis.AS_VERIFIED:
-            return f"no date published; recorded as valid from today's date ({self.valid_from})"
+            return f"no start date published; recorded from the day it was read ({self.valid_from})"
         return "not stated"
 
 

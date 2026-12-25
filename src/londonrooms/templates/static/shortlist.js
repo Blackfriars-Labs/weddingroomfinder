@@ -16,8 +16,25 @@
   }
 
   function write(ids) {
-    try { window.localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) { /* storage off */ }
+    try { window.localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) {
+      announce("Your browser is blocking storage, so rooms cannot be saved.");
+    }
     sync();
+  }
+
+  // A short message at the foot of the window, read out too.
+  function announce(text) {
+    var note = document.getElementById("shortlist-note");
+    if (!note) {
+      note = document.createElement("p");
+      note.id = "shortlist-note";
+      note.className = "page-note";
+      note.setAttribute("role", "status");
+      document.body.appendChild(note);
+    }
+    note.textContent = text;
+    window.clearTimeout(note.__timer);
+    note.__timer = window.setTimeout(function () { note.textContent = ""; }, 6000);
   }
 
   function has(id) { return read().indexOf(id) !== -1; }

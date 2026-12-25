@@ -58,7 +58,8 @@
   --muted: #4d5a54;
   --faint: #5f6a63;
   --border: #e6dfd2;
-  --border-strong: #d4cabb;
+  /* Field outlines: at least 3:1 against every surface (WCAG 1.4.11). */
+  --border-strong: #8c8270;
   --accent: #3f5e48;
   --accent-hover: #2e4636;
   --accent-soft: #e5ece2;
@@ -277,7 +278,7 @@ main.container {
 .uk-map { width: 7.5rem; height: auto; display: block; flex: none; }
 .uk-ring { fill: none; stroke: var(--accent); stroke-width: 2px; vector-effect: non-scaling-stroke; pointer-events: none; }
 .uk-region { stroke: var(--bg); stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; transition: fill 0.15s; }
-.uk-region.is-soon { fill: var(--border-strong); }
+.uk-region.is-soon { fill: #d4cabb; }
 .uk-region.is-soon:hover { fill: #c4b8a6; }
 .uk-region.is-live { fill: #a9bfae; }
 .uk-map a:hover .uk-region.is-live, .uk-map a:focus-visible .uk-region.is-live { fill: var(--accent-hover); }
@@ -2221,3 +2222,61 @@ table.compare.has-near th:nth-child(13), table.compare.has-near td:nth-child(13)
 .location-map .leaflet-tile-pane { filter: grayscale(0.75) brightness(1.06) contrast(0.92); }
 .location-map .fee-pin { cursor: default; }
 .location-map-links { margin: 0.6rem 0 0; font-size: 0.9rem; }
+
+/* ==========================================================================
+   QA fixes, December 2026
+   ========================================================================== */
+/* Warnings wrap inside their column instead of running over the next one. */
+.fee-flag { white-space: normal; border-radius: var(--radius-sm); line-height: 1.3; }
+.save-btn { flex: none; border-color: var(--border-strong); }
+/* Room for a column menu when few rows are left. */
+.table-scroll.has-menu { min-height: 30rem; }
+.site-nav a[aria-current="page"] { color: var(--fg); background: var(--surface-2); }
+noscript .callout { margin: 0.75rem 1.25rem; }
+.button[aria-disabled="true"] { opacity: 0.6; cursor: default; }
+.page-note:empty { display: none; }
+.page-note {
+  position: fixed; left: 50%; bottom: 1rem; z-index: 1000; transform: translateX(-50%); margin: 0;
+  max-width: calc(100vw - 2rem); padding: 0.7rem 1rem; border-radius: var(--radius-sm);
+  background: var(--fg); color: var(--surface); font-size: 0.9rem;
+}
+.shortlist-flag { display: block; margin-top: 0.2rem; font-size: 0.78rem; font-weight: 600; color: var(--warn-fg); }
+.shortlist-note { padding: 0.75rem 1.25rem; }
+#shortlist-keep { height: auto; min-height: 1.9rem; padding-top: 0.3rem; padding-bottom: 0.3rem; }
+/* The row names stay in view while the rooms scroll sideways. */
+.shortlist-table tbody th, .shortlist-table thead td {
+  position: sticky; left: 0; z-index: 1; width: 9rem; min-width: 0; background: var(--surface);
+}
+@media (max-width: 760px) {
+  .shortlist-table tbody th, .shortlist-table thead td {
+    width: 5.5rem; min-width: 5.5rem; max-width: 5.5rem; padding-right: 0.4rem;
+    white-space: normal; letter-spacing: 0.02em; overflow-wrap: anywhere;
+  }
+  .shortlist-table tbody td, .shortlist-room { width: 8.5rem; min-width: 8.5rem; padding-left: 0.5rem; padding-right: 0.5rem; }
+}
+
+.scroll-hint { margin: 0; padding: 0.4rem 1rem; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+
+/* Phones: controls at least 44px tall, big enough for a thumb. */
+@media (max-width: 760px) {
+  .site-nav a, .more-filters, .quick-clear, .type-chip, .chip-only, .estimate-pick, .page-actions .button,
+  .near-go, .save-btn-labelled { min-height: 2.75rem; }
+  .site-nav a, .view-on-map, .breadcrumbs a { display: inline-flex; align-items: center; }
+  .chip-only { padding-left: 0.6rem; padding-right: 0.6rem; }
+  .estimate-pick { padding-left: 0.9rem; padding-right: 0.9rem; }
+  .view-on-map, .breadcrumbs a, main summary { min-height: 2.75rem; }
+  main summary { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+  .save-btn:not(.save-btn-labelled) { width: 2.75rem; height: 2.75rem; }
+  .leaflet-touch .leaflet-bar a, .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; }
+  .type-chip input, #open-only, #map-open-only { width: 1.15rem; height: 1.15rem; }
+}
+
+@media print {
+  .scroll-hint, .skip-link, .site-nav, .site-footer, .toolbar, .map-toolbar, .results-bar, .region-picker, .save-btn,
+  .shortlist-actions, .shortlist-remove, .shortlist-shared, .room-map, .location-map, .location-map-links,
+  .estimate-inputs { display: none !important; }
+  .table-scroll, .table-wrap, .panel { overflow: visible !important; max-height: none !important; }
+  .shortlist-table { width: 100%; table-layout: fixed; }
+  .shortlist-table th, .shortlist-table td { position: static !important; width: auto !important; min-width: 0 !important; padding: 0.3rem; font-size: 0.7rem; }
+  .shortlist-table tr, .room-card, .card { break-inside: avoid; }
+}

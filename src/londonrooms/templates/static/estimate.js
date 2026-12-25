@@ -9,10 +9,6 @@
   "use strict";
 
   var Dates = window.LondonRoomsDates;
-  // The search carries back to "All rooms".
-  Array.prototype.forEach.call(document.querySelectorAll("a[data-keeps-search]"), function (a) {
-    a.setAttribute("href", a.getAttribute("href").split("?")[0] + window.location.search);
-  });
   var section = document.getElementById("estimate");
   if (!section || !Dates) return;
 
@@ -104,7 +100,7 @@
         if (choice.excludesHire) missing("Venue hire: not in this price. Ask the venue.");
       } else if (on.status === "unpublished") {
         renderChoices([]);
-        missing("The fee for " + Dates.niceDate(dateInput.value) + " is not published yet (last published: " +
+        missing("The fee for " + Dates.niceDate(dateInput.value) + " is not published yet (" + (on.latestTo ? "last published: " : "later price: ") +
           Dates.formatPounds(on.latest) + "). Check with the council.");
       } else {
         renderChoices([]);

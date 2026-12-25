@@ -20,6 +20,7 @@
       These rooms come from a shared link.
       <button type="button" class="quick-clear" id="shortlist-keep">Save them to my shortlist</button>
     </p>
+    <p class="shortlist-shared" id="shortlist-gone" hidden>The rooms in this link are no longer on the site.</p>
     <div class="shortlist-actions">
       <button type="button" class="near-go" id="shortlist-copy" hidden>Copy link to this shortlist</button>
       <span class="field-status" id="shortlist-copy-status" aria-live="polite"></span>
@@ -29,14 +30,15 @@
     Nothing saved yet. <a href="{{ static_prefix }}/" data-keeps-search>Browse the rooms</a>
     and press <strong>Save</strong> on the ones you like.
   </p>
-  <div class="table-scroll shortlist-scroll">
+  <noscript><p class="shortlist-empty">The shortlist needs JavaScript: your saved rooms are kept in this browser, not on a server.</p></noscript>
+  <div class="table-scroll shortlist-scroll" tabindex="0" role="region" aria-label="Saved rooms, side by side">
     <table class="shortlist-table" id="shortlist-table" hidden>
       <caption class="visually-hidden">Saved rooms, one per column.</caption>
       <thead><tr id="shortlist-head"><td></td></tr></thead>
       <tbody id="shortlist-body"></tbody>
     </table>
   </div>
-  <p class="toolbar-hint">Prices are the council's published fees. Check your exact date with the council before booking.</p>
+  <p class="toolbar-hint shortlist-note">Prices are the council's published fees. Check your exact date with the council before booking.</p>
 </section>
 {% endblock %}
 {% block scripts %}

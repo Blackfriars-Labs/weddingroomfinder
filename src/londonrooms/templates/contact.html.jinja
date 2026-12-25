@@ -34,8 +34,10 @@
     <div class="field">
       <label class="field-label" for="contact-message">Your message</label>
       <textarea id="contact-message" name="message" rows="6" maxlength="3000" required
-        aria-describedby="contact-message-hint"></textarea>
+        aria-describedby="contact-message-error contact-message-hint contact-message-left"></textarea>
+      <span class="field-error" id="contact-message-error" role="alert" hidden>Please write a message.</span>
       <span class="field-hint" id="contact-message-hint">If a fee is wrong, a link to the council's page that shows the right one helps most.</span>
+      <span class="field-hint" id="contact-message-left" aria-live="polite"></span>
     </div>
     <p class="contact-privacy">
       This form asks for no name or contact details, so we cannot reply: please do not put any in your message.

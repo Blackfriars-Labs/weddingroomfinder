@@ -122,8 +122,8 @@
     ], observedPair(year, 11, 25));
   }
 
-  function bankHolidays(year) {
-    var calendar = holidayCalendar();
+  function bankHolidays(year, calendar) {
+    calendar = calendar || holidayCalendar();
     if (calendar === "scotland") return scottishBankHolidays(year);
     var easter = easterSunday(year);
     var regional = calendar === "northern-ireland"
@@ -147,8 +147,10 @@
     );
   }
 
-  function isBankHoliday(date) {
-    var holidays = bankHolidays(date.getFullYear());
+  // ``calendar``: a room's own region, for pages that mix regions (shortlist);
+  // the page's region when left out.
+  function isBankHoliday(date, calendar) {
+    var holidays = bankHolidays(date.getFullYear(), calendar);
     for (var i = 0; i < holidays.length; i++) {
       if (isSameDate(date, holidays[i])) return true;
     }
@@ -180,13 +182,39 @@
     return 0;
   }
 
-  // Whether a room holding ceremonies on `days` (tokens such as "saturday",
-  // "bank_holiday") is open on the date.
-  function openOn(days, date) {
-    return (
-      days.indexOf(DAY_NAMES[date.getDay()]) !== -1 ||
-      (isBankHoliday(date) && days.indexOf("bank_holiday") !== -1)
-    );
+  // Whether a room holds ceremonies on the date's day of the week.
+  // room: {days, unclear, someWeeks (day tokens), calendar}. Returns a state:
+  //   "yes", "no",
+  //   "unknown"  the council does not say which days the room opens,
+  //   "check"    it might: ``why`` says what to ask the council.
+  // A day the council does not state is never reported as closed.
+  function dayStatus(room, date) {
+    var day = DAY_NAMES[date.getDay()];
+    var days = room.days || [];
+    var unclear = room.unclear || [];
+    var someWeeks = room.someWeeks || [];
+    if (!days.length && !unclear.length && !someWeeks.length) {
+      return { state: "unknown", why: "The council does not say which days: ask when you book" };
+    }
+    if (isBankHoliday(date, room.calendar)) {
+      var christmasDay = date.getMonth() === 11 && date.getDate() === 25;
+      if (days.indexOf("bank_holiday") !== -1 && !christmasDay) return { state: "yes", why: "" };
+      if (days.indexOf("no_bank_holiday") !== -1) return { state: "no", why: "Closed on bank holidays" };
+      if (days.concat(unclear, someWeeks).indexOf(day) === -1 && days.indexOf("bank_holiday") === -1) {
+        return { state: "no", why: "" };
+      }
+      return {
+        state: "check",
+        why: (christmasDay ? "Christmas Day" : "Bank holiday") + ": ask the council whether it holds ceremonies",
+      };
+    }
+    if (unclear.indexOf(day) !== -1) {
+      return { state: "check", why: "The council's page contradicts itself on this day" };
+    }
+    if (someWeeks.indexOf(day) !== -1) {
+      return { state: "check", why: "Only some weeks: see the room's days" };
+    }
+    return { state: days.indexOf(day) !== -1 ? "yes" : "no", why: "" };
   }
 
   function isoOf(date) {
@@ -197,8 +225,14 @@
 
   // The day token whose fees apply on a date: "bank_holiday" when the date is
   // one and the room publishes a bank-holiday fee, else the weekday.
-  function dayTokenFor(options, date) {
-    if (isBankHoliday(date)) {
+  // Of options valid on a date: the latest fee year's, and any undated price.
+  function inForce(valid) {
+    var newest = valid.reduce(function (m, o) { return !o[7] && (o[2] || "") > m ? o[2] : m; }, "");
+    return valid.filter(function (o) { return o[7] || (o[2] || "") === newest; });
+  }
+
+  function dayTokenFor(options, date, calendar) {
+    if (isBankHoliday(date, calendar)) {
       for (var i = 0; i < options.length; i++) {
         if (options[i][0].indexOf("bank_holiday") !== -1) return "bank_holiday";
       }
@@ -206,14 +240,16 @@
     return DAY_NAMES[date.getDay()];
   }
 
-  // The fee for a date, from a room's options ([days, amount, from, to, excludesHire, variant]).
+  // The fee for a date, from a room's options
+  // ([days, amount, from, to, excludesHire, variant, certificate, undated]).
   // Same rule as the site build (londonrooms.fee_view): options for that day
-  // valid on the date; a later fee year replaces an earlier one; cheapest wins.
+  // valid on the date; a later fee year replaces an earlier one, but a price
+  // the council does not date replaces nothing; cheapest wins.
   // Returns {status: "ok", amount, excludesHire, choices: [{amount, variant}]} | {status: "unpublished",
   // latest, latestTo} (fees for that day all end before the date, or start
   // after it) | {status: "none"} (no fee published for that day at all).
-  function feeOn(options, date) {
-    var token = dayTokenFor(options, date);
+  function feeOn(options, date, calendar) {
+    var token = dayTokenFor(options, date, calendar);
     var iso = isoOf(date);
     var forDay = options.filter(function (o) { return o[0].indexOf(token) !== -1; });
     if (!forDay.length) return { status: "none" };
@@ -221,9 +257,13 @@
       return (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]);
     });
     if (!valid.length) {
-      var latest = forDay.slice().sort(function (a, b) {
-        return String(b[2] || "") < String(a[2] || "") ? -1 : 1;
-      })[0];
+      // The last fees that have ended, else the next to start; the cheapest.
+      var ended = forDay.filter(function (o) { return o[3] !== null && o[3] < iso; });
+      var latest = (ended.length ? ended : forDay).reduce(function (m, o) {
+        var a = o[2] || "", b = m[2] || "";
+        if (a === b) return o[1] < m[1] ? o : m;
+        return (ended.length ? a > b : a < b) ? o : m;
+      });
       return {
         status: "unpublished",
         latest: latest[1],
@@ -232,8 +272,7 @@
         latestExcludesHire: !!latest[4],
       };
     }
-    var newest = valid.reduce(function (m, o) { return (o[2] || "") > m ? (o[2] || "") : m; }, "");
-    var current = valid.filter(function (o) { return (o[2] || "") === newest; });
+    var current = inForce(valid);
     var best = current.reduce(function (m, o) { return o[1] < m[1] ? o : m; });
     // Every distinct price that day, cheapest first, with what sets it apart.
     var seen = {};
@@ -252,12 +291,12 @@
     return { status: "ok", amount: best[1], excludesHire: !!best[4], choices: choices };
   }
 
-  // The cheapest option valid today, for a budget with no date picked, or null.
+  // The cheapest option valid today (offers that name no day included), for a budget with no date picked, or null.
   function cheapestOptionToday(options) {
     var iso = isoOf(new Date());
     var best = null;
     options.forEach(function (o) {
-      if (o[0] && o[0].length && (o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]) && (best === null || o[1] < best[1])) {
+      if ((o[2] === null || o[2] <= iso) && (o[3] === null || iso <= o[3]) && (best === null || o[1] < best[1])) {
         best = o;
       }
     });
@@ -273,9 +312,9 @@
   // the map: that date's fee (the last published one as a guide when the
   // date's fee year is not out yet), else the cheapest fee valid today.
   // Returns {amount, excludesHire, unpublished} or null when none is stated.
-  function quoteFor(options, date) {
+  function quoteFor(options, date, calendar) {
     if (date) {
-      var on = feeOn(options, date);
+      var on = feeOn(options, date, calendar);
       if (on.status === "ok") return { amount: on.amount, excludesHire: on.excludesHire, unpublished: false };
       if (on.status === "unpublished") {
         return { amount: on.latest, excludesHire: on.latestExcludesHire, unpublished: true };
@@ -283,7 +322,8 @@
       return null;
     }
     var best = cheapestOptionToday(options);
-    return best ? { amount: best[1], excludesHire: !!best[4], unpublished: false } : null;
+    // An option that names no day is a special offer.
+    return best ? { amount: best[1], excludesHire: !!best[4], unpublished: false, offer: !best[0].length } : null;
   }
 
   function formatPounds(value) {
@@ -317,6 +357,17 @@
     };
   }
 
+  // A guests field as a number of people, or null; says when it is not one.
+  function guestsFrom(input, error) {
+    if (!input) return null;
+    var n = Number(input.value);
+    var typed = input.value !== "" || !!(input.validity && input.validity.badInput);
+    var good = input.value !== "" && n >= 1 && Math.floor(n) === n;
+    if (error) error.hidden = !typed || good;
+    input.setAttribute("aria-invalid", typed && !good ? "true" : "false");
+    return good ? n : null;
+  }
+
   function writeSearch(state) {
     var params = new URLSearchParams();
     if (state.date) params.set("date", state.date);
@@ -328,13 +379,27 @@
     if (state.sort) params.set("sort", state.sort);
     if (state.openOnly === false) params.set("open", "all");
     var query = params.toString();
+    carrySearch(query);
+    // A shared shortlist's rooms, and the region a shared page was reached
+    // from, stay in its own address only.
+    var own = new URLSearchParams(window.location.search);
+    ["rooms", "region"].forEach(function (key) { if (own.get(key)) params.set(key, own.get(key)); });
+    query = params.toString();
     var url = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
     window.history.replaceState(null, "", url);
-    // Carry the search to the other page through the main navigation.
+  }
+
+  // Carry the search to the other pages' links: "?date=..." on every
+  // [data-keeps-search] link, before any #part.
+  function carrySearch(query) {
     var links = document.querySelectorAll("a[data-keeps-search]");
     for (var i = 0; i < links.length; i++) {
-      var base = links[i].getAttribute("href").split("?")[0];
-      links[i].setAttribute("href", base + (query ? "?" + query : ""));
+      var parts = links[i].getAttribute("href").split("#");
+      var base = parts[0].split("?")[0];
+      // A link to a shared page also says which region it was followed from.
+      var from = /[?&](region=[^&]*)/.exec(parts[0]);
+      var all = [query, from && from[1]].filter(Boolean).join("&");
+      links[i].setAttribute("href", base + (all ? "?" + all : "") + (parts[1] ? "#" + parts[1] : ""));
     }
   }
 
@@ -371,12 +436,12 @@
       if (room.capacity === null) return "no-capacity";
       if (room.capacity < q.guests) return "too-small";
     }
-    if (q.date && q.openOnly && !openOn(room.days, q.date) &&
-        room.unclear.indexOf(DAY_NAMES[q.date.getDay()]) === -1) return "closed";
+    // Only rooms known to be closed: "not stated" and "check" stay in view, marked.
+    if (q.date && q.openOnly && dayStatus(room, q.date).state === "no") return "closed";
     var min = q.budgetMin == null ? null : q.budgetMin;
     var max = q.budget == null ? null : q.budget;
     if (min !== null || max !== null) {
-      var quote = quoteFor(room.options, q.date);
+      var quote = quoteFor(room.options, q.date, room.calendar);
       if (!quote) return "no-fee";
       if (max !== null && quote.amount > max) return "over-budget";
       // The venue hire is not in the price, so the total is only known to be
@@ -414,10 +479,13 @@
     niceDate: niceDate,
     readSearch: readSearch,
     writeSearch: writeSearch,
+    guestsFrom: guestsFrom,
+    isoOf: isoOf,
+    carrySearch: carrySearch,
     DAY_NAMES: DAY_NAMES,
     isBankHoliday: isBankHoliday,
     parseDateInputValue: parseDateInputValue,
     feeColumnFor: feeColumnFor,
-    openOn: openOn,
+    dayStatus: dayStatus,
   };
 })();

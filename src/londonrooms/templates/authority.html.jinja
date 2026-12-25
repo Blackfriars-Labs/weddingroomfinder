@@ -2,12 +2,12 @@
 {% block title %}{{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
 {% block description %}{{ authority_description(authority.authority.name, authority.rooms | length) }}{% endblock %}
 {% block structured_data %}
-<script type="application/ld+json">{{ authority_structured_data(site_url, authority.authority_id, authority.authority.name, authority.rooms | map(attribute="room") | list) | tojson }}</script>
+<script type="application/ld+json">{{ authority_structured_data(site_url, authority.authority_id, authority.authority.name, authority.rooms | map(attribute="room") | list, region) | tojson }}</script>
 {% if faq %}<script type="application/ld+json">{{ faq_structured_data(faq) | tojson }}</script>{% endif %}
 {% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
-  <a href="{{ region_prefix }}/">All rooms</a>
+  <a href="{{ region_prefix }}/" data-keeps-search>All rooms</a>
   <span aria-hidden="true">/</span>
   <span aria-current="page">{{ authority.authority.name }}</span>
 </nav>
@@ -26,6 +26,7 @@
 {% if authority.rooms %}
 <section class="section">
   <h2>Ceremony rooms</h2>
+  {% if fees_left_out(authority.authority_id) %}<p class="callout fee-reading"><strong>We could not confirm these fees.</strong> There is {{ fees_left_out(authority.authority_id) }}, so our cost guides leave them out. Please check the fee with the council before booking.</p>{% endif %}
   <ul class="room-grid">
     {% for room_page in authority.rooms %}
     <li class="room-card">
@@ -41,8 +42,8 @@
           {% if row and row.room_type %}<span class="room-card-type"><span class="type-badge type-{{ row.room_type.value }}">{{ row.room_type.label }}</span></span>{% endif %}
           <span class="room-card-meta">
             {% set pf = row.price_from if row else none %}
-            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}</span>{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}{% endif %}
-            {% if room_page.room.capacity_total is not none %}<span class="summary-cap">{% if pf %} · {% endif %}up to {{ room_page.room.capacity_total }} guests</span>{% endif %}
+            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}</span>{% if pf.offer %} <span class="summary-flag">limited offer</span>{% endif %}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">{% if pf.starts %}starts {{ pf.starts.strftime("%-d %b %Y") }}{% else %}last published{% endif %}</span>{% endif %}{% endif %}
+            {% if room_page.room.capacity_total is not none %}<span class="summary-cap">{% if pf %} · {% endif %}up to {{ room_page.room.capacity_total }} {{ row.capacity_unit if row else 'people' }}</span>{% endif %}
           </span>
         </span>
       </a>
@@ -117,11 +118,12 @@
         </thead>
         <tbody>
           {% for fee in authority.approved_venue_fees | fee_order %}
-          <tr>
+          {% set ended = fee.valid_to is not none and fee.valid_to < site.generated_at.date() %}
+          <tr{% if ended %} class="is-ended"{% endif %}>
             <td>{{ fee.day_type or "" }}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
             <td class="num strong">{% if fee.amount_gbp is not none %}{{ fee.amount_gbp | price }}{% endif %}</td>
             <td>{{ fee.includes or "" }}</td>
-            <td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity }}</td>
+            <td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity }}{% if ended %} <span class="muted">(ended)</span>{% endif %}</td>
             <td><a href="{{ fee.source_url }}">council page</a></td>
           </tr>
           {% endfor %}
@@ -150,7 +152,7 @@
     <p class="provenance">
       Source: <a href="{{ authority.booking_terms.source_url }}">council page</a> ·
       last verified {{ authority.booking_terms.meta.verified_at.strftime("%-d %B %Y") }}
-      {% if contact_form %}· <a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;page=authorities/{{ authority.id }}/">Report a mistake on this page</a>{% endif %}
+      {% if contact_form %}· <a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;{% if from_region %}{{ from_region }}&amp;{% endif %}page=authorities/{{ authority.authority_id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </section>

@@ -36,6 +36,11 @@
     return a;
   }
 
+  // The room's page, with the search in this page's address.
+  function roomUrl(room) {
+    return ROOT + "/rooms/" + room.room_id + "/" + window.location.search;
+  }
+
   function money(amount) {
     return amount === null || amount === undefined ? null : "£" + amount;
   }
@@ -72,7 +77,7 @@
       body.appendChild(
         link(ROOT + "/authorities/" + room.authority_id + "/", "id-card-authority", room.authority_name)
       );
-      body.appendChild(link(ROOT + "/rooms/" + room.room_id + "/", "id-card-title", room.room_name));
+      body.appendChild(link(roomUrl(room), "id-card-title", room.room_name));
     }
     if (room.room_type && !compact) {
       var badge = el("span", "type-badge type-" + room.room_type, room.room_type_label);
@@ -107,10 +112,19 @@
         (fee.lines || []).forEach(function (text) {
           cell.appendChild(el("span", "id-card-fee-note", text));
         });
+        if (fee.stale) {
+          cell.appendChild(el("span", "id-card-fee-note",
+            fee.starts ? "starts " + fee.starts : "last published fee: may have changed"));
+        }
         if (fee.changes_on) cell.appendChild(el("span", "id-card-fee-note", "new fee from " + fee.changes_on));
         fees.appendChild(cell);
       });
       body.appendChild(fees);
+    }
+
+    if (!statedFees.length && room.any_day_price) {
+      body.appendChild(el("p", "id-card-label", "Price"));
+      body.appendChild(el("p", "id-card-address", room.any_day_price));
     }
 
     if (room.options && room.options.some(function (o) { return o[4]; })) {
@@ -127,7 +141,7 @@
     }
 
     var footer = el("div", "id-card-footer");
-    footer.appendChild(link(ROOT + "/rooms/" + room.room_id + "/", "id-card-more", "Room details →"));
+    footer.appendChild(link(roomUrl(room), "id-card-more", "Room details →"));
     var where = el("span", "id-card-where");
     where.appendChild(document.createTextNode("Pinned at " + room.postcode + " · "));
     var basis = room.location_basis === "room_record" ? "postcode from council page" : "reviewed postcode";
@@ -166,7 +180,15 @@
   var unmappedRooms = [];
   try { unmappedRooms = JSON.parse(document.getElementById("map-unmapped").textContent); } catch (e) { unmappedRooms = []; }
   var allRooms = [];
-  sites.forEach(function (site) { allRooms = allRooms.concat(site.rooms); });
+  // A room offered at several offices has a pin at each but counts once.
+  var counted = Object.create(null);
+  sites.forEach(function (site) {
+    site.rooms.forEach(function (room) {
+      if (counted[room.room_id]) return;
+      counted[room.room_id] = true;
+      allRooms.push(room);
+    });
+  });
   allRooms = allRooms.concat(unmappedRooms);
   var hiddenEl = document.getElementById("map-hidden");
 
@@ -174,11 +196,17 @@
   // count the same rooms.
   function currentSearch() {
     var error = document.getElementById("map-date-error");
-    if (error && dateInput) error.hidden = !(dateInput.validity && dateInput.validity.badInput);
+    if (error && dateInput) {
+      var bad = !!(dateInput.validity && dateInput.validity.badInput);
+      var past = !bad && !!dateInput.value && dateInput.value < Dates.isoOf(new Date());
+      error.hidden = !(bad || past);
+      error.textContent = past ? "This date has passed." : "Enter a full date (day, month and year).";
+      dateInput.setAttribute("aria-invalid", bad || past ? "true" : "false");
+    }
     return {
       council: councilSelect ? councilSelect.value : "",
       date: dateInput && dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null,
-      guests: numberFrom(guestsInput),
+      guests: Dates.guestsFrom(guestsInput, document.getElementById("map-guests-error")),
       budget: numberFrom(budgetInput),
       budgetMin: numberFrom(budgetMinInput),
       hide: typeBoxes
@@ -202,6 +230,7 @@
         capacity: room.capacity,
         days: room.available_days || [],
         unclear: room.unclear_days || [],
+        someWeeks: room.some_weeks_days || [],
         options: room.options || [],
       };
     }
@@ -230,12 +259,14 @@
       .filter(function (x) { return x.quote !== null; });
     var nonStatutory = priced.filter(function (x) { return x.room.room_type !== "statutory"; });
     var pool = nonStatutory.length ? nonStatutory : priced;
-    if (!pool.length) return { value: null, statutory: false, excludesHire: false };
+    if (!pool.length) return { value: null, statutory: false, excludesHire: false, unpublished: false };
     var best = pool.reduce(function (m, x) { return x.quote.amount < m.quote.amount ? x : m; });
     return {
       value: best.quote.amount,
       statutory: !nonStatutory.length,
       excludesHire: best.quote.excludesHire,
+      // No fee for the date yet: the pin shows last year's, marked "last".
+      unpublished: best.quote.unpublished,
     };
   }
 
@@ -248,7 +279,7 @@
     if (q.date) return formatPounds(quote.amount) + hire + (quote.unpublished ? " (last published)" : " on your date");
     var amounts = (room.options || []).map(function (o) { return o[1]; });
     var distinct = amounts.filter(function (a, i) { return amounts.indexOf(a) === i; });
-    return (distinct.length > 1 ? "from " : "") + formatPounds(quote.amount) + hire;
+    return (distinct.length > 1 ? "from " : "") + formatPounds(quote.amount) + (quote.offer ? " (limited offer)" : "") + hire;
   }
 
   function popupContent(entry, expandRoomId) {
@@ -349,7 +380,7 @@
     );
     // A venue with no stated fee gets a plain pin, without a price.
     if (price.value !== null) {
-      pin.appendChild(el("span", "fee-pin-amount", formatPounds(price.value) + (price.excludesHire ? " + hire" : "")));
+      pin.appendChild(el("span", "fee-pin-amount", (price.unpublished ? "last " : "") + formatPounds(price.value) + (price.excludesHire ? " + hire" : "")));
     }
     if (entry.rooms.length > 1) pin.appendChild(el("span", "fee-pin-count", String(entry.rooms.length)));
     return L.divIcon({ className: "fee-pin-wrap", html: pin.outerHTML, iconSize: null, iconAnchor: [0, 0] });
@@ -378,6 +409,7 @@
     var marker = L.marker([entry.site.lat, entry.site.lng], {
       icon: pinIcon(entry),
       title: entry.rooms.map(function (r) { return r.room_name; }).join(", "),
+      alt: entry.rooms.map(function (r) { return r.room_name; }).join(", "),
       riseOnHover: true,
       keyboard: true,
     });
@@ -402,18 +434,36 @@
     marker.__expand = expandRoomId;
     marker.on("popupopen", function (e) {
       activePopup = e.popup;
+      var box = e.popup.getElement();
+      if (box) {
+        box.setAttribute("role", "dialog");
+        box.setAttribute("aria-label", entry.rooms.length === 1
+          ? entry.rooms[0].room_name : entry.rooms[0].building || entry.rooms[0].authority_name);
+        box.tabIndex = -1;
+        // Opened from the keyboard: go to the card, instead of past every other pin.
+        if (marker.getElement() === document.activeElement) box.focus({ preventScroll: true });
+      }
       if (e.popup.options.maxHeight !== popupMaxHeight()) {
         e.popup.options.maxHeight = popupMaxHeight();
         e.popup.update();
       }
     });
-    marker.on("popupclose", function () {
+    marker.on("popupclose", function (e) {
+      // Focus inside the card would be lost with it: give it back to the pin.
+      var box = e.popup.getElement();
+      var pin = marker.getElement();
+      if (box && pin && box.contains(document.activeElement)) pin.focus({ preventScroll: true });
       activePopup = null;
       marker.__expand = null;
       content = null;
     });
     return marker;
   }
+
+  // Escape closes the open card from inside it too (Leaflet listens on the map only).
+  container.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && activePopup) map.closePopup(activePopup);
+  });
 
   var markersByRoom = {};
 
@@ -422,11 +472,11 @@
     layer.clearLayers();
     markersByRoom = {};
     var entries = [];
-    var shownRooms = 0;
+    var shown = Object.create(null);
     sites.forEach(function (site) {
       var rooms = site.rooms.filter(function (room) { return roomMatches(room, q); });
       if (!rooms.length) return;
-      shownRooms += rooms.length;
+      rooms.forEach(function (room) { shown[room.room_id] = true; });
       entries.push({ site: site, rooms: rooms, price: pinPrice(rooms, q) });
     });
 
@@ -490,7 +540,7 @@
       if (reason) reasons[reason] = (reasons[reason] || 0) + 1;
       else matching++;
     });
-    var offMap = matching - shownRooms;
+    var offMap = matching - Object.keys(shown).length;
     if (resultEl) {
       resultEl.textContent = searching
         ? matching + " of " + allRooms.length + " rooms match" +
@@ -612,6 +662,7 @@
       setNear(null);
       onSearch();
       map.fitBounds(bounds, { padding: [24, 24], maxZoom: 14 });
+      if (dateInput && document.activeElement === document.body) dateInput.focus({ preventScroll: true });
     });
   }
 
@@ -619,13 +670,20 @@
   function openFromHash() {
     var match = /^#room=(.+)$/.exec(window.location.hash);
     if (!match) return;
-    var roomId = decodeURIComponent(match[1]);
+    var roomId;
+    try { roomId = decodeURIComponent(match[1]); } catch (e) { return; }
     var site = sites.filter(function (s) {
       return s.rooms.some(function (r) { return r.room_id === roomId; });
     })[0];
     if (!site) return;
     map.setView([site.lat, site.lng], CLUSTER_UNTIL_ZOOM, { animate: false });
     render();
+    // The search hides the very room the link asked for: show it, not the search.
+    if (!markersByRoom[roomId] && clearBtn) {
+      clearBtn.click();
+      map.setView([site.lat, site.lng], CLUSTER_UNTIL_ZOOM, { animate: false });
+      render();
+    }
     var marker = markersByRoom[roomId];
     if (marker) {
       marker.__expand = roomId;

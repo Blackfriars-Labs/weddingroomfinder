@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
-{% block title %}Guides — WeddingRoomFinder{% endblock %}
-{% block description %}Guides to register office weddings: how they work, the lowest fees, weekend ceremonies, rooms for larger groups and what a ceremony costs.{% endblock %}
+{% block title %}{{ region.adjective }} register office wedding guides — WeddingRoomFinder{% endblock %}
+{% block description %}Guides to {{ region.adjective }} register office weddings: how they work, the lowest fees, weekend ceremonies, rooms for larger groups and what a ceremony costs.{% endblock %}
 {% block content %}
 {# Every built region's guides as cards (guide_cards, see site.guide_cards):
    this region's own first, the first of them shown large. The topic and

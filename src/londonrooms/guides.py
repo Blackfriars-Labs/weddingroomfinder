@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import TYPE_CHECKING
 
-from londonrooms.fee_view import excludes_hire, is_surcharge
+from londonrooms.fee_view import excludes_hire, fee_days, is_surcharge
 from londonrooms.regions import LONDON, Region
 
 if TYPE_CHECKING:
@@ -31,7 +31,7 @@ TOP_ROWS = 25
 #: their own room and council pages. Remove an entry once a current council
 #: page confirms the fees again.
 FEES_LEFT_OUT = {
-    "hillingdon": "no current council page confirms its fees (December 2026)",
+    "hillingdon": "no current council page that confirms its fees (December 2026)",
 }
 
 
@@ -156,7 +156,7 @@ def qualifying_fees(fees: list[FeeEntry], on: date, day: str | None = None) -> l
         and _valid_on(fee, on)
         and not excludes_hire(fee)
         and not is_surcharge(fee)
-        and (day is None or day in (fee.day_type_normalised or []))
+        and (day is None or day in fee_days(fee))
     ]
 
 

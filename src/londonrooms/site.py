@@ -59,14 +59,18 @@ from londonrooms.constants import (
 from londonrooms.fee_notes import FeeNote, approved_fee_notes
 from londonrooms.fee_view import (
     ALL_DAYS,
+    DAY_ORDER,
     TABLE_COLUMNS,
     DaylessPrice,
     FeeOption,
     OpenDays,
     TableCell,
+    dayless_options,
     dayless_price,
     fee_options,
+    lowest_offer,
     money,
+    offers,
     open_days,
     table_cell,
 )
@@ -197,6 +201,33 @@ class FactView:
     snippet: str | None = None
 
 
+#: Capacity wording that leaves the couple out of the figure. "22 guests plus
+#: the couple" is not one: the recorded total adds them (24).
+_COUPLE_LEFT_OUT_RE = re.compile(
+    r"^plus the couple"
+    r"|\bnot (?:including )?(?:\([^)]*)?the couple|does not include the couple"
+    r"|in addition to the couple|the couple, registrars and .* do not count",
+)
+_COUPLE_COUNTED_RE = re.compile(
+    r"couple|partner|getting married|people|persons|party|attend|standing"
+)
+
+
+def capacity_unit(includes: str | None) -> str:
+    """ "guests" or "people": a figure that counts the couple is not a number of guests."""
+    text = (includes or "").lower()
+    if _COUPLE_LEFT_OUT_RE.search(text) or not _COUPLE_COUNTED_RE.search(text):
+        return "guests"
+    return "people"
+
+
+def day_text(text: str) -> str:
+    """A bookable-days entry as words: "bank_holiday" -> "bank holidays"."""
+    if text == "bank_holiday":
+        return "bank holidays"
+    return text.capitalize() if text in DAY_ORDER else text
+
+
 #: Room facts shown on room pages, in display order: (key, label, Room field).
 ROOM_FACTS: tuple[tuple[str, str, str], ...] = (
     ("step_free_access", "Step-free access", "step_free_access"),
@@ -286,6 +317,15 @@ class IndexRow:
     cells: list[TableCell] = field(default_factory=list)
     #: The cheapest fee that names no day, for rooms with no day prices.
     dayless: DaylessPrice | None = None
+    #: The same fees for the date and budget search, when no fee names a day.
+    dayless_options: list[FeeOption] = field(default_factory=list)
+    #: Prices without a plain day at a room that also has day prices, and the
+    #: cheapest one valid today.
+    offers: list[FeeOption] = field(default_factory=list)
+    offer: FeeOption | None = None
+    #: What ``capacity_total`` counts: "guests", or "people" when the council's
+    #: figure includes the couple.
+    capacity_unit: str = "guests"
     #: Map pin, only when a postcode is known *and* geocoded; never guessed.
     postcode: str | None = None
     lat: float | None = None
@@ -311,7 +351,7 @@ class IndexRow:
 
     @property
     def available_days(self) -> list[str]:
-        return self.open.days
+        return self.open.tokens
 
     @property
     def other_points(self) -> str:
@@ -320,7 +360,9 @@ class IndexRow:
 
     @property
     def options_json(self) -> list[list[Any]]:
-        return [option.to_json() for option in self.options]
+        return [
+            option.to_json() for option in [*self.options, *self.offers] or self.dayless_options
+        ]
 
     @property
     def day_fees(self) -> list[tuple[str, Decimal | None]]:
@@ -343,14 +385,26 @@ class IndexRow:
                 several=self.dayless.several,
                 excludes_hire=self.dayless.excludes_hire,
                 stale=self.dayless.stale,
+                starts=self.dayless.starts,
             )
         amounts = {cell.amount for cell in priced}
         lowest = min(amounts)  # type: ignore[type-var]
+        if self.offer is not None and self.offer.amount < lowest:  # type: ignore[operator]
+            return PriceFrom(
+                amount=self.offer.amount,
+                several=True,
+                excludes_hire=self.offer.excludes_hire,
+                stale=False,
+                offer=True,
+            )
         return PriceFrom(
             amount=lowest,  # type: ignore[arg-type]
             several=len(amounts) > 1 or any(cell.several for cell in priced),
             excludes_hire=any(cell.excludes_hire for cell in priced if cell.amount == lowest),
             stale=all(cell.stale for cell in priced),
+            starts=min((cell.starts for cell in priced if cell.starts), default=None)
+            if all(cell.starts for cell in priced)
+            else None,
         )
 
     @property
@@ -371,6 +425,10 @@ class PriceFrom:
     excludes_hire: bool
     #: Only last-published (ended or not yet started) fees are known.
     stale: bool
+    #: When they have not started yet: the day they do.
+    starts: date | None = None
+    #: The cheapest price is a special offer, not a price for any one day.
+    offer: bool = False
 
 
 #: London's areas: kept for callers that only know London.
@@ -511,6 +569,11 @@ def room_description(room: Room, authority_name: str, region: Region = LONDON) -
 def authority_description(authority_name: str, room_count: int) -> str:
     """Search-result summary of a council page."""
     council = short_council(authority_name)
+    if room_count == 0:
+        return (
+            f"{council}: what the council charges for its registrars to attend a "
+            "ceremony at an approved venue, and how to contact the register office."
+        )
     if room_count == 1:
         return (
             f"{council} register office ceremony room: capacity, fees by day "
@@ -628,6 +691,10 @@ def home_structured_data(site_url: str, description: str) -> list[dict[str, Any]
     ]
 
 
+def _region_home_path(region: Region) -> str:
+    return "/" if region is LONDON else f"/{region.id}/"
+
+
 def room_structured_data(
     site_url: str,
     room: Room,
@@ -635,6 +702,7 @@ def room_structured_data(
     authority_name: str,
     row: IndexRow,
     photo_file: str | None,
+    region: Region = LONDON,
 ) -> list[dict[str, Any]]:
     """schema.org data for a room page: the room as an event venue, with only
     the details the council publishes (and the map pin shown on the site),
@@ -647,7 +715,7 @@ def room_structured_data(
         "@id": site_url + page + "#venue",
         "name": room.room_name,
         "url": site_url + page,
-        "description": room_description(room, authority_name),
+        "description": room_description(room, authority_name, region),
     }
     # The room's own postcode, else the reviewed building postcode the room
     # page shows (data/locations.yaml).
@@ -668,7 +736,7 @@ def room_structured_data(
     if room.building_name:
         venue["containedInPlace"] = {"@type": "Place", "name": room.building_name}
     trail = [
-        ("All rooms", "/"),
+        ("All rooms", _region_home_path(region)),
         (authority_name, f"/authorities/{authority_id}/"),
         (room.room_name, page),
     ]
@@ -676,7 +744,11 @@ def room_structured_data(
 
 
 def authority_structured_data(
-    site_url: str, authority_id: str, authority_name: str, rooms: list[Room]
+    site_url: str,
+    authority_id: str,
+    authority_name: str,
+    rooms: list[Room],
+    region: Region = LONDON,
 ) -> list[dict[str, Any]]:
     """schema.org data for a council page: its rooms as a list, and the
     breadcrumb trail."""
@@ -697,7 +769,7 @@ def authority_structured_data(
                 for i, room in enumerate(rooms, start=1)
             ],
         },
-        _breadcrumbs(site_url, [("All rooms", "/"), (authority_name, page)]),
+        _breadcrumbs(site_url, [("All rooms", _region_home_path(region)), (authority_name, page)]),
     ]
 
 
@@ -734,8 +806,16 @@ def _room_facts(room: Room, room_facts: list[RoomFact]) -> dict[str, FactView]:
 
 
 def _format_room_address(room: Room) -> str:
-    parts = [part for part in (room.building_name, room.address, room.postcode) if part]
-    return ", ".join(parts) if parts else ""
+    """Building, address and postcode, leaving out a part the text so far already says."""
+    text = ""
+    for part in (room.building_name, room.address, room.postcode):
+        if not part or part.casefold() in text.casefold():
+            continue
+        if text and part.casefold().startswith(text.casefold()):
+            text = part  # the address repeats the building's name first
+        else:
+            text = f"{text}, {part}" if text else part
+    return text
 
 
 def _booking_url(authority: Authority) -> str | None:
@@ -780,6 +860,7 @@ def _build_index_rows(
                     room_name=room.room_name,
                     image_url=str(room.image_url) if room.image_url is not None else None,
                     capacity_total=room.capacity_total,
+                    capacity_unit=capacity_unit(room.capacity_includes),
                     monday_to_thursday_fee=cells[0].amount,
                     friday_fee=cells[1].amount,
                     saturday_fee=cells[2].amount,
@@ -791,6 +872,9 @@ def _build_index_rows(
                     options=options,
                     cells=cells,
                     dayless=dayless_price(fees, today),
+                    dayless_options=[] if options else dayless_options(fees),
+                    offers=offers(fees) if options else [],
+                    offer=lowest_offer(offers(fees), today) if options else None,
                     postcode=located.postcode if located else None,
                     lat=point.lat if point else None,
                     lng=point.lng if point else None,
@@ -950,6 +1034,8 @@ def _environment() -> Environment:
     env.globals["room_description"] = room_description
     env.globals["authority_description"] = authority_description
     env.filters["nicedate"] = _nice_date
+    env.filters["day_text"] = day_text
+    env.filters["capfirst"] = lambda text: text[:1].upper() + text[1:]
     env.filters["validity"] = _validity_text
     env.filters["fee_order"] = _fee_order
     env.globals.update(
@@ -1012,9 +1098,12 @@ def _nice_date(value: date | datetime | None) -> str:
     return "" if value is None else value.strftime("%-d %B %Y")
 
 
-def _validity_text(fee: Any, others: list[Any] | None = None) -> str:
+def _validity_text(fee: Any, others: list[Any] | None = None, checked: date | None = None) -> str:
     """Plain validity for couples: "1 Apr 2026 to 31 Mar 2027", "From 1 Apr 2027",
     or "Current price (checked 15 November 2026)" when the council gives no date.
+
+    ``checked`` is the last day the fee was found on the council's page, so the
+    price and the "Fees checked" line below it give the same date.
 
     With ``others`` (the room's other fees), an open-ended fee that a later fee
     for the same days replaces says so: "From 1 April 2026 until 31 March 2027".
@@ -1037,7 +1126,7 @@ def _validity_text(fee: Any, others: list[Any] | None = None) -> str:
         getattr(fee, "validity_basis", None) is not None
         and fee.validity_basis.value == "as_verified"
     ):
-        return f"Current price (checked {_nice_date(fee.valid_from)})"
+        return f"Current price (checked {_nice_date(checked or fee.valid_from)})"
     if fee.valid_to is not None:
         return f"{_nice_date(fee.valid_from)} to {_nice_date(fee.valid_to)}"
     return f"From {_nice_date(fee.valid_from)}"
@@ -1285,6 +1374,11 @@ def _render(env: Environment, template_name: str, out_path: Path, **context: Any
     region = env.globals.get("region", LONDON)
     if "static_prefix" in context and "region_prefix" not in context:
         prefix = context["static_prefix"]
+        # Pages every region shares (about, contact...) learn from their address
+        # which region the visitor came from (static/links.js).
+        context["from_region"] = (
+            f"region={region.id}" if isinstance(region, Region) and region is not LONDON else ""
+        )
         context["region_prefix"] = (
             f"{prefix}/{region.id}"
             if isinstance(region, Region) and region is not LONDON
@@ -1575,6 +1669,19 @@ def _money_text(value: Decimal | None) -> str | None:
     return text[:-3] if text.endswith(".00") else text
 
 
+def _any_day_price(row: IndexRow) -> str | None:
+    """ "£62", for a room whose prices name no day and so fill no day column."""
+    price = row.price_from
+    if price is None or any(cell.amount is not None for cell in row.cells):
+        return None
+    text = f"from {money(price.amount)}" if price.several else money(price.amount)
+    if price.excludes_hire:
+        text += " + venue hire"
+    if price.starts:
+        return f"{text} (starts {_nice_date(price.starts)})"
+    return f"{text} (last published)" if price.stale else text
+
+
 def _room_json(
     row: IndexRow, local_photos: dict[str, str] | None = None, root: str = ".."
 ) -> dict[str, Any]:
@@ -1595,6 +1702,8 @@ def _room_json(
         ),
         "placeholder_url": placeholder_src(root, small=True),
         "capacity": row.capacity_total,
+        "capacity_unit": row.capacity_unit,
+        "any_day_price": _any_day_price(row),
         # Current fee per table column, with "Thu only" / "from" notes.
         "day_fees": [
             {
@@ -1604,6 +1713,10 @@ def _room_json(
                 "several": cell.several,
                 "lines": list(cell.lines),
                 "changes_on": (cell.changes_on.strftime("%-d %b %Y") if cell.changes_on else None),
+                "excludes_hire": cell.excludes_hire,
+                "conflict": cell.conflict,
+                "stale": cell.stale,
+                "starts": cell.starts.strftime("%-d %b %Y") if cell.starts else None,
             }
             for (label, _), cell in zip(TABLE_COLUMNS, row.cells, strict=True)
         ],
@@ -1613,6 +1726,8 @@ def _room_json(
         "options": row.options_json,
         "available_days": row.available_days,
         "unclear_days": row.open.unclear,
+        "some_weeks_days": row.open.now_and_then,
+        "holidays": (region_of_authority(row.authority_id) or LONDON).holidays,
         "building": row.building_name,
         "registrar_fee": money(row.registrar_fee),
         "room_type": row.room_type.value if row.room_type else None,
@@ -1776,10 +1891,46 @@ def build_site(
         """The author and licence an openly licensed photo must show, if any."""
         return attributions.get(room_id)
 
+    # The note of an approved source says when its picture shows the outside.
+    of_building = {
+        room_id
+        for room_id, source in sources.items()
+        if source.note and re.search(r"\boutside\b|not the room", source.note, re.IGNORECASE)
+    }
+
+    def photo_alt(room_id: str, room_name: str) -> str:
+        """What the picture is, for people who cannot see it."""
+        credit = attributions.get(room_id) or ""
+        if "AI-generated" in credit:
+            return f"AI-generated picture for {room_name}"
+        if "AI" in credit.split():
+            return f"AI-enhanced photo for {room_name}"
+        if room_id in of_building:
+            return f"Outside of the building where {room_name} is"
+        return f"Photo of {room_name}"
+
+    env.globals["photo_alt"] = photo_alt
+    env.globals["photo_shows_building"] = of_building.__contains__
+    every_room = [
+        room_page.room
+        for site_data in (data, *(more for _, more in extras))
+        for page in site_data.authorities
+        for room_page in page.rooms
+    ]
+    env.globals["linked_photo_hosts"] = sorted(
+        {
+            urlsplit(str(room.image_url)).netloc.removeprefix("www.")
+            for room in every_room
+            if room.image_url is not None and room.id not in local_photos
+        }
+    )
     env.globals["photo_src"] = photo_src
     env.globals["placeholder_src"] = placeholder_src
     env.globals["photo_credit"] = photo_credit
     env.globals["photo_attribution"] = photo_attribution
+    from londonrooms.guides import FEES_LEFT_OUT
+
+    env.globals["fees_left_out"] = FEES_LEFT_OUT.get
     env.globals["fee_note"] = approved_fee_notes(fee_notes or []).get
     env.globals["photo_file"] = local_photos.get
     env.globals["home_structured_data"] = home_structured_data
@@ -1795,6 +1946,9 @@ def build_site(
         dates.update(all_page_dates(more, confirmed, one))
     env.globals["page_dates"] = dates
     env.globals["webpage_structured_data"] = webpage_structured_data
+    env.filters["validity"] = lambda fee, others=None: _validity_text(
+        fee, others, fees_checked_on([fee], confirmed) if hasattr(fee, "id") else None
+    )
     env.globals["fees_checked_line"] = lambda fees: fees_checked_line(fees, confirmed)
     env.globals["guided_start"] = guided_start
     env.globals["site_url"] = site_url.rstrip("/") if site_url else None
@@ -1803,6 +1957,8 @@ def build_site(
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     built = [region, *(one for one, _ in extras)]
+    env.globals["shared_pages"] = ("/about/", "/contact/", "/privacy/", "/shortlist/")
+    env.globals["other_region_ids"] = " ".join(one.id for one in extra_regions)
     env.globals["region_map_shown"] = len(built) > 1
     _render(
         env,

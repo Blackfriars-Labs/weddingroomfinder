@@ -15,7 +15,7 @@
   {% for text in cell.lines %}<span class="fee-detail">{{ text }}</span>{% endfor %}
   {% if cell.excludes_hire %}<span class="fee-flag">+ venue hire</span>{% endif %}
   {% if cell.conflict %}<span class="fee-flag">check day<span class="visually-hidden">: the council lists this fee, but its stated bookable days leave this day out</span></span>{% endif %}
-  {% if cell.stale %}<span class="fee-flag">last published fee: may have changed</span>{% endif %}
+  {% if cell.stale %}<span class="fee-flag">{% if cell.starts %}starts {{ cell.starts.strftime("%-d %b %Y") }}{% else %}last published fee: may have changed{% endif %}</span>{% endif %}
   {% if cell.changes_on %}<span class="fee-change">new fee from {{ cell.changes_on.strftime("%-d %b %Y") }}</span>{% endif %}
   {% else %}
   <span class="not-stated" aria-hidden="true">–</span><span class="visually-hidden">Not published</span>
@@ -30,7 +30,7 @@
   <h1>Compare ceremony rooms across {{ region.name }}</h1>
   <p class="lede">
     Capacity, fees by day and the days each room holds ceremonies, side by side.
-    New to this? Read <a href="{{ root_dir }}guide/">how civil weddings work</a>.
+    New to this? Read <a href="{{ region_prefix }}/guide/">how civil weddings work</a>.
   </p>
   <p class="stats-line">
     {{ authority_count }} councils · {{ site.index_rows | length }} ceremony rooms
@@ -119,7 +119,8 @@
       </div>
       <div class="field">
         <label class="field-label" for="guests-input">Guests</label>
-        <input type="number" id="guests-input" min="1" step="1" inputmode="numeric" placeholder="e.g. 60">
+        <input type="number" id="guests-input" min="1" step="1" inputmode="numeric" placeholder="e.g. 60" aria-describedby="guests-error">
+        <span class="field-error" id="guests-error" role="alert" hidden>Enter a whole number, 1 or more.</span>
       </div>
       {{ where_fields("council-select", "near-input", "extra-filter") }}
       <div class="budget-row">
@@ -199,6 +200,7 @@
       <button type="button" data-view="table" aria-pressed="false">Table</button>
     </div>
   </div>
+  <noscript><p class="callout">Searching, sorting and the shortlist need JavaScript. Every room and fee is listed below.</p></noscript>
   <div class="table-scroll" id="results" tabindex="-1" role="region" aria-label="Ceremony rooms">
     <table class="compare no-date">
       <caption class="visually-hidden">Ceremony rooms, one per row. Fees are the current published fees.</caption>
@@ -223,7 +225,8 @@
         {% for row in site.index_rows %}
         <tr data-days="{{ row.available_days | join(',') }}"
             data-unclear="{{ row.open.unclear | join(',') }}"
-            data-capacity="{{ row.capacity_total if row.capacity_total is not none else '' }}"
+            {%+ if row.open.now_and_then %}data-some-weeks="{{ row.open.now_and_then | join(',') }}"
+            {%+ endif %}data-capacity="{{ row.capacity_total if row.capacity_total is not none else '' }}"
             data-council="{{ row.authority_name }}"
             data-area="{{ row.area }}"
             data-lat="{{ row.lat if row.lat is not none else '' }}"
@@ -238,7 +241,7 @@
             {% if row.room_type %}<span class="type-badge type-{{ row.room_type.value }}" title="{{ room_type_descriptions[row.room_type.value] }}">{{ row.room_type.label }}</span>{% endif %}
           </td>
           <td class="picture-cell" data-label="Picture">
-            <a href="{{ root_dir }}rooms/{{ row.room_id }}/" tabindex="-1" aria-hidden="true">
+            <a href="{{ root_dir }}rooms/{{ row.room_id }}/" tabindex="-1" aria-hidden="true" data-keeps-search>
               {% if row.image_url %}
               <img src="{{ photo_src(row.room_id, row.image_url, static_prefix, small=True) }}" alt="" loading="lazy" data-council-photo data-placeholder="{{ placeholder_src(static_prefix, small=True) }}">
               {% else %}
@@ -258,8 +261,8 @@
           {# Cards only: the cheapest price and the capacity in one line. #}
           {% set pf = row.price_from %}
           <td class="cell-summary" data-sort="{{ pf.amount if pf else '' }}">
-            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">last published</span>{% endif %}</span>{% endif %}
-            {% if row.capacity_total is not none %}<span class="summary-cap">up to {{ row.capacity_total }} guests</span>{% endif %}
+            {% if pf %}<span class="summary-price">{% if pf.several %}<span class="summary-from">from</span> {% endif %}{{ pf.amount | price }}{% if pf.offer %} <span class="summary-flag">limited offer</span>{% endif %}{% if pf.excludes_hire %} <span class="summary-flag">+ venue hire</span>{% endif %}{% if pf.stale %} <span class="summary-flag">{% if pf.starts %}starts {{ pf.starts.strftime("%-d %b %Y") }}{% else %}last published{% endif %}</span>{% endif %}</span>{% endif %}
+            {% if row.capacity_total is not none %}<span class="summary-cap">up to {{ row.capacity_total }} {{ row.capacity_unit }}</span>{% endif %}
             <span class="summary-distance" hidden></span>
           </td>
           <td class="num cell-distance" data-label="Distance" data-sort="">–</td>
