@@ -1,7 +1,8 @@
 /*
  * "Ask the council if this date is free": the site's only server code.
  *
- *   POST /api/enquiry   a couple's message -> an email to the council
+ *   POST /api/enquiry   a couple's message -> an email to the council,
+ *                       and an alert to the owner that says nothing about the couple
  *
  * The email comes from this site's own address, so the council sees who sent
  * the couple. Reply goes to the site; the couple's address is a link in the
@@ -10,19 +11,19 @@
  */
 
 const DAY = 86400000;
-// Resend's free plan allows 100 emails a day; each enquiry uses one.
+// Resend's free plan allows 100 emails a day; each enquiry uses two, with the owner's alert.
 const MAX_PER_DAY = 25;
 const MAX_PER_COUNCIL = 5;
 const FAILED = "Sorry, your message could not be sent. Please try again in a few minutes.";
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (new URL(request.url).pathname !== "/api/enquiry") return json(404, { error: "Not found" });
     if (request.method !== "POST") return json(405, { error: "Not allowed" });
     // Without its robot check the form stays shut, rather than open to bots.
     if (!env.RESEND_API_KEY || !env.TURNSTILE_SECRET_KEY) return json(503, { error: FAILED });
     try {
-      return await enquire(request, env);
+      return await enquire(request, env, ctx);
     } catch (error) {
       console.error(error.message);
       return json(500, { error: FAILED });
@@ -34,7 +35,7 @@ function json(status, body) {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-async function enquire(request, env) {
+async function enquire(request, env, ctx) {
   if (request.headers.get("Origin") !== env.SITE_URL) return json(403, { error: FAILED });
   if (Number(request.headers.get("Content-Length") || 0) > 10000) return json(413, { error: FAILED });
   if (env.LIMITER) {
@@ -109,7 +110,29 @@ async function enquire(request, env) {
     await env.DB.prepare(`DELETE FROM enquiries WHERE ref = ?`).bind(ref).run();
     throw error;
   }
+  // After the answer to the couple: a slow or failed alert must not affect them.
+  if (env.ALERT_TO) ctx.waitUntil(alertOwner(env, room, day, ref));
   return json(200, { ok: true, ref });
+}
+
+/** Tells the owner that an enquiry was sent. Never add the couple's address or words. */
+async function alertOwner(env, room, day, ref) {
+  const testing = Boolean(env.ENQUIRY_TEST_TO);
+  try {
+    await sendEmail(env, {
+      from: `WeddingRoomFinder alerts <enquiries@${env.MAIL_DOMAIN}>`,
+      to: [env.ALERT_TO.trim()],
+      subject: `${testing ? "Test" : "New"} enquiry: ${room.place}, ${day}`,
+      headers: { "Auto-Submitted": "auto-generated" },
+      text: [
+        `Council: ${room.council}\nRoom: ${room.place}\nWedding date: ${day}\nReference: ${ref}`,
+        testing ? "Test mode is on: the council did not receive this enquiry." : "The enquiry was sent to the council.",
+        "To see it, open https://resend.com/emails and look for the reference in the subject.",
+      ].join("\n\n"),
+    }, `enquiry-alert-${ref}`);
+  } catch (error) {
+    console.error(`Alert: ${error.message}`);
+  }
 }
 
 /** Asks Cloudflare Turnstile whether the page's one-time pass is real and was made on this form. */
