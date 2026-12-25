@@ -59,6 +59,9 @@ jobs:
       - name: Enquiry Worker tests
         run: node --test enquiry/worker.test.js
 
+      - name: Inbox Worker tests
+        run: node --test inbox/worker.test.js
+
   deploy:
     needs: check
     if: >-
@@ -131,3 +134,12 @@ jobs:
         if: steps.changed.outputs.publish == 'true'
         continue-on-error: true
         run: londonrooms indexnow --previous previous-pages.json
+
+      # Last, so a fault here never holds back the site. See inbox/README.md.
+      - name: Publish the inbox copies Worker
+        if: steps.changed.outputs.publish == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: npx --yes wrangler@4.176.0 deploy --config inbox/wrangler.jsonc

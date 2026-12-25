@@ -1,0 +1,13 @@
+{
+  // Copies the site's incoming email to its owner. Published by the CI workflow.
+  "name": "weddingroomfinder-inbox",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-16",
+  "routes": [{ "pattern": "weddingroomfinder.co.uk/api/inbox", "zone_name": "weddingroomfinder.co.uk" }],
+  "workers_dev": false,
+  "preview_urls": false,
+  // No request logs are kept (the privacy page says so).
+  "observability": { "enabled": false },
+  "vars": { "MAIL_DOMAIN": "weddingroomfinder.co.uk" }
+  // Secrets, typed in the Cloudflare dashboard: RESEND_API_KEY, WEBHOOK_SECRET, COPY_TO.
+}
