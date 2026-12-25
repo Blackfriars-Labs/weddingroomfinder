@@ -13,7 +13,7 @@ const ROOMS = {
 const read = (name) => readFileSync(new URL(name, import.meta.url), "utf8");
 const inDays = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10);
 
-let sqlite, env, sent, resendDown, verdict, checked;
+let sqlite, env, sent, resendDown, alertDown, verdict, checked, later;
 const realFetch = globalThis.fetch;
 const realError = console.error;
 
@@ -31,7 +31,7 @@ beforeEach(() => {
     DB: { prepare: (sql) => statement(sql) },
     SITE: { fetch: async () => Response.json(ROOMS) },
   };
-  sent = []; resendDown = false; checked = [];
+  sent = []; resendDown = false; alertDown = false; checked = []; later = [];
   verdict = { success: true, action: "enquiry", hostname: "weddingroomfinder.co.uk" };
   console.error = () => {};
   globalThis.fetch = async (url, init) => {
@@ -40,6 +40,7 @@ beforeEach(() => {
       return verdict ? Response.json(verdict) : new Response("", { status: 503 });
     }
     if (resendDown) return new Response("{}", { status: 500 });
+    if (alertDown && JSON.parse(init.body).from.includes("alerts")) return new Response("{}", { status: 500 });
     sent.push(JSON.parse(init.body));
     return Response.json({ id: `sent-${sent.length}` });
   };
@@ -51,7 +52,7 @@ const ask = (change = {}, headers = {}) =>
     method: "POST",
     headers: { Origin: SITE, "Content-Type": "application/json", ...headers },
     body: JSON.stringify({ room: "town-hall", date: inDays(200), email: "couple@example.com", message: "Is this date free, please?", website: "", check: "pass", ...change }),
-  }), env);
+  }), env, { waitUntil: (work) => later.push(work) });
 
 const row = () => sqlite.prepare("SELECT * FROM enquiries").get();
 const count = () => sqlite.prepare("SELECT COUNT(*) AS n FROM enquiries").get().n;
@@ -106,6 +107,42 @@ test("test mode sends everything to the test address", async () => {
   env.ENQUIRY_TEST_TO = "owner@example.net";
   await ask();
   assert.deepEqual(sent[0].to, ["owner@example.net"]);
+});
+
+test("the owner is told of each enquiry, but nothing about the couple", async () => {
+  env.ALERT_TO = " owner@example.net ";
+  const { ref } = await (await ask({ message: "We are Sam and Alex. Is this free?" })).json();
+  await Promise.all(later);
+  assert.equal(sent.length, 2);
+  const [council, alert] = sent;
+  assert.deepEqual(council.to, ["ceremonies@testham.example"]);
+  assert.ok(!JSON.stringify(council).includes("owner@example.net"), "the council never sees the owner's address");
+  assert.deepEqual(alert.to, ["owner@example.net"]);
+  assert.ok(alert.subject.startsWith("New enquiry: Oak Room, Town Hall, "));
+  for (const part of ["Council: Testham Council", "Room: Oak Room, Town Hall", `Reference: ${ref}`, "was sent to the council"]) {
+    assert.ok(alert.text.includes(part), part);
+  }
+  assert.ok(!/couple@example|Sam|Alex/.test(JSON.stringify(alert)));
+});
+
+test("in test mode the alert says the council was not written to", async () => {
+  Object.assign(env, { ALERT_TO: "owner@example.net", ENQUIRY_TEST_TO: "owner@example.net" });
+  await ask();
+  await Promise.all(later);
+  assert.ok(sent[1].subject.startsWith("Test enquiry: "));
+  assert.ok(sent[1].text.includes("the council did not receive this enquiry"));
+});
+
+test("a failed alert does not affect the couple, and a failed enquiry sends no alert", async () => {
+  env.ALERT_TO = "owner@example.net";
+  alertDown = true;
+  assert.equal((await ask()).status, 200);
+  await Promise.all(later);
+  assert.equal(sent.length, 1);
+  assert.equal(count(), 1);
+  later = []; resendDown = true;
+  assert.equal((await ask()).status, 500);
+  assert.equal(later.length, 0);
 });
 
 test("bad input is refused and nothing is sent", async () => {

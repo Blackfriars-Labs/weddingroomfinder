@@ -10,8 +10,8 @@
   // No request logs are kept (the privacy page says so).
   "observability": { "enabled": false },
   "vars": { "SITE_URL": "https://weddingroomfinder.co.uk", "MAIL_DOMAIN": "weddingroomfinder.co.uk" },
-  // Secrets, set with `wrangler secret put`: RESEND_API_KEY, TURNSTILE_SECRET_KEY and,
-  // while testing, ENQUIRY_TEST_TO.
+  // Secrets, set with `wrangler secret put`: RESEND_API_KEY, TURNSTILE_SECRET_KEY,
+  // ALERT_TO (who is told of each enquiry) and, while testing, ENQUIRY_TEST_TO.
   "services": [{ "binding": "SITE", "service": "weddingroomfinder" }],
   "d1_databases": [
     // database_id is added once the database exists (see README.md).
