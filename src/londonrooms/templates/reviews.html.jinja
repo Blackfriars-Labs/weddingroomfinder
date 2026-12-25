@@ -1,0 +1,43 @@
+{% extends "base.html.jinja" %}
+{% block title %}How reviews work — WeddingRoomFinder{% endblock %}
+{% block description %}Who can review a ceremony room on WeddingRoomFinder, how each review is checked, and which ones are not published.{% endblock %}
+{% block content %}
+<section class="hero hero-compact">
+  <p class="eyebrow">Reviews</p>
+  <h1>How reviews work</h1>
+  <p class="lede">Couples and guests can review the rooms on this site. We read every review before it appears, and
+    publish good and bad ones alike.</p>
+</section>
+
+<section class="section guide">
+  <h2>Who can write one</h2>
+  <p>Anyone who was at a ceremony in the room: the couple, a guest or a witness. People who work for the council or
+    the venue may not review it. We never pay for reviews or offer anything in return.</p>
+
+  <h2>How we check them</h2>
+  <p>A person reads each review and looks for signs that it is not genuine, such as repeated wording, several reviews
+    arriving together, or details that do not fit the room. Because we ask for no name or contact details,
+    <strong>we cannot confirm that the writer was at a ceremony there</strong>.</p>
+
+  <h2>What we do not publish</h2>
+  <ul class="guide-list">
+    <li>Reviews that look fake, or written by the council, the venue or a competitor.</li>
+    <li>Spam, advertising and links.</li>
+    <li>Abuse, threats, and serious accusations we cannot check.</li>
+    <li>Names, contact details or anything else that identifies a person.</li>
+    <li>Reviews of something other than the room or the ceremony there.</li>
+  </ul>
+  <p>A low rating is never a reason to leave a review out. We publish the words as written, and do not edit them.</p>
+
+  <h2>How the average is worked out</h2>
+  <p>It is the plain average of every published rating for that room, to one decimal place. Older reviews count as much
+    as recent ones.</p>
+
+  {% if contact_form %}
+  <h2>If a review is wrong</h2>
+  <p>If you think a review is fake, unfair to a person or no longer yours to share,
+    <a href="../contact/?topic=removal">tell us</a>, naming the room and quoting its first words. We will look at it
+    again and remove it if it breaks these rules, or if you wrote it and want it gone.</p>
+  {% endif %}
+</section>
+{% endblock %}

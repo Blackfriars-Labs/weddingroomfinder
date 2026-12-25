@@ -15,6 +15,7 @@ lookup on the index page. No client-side framework; see the README for why.
 from __future__ import annotations
 
 import base64
+import calendar
 import hashlib
 import json
 import math
@@ -106,6 +107,7 @@ from londonrooms.photos import (
 from londonrooms.regions import LONDON, OTHER_AREA, REGIONS, Region, region_of_authority
 from londonrooms.registry import Registry, RegistryError
 from londonrooms.review import RECORD_KINDS, load_verified
+from londonrooms.room_reviews import RoomReview, room_ratings
 from londonrooms.room_types import (
     ROOM_TYPE_DESCRIPTIONS,
     RoomType,
@@ -1442,7 +1444,7 @@ def robots_lines() -> list[str]:
 
 
 #: Pages that belong to no one region: every region links to the same copy.
-SHARED_PAGES = ("/about/", "/contact/", "/privacy/", "/shortlist/")
+SHARED_PAGES = ("/about/", "/contact/", "/privacy/", "/reviews/", "/shortlist/")
 
 
 def llms_txt(site_url: str, data: SiteData, extras: Sequence[tuple[Region, SiteData]] = ()) -> str:
@@ -1923,6 +1925,7 @@ def build_site(
     enquiry_form: bool = False,
     turnstile_site_key: str | None = None,
     council_emails: list[CouncilEmail] | None = None,
+    reviews: list[RoomReview] | None = None,
     site_url: str | None = None,
     checked: dict[str, date] | None = None,
     analytics_token: str | None = None,
@@ -2063,6 +2066,9 @@ def build_site(
     env.globals["faq_structured_data"] = faq_structured_data
     env.globals["authority_structured_data"] = authority_structured_data
     env.globals["contact_form"] = contact
+    env.globals["room_ratings"] = room_ratings(reviews or [])
+    env.globals["month_names"] = list(calendar.month_name)[1:]
+    env.globals["build_year"] = (today or date.today()).year
     enquiry_rooms = (
         enquiry_directory(
             [data, *(more for _, more in extras)], approved_council_emails(council_emails or [])
@@ -2144,6 +2150,9 @@ def build_site(
     )
     _render(
         env, "privacy.html.jinja", out_dir / "privacy" / "index.html", site=data, static_prefix=".."
+    )
+    _render(
+        env, "reviews.html.jinja", out_dir / "reviews" / "index.html", site=data, static_prefix=".."
     )
     env.globals["guide_cards"] = [
         card

@@ -2368,3 +2368,30 @@ button.cal-day:hover { border-color: var(--accent); }
   .cal-step { padding: 0 0.7rem; }
   .cal-price { font-size: 0.68rem; }
 }
+
+/* ==========================================================================
+   Room page: visitors' reviews, and the form to write one
+   ========================================================================== */
+.stars { color: var(--caramel); letter-spacing: 0.05em; }
+.stars-off { color: var(--border-strong); opacity: 0.45; }
+.review-average { margin: 0 0 1rem; font-size: 1.1rem; }
+.review-list { display: grid; gap: 0.75rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.review-head { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: baseline; margin: 0 0 0.4rem; }
+.review-text { margin: 0; max-width: 46rem; white-space: pre-line; overflow-wrap: anywhere; }
+.review-note { margin: 0 0 1rem; max-width: 46rem; font-size: 0.85rem; color: var(--muted); }
+.review-write > summary { width: fit-content; cursor: pointer; list-style: none; }
+.review-write > summary::-webkit-details-marker { display: none; }
+.review-write[open] > summary { margin-bottom: 1rem; }
+.star-field, .review-when { border: 0; margin: 0; padding: 0; min-width: 0; }
+.star-field legend, .review-when legend { padding: 0; margin-bottom: 0.35rem; }
+.star-pick { display: inline-flex; --star-off: color-mix(in srgb, var(--border-strong) 40%, var(--surface)); }
+.star-pick label { position: relative; padding: 0 0.15rem; font-size: 2rem; line-height: 1.2; color: var(--star-off); cursor: pointer; }
+/* The chosen star and those before it; while pointing, the ones up to the pointer. */
+.star-pick label:has(input:checked), .star-pick label:has(~ label input:checked) { color: var(--caramel); }
+.star-pick:hover label { color: var(--star-off); }
+.star-pick label:hover, .star-pick label:has(~ label:hover) { color: var(--caramel); }
+.star-pick label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--radius-sm); }
+.contact-form .review-when select { width: auto; margin-right: 0.5rem; }
+.review-confirm { height: auto; align-items: flex-start; }
+.review-confirm input { margin-top: 0.25rem; }
+@media print { .review-write { display: none; } }

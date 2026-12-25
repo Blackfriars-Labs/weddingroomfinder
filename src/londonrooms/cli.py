@@ -95,6 +95,7 @@ from londonrooms.review import (
     reject_record,
     summarize,
 )
+from londonrooms.room_reviews import RoomReviewError, load_room_reviews
 from londonrooms.room_types import (
     RoomTypeError,
     approve_room_types,
@@ -1053,6 +1054,7 @@ def site_build(
             enquiry_form=settings.enquiry_form,
             turnstile_site_key=settings.turnstile_site_key,
             council_emails=load_council_emails(settings.council_emails_path),
+            reviews=load_room_reviews(settings.reviews_path),
             indexnow_key=settings.indexnow_key,
             extra_regions=extra_regions,
         )
@@ -1063,6 +1065,7 @@ def site_build(
         PhotoError,
         FeeNoteError,
         CouncilEmailError,
+        RoomReviewError,
     ) as exc:
         console.print(f"[red]{exc}[/red]")
         raise typer.Exit(code=1) from exc

@@ -1,0 +1,16 @@
+# Visitors' reviews of ceremony rooms, shown on each room's page. They arrive by
+# email from the form there; only entries with approved_by and approved_at are used.
+# Publish every genuine review, whatever its score. Leave out only spam, abuse,
+# personal details, reviews of something else and reviews that look fake (the
+# site's reviews page says so). Copy the words as written: never improve them.
+# This file is public: no names, emails or phone numbers.
+#
+# - room_id: camden-room-council-chamber
+#   stars: 4                # 1 to 5
+#   who: couple             # couple or guest
+#   ceremony: 2026-05       # month of the ceremony
+#   text: "The review, as written."
+#   received_at: 2026-12-25
+#   approved_by: Project owner
+#   approved_at: 2026-12-26
+reviews: []
