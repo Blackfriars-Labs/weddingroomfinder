@@ -39,8 +39,13 @@
     {% endif %}
     <li><strong>postcodes.io</strong> finds where a postcode is when you type one into "Near postcode". Only the
       postcode is sent, with no cookies and without the address of the page you are on.</li>
-    <li><strong>OpenStreetMap</strong> supplies the map pictures on the map page. Your browser fetches them from
-      OpenStreetMap's servers, which receive your IP address as for any web request.</li>
+    <li><strong>OpenStreetMap</strong> supplies the map pictures on the map page and on room pages. Your browser
+      fetches them from OpenStreetMap's servers, which receive your IP address as for any web request.</li>
+    {% if linked_photo_hosts %}
+    <li><strong>Council and venue websites</strong> supply a few room photos directly, where this site has no copy
+      of its own: {{ linked_photo_hosts | join(", ") }}. They receive your IP address, and that you came from this
+      site, when a page shows one of those photos.</li>
+    {% endif %}
     {% if contact_form %}
     <li><strong>Web3Forms</strong> delivers messages sent with the <a href="../contact/">contact form</a>
       to us by email.</li>

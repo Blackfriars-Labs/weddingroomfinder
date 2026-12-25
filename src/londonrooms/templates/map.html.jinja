@@ -1,5 +1,5 @@
 {% extends "base.html.jinja" %}
-{% block title %}Map — WeddingRoomFinder{% endblock %}
+{% block title %}Map of {{ region.adjective }} ceremony rooms — WeddingRoomFinder{% endblock %}
 {% block description %}Map of {{ region.adjective }} register office ceremony rooms. Find the rooms nearest a postcode and compare their capacity and fees by day.{% endblock %}
 {% block head %}
 {# Leaflet 1.9.4 (BSD-2-Clause, see vendor/leaflet-1.9.4/LICENSE), served from this site. #}
@@ -9,7 +9,8 @@
 {% from "_where.html.jinja" import where_fields with context %}
 {% from "_budget.html.jinja" import budget_field with context %}
 {% block content %}
-{% set pinned = map_sites | map(attribute="rooms") | map("length") | sum %}
+{# Rooms, not pins: a room offered at several offices counts once. #}
+{% set pinned = site.index_rows | length - unmapped_rows | length %}
 <section class="hero hero-compact{% if region_map %} hero-with-map{% endif %}">
   <p class="eyebrow">Map</p>
   <h1>Ceremony rooms on the map</h1>
@@ -27,7 +28,8 @@
       </div>
       <div class="field">
         <label class="field-label" for="map-guests">Guests</label>
-        <input type="number" id="map-guests" min="1" step="1" inputmode="numeric" placeholder="e.g. 60">
+        <input type="number" id="map-guests" min="1" step="1" inputmode="numeric" placeholder="e.g. 60" aria-describedby="map-guests-error">
+        <span class="field-error" id="map-guests-error" role="alert" hidden>Enter a whole number, 1 or more.</span>
       </div>
       {{ where_fields("map-council", "map-near") }}
       <div class="budget-row">
@@ -66,7 +68,7 @@
       one to zoom in.
     </p>
     <p class="toolbar-hint">
-      With a date, only rooms that hold ceremonies on that day of the week are shown and pins show
+      With a date, rooms closed on that day of the week are left out and pins show
       that day's fee; check your exact date with the council. Rooms whose council does not publish
       the capacity or fee are left out when you search by guests or budget.
     </p>
@@ -77,6 +79,7 @@
       </div>
     </details>
   </div>
+  <noscript><p class="callout">The map needs JavaScript. The <a href="{{ region_prefix }}/">comparison table</a> lists every room without it.</p></noscript>
   <div id="room-map" class="room-map" role="region" aria-label="Map of ceremony rooms" data-centre="{{ region.map_centre | join(',') }}"{% if map_root %} data-root="{{ map_root }}"{% endif %}></div>
 </section>
 

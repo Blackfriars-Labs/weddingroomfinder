@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}{{ room.room.room_name }} — {{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
-{% block description %}{{ room_description(room.room, authority.authority.name) }}{% endblock %}
+{% block description %}{{ room_description(room.room, authority.authority.name, region) }}{% endblock %}
 {% block head %}
 {% set pin_row = site.row_by_id.get(room.room.id) %}
 {% if pin_row and pin_row.lat is not none %}
@@ -12,11 +12,11 @@
 {% block share_image %}
 {% if photo_file(room.room.id) %}
 <meta property="og:image" content="{{ site_url }}/photos/share/{{ room.room.id }}.jpg">
-<meta property="og:image:alt" content="Photo of {{ room.room.room_name }}">
+<meta property="og:image:alt" content="{{ photo_alt(room.room.id, room.room.room_name) }}">
 {% else %}{{ super() }}{% endif %}
 {% endblock %}
 {% block structured_data %}
-<script type="application/ld+json">{{ room_structured_data(site_url, room.room, authority.authority_id, authority.authority.name, site.row_by_id[room.room.id], photo_file(room.room.id)) | tojson }}</script>
+<script type="application/ld+json">{{ room_structured_data(site_url, room.room, authority.authority_id, authority.authority.name, site.row_by_id[room.room.id], photo_file(room.room.id), region) | tojson }}</script>
 {% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
@@ -48,9 +48,9 @@
 <div class="room-layout">
   {% if r.image_url %}
   <figure class="room-photo-frame">
-    <img src="{{ photo_src(r.id, r.image_url, static_prefix) }}" alt="Photo of {{ r.room_name }}" class="room-photo" data-council-photo data-placeholder="{{ placeholder_src(static_prefix) }}">
+    <img src="{{ photo_src(r.id, r.image_url, static_prefix) }}" alt="{{ photo_alt(r.id, r.room_name) }}" class="room-photo" data-council-photo data-placeholder="{{ placeholder_src(static_prefix) }}">
     {% set credit_url, credit_host = photo_credit(r.id, r.image_url) %}
-    <figcaption class="photo-credit"><a href="{{ credit_url }}">Photo source</a> ({{ credit_host }}){% if photo_attribution(r.id) %}: {{ photo_attribution(r.id) }}{% endif %}</figcaption>
+    <figcaption class="photo-credit"><a href="{{ credit_url }}">Photo source</a> ({{ credit_host }}){% if photo_attribution(r.id) %}: {{ photo_attribution(r.id) }}{% endif %}{% if photo_shows_building(r.id) %}. Shows the building, not the room.{% endif %}</figcaption>
   </figure>
   {% else %}
   <figure class="room-photo-frame is-placeholder">
@@ -74,7 +74,7 @@
             <li>{{ site.building }}, {{ site.postcode }} <a class="source-mini" href="{{ site.source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a></li>
             {% endfor %}
           </ul>
-          <a class="view-on-map" href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
+          <a class="view-on-map" data-keeps-search href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
         </td></tr>
         {% elif r.address or r.postcode or reviewed_postcode or row.lat is not none %}
         <tr><th scope="row">Address</th><td>
@@ -84,17 +84,17 @@
           <a class="source-mini" href="{{ row.location_source_url }}" title="Where this postcode comes from" aria-label="Source of this postcode">source</a>
           {% endif %}
           {% if row.lat is not none %}
-          <br><a class="view-on-map" href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
+          <br><a class="view-on-map" data-keeps-search href="{{ region_prefix }}/map/#room={{ r.id }}">View on map</a>
           {% endif %}
         </td></tr>
         {% endif %}
         {% if r.capacity_total is not none %}<tr><th scope="row">Capacity</th><td>{{ r.capacity_total }}{% if r.capacity_includes %} ({{ r.capacity_includes }}){% endif %}</td></tr>{% endif %}
         {# The same cheapest price the room cards show; the full table is under Fees. #}
         {% set pf = row.price_from %}
-        {% if pf %}<tr><th scope="row">Price</th><td>{% if pf.several %}from {% endif %}{{ pf.amount | price }}{% if pf.excludes_hire %} + venue hire{% endif %}{% if pf.stale %} (last published){% endif %}{% if room.fees %} <a class="source-mini" href="#fees">all fees</a>{% endif %}</td></tr>{% endif %}
+        {% if pf %}<tr><th scope="row">Price</th><td>{% if pf.several %}from {% endif %}{{ pf.amount | price }}{% if pf.offer %} (limited offer, see fees below){% endif %}{% if pf.excludes_hire %} + venue hire{% endif %}{% if pf.stale %} ({% if pf.starts %}starts {{ pf.starts | nicedate }}{% else %}last published{% endif %}){% endif %}{% if room.fees %} <a class="source-mini" href="#fees">all fees</a>{% endif %}</td></tr>{% endif %}
         {% if r.bookable_days or row.open.unclear %}
         <tr><th scope="row">Days</th><td>
-          {% if r.bookable_days %}{{ r.bookable_days | join(", ") }}{% endif %}
+          {% if r.bookable_days %}{{ r.bookable_days | map("day_text") | join(", ") | capfirst }}{% endif %}
           {% if row.open.unclear %}
           <p class="fact-warn">The council also publishes a fee for {{ row.open.unclear | map("replace", "_", " ") | map("capitalize") | join(", ") }}: check with the council whether this room is open then.</p>
           {% endif %}
@@ -118,7 +118,7 @@
     </table>
     <p class="provenance">
       Details from the <a href="{{ r.source_url }}">council's page</a>, last checked {{ r.meta.verified_at | nicedate }}.
-      {% if contact_form %}<a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;page=rooms/{{ r.id }}/">Report a mistake on this page</a>{% endif %}
+      {% if contact_form %}<a href="{{ static_prefix }}/contact/?topic=wrong-fee&amp;{% if from_region %}{{ from_region }}&amp;{% endif %}page=rooms/{{ r.id }}/">Report a mistake on this page</a>{% endif %}
     </p>
   </div>
 </div>
@@ -133,9 +133,16 @@
     </li>
     <li class="card">
       <h3>Give notice</h3>
+      {% set notice_where_you_marry = region.id in ("scotland", "northern-ireland") %}
+      {% if region.id == "scotland" %}
+      <p>To the registration office for the district where <em>you will marry</em>, not where you live, at least 29 days before the ceremony. National Records of Scotland suggests 10 to 12 weeks before.
+      {% elif region.id == "northern-ireland" %}
+      <p>To the registrar for the council district where <em>you will marry</em>, not where you live. Normally about 8 weeks before the ceremony, never less than 28 days or more than 12 months.
+      {% else %}
       <p>At the register office where <em>you live</em> (it may be a different council), at least 29 days before the ceremony and no more than 12 months before.
+      {% endif %}
         {% set nf = authority.notice_fees | selectattr("day_type", "none") | list %}
-        {% if nf %}If you live in {{ a.name | short_council }}, giving notice costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/#notice">all notice fees</a>.{% endif %}
+        {% if nf %}{% if notice_where_you_marry %}For this room, giving notice{% else %}If you live in {{ a.name | short_council }}, giving notice{% endif %} costs {{ nf[0].amount_gbp | price }}{% if nf[0].label %} {{ nf[0].label }}{% endif %}: <a href="{{ static_prefix }}/authorities/{{ a.id }}/#notice">all notice fees</a>.{% endif %}
         <a href="{{ region_prefix }}/guide/#timeline">Work out your dates</a>.</p>
     </li>
     <li class="card">
@@ -166,7 +173,7 @@
   {% set today = site.generated_at.date() %}
   {% set ns = namespace(valid=[], ended=false) %}
   {% for fee in room.fees %}
-    {% set ns.valid = ns.valid + [fee | validity(room.fees)] %}
+    {% set ns.valid = ns.valid + ["Not confirmed" if fees_left_out(authority.authority_id) else fee | validity(room.fees)] %}
     {% if fee.valid_to is not none and fee.valid_to < today %}{% set ns.ended = true %}{% endif %}
   {% endfor %}
   {% set includes_values = room.fees | map(attribute="includes") | unique | list %}
@@ -179,6 +186,7 @@
   {% set show_cert = shared_cert is none and room.fees | selectattr("certificate_fee_gbp", "ne", none) | list | length > 0 %}
   {% set show_includes = shared_includes is none and room.fees | selectattr("includes") | list | length > 0 %}
   <p class="section-lede">As published by the council, in day order. Where a new price starts on a date, both are listed.</p>
+  {% if fees_left_out(authority.authority_id) %}<p class="callout fee-reading"><strong>We could not confirm these fees.</strong> There is {{ fees_left_out(authority.authority_id) }}, so our cost guides leave them out. Please check the fee with the council before booking.</p>{% endif %}
   {% if fee_note(r.id) %}<p class="callout fee-reading"><strong>How we read these fees.</strong> {{ fee_note(r.id) }}</p>{% endif %}
   <div class="card card-flush">
     {% if shared_includes or shared_cert is not none or shared_valid or shared_source %}
@@ -198,11 +206,11 @@
           {% for fee in room.fees | fee_order %}
           {% set ended = fee.valid_to is not none and fee.valid_to < today %}
           <tr{% if ended %} class="is-ended"{% endif %}>
-            <td>{{ fee.day_type or "" }}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
+            <td>{% if fee.day_type %}{{ fee.day_type }}{% elif fee.amount_gbp is none %}{% if fee.certificate_fee_gbp is not none %}Certificate only{% endif %}{% else %}Day not stated{% endif %}{% if fee.time_band %}<br><span class="muted">{{ fee.time_band }}</span>{% endif %}</td>
             <td class="num strong">{% if fee.amount_gbp is not none %}{{ fee.amount_gbp | price }}{% endif %}</td>
             {% if show_cert %}<td class="num">{% if fee.certificate_fee_gbp is not none %}{{ fee.certificate_fee_gbp | price }}{% endif %}</td>{% endif %}
             {% if show_includes %}<td>{{ fee.includes or "" }}</td>{% endif %}
-            {% if not shared_valid %}<td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ fee | validity(room.fees) }}{% if ended %} <span class="muted">(ended)</span>{% endif %}</td>{% endif %}
+            {% if not shared_valid %}<td class="cell-valid" title="{{ fee.validity_basis_label }}">{{ "Not confirmed" if fees_left_out(authority.authority_id) else fee | validity(room.fees) }}{% if ended %} <span class="muted">(ended)</span>{% endif %}</td>{% endif %}
             {% if not shared_source %}<td><a href="{{ fee.source_url }}">council page</a></td>{% endif %}
           </tr>
           {% endfor %}
@@ -210,7 +218,7 @@
       </table>
     </div>
   </div>
-  {% set checked_line = fees_checked_line(room.fees) %}{% if checked_line %}<p class="fees-checked">{{ checked_line }}</p>{% endif %}
+  {% set checked_line = fees_checked_line(room.fees) %}{% if checked_line and not fees_left_out(authority.authority_id) %}<p class="fees-checked">{{ checked_line }}</p>{% endif %}
 </section>
 {% endif %}
 
@@ -241,15 +249,17 @@
         <label class="field-label" for="est-notice">Notice fee, per person (£)</label>
         <input type="number" id="est-notice" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 42">
         <p class="estimate-hint">
-          You each give notice at the register office where you live.
-          {% if notice_now %}If you live in {{ a.name | short_council }}:
+          {% if notice_where_you_marry %}You each give notice to the council where you will marry.
+          {% else %}You each give notice at the register office where you live.
+          {% endif %}
+          {% if notice_now %}{% if notice_where_you_marry %}{{ a.name | short_council }}{% else %}If you live in {{ a.name | short_council }}{% endif %}:
           {% for fee in notice_now | fee_order %}{% if fee.amount_gbp is not none %}
           {% set lbl = (fee.label or "") | lower %}
           {# A surcharge ("extra", "additional") is not a notice fee by itself: shown, not offered. #}
           {% if "extra" in lbl or "additional" in lbl %}{{ fee.amount_gbp | price }}{% else %}<button type="button" class="estimate-pick" data-amount="{{ fee.amount_gbp }}">{{ fee.amount_gbp | price }}</button>{% endif %} {{ fee.label or "" }}{% if fee.day_type %} ({{ fee.day_type }}){% endif %}{% if not loop.last %};{% endif %}
           {% endif %}{% endfor %}.
           {% endif %}
-          Otherwise, your own council's page gives its fee.
+          {% if not notice_where_you_marry %}Otherwise, your own council's page gives its fee.{% endif %}
         </p>
       </div>
     </div>
@@ -276,7 +286,9 @@
   </ul>
   <p class="callout">
     This is the council's own wording, not legal advice. See
-    <a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a>.
+    {% if region.id == "scotland" %}<a href="{{ nrs_sending_documents_url }}">NRS: giving notice in Scotland</a>
+    {%- elif region.id == "northern-ireland" %}<a href="{{ nidirect_give_notice_url }}">nidirect: giving notice</a>
+    {%- else %}<a href="{{ gov_uk_give_notice_url }}">GOV.UK: giving notice</a>{% endif %}.
   </p>
 </section>
 {% endif %}
@@ -294,7 +306,7 @@
   {% endif %}
   <div class="location-map" id="location-map" role="region" aria-label="Map showing where {{ room.room.room_name }} is"></div>
   <p class="location-map-links">
-    <a href="{{ region_prefix }}/map/#room={{ r.id }}">See it among other rooms on the map</a>
+    <a href="{{ region_prefix }}/map/#room={{ r.id }}" data-keeps-search>See it among other rooms on the map</a>
   </p>
   <script id="location-pins" type="application/json">{{ pins | tojson }}</script>
 </section>

@@ -12,7 +12,8 @@
   if (!root || !Dates || !List) return;
   var ROOT = root.getAttribute("data-root") || "..";
 
-  var rooms = {};
+  // No prototype: a stray id such as "constructor" must not look like a room.
+  var rooms = Object.create(null);
   try {
     JSON.parse(document.getElementById("shortlist-data").textContent).forEach(function (room) {
       rooms[room.room_id] = room;
@@ -20,8 +21,14 @@
   } catch (e) { return; }
 
   var params = new URLSearchParams(window.location.search);
-  var sharedIds = (params.get("rooms") || "").split(",").filter(function (id) { return rooms[id]; });
+  function known(list) {
+    return list.filter(function (id, i) { return rooms[id] && list.indexOf(id) === i; });
+  }
+  var linkedIds = (params.get("rooms") || "").split(",").filter(Boolean);
+  var sharedIds = known(linkedIds);
   var shared = sharedIds.length > 0;
+  // Forget saved rooms the site no longer lists, so the header's count is true.
+  if (known(List.read()).length !== List.read().length) List.write(known(List.read()));
 
   var table = document.getElementById("shortlist-table");
   var head = document.getElementById("shortlist-head");
@@ -31,6 +38,7 @@
   var copyButton = document.getElementById("shortlist-copy");
   var copyStatus = document.getElementById("shortlist-copy-status");
   var sharedNote = document.getElementById("shortlist-shared");
+  var goneNote = document.getElementById("shortlist-gone");
   var keepButton = document.getElementById("shortlist-keep");
 
   function el(tag, cls, text) {
@@ -42,7 +50,7 @@
 
   function ids() {
     if (shared) return sharedIds;
-    return List.read().filter(function (id) { return rooms[id]; });
+    return known(List.read());
   }
 
   function shareUrl(list) {
@@ -50,6 +58,7 @@
     url.search = "";
     url.searchParams.set("rooms", list.join(","));
     if (dateInput.value) url.searchParams.set("date", dateInput.value);
+    if (params.get("region")) url.searchParams.set("region", params.get("region"));
     return url.toString();
   }
 
@@ -72,6 +81,13 @@
     if (fee.several) strong.appendChild(el("span", "summary-from", "from "));
     strong.appendChild(document.createTextNode("\u00a3" + fee.amount));
     td.appendChild(strong);
+    // The same warnings as the comparison table.
+    if (fee.excludes_hire) td.appendChild(el("span", "shortlist-flag", "+ venue hire"));
+    if (fee.stale) {
+      td.appendChild(el("span", "shortlist-flag",
+        fee.starts ? "starts " + fee.starts : "last published fee: may have changed"));
+    }
+    if (fee.conflict) td.appendChild(el("span", "shortlist-flag", "check day with the council"));
     (fee.lines || []).forEach(function (text) { td.appendChild(el("span", "shortlist-line", text)); });
     if (fee.note && fee.note !== "from") td.appendChild(el("span", "shortlist-line", fee.note));
     if (fee.changes_on) td.appendChild(el("span", "fee-change", "new fee from " + fee.changes_on));
@@ -86,6 +102,7 @@
     empty.hidden = list.length > 0;
     copyButton.hidden = !list.length;
     sharedNote.hidden = !shared;
+    goneNote.hidden = !linkedIds.length || shared;
     if (!list.length) return;
 
     list.forEach(function (id) {
@@ -110,7 +127,15 @@
       if (!shared) {
         var remove = el("button", "shortlist-remove", "Remove");
         remove.type = "button";
-        remove.addEventListener("click", function () { List.toggle(id); });
+        remove.setAttribute("aria-label", "Remove " + room.room_name);
+        remove.addEventListener("click", function () {
+          var at = ids().indexOf(id);
+          List.toggle(id);
+          // The table is drawn again: put focus on the next room's button.
+          var buttons = head.querySelectorAll(".shortlist-remove");
+          var next = buttons[Math.min(at, buttons.length - 1)] || empty.querySelector("a");
+          if (next) next.focus();
+        });
         th.appendChild(remove);
       }
       head.appendChild(th);
@@ -120,15 +145,22 @@
       if (room.room_type) td.appendChild(el("span", "type-badge type-" + room.room_type, room.room_type_label));
     });
     row("Capacity", list, function (room, td) {
-      if (room.capacity !== null) td.textContent = room.capacity + " guests";
+      if (room.capacity !== null) td.textContent = room.capacity + " " + room.capacity_unit;
     });
     var date = dateInput.value ? Dates.parseDateInputValue(dateInput.value) : null;
     if (date) {
       var dayName = Dates.niceDate(dateInput.value);
       row("On " + dayName, list, function (room, td) {
         var options = room.options || [];
-        var on = Dates.feeOn(options, date);
-        var open = Dates.openOn(room.available_days || [], date);
+        var on = Dates.feeOn(options, date, room.holidays);
+        var day = Dates.dayStatus({
+          days: room.available_days, unclear: room.unclear_days,
+          someWeeks: room.some_weeks_days, calendar: room.holidays,
+        }, date);
+        if (day.state === "no") {
+          td.appendChild(el("span", "shortlist-closed", day.why || "Not open that day of the week"));
+          return;
+        }
         if (on.status === "ok") {
           on.choices.forEach(function (c, i) {
             var line = el(i ? "span" : "strong", i ? "shortlist-line" : null,
@@ -136,9 +168,17 @@
             td.appendChild(line);
           });
         } else if (on.status === "unpublished") {
-          td.appendChild(el("span", "shortlist-line", "Fee for this date not published yet; last published " + Dates.formatPounds(on.latest)));
+          td.appendChild(el("span", "shortlist-line", "Fee for this date not published yet; " +
+            (on.latestTo ? "last published " : "later price ") + Dates.formatPounds(on.latest) +
+            (on.latestExcludesHire ? " + venue hire" : "")));
         }
-        if (!open) td.appendChild(el("span", "shortlist-closed", "Not open that day of the week"));
+        if (day.why) td.appendChild(el("span", "shortlist-flag", day.why));
+      });
+    }
+    // Prices that name no day (a statutory ceremony) have no day row to sit in.
+    if (list.some(function (id) { return rooms[id].any_day_price; })) {
+      row("Price", list, function (room, td) {
+        if (room.any_day_price) td.appendChild(el("strong", null, room.any_day_price));
       });
     }
     ["Mon\u2013Thu", "Friday", "Saturday", "Sun / bank holiday"].forEach(function (label, i) {
@@ -170,11 +210,23 @@
     sharedIds.forEach(function (id) { if (mine.indexOf(id) === -1) mine.push(id); });
     List.write(mine);
     shared = false;
-    window.history.replaceState(null, "", window.location.pathname + (dateInput.value ? "?date=" + dateInput.value : ""));
+    linkedIds = [];
+    var kept = new URLSearchParams();
+    if (dateInput.value) kept.set("date", dateInput.value);
+    if (params.get("region")) kept.set("region", params.get("region"));
+    window.history.replaceState(null, "", window.location.pathname + (kept.toString() ? "?" + kept : ""));
     render();
+    copyButton.focus();
   });
-  dateInput.addEventListener("change", render);
-  dateInput.addEventListener("input", render);
+  // The date goes in the address (so a reload keeps it) and to the other pages.
+  function onDate() {
+    render();
+    var search = Dates.readSearch();
+    search.date = dateInput.value;
+    Dates.writeSearch(search);
+  }
+  dateInput.addEventListener("change", onDate);
+  dateInput.addEventListener("input", onDate);
   document.addEventListener("shortlist-change", function () { if (!shared) render(); });
 
   var saved = Dates.readSearch();

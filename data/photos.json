@@ -320,6 +320,17 @@
       "resized_to": null
     },
     {
+      "room_id": "birmingham-room-ceremony-suite",
+      "source_url": "https://www.birmingham.gov.uk/images/Ceremony_Room_3__7_.jpg",
+      "file": "birmingham-room-ceremony-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "71c7a00d8ccd8f581209662eb15d6caa094ae11bef666b41847c4aa7281dae57",
+      "bytes": 134778,
+      "fetched_at": "2026-12-24T23:42:56.760866Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "birmingham-room-statutory-ceremony",
       "source_url": "https://www.lifeevents.co.uk/wp-content/uploads/2025/05/birmingham-registry-office-photo.png",
       "file": "birmingham-room-statutory-ceremony.jpg",
@@ -1464,6 +1475,39 @@
       "resized_to": null
     },
     {
+      "room_id": "darlington-room-council-chamber-foyer",
+      "source_url": "https://www.darlington.gov.uk/media/22332/chamber-foyer-800x550.jpg",
+      "file": "darlington-room-council-chamber-foyer.webp",
+      "content_type": "image/webp",
+      "sha256": "2b8d1f4bfbeeb17bfce38b2065a822e646cb2c4192c7ee3bdaaebd79ab276e89",
+      "bytes": 49362,
+      "fetched_at": "2026-12-25T00:14:28.506035Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "darlington-room-oak-room",
+      "source_url": "https://www.darlington.gov.uk/media/22330/oak-room-800x550.jpg",
+      "file": "darlington-room-oak-room.webp",
+      "content_type": "image/webp",
+      "sha256": "4cc1a69f852f1b17cf3e67db07bd936add5995c4a0e0cb131780699342e4c3ea",
+      "bytes": 42326,
+      "fetched_at": "2026-12-25T00:14:25.328636Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "darlington-room-statutory-marriage-room",
+      "source_url": "https://www.darlington.gov.uk/media/22331/statutory-marriage-room-800x550.jpg",
+      "file": "darlington-room-statutory-marriage-room.webp",
+      "content_type": "image/webp",
+      "sha256": "fd1af95df3f7dbe67563459727e67e1e3404c236710ab24108c75b91922760f0",
+      "bytes": 36680,
+      "fetched_at": "2026-12-25T00:14:22.604235Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "denbighshire-room-register-office-rhyl-town-hall",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Rhyl_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "file": "denbighshire-room-register-office-rhyl-town-hall.jpg",
@@ -1750,6 +1794,39 @@
       "resized_to": 1600
     },
     {
+      "room_id": "dudley-room-priory-suite",
+      "source_url": "https://www.dudley.gov.uk/media/8709/priory-suite-priory-hall.jpg?width=768&height=600&quality=80&v=1d5460a218af5f0",
+      "file": "dudley-room-priory-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "1f221fc8578a905a081bd6361113ce506df6114f2b1fdb974ff4a68326a36bfe",
+      "bytes": 123857,
+      "fetched_at": "2026-12-24T23:42:55.589523Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "dudley-room-wollescote-suite",
+      "source_url": "https://www.dudley.gov.uk/media/8717/wollescote-suite-thomas-robinson-building.jpg?width=768&height=600&quality=80&v=1d5460a219492e0",
+      "file": "dudley-room-wollescote-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c0b6bc9e8f3b60ae65f274411a39fe1ed40ea5047cd5bee074a2b187bafe123d",
+      "bytes": 124748,
+      "fetched_at": "2026-12-24T23:42:59.266019Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "dumfries-and-galloway-room-solway-suite",
+      "source_url": "https://www.dumfriesandgalloway.gov.uk/sites/default/files/styles/default/public/2024-05/Solway_suite_from_front.jpg?itok=scghv1ET",
+      "file": "dumfries-and-galloway-room-solway-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "3adfbbee2c01499e719bfd83756e5767ab2581c3962523d371dbd4856a775f9c",
+      "bytes": 1103072,
+      "fetched_at": "2026-12-25T00:14:31.509716Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
       "room_id": "dundee-room-the-hollins-room",
       "source_url": "https://www.dundeecity.gov.uk/sites/default/files/styles/large/public/imagebank/hollinsphoto.jpg.webp?itok=rPpcb4pg",
       "file": "dundee-room-the-hollins-room.webp",
@@ -1758,6 +1835,17 @@
       "bytes": 13094,
       "fetched_at": "2026-12-24T11:21:47.652049Z",
       "note": null,
+      "resized_to": null
+    },
+    {
+      "room_id": "ealing-room-the-small-hall",
+      "source_url": "https://www.ealing.gov.uk/images/brentham_club_1.jpg?t=1760610333",
+      "file": "ealing-room-the-small-hall.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ca5c2276f5044148125980d4602e5f1f90d369c7b85cd43d30833714cb729f7c",
+      "bytes": 68781,
+      "fetched_at": "2026-12-24T23:43:00.468161Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
       "resized_to": null
     },
     {
@@ -2003,6 +2091,50 @@
       "resized_to": 1600
     },
     {
+      "room_id": "edinburgh-room-alexander-suite",
+      "source_url": "https://www.edinburgh.gov.uk/images/Alexander_Suite_Photo_2_4.jpg",
+      "file": "edinburgh-room-alexander-suite.jpg",
+      "content_type": "image/png",
+      "sha256": "07e6b08f643f99bd03459fafe98d4b17e5c330a485b8fa3c353669ded8b0fa33",
+      "bytes": 4641712,
+      "fetched_at": "2026-12-25T00:14:34.655470Z",
+      "note": "Screenshot from the council website, supplied by the project owner, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "edinburgh-room-council-chamber",
+      "source_url": "https://www.edinburgh.gov.uk/images/Council_Chamber.jpeg",
+      "file": "edinburgh-room-council-chamber.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "40681edaa106afc813682cefe08fb4f631b9b10b922da5d6a60532dca2d39945",
+      "bytes": 478330,
+      "fetched_at": "2026-12-24T23:43:07.846172Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "edinburgh-room-european-suite",
+      "source_url": "https://www.edinburgh.gov.uk/images/European_suite_2.jpg",
+      "file": "edinburgh-room-european-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "583fe3548c1972b8f8550b522949a8dd9d159fdb57169e8775133f0f44feacd5",
+      "bytes": 58222,
+      "fetched_at": "2026-12-24T23:43:01.711784Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "edinburgh-room-the-wee-neuk",
+      "source_url": "https://www.edinburgh.gov.uk/images/Wee_Neuk_Photo_300x300.jpg",
+      "file": "edinburgh-room-the-wee-neuk.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "c44007de973652d48c7958282882114c115a7bd567a88ae0b738f015d38d632b",
+      "bytes": 29435,
+      "fetched_at": "2026-12-24T23:43:02.881227Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "enfield-room-admiral-s-suite",
       "source_url": "https://www.enfield.gov.uk/__data/assets/image/0026/62837/Admirals-suite-marriage-room-front-Image-Registrations-and-ceremonies.jpg",
       "file": "enfield-room-admiral-s-suite.jpg",
@@ -2157,39 +2289,6 @@
       "resized_to": 1600
     },
     {
-      "room_id": "glasgow-room-clyde-room",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "file": "glasgow-room-clyde-room.jpg",
-      "content_type": "image/jpeg",
-      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
-      "bytes": 3528510,
-      "fetched_at": "2026-12-24T11:38:05.611479Z",
-      "note": null,
-      "resized_to": 1600
-    },
-    {
-      "room_id": "glasgow-room-kelvin-room",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "file": "glasgow-room-kelvin-room.jpg",
-      "content_type": "image/jpeg",
-      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
-      "bytes": 3528510,
-      "fetched_at": "2026-12-24T11:38:01.261833Z",
-      "note": null,
-      "resized_to": 1600
-    },
-    {
-      "room_id": "glasgow-room-montrose-street-ceremony-for-four",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "file": "glasgow-room-montrose-street-ceremony-for-four.jpg",
-      "content_type": "image/jpeg",
-      "sha256": "09ff2c3b6fe348049fedbc1853a209aac61f7d091956be75d7acba03472b8ae5",
-      "bytes": 3528510,
-      "fetched_at": "2026-12-24T11:38:18.848823Z",
-      "note": null,
-      "resized_to": 1600
-    },
-    {
       "room_id": "glasgow-room-satinwood-suite",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/City_Chambers%2C_George_Square%2C_Glasgow_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "file": "glasgow-room-satinwood-suite.jpg",
@@ -2242,6 +2341,28 @@
       "bytes": 231648,
       "fetched_at": "2026-12-24T18:34:14.058277Z",
       "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room. Two photos side by side, one for each office where this ceremony can take place (Cheltenham and Gloucester).",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "greenwich-room-edwardian-room",
+      "source_url": "https://www.guymilnes.com/wp-content/smush-webp/28-10935-page/bride-entering-edwardian-room-woolwich-wedding.jpg.webp",
+      "file": "greenwich-room-edwardian-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4bafdc91a71400ed4e2c6083f30c55810ccfb0789b996d2fec64420bd6eec827",
+      "bytes": 507452,
+      "fetched_at": "2026-12-25T00:14:37.432778Z",
+      "note": "Photographer's picture with the people removed, supplied by the project owner, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "greenwich-room-victoria-hall",
+      "source_url": "https://www.guymilnes.com/wp-content/smush-webp/28-10935-page/victoria-hall-wedding-photography-woolwich.jpg.webp",
+      "file": "greenwich-room-victoria-hall.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "cdaf01d07e218964e76de73c1909434e4ac75e3f93306a33d38e75a35bf5ef63",
+      "bytes": 700329,
+      "fetched_at": "2026-12-25T00:14:40.798932Z",
+      "note": "Photographer's picture with the people removed, supplied by the project owner, 25 December 2026",
       "resized_to": 1600
     },
     {
@@ -2572,6 +2693,39 @@
       "bytes": 156450,
       "fetched_at": "2026-12-24T15:28:06.866145Z",
       "note": "Supplied by the project owner; matched to this page's own picture.",
+      "resized_to": null
+    },
+    {
+      "room_id": "herefordshire-room-hereford-register-office",
+      "source_url": "https://www.herefordshire.gov.uk/media/35cpsp5d/gardner-hall-front-600w.jpg?rmode=max&width=500&hmac=224f3ddee8a80b444f0f8158b98b6c252261934839d4428d160e9801a2f36ec5",
+      "file": "herefordshire-room-hereford-register-office.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "ae7b1360abaf5a0fccc0db633f24950cfee6c6f962e0ff12b46fe5c90a6480a7",
+      "bytes": 55851,
+      "fetched_at": "2026-12-24T23:43:04.090750Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "herefordshire-room-the-orangery",
+      "source_url": "https://www.herefordshire.gov.uk/media/3z5hwjji/the-orangery.jpg?rmode=max&width=500&height=525&hmac=b38041bf3f0f1a6ca7c5aeb29d4ddcfb9de089b79f35d4446053265935a724d0",
+      "file": "herefordshire-room-the-orangery.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "e533590eb56b052c20cda6376632909388b82a36655c8aeb10a6c6890ffa91d7",
+      "bytes": 90052,
+      "fetched_at": "2026-12-24T23:43:05.379019Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "herefordshire-room-the-woollard-room",
+      "source_url": "https://www.herefordshire.gov.uk/media/hceeuels/the-woollard-room-view-from-table.jpg?rmode=max&width=500&hmac=393b0e8520506d18f47c6161af04ab6a387d69fa30c0ef4085ef2646b2922acc",
+      "file": "herefordshire-room-the-woollard-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "08d009bb4f390b91602ed1fa4eca480cd4182207c1e9d37260480647784e8069",
+      "bytes": 59584,
+      "fetched_at": "2026-12-24T23:43:06.574786Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
       "resized_to": null
     },
     {
@@ -3455,6 +3609,17 @@
       "resized_to": 1600
     },
     {
+      "room_id": "liverpool-room-grand-jury-room",
+      "source_url": "https://liverpool.gov.uk/media/k4hjakmc/grand-jury-rm.jpg",
+      "file": "liverpool-room-grand-jury-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4a99657c79587161247724b328527f40f77629c38754357adb48fbd6362569fb",
+      "bytes": 451334,
+      "fetched_at": "2026-12-24T23:43:09.145841Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
       "room_id": "liverpool-room-rose-room",
       "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St_George%27s_Hall_-_Liverpool_%2810463529026%29.jpg",
       "file": "liverpool-room-rose-room.jpg",
@@ -3464,6 +3629,17 @@
       "fetched_at": "2026-12-24T18:18:54.225375Z",
       "note": "Wikimedia Commons photo: outside of St George's Hall, the building where the ceremony takes place.",
       "resized_to": 1600
+    },
+    {
+      "room_id": "liverpool-room-sefton-room",
+      "source_url": "https://liverpool.gov.uk/media/rohgdl1i/sefton-room.jpg",
+      "file": "liverpool-room-sefton-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "19ab54349c5c46c53bef9b4e2a79ce66316473a6ca02b6ce8d820993094e3fdc",
+      "bytes": 372480,
+      "fetched_at": "2026-12-24T23:43:10.373724Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
     },
     {
       "room_id": "luton-room-georgian-room",
@@ -3496,6 +3672,28 @@
       "bytes": 100768,
       "fetched_at": "2026-12-24T15:27:33.977379Z",
       "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
+      "resized_to": null
+    },
+    {
+      "room_id": "medway-room-library-room",
+      "source_url": "https://www.medway.gov.uk/images/MR_wedding_room_1_1.png",
+      "file": "medway-room-library-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "175aea577a408886f3238e4c44f1847c5d01bc380a8e7e209e1a0f7f2fbb35ec",
+      "bytes": 95848,
+      "fetched_at": "2026-12-24T23:43:11.589066Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "medway-room-statutory-room",
+      "source_url": "https://www.medway.gov.uk/images/MR_wedding_room_2.png",
+      "file": "medway-room-statutory-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "4f6918cac6e5b8e6e6207533f0966fdcb8067b2f69dd49e62311f6be57a696b3",
+      "bytes": 78459,
+      "fetched_at": "2026-12-24T23:43:12.786871Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
       "resized_to": null
     },
     {
@@ -4357,6 +4555,39 @@
       "resized_to": 1600
     },
     {
+      "room_id": "peterborough-room-couple-and-two-witnesses-ceremony-room",
+      "source_url": "https://www.peterborough.gov.uk/image-library/register-office-2.xf5a3d343.jpeg?width=310&height=310&fit=crop&quality=75",
+      "file": "peterborough-room-couple-and-two-witnesses-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "243707670ab5822e76529fe8c80a357ad98b7f7929c11d87f2c587025449edab",
+      "bytes": 39008,
+      "fetched_at": "2026-12-24T23:43:21.328531Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "peterborough-room-lawns-room",
+      "source_url": "https://www.peterborough.gov.uk/image-library/dsc03367-lawns-room-reduced-file-size.x55ad5310.jpg?width=1248&quality=75",
+      "file": "peterborough-room-lawns-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "77c0030073e6af00cf1923a057d765449eb8e4a6ced4a73f06bb510c5cc1dfbe",
+      "bytes": 176447,
+      "fetched_at": "2026-12-24T23:43:14.016623Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "peterborough-room-thorpe-ceremony-room",
+      "source_url": "https://www.peterborough.gov.uk/image-library/register-office-2.xf5a3d343.jpeg?width=310&height=310&fit=crop&quality=75",
+      "file": "peterborough-room-thorpe-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "243707670ab5822e76529fe8c80a357ad98b7f7929c11d87f2c587025449edab",
+      "bytes": 39008,
+      "fetched_at": "2026-12-24T23:43:15.192737Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "plymouth-room-reception-room-council-house",
       "source_url": "https://www.plymouth.gov.uk/sites/default/files/styles/2_1_landscape_1200_x_600_/public/2022-08/Council-House-Ceremony-2_0.jpg?itok=pRoFmwWn",
       "file": "plymouth-room-reception-room-council-house.jpg",
@@ -4665,6 +4896,17 @@
       "resized_to": null
     },
     {
+      "room_id": "salford-room-kingslea-suite",
+      "source_url": "https://www.salford.gov.uk/media/1h1hs1ig/ceremony-room-1-800-600.jpg",
+      "file": "salford-room-kingslea-suite.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "220baef43516ec31be1cc44f5655c917a09cbcb810ac5268cca6db55fd8e2817",
+      "bytes": 151293,
+      "fetched_at": "2026-12-24T23:42:57.967529Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "salford-room-salford-register-office-statutory-room",
       "source_url": "https://weddingroomfinder.co.uk/about/#salford-room-salford-register-office-statutory-room-picture",
       "file": "salford-room-salford-register-office-statutory-room.jpg",
@@ -4882,6 +5124,39 @@
       "bytes": 126075,
       "fetched_at": "2026-12-24T18:19:25.867714Z",
       "note": "Wikimedia Commons photo: The Curve, Slough, the building where the ceremony takes place.",
+      "resized_to": null
+    },
+    {
+      "room_id": "solihull-room-ceremony-suite",
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Ceremony-suite.png?itok=5nZlyouQ",
+      "file": "solihull-room-ceremony-suite.png",
+      "content_type": "image/png",
+      "sha256": "5ef72e274b8a7857250e57e193f0968416eabbd8ca81b27b2b590f002d435449",
+      "bytes": 249241,
+      "fetched_at": "2026-12-25T00:14:20.228636Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "solihull-room-jubilee-room",
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Jubilee-Room-Reduced.png?itok=7VBQ-BOM",
+      "file": "solihull-room-jubilee-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "978255c6d1c4a0574085d4ff954761673c3273dca11aa4c64653c2437189dfa9",
+      "bytes": 546600,
+      "fetched_at": "2026-12-25T00:14:18.854074Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
+      "resized_to": 1600
+    },
+    {
+      "room_id": "solihull-room-statutory-room",
+      "source_url": "https://www.solihull.gov.uk/sites/default/files/styles/uncropped_medium/public/2023-09/Statutory-room.png?itok=DMt9aTS5",
+      "file": "solihull-room-statutory-room.png",
+      "content_type": "image/png",
+      "sha256": "6ea8e252bde778b749853c4e835ab1c249c1e94d807476ab1a971a80f77eda73",
+      "bytes": 221985,
+      "fetched_at": "2026-12-25T00:14:17.113904Z",
+      "note": "Council website photo, saved and supplied by the project owner, 25 December 2026",
       "resized_to": null
     },
     {
@@ -5523,6 +5798,50 @@
       "resized_to": null
     },
     {
+      "room_id": "swindon-room-statutory-ceremony-room",
+      "source_url": "https://www.swindon.gov.uk/images/Statutory_Ceremony_Room.jpg",
+      "file": "swindon-room-statutory-ceremony-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "df0ebb961f7c65166b8d02ef93945e1be4b36eb18da8457bfd4f60842851d08c",
+      "bytes": 180570,
+      "fetched_at": "2026-12-24T23:43:16.449129Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "swindon-room-the-courtyard-room-and-garden",
+      "source_url": "https://www.swindon.gov.uk/images/The_Courtyard_Room_and_garden_1.jpg",
+      "file": "swindon-room-the-courtyard-room-and-garden.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "6b10d06f4a5447d02463e12c4e3cf181c05f25381a5fcf3b31f8c77cc272cff0",
+      "bytes": 277637,
+      "fetched_at": "2026-12-24T23:43:17.654023Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "swindon-room-the-garden-room",
+      "source_url": "https://www.swindon.gov.uk/images/The_Garden_Room.jpg",
+      "file": "swindon-room-the-garden-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "8f541bcf8ad502f66c46a3e849be7f849609a25a515ba18b25893d2a22410d83",
+      "bytes": 183152,
+      "fetched_at": "2026-12-24T23:43:22.554214Z",
+      "note": "Saved in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
+      "room_id": "swindon-room-the-juno-room",
+      "source_url": "https://www.swindon.gov.uk/images/The_Juno_Room.jpg",
+      "file": "swindon-room-the-juno-room.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "73c07c95eefc6a5c3b6eba37e3682da4b8fc50e6bee1dc687dfe29512f49ed34",
+      "bytes": 286446,
+      "fetched_at": "2026-12-24T23:43:18.911762Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
+      "resized_to": null
+    },
+    {
       "room_id": "telford-and-wrekin-room-statutory-room",
       "source_url": "https://weddingroomfinder.co.uk/about/#telford-and-wrekin-room-statutory-room-picture",
       "file": "telford-and-wrekin-room-statutory-room.jpg",
@@ -5850,6 +6169,17 @@
       "bytes": 40127,
       "fetched_at": "2026-12-24T15:28:55.379784Z",
       "note": "Supplied by the project owner from Google Images; the page it was first published on was not found. The link goes to the council's page for this room.",
+      "resized_to": null
+    },
+    {
+      "room_id": "wakefield-room-register-office-wakefield-town-hall",
+      "source_url": "https://www.wakefield.gov.uk/media/vzsjxgkx/statutory-ceremony-town-hall.jpg",
+      "file": "wakefield-room-register-office-wakefield-town-hall.jpg",
+      "content_type": "image/jpeg",
+      "sha256": "23bfaef76770bf922ec1f4e888223c7de53d3cd491964b8d2598373016d57d6e",
+      "bytes": 218190,
+      "fetched_at": "2026-12-24T23:43:20.132183Z",
+      "note": "Captured from this site's own page in the browser, 25 December 2026",
       "resized_to": null
     },
     {

@@ -220,7 +220,7 @@ def test_as_verified_basis_with_only_valid_from_is_accepted_and_labelled(fee: Fe
     payload["validity_basis"] = ValidityBasis.AS_VERIFIED
     entry = FeeEntry.model_validate(payload)
     assert entry.validity_basis_label == (
-        f"no date published; recorded as valid from today's date ({entry.valid_from})"
+        f"no start date published; recorded from the day it was read ({entry.valid_from})"
     )
 
 

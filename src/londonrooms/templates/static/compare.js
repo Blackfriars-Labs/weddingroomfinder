@@ -38,21 +38,17 @@
     return row.__options;
   }
 
-  function rowOpenOn(row, date) {
-    return Dates.openOn((row.getAttribute("data-days") || "").split(","), date);
-  }
-
-  function rowUnclearOn(row, date) {
-    var unclear = (row.getAttribute("data-unclear") || "").split(",");
-    return unclear.indexOf(DAY_NAMES[date.getDay()]) !== -1;
-  }
-
   // The chosen date, or null. A half-typed date shows an error, not a silent "no date".
   function chosenDate() {
     if (!daySelect) return null;
     var error = document.getElementById("date-error");
     var bad = daySelect.validity && daySelect.validity.badInput;
-    if (error) error.hidden = !bad;
+    var past = !bad && daySelect.value && daySelect.value < Dates.isoOf(new Date());
+    if (error) {
+      error.hidden = !(bad || past);
+      error.textContent = past ? "This date has passed." : "Enter a full date (day, month and year).";
+    }
+    daySelect.setAttribute("aria-invalid", bad || past ? "true" : "false");
     return daySelect.value ? parseDateInputValue(daySelect.value) : null;
   }
 
@@ -83,7 +79,9 @@
     if (nudge) {
       nudge.textContent = date
         ? "Prices for " + Dates.niceDate(daySelect.value) + " are under \u201cOn your date\u201d; " +
-          "the tinted column is that day of the week at today's prices."
+          (isBankHoliday(date)
+            ? "it is a bank holiday, and the tinted column is Sundays and bank holidays at today's prices."
+            : "the tinted column is that day of the week at today's prices.")
         : "";
     }
     dayColumns.forEach(function (th) {
@@ -95,9 +93,21 @@
     }
   }
 
+  // What the date field holds now, half-typed dates included.
+  var drawnDate = null;
+  function dateState() {
+    if (!daySelect) return "";
+    return daySelect.value + "|" + !!(daySelect.validity && daySelect.validity.badInput);
+  }
+
+  var STATE_WORDS = { yes: "Yes", no: "No", check: "Check", unknown: "Days not stated" };
+
   function updateAvailability() {
     if (availableColumnIndex === -1) return;
     var date = chosenDate();
+    // "On your date" is hidden without a date: so is any filter set on it.
+    if (!date) delete columnFilters[availableColumnIndex];
+    drawnDate = dateState();
     markChosenDay(date);
     for (var r = 0; r < tbody.rows.length; r++) {
       var row = tbody.rows[r];
@@ -111,13 +121,12 @@
         cell.removeAttribute("data-sort");
         continue;
       }
-      var unclear = rowUnclearOn(row, date);
-      var open = rowOpenOn(row, date);
-      var state = unclear ? "check" : open ? "yes" : "no";
-      line(cell, "avail-state", unclear ? "Check" : open ? "Yes" : "No");
+      var day = Dates.dayStatus(rowRoom(row), date);
+      var word = STATE_WORDS[day.state];
+      line(cell, "avail-state", word);
       var fee = Dates.feeOn(rowOptions(row), date);
       var sortValue = "";
-      if (open || unclear) {
+      if (day.state !== "no") {
         if (fee.status === "ok") {
           var several = fee.choices.some(function (c) { return c.amount !== fee.amount; });
           line(cell, "avail-fee", (several ? "from " : "") + Dates.formatPounds(fee.amount) +
@@ -134,11 +143,11 @@
           sortValue = String(fee.amount);
         } else if (fee.status === "unpublished") {
           line(cell, "avail-warn", "Fee for this date not published yet");
-          line(cell, "avail-guide", "Last published: " + Dates.formatPounds(fee.latest) +
+          line(cell, "avail-guide", (fee.latestTo ? "Last published: " : "Later price: ") + Dates.formatPounds(fee.latest) +
             (fee.latestExcludesHire ? " + venue hire" : ""));
           sortValue = String(fee.latest);
         }
-        if (unclear) line(cell, "avail-warn", "The council's page contradicts itself on this day");
+        if (day.why) line(cell, "avail-warn", day.why);
         var bookingUrl = cell.getAttribute("data-booking-url");
         if (bookingUrl) {
           var check = document.createElement("a");
@@ -148,8 +157,8 @@
           cell.appendChild(check);
         }
       }
-      cell.setAttribute("data-avail", state);
-      cell.setAttribute("data-value", unclear ? "Check" : open ? "Yes" : "No");
+      cell.setAttribute("data-avail", day.state);
+      cell.setAttribute("data-value", word);
       cell.setAttribute("data-sort", sortValue);
     }
   }
@@ -238,6 +247,11 @@
     return isNaN(n) || n < 0 ? null : n;
   }
 
+  // Guests: a whole number from 1; anything else is said, not silently ignored.
+  function chosenGuests() {
+    return Dates.guestsFrom(guestsInput, document.getElementById("guests-error"));
+  }
+
   function hiddenTypes() {
     return typeBoxes
       .filter(function (box) { return !box.checked; })
@@ -247,7 +261,7 @@
   function quickSearch() {
     return {
       date: chosenDate(),
-      guests: numberFrom(guestsInput),
+      guests: chosenGuests(),
       budget: numberFrom(budgetInput),
       budgetMin: numberFrom(budgetMinInput),
       council: councilSelect ? councilSelect.value : "",
@@ -268,6 +282,7 @@
         capacity: cap === "" || cap === null ? null : Number(cap),
         days: (row.getAttribute("data-days") || "").split(",").filter(Boolean),
         unclear: (row.getAttribute("data-unclear") || "").split(",").filter(Boolean),
+        someWeeks: (row.getAttribute("data-some-weeks") || "").split(",").filter(Boolean),
         options: rowOptions(row),
       };
     }
@@ -386,6 +401,8 @@
         applyAllFilters();
         var next = activeFiltersEl.querySelector(".filter-chip");
         if (next) next.focus();
+        else if (headers[colIndex].__button && headers[colIndex].offsetParent) headers[colIndex].__button.focus();
+        else if (sortSelect) sortSelect.focus();
       });
       activeFiltersEl.appendChild(chip);
     });
@@ -536,6 +553,8 @@
   }
 
   var openMenu = null;
+  // With few rows left the results box is shorter than a menu: it grows while one is open.
+  var tableScroll = document.getElementById("results") || table;
 
   document.addEventListener("keydown", function (event) {
     if (event.key !== "Escape" || !openMenu) return;
@@ -545,6 +564,7 @@
   });
 
   function closeMenu() {
+    tableScroll.classList.remove("has-menu");
     if (openMenu) {
       var th = openMenu.parentNode;
       // Focus inside the menu would be lost with it: give it back to the heading.
@@ -558,6 +578,10 @@
 
   document.addEventListener("click", function () {
     closeMenu();
+  });
+  // Tabbing out of an open menu closes it.
+  document.addEventListener("focusin", function (event) {
+    if (openMenu && !openMenu.parentNode.contains(event.target)) closeMenu();
   });
 
   function buildMenu(th, colIndex) {
@@ -843,6 +867,7 @@
     search.type = "text";
     search.className = "col-menu-search";
     search.placeholder = "Search";
+    search.setAttribute("aria-label", "Search the values");
 
     var valuesBox = document.createElement("div");
     valuesBox.className = "col-menu-values";
@@ -931,6 +956,7 @@
       menu.setAttribute("role", "dialog");
       menu.setAttribute("aria-label", "Sort or filter " + th.__label);
       th.appendChild(menu);
+      tableScroll.classList.add("has-menu");
       openMenu = menu;
       button.setAttribute("aria-expanded", "true");
     }
@@ -971,7 +997,9 @@
   if (daySelect) {
     daySelect.addEventListener("change", refresh);
     daySelect.addEventListener("input", refresh);
-    daySelect.addEventListener("blur", refresh);
+    // Leaving the field catches a half-typed date. Nothing changed: leave the
+    // rows alone, or the click that left the field would miss its target.
+    daySelect.addEventListener("blur", function () { if (dateState() !== drawnDate) refresh(); });
   }
   if (councilSelect) councilSelect.addEventListener("change", applyAllFilters);
   if (openOnly) openOnly.addEventListener("change", applyAllFilters);
@@ -987,8 +1015,11 @@
       if (openOnly) openOnly.checked = true;
       typeBoxes.forEach(function (box) { box.checked = true; });
       columnFilters = {};
+      if (sortSelect && sortState.index === availableColumnIndex) sortByCouncil();
       if (near) { near.clear(); setNear(null); }
       refresh();
+      // The button hides itself: keep the keyboard's place in the search.
+      if (daySelect) daySelect.focus();
     });
   }
 

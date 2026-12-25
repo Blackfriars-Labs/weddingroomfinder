@@ -17,6 +17,7 @@ from datetime import date
 from decimal import Decimal
 from typing import TYPE_CHECKING
 
+from londonrooms.fee_view import fee_options, open_days
 from londonrooms.regions import LONDON, Region
 
 if TYPE_CHECKING:
@@ -201,6 +202,11 @@ def _join(names: Sequence[str]) -> str:
     return names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
 
 
+def _day_is_unclear(room: Room, fees: Sequence[FeeEntry], day: str) -> bool:
+    """The council prices this day, but the days it states for the room leave it out."""
+    return day in open_days(room, fee_options(fees)).unclear
+
+
 def _day_answer(rows: Sequence[GuideRow], day_name: str) -> str | None:
     priced = sorted(
         (r for r in rows if r.fee is not None),
@@ -208,6 +214,16 @@ def _day_answer(rows: Sequence[GuideRow], day_name: str) -> str | None:
     )
     if not priced:
         return None
+    sure = [r for r in priced if not _day_is_unclear(r.room, r.others, day_name.lower())]
+    if not sure:
+        low = priced[0]
+        assert low.fee is not None
+        return (
+            f"Check with the council: it publishes a {day_name} fee, but the days it states "
+            f"for the room leave {day_name} out. The lowest is "
+            f"{fee_phrase(low.fee, low.others, low.room, None)}."
+        )
+    priced = sure
     rooms = len({r.room.id for r in priced})
     low = priced[0]
     assert low.fee is not None

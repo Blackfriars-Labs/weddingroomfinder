@@ -62,7 +62,8 @@ class Region:
     @property
     def spatial_name(self) -> str:
         """The region as schema.org's spatialCoverage names it."""
-        return f"{self.adjective}, United Kingdom"
+        place = "Scotland" if self.id == "scotland" else self.adjective
+        return f"{place}, United Kingdom"
 
 
 LONDON = Region(
@@ -358,7 +359,7 @@ SCOTLAND = Region(
         }
     ),
     map_centre=(57.0, -4.3, 6),
-    adjective="Scotland",
+    adjective="Scottish",
     possessive="Scotland's",
     holidays="scotland",
 )

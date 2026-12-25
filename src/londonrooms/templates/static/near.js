@@ -28,18 +28,20 @@
     if (!pc) return Promise.reject(new Error("format"));
     var url = "https://api.postcodes.io/" +
       (pc.kind === "full" ? "postcodes/" : "outcodes/") + encodeURIComponent(pc.text);
-    return fetch(url, { credentials: "omit", referrerPolicy: "no-referrer" })
+    // Give up after 10 seconds instead of "Looking up..." for ever.
+    var stop = new AbortController();
+    var timer = window.setTimeout(function () { stop.abort(); }, 10000);
+    return fetch(url, { credentials: "omit", referrerPolicy: "no-referrer", signal: stop.signal })
       .then(function (response) {
         if (response.status === 404) throw new Error("unknown");
         if (!response.ok) throw new Error("service");
         return response.json();
       }, function () { throw new Error("service"); })
       .then(function (data) {
+        window.clearTimeout(timer);
         var r = data && data.result;
-        if (!r || typeof r.latitude !== "number") throw new Error("unknown");
-        var point = { label: pc.text, lat: r.latitude, lng: r.longitude };
-        save(point);
-        return point;
+        if (!r || typeof r.latitude !== "number" || typeof r.longitude !== "number") throw new Error("unknown");
+        return { label: pc.text, lat: r.latitude, lng: r.longitude };
       });
   }
 
@@ -53,7 +55,7 @@
   function saved() {
     try {
       var p = JSON.parse(window.sessionStorage.getItem(KEY) || "null");
-      return p && typeof p.lat === "number" ? p : null;
+      return p && typeof p.lat === "number" && typeof p.lng === "number" ? p : null;
     } catch (e) { return null; }
   }
 
@@ -89,22 +91,34 @@
     var status = document.getElementById(input.id + "-status");
     var go = document.querySelector('[data-near-for="' + input.id + '"]');
     var note = "Sent to postcodes.io to find it; not stored.";
+    // Counts lookups, so a slow answer to an earlier one is ignored.
+    var latest = 0;
     function say(text, isError) {
+      input.setAttribute("aria-invalid", isError ? "true" : "false");
       if (!status) return;
       status.textContent = text;
       status.classList.toggle("is-error", !!isError);
     }
+    // A failed lookup clears the last postcode's distances: they are not this one's.
+    function fail(text) {
+      save(null);
+      say(text, true);
+      onPoint(null);
+    }
     function run() {
       var value = input.value.trim();
+      var mine = ++latest;
       if (!value) { save(null); say(""); onPoint(null); return; }
-      if (!normalise(value)) { say(MESSAGES.format, true); return; }
+      if (!normalise(value)) { fail(MESSAGES.format); return; }
       say("Looking up\u2026");
       lookup(value).then(function (point) {
+        if (mine !== latest) return;
+        save(point);
         input.value = point.label;
         say("Distances from " + point.label + ", as the crow flies.");
         onPoint(point);
       }, function (error) {
-        say(MESSAGES[error.message] || MESSAGES.service, true);
+        if (mine === latest) fail(MESSAGES[error.message] || MESSAGES.service);
       });
     }
     input.addEventListener("keydown", function (event) {
@@ -124,7 +138,7 @@
     }
     return {
       point: point,
-      clear: function () { input.value = ""; save(null); say(""); },
+      clear: function () { latest++; input.value = ""; save(null); say(""); },
     };
   }
 

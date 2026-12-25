@@ -91,7 +91,7 @@
       <dt><span class="guide-kind-title">Statutory</span></dt>
       <dd>
         {{ room_type_descriptions["statutory"] }}
-        {% if "statutory" in types %}<span class="guide-kind-count">{{ types | select("equalto", "statutory") | list | length }} rooms on this site, labelled <span class="type-badge type-statutory">Statutory</span></span>{% endif %}
+        {% if "statutory" in types %}<span class="guide-kind-count">{{ types | select("equalto", "statutory") | list | length }} room{{ "s" if types | select("equalto", "statutory") | list | length != 1 }} on this site, labelled <span class="type-badge type-statutory">Statutory</span></span>{% endif %}
       </dd>
     </div>
     <div class="card">
@@ -99,14 +99,14 @@
       <dd>
         {{ room_type_descriptions["ceremony_room"] }} Usually a room at a council's offices, a town hall or a
         historic council building, with guests; prices vary by day.
-        {% if "ceremony_room" in types %}<span class="guide-kind-count">{{ types | select("equalto", "ceremony_room") | list | length }} rooms on this site, labelled <span class="type-badge type-ceremony_room">Ceremony room</span></span>{% endif %}
+        {% if "ceremony_room" in types %}<span class="guide-kind-count">{{ types | select("equalto", "ceremony_room") | list | length }} room{{ "s" if types | select("equalto", "ceremony_room") | list | length != 1 }} on this site, labelled <span class="type-badge type-ceremony_room">Ceremony room</span></span>{% endif %}
       </dd>
     </div>
     <div class="card">
       <dt><span class="guide-kind-title">Venue hire</span></dt>
       <dd>
         {{ room_type_descriptions["venue_hire"] }} The price includes hiring the room, not only the ceremony.
-        {% if "venue_hire" in types %}<span class="guide-kind-count">{{ types | select("equalto", "venue_hire") | list | length }} rooms on this site, labelled <span class="type-badge type-venue_hire">Venue hire</span></span>{% endif %}
+        {% if "venue_hire" in types %}<span class="guide-kind-count">{{ types | select("equalto", "venue_hire") | list | length }} room{{ "s" if types | select("equalto", "venue_hire") | list | length != 1 }} on this site, labelled <span class="type-badge type-venue_hire">Venue hire</span></span>{% endif %}
       </dd>
     </div>
   </dl>
