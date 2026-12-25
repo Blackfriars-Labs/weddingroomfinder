@@ -313,7 +313,9 @@ def test_index_and_room_page_show_an_approved_room_type_and_a_booking_link(
     assert "data-booking-url=" in index
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert 'class="type-badge type-statutory"' in room_page
-    assert "Check availability and book with" in room_page
+    # Couples are sent to the calendar on this page, not to the council's website.
+    assert '<a href="#calendar">Pick a date in Days and prices</a>' in room_page
+    assert 'How to book</th><td><a href="#calendar">Pick a date below' in room_page
 
 
 def test_unapproved_room_types_are_not_shown(

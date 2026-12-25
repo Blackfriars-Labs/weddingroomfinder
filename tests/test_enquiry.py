@@ -117,6 +117,7 @@ def test_the_form_never_goes_out_without_its_robot_check(
     assert pages
     assert all(f'data-turnstile="{SITE_KEY}"' in page for page in pages)
     assert all("can reply to you directly." in page for page in pages)
+    assert all(page.count('<a href="#calendar">Pick a date') == 2 for page in pages)
     assert all('id="enquiry-sent" tabindex="-1" hidden' in page for page in pages)
 
 
