@@ -56,11 +56,13 @@ const ask = (change = {}, headers = {}) =>
 const row = () => sqlite.prepare("SELECT * FROM enquiries").get();
 const count = () => sqlite.prepare("SELECT COUNT(*) AS n FROM enquiries").get().n;
 
-test("the council is told where the couple came from, and replies straight to them", async () => {
+test("the council is told where the couple came from, and how to write to them", async () => {
   const response = await ask();
   assert.equal(response.status, 200);
   assert.deepEqual(sent[0].to, ["ceremonies@testham.example"]);
-  assert.equal(sent[0].reply_to, "couple@example.com");
+  assert.equal(sent[0].reply_to, undefined, "Reply goes to the site, not to the couple");
+  assert.ok(sent[0].text.includes("click their email address: couple@example.com"));
+  assert.match(sent[0].html, /<a href="mailto:couple@example\.com\?subject=Re%3A%20WeddingRoomFinder[^"]*">couple@example\.com<\/a>/);
   assert.ok(sent[0].from.endsWith("<enquiries@weddingroomfinder.co.uk>"));
   assert.ok(sent[0].subject.startsWith("WeddingRoomFinder enquiry: Oak Room, Town Hall"));
   assert.ok(sent[0].text.startsWith("A couple found this room on WeddingRoomFinder"));
@@ -68,6 +70,21 @@ test("the council is told where the couple came from, and replies straight to th
   const { ref } = await response.json();
   assert.ok(sent[0].subject.includes(ref));
   assert.equal(row().ref, ref);
+});
+
+test("the council is told how to have its room changed or removed", async () => {
+  await ask();
+  for (const body of [sent[0].text, sent[0].html.replaceAll("&#39;", "'")]) {
+    assert.match(body, /information corrected, its pictures changed, or the room taken off the website\? Write to us at enquiries@weddingroomfinder\.co\.uk/);
+  }
+});
+
+test("what the couple types cannot become part of the email's code", async () => {
+  await ask({ message: '<img src=x onerror="a"> & <b>hello</b>', email: "o'neil&co@example.com" });
+  assert.ok(!/<img|<b>/.test(sent[0].html));
+  assert.ok(sent[0].html.includes("&#60;b&#62;hello"));
+  assert.ok(sent[0].html.includes('href="mailto:o&#39;neil%26co@example.com?subject='));
+  assert.ok(sent[0].text.includes("<b>hello</b>"), "the plain version keeps their words");
 });
 
 test("nothing about the couple is stored", async () => {

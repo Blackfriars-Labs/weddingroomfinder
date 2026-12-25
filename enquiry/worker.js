@@ -4,8 +4,8 @@
  *   POST /api/enquiry   a couple's message -> an email to the council
  *
  * The email comes from this site's own address, so the council sees who sent
- * the couple, and a reply goes straight to the couple. Nothing personal is
- * stored: the database counts which council and room was asked about, for
+ * the couple. Reply goes to the site; the couple's address is a link in the
+ * email, for the council to write to them. Nothing personal is stored: the database counts which council and room was asked about, for
  * which date, and when. Never add an email address, name or message to it.
  */
 
@@ -82,22 +82,27 @@ async function enquire(request, env) {
     .bind(ref, room.council_id, input.room, input.date, now).run();
 
   const day = date.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const ours = `enquiries@${env.MAIL_DOMAIN}`;
+  const subject = `WeddingRoomFinder enquiry: ${room.place}, ${day} (ref ${ref})`;
+  const paragraphs = [
+    `A couple found this room on WeddingRoomFinder (${env.SITE_URL}) and is asking about a date.`,
+    `To answer the couple, click their email address: ${email}\nPlease do not press Reply: that would write to WeddingRoomFinder, not to the couple.`,
+    `Room: ${room.place}\nDate: ${day}\nReference: ${ref}`,
+    "Their message:",
+    message,
+    "----",
+    `WeddingRoomFinder is a free, independent site that compares council ceremony rooms.\nThis room's page: ${env.SITE_URL}/rooms/${input.room}/`,
+    `Would you like this room's information corrected, its pictures changed, or the room taken off the website? Write to us at ${ours}, or press Reply.`,
+  ];
   try {
     await sendEmail(env, {
-      from: `WeddingRoomFinder <enquiries@${env.MAIL_DOMAIN}>`,
+      // No reply_to: Reply goes to this address, the site's own inbox.
+      from: `WeddingRoomFinder <${ours}>`,
       // While testing, ENQUIRY_TEST_TO receives every message instead of the council.
       to: [env.ENQUIRY_TEST_TO || room.email],
-      reply_to: email,
-      subject: `WeddingRoomFinder enquiry: ${room.place}, ${day} (ref ${ref})`,
-      text: [
-        `A couple found this room on WeddingRoomFinder (${env.SITE_URL}) and is asking about a date.`,
-        `Room: ${room.place}\nDate: ${day}\nReply to: ${email}\nReference: ${ref}`,
-        "Their message:",
-        message,
-        "----",
-        "To answer the couple, just reply to this email: your reply goes straight to them.",
-        `WeddingRoomFinder is a free, independent site that compares council ceremony rooms.\nThis room's page: ${env.SITE_URL}/rooms/${input.room}/`,
-      ].join("\n\n"),
+      subject,
+      text: paragraphs.join("\n\n"),
+      html: asHtml(paragraphs, email, `Re: ${subject}`),
     }, `enquiry-${ref}`);
   } catch (error) {
     // Not sent, so not a lead: the couple can try again.
@@ -119,6 +124,15 @@ async function isPerson(env, pass) {
   if (response.status >= 500) throw new Error(`Turnstile: ${response.status}`);
   const result = await response.json();
   return result.success === true && result.action === "enquiry" && result.hostname === new URL(env.SITE_URL).hostname;
+}
+
+/** The same email with the couple's address as a link, which some mail programs do not make themselves. */
+function asHtml(paragraphs, email, subject) {
+  const safe = (text) => text.replace(/[&<>"']/g, (sign) => `&#${sign.charCodeAt(0)};`);
+  const link = `<a href="mailto:${safe(encodeURIComponent(email).replace("%40", "@"))}?subject=${safe(encodeURIComponent(subject))}">${safe(email)}</a>`;
+  return paragraphs
+    .map((text) => `<p>${safe(text).split(safe(email)).join(link).replace(/\n/g, "<br>")}</p>`)
+    .join("\n");
 }
 
 async function directory(env) {
