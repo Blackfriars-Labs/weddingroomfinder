@@ -308,4 +308,6 @@
   } else {
     render();
   }
+  // Hidden until now, so the browser could not go to it itself.
+  if (window.location.hash === "#calendar") section.scrollIntoView();
 })();

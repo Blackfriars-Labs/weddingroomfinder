@@ -136,9 +136,7 @@
       body.appendChild(el("p", "id-card-address", room.address));
     }
 
-    if (room.booking_url) {
-      body.appendChild(link(room.booking_url, "id-card-check", "Check your date with the council"));
-    }
+    body.appendChild(link(roomUrl(room) + "#calendar", "id-card-check", "Check your date"));
 
     var footer = el("div", "id-card-footer");
     footer.appendChild(link(roomUrl(room), "id-card-more", "Room details →"));

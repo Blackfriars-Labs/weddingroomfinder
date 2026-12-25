@@ -148,14 +148,13 @@
           sortValue = String(fee.latest);
         }
         if (day.why) line(cell, "avail-warn", day.why);
-        var bookingUrl = cell.getAttribute("data-booking-url");
-        if (bookingUrl) {
-          var check = document.createElement("a");
-          check.href = bookingUrl;
-          check.className = "check-date";
-          check.textContent = "Check your date";
-          cell.appendChild(check);
-        }
+        // To the calendar on the room's page, where the council can be asked.
+        var check = document.createElement("a");
+        check.href = row.querySelector(".cell-room a").getAttribute("href").split("#")[0] + "#calendar";
+        check.setAttribute("data-keeps-search", "");
+        check.className = "check-date";
+        check.textContent = "Check your date";
+        cell.appendChild(check);
       }
       cell.setAttribute("data-avail", day.state);
       cell.setAttribute("data-value", word);

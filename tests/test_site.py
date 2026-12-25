@@ -302,7 +302,7 @@ def _approved_type(room: Room, room_type: str) -> list[object]:
     ]
 
 
-def test_index_and_room_page_show_an_approved_room_type_and_a_booking_link(
+def test_index_and_room_page_show_an_approved_room_type_and_lead_to_the_calendar(
     verified_dir: Path, registry: Registry, tmp_path: Path, room: Room
 ) -> None:
     out_dir = tmp_path / "site"
@@ -310,7 +310,7 @@ def test_index_and_room_page_show_an_approved_room_type_and_a_booking_link(
     index = (out_dir / "index.html").read_text(encoding="utf-8")
     assert 'data-value="Statutory"' in index
     assert "On your date" in index
-    assert "data-booking-url=" in index
+    assert "booking-url" not in index  # the date column leads to the room's own calendar
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert 'class="type-badge type-statutory"' in room_page
     # Couples are sent to the calendar on this page, not to the council's website.
