@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% block title %}About — WeddingRoomFinder{% endblock %}
-{% block description %}An independent, free website comparing London register office ceremony rooms. Not run by any council, the General Register Office or GOV.UK.{% endblock %}
+{% block description %}An independent, free website comparing {{ "UK" if other_region_ids else "London" }} register office ceremony rooms. Not run by any council, the General Register Office or GOV.UK.{% endblock %}
 {% block content %}
 <section class="hero hero-compact">
   <p class="eyebrow">About</p>

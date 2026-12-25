@@ -256,3 +256,10 @@ def test_the_browser_search_follows_the_same_rules(fee: FeeEntry) -> None:
     # An offer is the cheapest price, but is not promised for a given date.
     assert seen["offer"] == [168.5, True, 312]
     assert seen["budget"] is None
+
+
+def test_the_live_site_covers_every_region() -> None:
+    from londonrooms.regions import LIVE_EXTRA_REGIONS, REGIONS
+
+    assert {"london", *LIVE_EXTRA_REGIONS} == set(REGIONS)
+    assert len(LIVE_EXTRA_REGIONS) == len(set(LIVE_EXTRA_REGIONS))

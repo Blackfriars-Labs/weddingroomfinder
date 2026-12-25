@@ -21,6 +21,7 @@ import math
 import re
 import shutil
 from collections import defaultdict
+from collections.abc import Sequence
 from dataclasses import dataclass, field
 from datetime import UTC, date, datetime, timedelta
 from decimal import Decimal
@@ -1038,11 +1039,17 @@ def _environment() -> Environment:
     env.filters["capfirst"] = lambda text: text[:1].upper() + text[1:]
     env.filters["validity"] = _validity_text
     env.filters["fee_order"] = _fee_order
+
+    def disclaimer_for(region: Region, page_path: str = "") -> str:
+        """The disclaimer naming the page's councils: its region's, or the
+        whole UK's on a page every region shares."""
+        shared = page_path in SHARED_PAGES
+        whole_uk = shared and env.globals.get("other_region_ids")
+        return SITE_DISCLAIMER_TEMPLATE.format(councils="UK" if whole_uk else region.adjective)
+
     env.globals.update(
         site_disclaimer=SITE_DISCLAIMER,
-        site_disclaimer_for=lambda region: SITE_DISCLAIMER_TEMPLATE.format(
-            councils=region.adjective
-        ),
+        site_disclaimer_for=disclaimer_for,
         room_type_descriptions={t.value: d for t, d in ROOM_TYPE_DESCRIPTIONS.items()},
         room_type_labels={t.value: t.label for t in RoomType},
         gov_uk_marriage_venues_url=GOV_UK_MARRIAGE_VENUES_URL,
@@ -1433,18 +1440,24 @@ def robots_lines() -> list[str]:
     ]
 
 
-def llms_txt(site_url: str, data: SiteData) -> str:
+#: Pages that belong to no one region: every region links to the same copy.
+SHARED_PAGES = ("/about/", "/contact/", "/privacy/", "/shortlist/")
+
+
+def llms_txt(site_url: str, data: SiteData, extras: Sequence[tuple[Region, SiteData]] = ()) -> str:
     """``llms.txt`` (llmstxt.org): a plain summary of the site for AI
     assistants, with links to the pages that answer most questions."""
     from londonrooms.guides import GUIDES
 
-    rooms = sum(len(page.rooms) for page in data.authorities)
+    pages = [page for one in (data, *(more for _, more in extras)) for page in one.authorities]
+    rooms = sum(len(page.rooms) for page in pages)
+    owner = "the UK's" if extras else LONDON.possessive
     lines = [
         "# WeddingRoomFinder",
         "",
         "> An independent, free website comparing the ceremony rooms of "
-        f"{LONDON.possessive} register "
-        f"offices: {rooms} rooms across {len(data.authorities)} councils, with each room's "
+        f"{owner} register "
+        f"offices: {rooms} rooms across {len(pages)} councils, with each room's "
         "fees, the dates those fees are valid, capacity, and the days it holds ceremonies.",
         "",
         "How to read the data:",
@@ -1461,6 +1474,7 @@ def llms_txt(site_url: str, data: SiteData) -> str:
         "or GOV.UK. Couples should confirm fees, rooms and dates with the council before "
         "booking. It is not legal advice.",
         "",
+        *_llms_regions(site_url, data, extras),
         "## Guides",
         "",
         *(f"- [{g.title}]({site_url}/guides/{g.slug}/): {g.description}" for g in GUIDES),
@@ -1473,7 +1487,7 @@ def llms_txt(site_url: str, data: SiteData) -> str:
         *(
             f"- [{page.authority.name}]({site_url}/authorities/{page.authority_id}/): "
             + (f"{len(page.rooms)} ceremony room" + ("" if len(page.rooms) == 1 else "s"))
-            for page in data.authorities
+            for page in pages
         ),
     ]
     if data.served_elsewhere:
@@ -1496,9 +1510,36 @@ def llms_txt(site_url: str, data: SiteData) -> str:
     return "\n".join(lines) + "\n"
 
 
-def write_llms_txt(out_dir: Path, site_url: str, data: SiteData) -> Path:
+def _llms_regions(
+    site_url: str, data: SiteData, extras: Sequence[tuple[Region, SiteData]]
+) -> list[str]:
+    """The regions the site covers, each with its search page; nothing when
+    only London is built."""
+    if not extras:
+        return []
+    homes = [(LONDON, data, f"{site_url}/")]
+    homes += [(one, more, f"{site_url}/{one.id}/") for one, more in extras]
+    return [
+        "## Regions",
+        "",
+        *(
+            f"- [{one.name.removeprefix('the ')}]({url}): "
+            f"{sum(len(page.rooms) for page in site.authorities)} rooms across "
+            f"{len(site.authorities)} councils"
+            for one, site, url in homes
+        ),
+        "",
+    ]
+
+
+def write_llms_txt(
+    out_dir: Path,
+    site_url: str,
+    data: SiteData,
+    extras: Sequence[tuple[Region, SiteData]] = (),
+) -> Path:
     path = out_dir / "llms.txt"
-    path.write_text(llms_txt(site_url, data), encoding="utf-8")
+    path.write_text(llms_txt(site_url, data, extras), encoding="utf-8")
     return path
 
 
@@ -1957,7 +1998,7 @@ def build_site(
     env.globals["contact_topics"] = CONTACT_TOPICS
     env.globals["room_facts"] = ROOM_FACTS
     built = [region, *(one for one, _ in extras)]
-    env.globals["shared_pages"] = ("/about/", "/contact/", "/privacy/", "/shortlist/")
+    env.globals["shared_pages"] = SHARED_PAGES
     env.globals["other_region_ids"] = " ".join(one.id for one in extra_regions)
     env.globals["region_map_shown"] = len(built) > 1
     _render(
@@ -2068,7 +2109,7 @@ def build_site(
     write_headers_file(out_dir, contact, analytics=bool(analytics_token))
     write_sitemap_and_robots(out_dir, site_url, dates)
     if site_url:
-        write_llms_txt(out_dir, site_url.rstrip("/"), data)
+        write_llms_txt(out_dir, site_url.rstrip("/"), data, extras)
     if site_url and indexnow_key:
         write_indexnow_files(out_dir, indexnow_key, _PRIVATE_PAGES)
     # Files the host must never serve (Finder's folder notes, editor leftovers).

@@ -1445,6 +1445,35 @@ def test_the_region_map_shows_once_the_site_has_two_regions(
     )
 
 
+def test_shared_pages_and_llms_txt_speak_for_every_region(
+    verified_dir: Path, authority: Authority, tmp_path: Path
+) -> None:
+    from londonrooms.regions import MIDLANDS
+
+    registry = _with_birmingham(verified_dir, authority)
+    alone, both = tmp_path / "alone", tmp_path / "both"
+    build_site(verified_dir, registry, alone, site_url="https://example.org/")
+    build_site(
+        verified_dir, registry, both, site_url="https://example.org/", extra_regions=(MIDLANDS,)
+    )
+
+    def read(folder: Path, page: str) -> str:
+        return (folder / page).read_text("utf-8")
+
+    # A page every region shares speaks of the UK; a region's own page of itself.
+    assert "published by London councils" in read(alone, "about/index.html")
+    assert "published by UK councils" in read(both, "about/index.html")
+    assert "comparing UK register office" in read(both, "about/index.html")
+    assert "published by London councils" in read(both, "index.html")
+    assert "published by Midlands councils" in read(both, "midlands/index.html")
+
+    assert "## Regions" not in read(alone, "llms.txt")
+    summary = read(both, "llms.txt")
+    assert "the ceremony rooms of the UK's register offices" in summary
+    assert "- [Midlands](https://example.org/midlands/): " in summary
+    assert "(https://example.org/authorities/birmingham/)" in summary
+
+
 def test_guides_leave_out_charges_on_top_of_the_ceremony_fee() -> None:
     from datetime import date
     from decimal import Decimal

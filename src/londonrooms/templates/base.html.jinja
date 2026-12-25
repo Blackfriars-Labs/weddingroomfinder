@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}WeddingRoomFinder: compare {{ region.adjective }} register office ceremony rooms{% endblock %}</title>
-  <meta name="description" content="{% block description %}{{ site_disclaimer_for(region) }}{% endblock %}">
+  <meta name="description" content="{% block description %}{{ site_disclaimer_for(region, page_path) }}{% endblock %}">
   {% if page_path in private_pages %}<meta name="robots" content="noindex">
   {% elif site_url and page_path %}<link rel="canonical" href="{{ site_url }}{{ page_path }}">
   {% endif %}
@@ -74,7 +74,7 @@
     <div class="container footer-grid">
       <div>
         <p class="footer-title">About this data</p>
-        <p>{{ site_disclaimer_for(region) }}</p>
+        <p>{{ site_disclaimer_for(region, page_path) }}</p>
         <p><a href="{{ region_prefix }}/guides/">Guides: lowest fees, by area, Saturdays, Sundays, larger weddings, costs</a></p>
         <p><a href="{{ static_prefix }}/about/{% if from_region %}?{{ from_region }}{% endif %}">About WeddingRoomFinder</a></p>
         {% if contact_form %}<p><a href="{{ static_prefix }}/contact/{% if from_region %}?{{ from_region }}{% endif %}">Contact us or report a mistake</a></p>{% endif %}
