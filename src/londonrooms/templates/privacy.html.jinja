@@ -7,12 +7,20 @@
   <h1>Your privacy</h1>
   <p class="lede">
     WeddingRoomFinder uses no cookies, no advertising and no tracking{% if analytics_token %} that follows you
-    from site to site{% endif %}. You do not need an account{% if enquiry_form %}, and the site never keeps your
-    name or email address{% else %}, and the site does not know who you are{% endif %}.
+    from site to site{% endif %}. You do not need an account{% if not enquiry_form %}, and the site does not know who you are{% endif %}.
+    {%- if enquiry_form %} If you ask a council about a date, we pass your email address and message to that
+    council, and do not add them to any list or database of our own.{% endif %}
   </p>
 </section>
 
 <section class="section guide">
+  <h2 id="who-runs-this-site">Who runs this site</h2>
+  <p>
+    WeddingRoomFinder is a free, independent website, not run by any council. We are responsible for the personal
+    information described on this page. For any question about it, write to
+    <a href="mailto:enquiries@weddingroomfinder.co.uk">enquiries@weddingroomfinder.co.uk</a>.
+  </p>
+
   <h2>What stays in your browser</h2>
   <p>A few choices are kept in your own browser so the site remembers them. They are never sent to us, and you
     can delete them at any time by clearing this site's data in your browser settings.</p>
@@ -79,12 +87,14 @@
   <h2 id="ask-a-council">If you ask a council about a date</h2>
   <p>
     The form on a room's page emails your message to that council, with your email address so it can write
-    back to you. This site does not keep your address or your message.
+    back to you. We do not add your address or your message to any list or database of our own.
   </p>
   <ul class="guide-list">
     <li><strong>What we do keep</strong>: which council and room was asked about, the date asked for, a reference and
       when the message was sent. It does not say who asked. An email alert tells us the same details. We use them to count how many enquiries the site brings
       to councils, and may share those counts with them.</li>
+    <li><strong>Why we may use your details</strong>: you asked us to pass on your message. The law calls this our
+      "legitimate interests": running a service that puts couples in touch with councils.</li>
     <li><strong>Who handles your message</strong>: the council, which has its own privacy policy, and Resend, the
       service that sends the email and keeps its own record of it for 30 days. Cloudflare, which runs the
       form, uses your IP address for a moment to stop floods of messages.</li>
@@ -96,10 +106,32 @@
       <a href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare's Turnstile privacy notice</a>.</li>
     <li><strong>What it is never used for</strong>: marketing or selling. We never contact you ourselves, except to
       pass on a council's answer.</li>
-    <li><strong>If something is wrong</strong>: you can complain to the
-      <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a>.</li>
   </ul>
   {% endif %}
+
+  <h2 id="outside-the-uk">Information handled outside the UK</h2>
+  <p>
+    Cloudflare and Resend, which runs our email inbox, are American companies, so your information may be handled
+    outside the UK, including in the United States. Their data protection terms include safeguards for this: see
+    <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare's terms</a> and
+    <a href="https://resend.com/legal/dpa">Resend's terms</a>.
+  </p>
+
+  <h2 id="your-rights">Your rights</h2>
+  <p>
+    You can ask us for a copy of the information we hold about you, ask us to correct or delete it, or object to our
+    using it. Write to <a href="mailto:enquiries@weddingroomfinder.co.uk">enquiries@weddingroomfinder.co.uk</a> and we
+    will answer within one month. We usually hold very little.{% if enquiry_form %} We cannot delete what a council has
+    already received: ask the council for that.{% endif %}
+  </p>
+  <p>
+    If you email us, your message reaches our inbox, which Resend runs, and a copy reaches our private mailbox. We use
+    it only to deal with what you wrote about, and delete it when it is no longer needed.
+  </p>
+  <p>
+    If something is wrong, please tell us first so we can put it right. You can also complain to the
+    <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a> at any time.
+  </p>
 
   <h2>Changes</h2>
   <p>If the site starts using anything new that affects your privacy, this page will say so first.</p>
