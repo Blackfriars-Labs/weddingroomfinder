@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import gzip
+from collections.abc import Iterator
+
 import httpx
 import pytest
 
@@ -300,3 +303,62 @@ def test_default_user_agent_is_browser_compatible_and_identifiable() -> None:
     assert agent.startswith("Mozilla/5.0 (compatible;")
     assert "LondonCeremonyRoomCompare" in agent
     assert "+http" in agent or "@" in agent
+
+
+# --------------------------------------------------------------------------- #
+# Download size: a huge or endless reply is dropped, never held in memory
+# --------------------------------------------------------------------------- #
+
+
+def test_a_download_past_the_limit_stops_early(
+    settings: Settings, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr("londonrooms.fetching.MAX_DOWNLOAD_BYTES", 1000)
+    sent = 0
+
+    def endless() -> Iterator[bytes]:
+        nonlocal sent
+        while True:
+            sent += 100
+            yield b"x" * 100
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        # No content-length: the size is known only by counting.
+        return httpx.Response(200, headers={"content-type": "text/html"}, content=endless())
+
+    with PoliteClient(settings, transport=httpx.MockTransport(handler)) as client:
+        result = client.get("https://example.org/fees", respect_robots=False)
+    assert not result.ok
+    assert result.error == "too large (over 1,000 bytes)"
+    assert result.content is None and result.text is None
+    assert sent <= 1200
+
+
+def test_a_small_packed_file_that_unpacks_huge_is_dropped(
+    settings: Settings, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr("londonrooms.fetching.MAX_DOWNLOAD_BYTES", 10_000)
+    packed = gzip.compress(b"x" * 1_000_000)
+    assert len(packed) < 10_000
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        headers = {"content-type": "text/html", "content-encoding": "gzip"}
+        return httpx.Response(200, headers=headers, content=packed)
+
+    with PoliteClient(settings, transport=httpx.MockTransport(handler)) as client:
+        result = client.get("https://example.org/fees", respect_robots=False)
+    assert not result.ok and result.content is None
+
+
+def test_packed_pages_and_other_character_sets_still_read_right(settings: Settings) -> None:
+    page = "Monday £180".encode("latin-1")
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        headers = {"content-type": "text/html; charset=iso-8859-1", "content-encoding": "gzip"}
+        return httpx.Response(200, headers=headers, content=gzip.compress(page))
+
+    with PoliteClient(settings, transport=httpx.MockTransport(handler)) as client:
+        result = client.get("https://example.org/fees", respect_robots=False)
+    assert result.ok
+    assert result.text == "Monday £180"
+    assert result.content == page

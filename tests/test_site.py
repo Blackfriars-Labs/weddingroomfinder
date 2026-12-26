@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from html import unescape as html_unescape
 from pathlib import Path
 
@@ -761,6 +761,59 @@ def test_headers_file_allows_each_inline_script_and_the_form_service(
     assert "form-action 'self' https://api.web3forms.com" in policy
     assert "unsafe-eval" not in policy
     assert "/static/fonts/*\n  Cache-Control: public, max-age=31536000, immutable" in headers
+
+
+def test_browsers_are_told_to_use_https_only(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    every_page = (out_dir / "_headers").read_text(encoding="utf-8").split("\n\n")[0]
+    assert every_page.startswith("/*\n")
+    assert "\n  Strict-Transport-Security: max-age=604800" in every_page
+    # Other names under the domain, and browsers' built-in lists, are left alone.
+    assert "includeSubDomains" not in every_page and "preload" not in every_page
+
+
+@pytest.mark.parametrize(
+    ("photo", "allowed"),
+    [
+        (None, ""),
+        ("https://www.example.gov.uk/oak.jpg", " https://www.example.gov.uk"),
+        ("http://plain.example.gov.uk/oak.jpg", ""),
+    ],
+)
+def test_pictures_load_only_from_the_sites_the_pages_use(
+    verified_dir: Path, registry: Registry, tmp_path: Path, photo: str | None, allowed: str
+) -> None:
+    for path in verified_dir.glob("*.json"):
+        text = re.sub(
+            r'"image_url": ("[^"]*"|null)',
+            f'"image_url": {json.dumps(photo)}',
+            path.read_text(encoding="utf-8"),
+        )
+        path.write_text(text, encoding="utf-8")
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)
+    headers = (out_dir / "_headers").read_text(encoding="utf-8")
+    images = re.search(r"img-src ([^;]*);", headers)
+    assert images is not None
+    assert images[1] == "'self' data: https://tile.openstreetmap.org" + allowed
+
+
+def test_security_txt_says_where_to_report_a_problem(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(
+        verified_dir, registry, out_dir, site_url="https://example.org/", today=date(2026, 12, 26)
+    )
+    assert (out_dir / ".well-known" / "security.txt").read_text(encoding="utf-8").splitlines() == [
+        "Contact: mailto:enquiries@weddingroomfinder.co.uk",
+        "Expires: 2027-12-21T00:00:00Z",
+        "Preferred-Languages: en",
+        "Canonical: https://example.org/.well-known/security.txt",
+    ]
 
 
 def test_build_tells_the_host_to_skip_finder_files(

@@ -1599,6 +1599,13 @@ _CONNECT_HOSTS = ("https://api.postcodes.io",)
 ANALYTICS_SCRIPT = "https://static.cloudflareinsights.com/beacon.min.js"
 _ANALYTICS_REPORT_HOST = "https://cloudflareinsights.com"
 _TURNSTILE_HOST = "https://challenges.cloudflare.com"
+#: The map's background pictures (map.js, location-map.js).
+_MAP_TILE_HOST = "https://tile.openstreetmap.org"
+#: How long a browser remembers to open the site over https only. A week to
+#: begin with, because it cannot be taken back early; then a year (31536000).
+HTTPS_ONLY_SECONDS = 604_800
+#: Where to report a security problem: the site's own address.
+SECURITY_CONTACT = "mailto:enquiries@weddingroomfinder.co.uk"
 _INLINE_SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
 
 
@@ -1608,13 +1615,15 @@ def write_headers_file(
     *,
     analytics: bool = False,
     robot_check: bool = False,
+    photo_origins: Iterable[str] = (),
 ) -> Path:
     """Write ``_headers`` for Cloudflare Pages: security headers, and long
     caching only for files whose names change when they do (fonts, Leaflet).
 
     The content security policy allows scripts from this site plus each
     inline script the built pages contain, by SHA-256 fingerprint, so an
-    injected script cannot run.
+    injected script cannot run. Pictures may come from this site, the map's
+    tiles and ``photo_origins``: the sites of council photos with no saved copy.
     """
     hashes = sorted(
         {
@@ -1639,8 +1648,7 @@ def write_headers_file(
             "frame-src " + " ".join(turnstile or ["'none'"]),
             # Leaflet positions the map with style attributes.
             "style-src 'self' 'unsafe-inline'",
-            # Map tiles, and a council's own photo when no copy is saved.
-            "img-src 'self' data: https:",
+            "img-src " + " ".join(["'self'", "data:", _MAP_TILE_HOST, *sorted(set(photo_origins))]),
             "font-src 'self'",
             "connect-src "
             + " ".join(
@@ -1660,6 +1668,7 @@ def write_headers_file(
     lines = [
         "/*",
         f"  Content-Security-Policy: {policy}",
+        f"  Strict-Transport-Security: max-age={HTTPS_ONLY_SECONDS}",
         "  X-Content-Type-Options: nosniff",
         "  Referrer-Policy: strict-origin-when-cross-origin",
         "  Permissions-Policy: geolocation=(), camera=(), microphone=(), interest-cohort=()",
@@ -1679,6 +1688,23 @@ def write_headers_file(
     ]
     path = out_dir / "_headers"
     path.write_text("\n".join(lines), encoding="utf-8")
+    return path
+
+
+def write_security_txt(out_dir: Path, site_url: str, today: date) -> Path:
+    """Write ``/.well-known/security.txt`` (RFC 9116): where to report a
+    security problem. The standard asks for an end date under a year away;
+    every publish moves it on."""
+    base = site_url.rstrip("/")
+    path = out_dir / ".well-known" / "security.txt"
+    path.parent.mkdir(exist_ok=True)
+    path.write_text(
+        f"Contact: {SECURITY_CONTACT}\n"
+        f"Expires: {(today + timedelta(days=360)).isoformat()}T00:00:00Z\n"
+        "Preferred-Languages: en\n"
+        f"Canonical: {base}/.well-known/security.txt\n",
+        encoding="utf-8",
+    )
     return path
 
 
@@ -2032,12 +2058,13 @@ def build_site(
         for page in site_data.authorities
         for room_page in page.rooms
     ]
+    linked_photos = [
+        urlsplit(str(room.image_url))
+        for room in every_room
+        if room.image_url is not None and room.id not in local_photos
+    ]
     env.globals["linked_photo_hosts"] = sorted(
-        {
-            urlsplit(str(room.image_url)).netloc.removeprefix("www.")
-            for room in every_room
-            if room.image_url is not None and room.id not in local_photos
-        }
+        {url.netloc.removeprefix("www.") for url in linked_photos}
     )
     env.globals["photo_src"] = photo_src
     env.globals["placeholder_src"] = placeholder_src
@@ -2209,10 +2236,17 @@ def build_site(
     if static_out.exists():
         shutil.rmtree(static_out)
     shutil.copytree(_STATIC_DIR, static_out)
-    write_headers_file(out_dir, contact, analytics=bool(analytics_token), robot_check=enquiry_form)
+    write_headers_file(
+        out_dir,
+        contact,
+        analytics=bool(analytics_token),
+        robot_check=enquiry_form,
+        photo_origins={f"https://{url.netloc}" for url in linked_photos if url.scheme == "https"},
+    )
     write_sitemap_and_robots(out_dir, site_url, dates)
     if site_url:
         write_llms_txt(out_dir, site_url.rstrip("/"), data, extras)
+        write_security_txt(out_dir, site_url, today or datetime.now(UTC).date())
     if site_url and indexnow_key:
         write_indexnow_files(out_dir, indexnow_key, _PRIVATE_PAGES)
     # Files the host must never serve (Finder's folder notes, editor leftovers).
