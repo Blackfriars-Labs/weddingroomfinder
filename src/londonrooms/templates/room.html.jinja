@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
-{% block title %}{{ room.room.room_name }} — {{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
-{% block description %}{{ room_description(room.room, authority.authority.name, region) }}{% endblock %}
+{% block title %}{{ room_title(room.room, authority.authority.name, site.row_by_id[room.room.id].price_from is not none) }}{% endblock %}
+{% block description %}{{ room_description(room.room, authority.authority.name, region, dated_price(site.row_by_id[room.room.id], room.fees, site.built_on or site.generated_at.date())) }}{% endblock %}
 {% block head %}
 {% set pin_row = site.row_by_id.get(room.room.id) %}
 {% if pin_row and pin_row.lat is not none %}

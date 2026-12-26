@@ -72,7 +72,7 @@ def guides_for(region: Region) -> list[Guide]:
     return [
         Guide(
             slug=f"cheapest-register-office-wedding-{slug}",
-            title=f"The lowest register office ceremony fees in {place}",
+            title=f"Cheapest register office weddings in {place}",
             description=(
                 f"{adj} register office ceremony rooms by their lowest published fee, "
                 "cheapest first, each with its dates and the council's own wording."
@@ -108,7 +108,7 @@ def guides_for(region: Region) -> list[Guide]:
         ),
         Guide(
             slug=f"register-office-wedding-cost-{slug}",
-            title=f"How much a register office wedding costs in {place}",
+            title=f"Register office wedding cost in {place}, council by council",
             description=(
                 f"The lowest and highest ceremony fee each {adj} council publishes for its "
                 "register office rooms, with the dates each fee applies."
@@ -119,7 +119,7 @@ def guides_for(region: Region) -> list[Guide]:
             [
                 Guide(
                     slug=f"cheapest-register-office-wedding-by-area-{slug}",
-                    title=f"The lowest register office fees in each part of {place}",
+                    title=f"Cheapest register office weddings in each part of {place}",
                     description=(
                         f"The {adj} register office rooms with the lowest published "
                         f"ceremony fee in {region.areas_phrase()}, with their dates."

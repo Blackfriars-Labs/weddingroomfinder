@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
 {% from "_guide_fee.html.jinja" import fee_cells %}
-{% block title %}{{ guide.title }} — WeddingRoomFinder{% endblock %}
+{% block title %}{{ with_site_name(guide.title) }}{% endblock %}
 {% block description %}{{ guide.description }}{% endblock %}
 {% block content %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">

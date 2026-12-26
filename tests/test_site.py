@@ -903,7 +903,9 @@ def test_every_page_has_its_own_description(
         assert 50 <= len(text) <= 160, text
     room_dir = next(p for p in (out_dir / "rooms").iterdir() if p.is_dir())
     room_text = description(room_dir / "index.html")
-    assert "£" not in room_text and "register office ceremony room" in room_text
+    assert "register office ceremony room" in room_text
+    # The example fee ended on 31 March 2026: an ended price is never shown.
+    assert "£" not in room_text
     assert "Compare 1 register office ceremony rooms across 1 London councils" in description(
         out_dir / "index.html"
     )
@@ -920,6 +922,112 @@ def test_room_description_states_only_published_details() -> None:
     assert "Capacity" not in text
     room = Room.model_construct(**base, building_name=None, capacity_total=40)
     assert "Capacity 40." in room_description(room, "London Borough of Example")
+
+
+def test_place_names_are_what_people_search_for() -> None:
+    from londonrooms.site import place_name
+
+    for council, place in {
+        "London Borough of Hackney": "Hackney",
+        "Royal Borough of Kensington and Chelsea": "Kensington and Chelsea",
+        "City of London Corporation": "City of London",
+        "Derby City Council": "Derby",
+        "Durham County Council": "Durham",
+        "Conwy County Borough Council": "Conwy",
+        "The Highland Council": "Highland",
+        "Council of the Isles of Scilly": "Isles of Scilly",
+        "Comhairle nan Eilean Siar": "Comhairle nan Eilean Siar",
+    }.items():
+        assert place_name(council) == place
+
+
+def test_titles_say_what_the_page_answers() -> None:
+    from londonrooms.models import Room
+    from londonrooms.site import authority_title, room_title
+
+    assert authority_title("Cumberland Council", 7) == (
+        "Cumberland register office weddings: 7 rooms and costs"
+    )
+    assert authority_title("Bromley Council", 1) == (
+        "Bromley register office weddings: room and costs"
+    )
+    assert authority_title("Bournemouth, Christchurch and Poole Council", 6) == (
+        "Bournemouth, Christchurch and Poole register office weddings and costs"
+    )
+    # No fees published, or no rooms: the title promises neither.
+    assert "cost" not in authority_title("Bury Council", 2, has_fees=False)
+    assert "rooms" not in authority_title("Mid and East Antrim Borough Council", 0)
+
+    def title(council: str, fees: bool = True, **details: object) -> str:
+        base = dict(id="x", authority_id="x", building_name=None, capacity_total=40)
+        return room_title(Room.model_construct(**{**base, **details}), council, fees)
+
+    hall = dict(room_name="West Room", building_name="Leeds Civic Hall")
+    # The council is not repeated when the building already names the place.
+    assert title("Leeds City Council", **hall) == (
+        "West Room, Leeds Civic Hall: wedding cost and capacity"
+    )
+    assert title("Leeds City Council", capacity_total=None, **hall) == (
+        "West Room, Leeds Civic Hall: wedding cost — WeddingRoomFinder"
+    )
+    assert "cost" not in title("Leeds City Council", fees=False, **hall)
+    assert title("Bath Council", room_name="Oak Room") == (
+        "Oak Room, Bath: wedding cost and capacity — WeddingRoomFinder"
+    )
+    # A building that names part of the council's place is enough, a vague word is not.
+    assert (
+        title(
+            "Royal Borough of Kensington and Chelsea",
+            room_name="The Brydon Room",
+            building_name="Chelsea Old Town Hall",
+        )
+        == "The Brydon Room, Chelsea Old Town Hall: wedding cost and capacity"
+    )
+    assert "West Sussex" in title(
+        "West Sussex County Council", room_name="Oak Room", building_name="West Lodge"
+    )
+    assert "Tower Hamlets" in title(
+        "London Borough of Tower Hamlets", room_name="Tower Suite", building_name="Town Hall"
+    )
+    # A building named after the room is said once.
+    assert title(
+        "Derry City and Strabane District Council",
+        room_name="The Guildhall",
+        building_name="The Guildhall, Derry",
+    ).startswith("The Guildhall, Derry: wedding cost")
+    # A long building gives way before the council does.
+    assert title("Bath Council", room_name="Oak Room", building_name="B" * 60) == (
+        "Oak Room, Bath: wedding cost and capacity — WeddingRoomFinder"
+    )
+
+
+def test_search_results_show_a_price_only_with_its_end_date(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    def built(day: date) -> tuple[str, str]:
+        out_dir = tmp_path / f"site-{day}"
+        build_site(verified_dir, registry, out_dir, today=day)
+        found = []
+        for kind in ("rooms", "authorities"):
+            folder = next(p for p in (out_dir / kind).iterdir() if p.is_dir())
+            text = (folder / "index.html").read_text(encoding="utf-8")
+            match = re.search(r'<meta name="description" content="([^"]*)">', text)
+            assert match is not None
+            found.append(match[1])
+        return found[0], found[1]
+
+    # The example fee runs from 1 April 2025 to 31 March 2026.
+    for text in built(date(2025, 6, 1)):
+        assert re.search(r"Ceremony fee (from )?£[\d,.]+ until 31 March 2026\.", text), text
+        assert len(text) <= 160
+    for text in built(date(2026, 4, 1)):
+        assert "£" not in text
+
+    for path in verified_dir.glob("*.json"):
+        records = path.read_text(encoding="utf-8")
+        path.write_text(re.sub(r'"valid_to": "[^"]*"', '"valid_to": null', records), "utf-8")
+    for text in built(date(2025, 6, 2)):
+        assert "£" not in text
 
 
 def test_pages_carry_schema_org_data_built_from_published_details(
@@ -1161,7 +1269,10 @@ def test_guides_and_council_pages_open_with_an_answer_from_the_data(
     assert 'class="answer"' not in by_area.read_text(encoding="utf-8")
 
     council = answer(f"authorities/{AUTHORITY_ID}")
-    assert council.startswith("WeddingRoomFinder lists one ceremony room for Example.")
+    assert council.startswith(
+        "WeddingRoomFinder lists one register office (or “registry office”) ceremony room "
+        "for Example."
+    )
     assert "Its ceremony fee is £180 for The Oak Room" in council
     assert "The room has a stated capacity of 60." in council
 
@@ -1181,7 +1292,7 @@ def test_no_fee_sentence_when_no_fee_is_valid(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir, today=date(2027, 6, 1))  # the fee has ended
     page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
-    assert "lists one ceremony room for Example." in page
+    assert "lists one register office (or “registry office”) ceremony room for Example." in page
     assert "Its ceremony fee" not in page
 
 

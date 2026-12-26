@@ -170,7 +170,7 @@ def test_london_guides_keep_their_addresses_and_titles() -> None:
         "register-office-wedding-cost-london",
         "cheapest-register-office-wedding-by-area-london",
     ]
-    assert GUIDES[0].title == "The lowest register office ceremony fees in London"
+    assert GUIDES[0].title == "Cheapest register office weddings in London"
 
 
 def test_west_midlands_guides_read_well_and_skip_the_area_guide() -> None:

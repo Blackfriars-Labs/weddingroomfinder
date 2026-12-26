@@ -142,7 +142,9 @@ def council_answer(page: AuthorityPage, rows: Sequence[GuideRow]) -> str | None:
     rooms = [rp.room for rp in page.rooms]
     if not rooms:
         return None
-    count = "one ceremony room" if len(rooms) == 1 else f"{len(rooms)} ceremony rooms"
+    # The official name, and the one many people use.
+    kind = "register office (or “registry office”) ceremony"
+    count = f"one {kind} room" if len(rooms) == 1 else f"{len(rooms)} {kind} rooms"
     sentences = [f"WeddingRoomFinder lists {count} for {council}."]
     priced = sorted(
         (r for r in rows if r.fee is not None),
