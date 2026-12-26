@@ -23,15 +23,20 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: requirements*.txt
 
       - name: Install
-        run: pip install -e ".[dev]"
+        run: |
+          pip install --require-hashes -r requirements-dev.txt
+          pip install --no-deps --no-build-isolation -e .
 
       - name: Lint
         run: ruff check .
@@ -52,7 +57,7 @@ jobs:
         run: pytest --cov=londonrooms --cov-report=term-missing
 
       # The enquiry Worker's tests use Node's built-in database.
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
 
@@ -62,29 +67,40 @@ jobs:
       - name: Inbox Worker tests
         run: node --test inbox/worker.test.js
 
-  deploy:
+      # Packages both Workers as a publish would, without publishing.
+      - name: Workers can be published
+        env:
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          npm ci --ignore-scripts --prefix .github/wrangler
+          .github/wrangler/node_modules/.bin/wrangler deploy --dry-run --config enquiry/wrangler.jsonc
+          .github/wrangler/node_modules/.bin/wrangler deploy --dry-run --config inbox/wrangler.jsonc
+
+  # Three jobs, each on a machine of its own: the packages that build the site
+  # never share one with the Cloudflare token that publishes it.
+  build:
     needs: check
     if: >-
       github.ref == 'refs/heads/main' &&
       (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
-    # One publish at a time; a newer push waits for the one before it.
-    concurrency:
-      group: deploy-production
-      cancel-in-progress: false
-    environment:
-      name: production
-      url: https://weddingroomfinder.co.uk
+    outputs:
+      publish: ${{ steps.changed.outputs.publish }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
+          cache-dependency-path: requirements*.txt
 
       - name: Install
-        run: pip install -e .
+        run: |
+          pip install --require-hashes -r requirements.txt
+          pip install --no-deps --no-build-isolation -e .
 
       - name: Build the site
         env:
@@ -100,11 +116,7 @@ jobs:
           test -n "$LONDONROOMS_CONTACT_FORM_ACCESS_KEY" || { echo "CONTACT_FORM_ACCESS_KEY secret is missing"; exit 1; }
           londonrooms site build
 
-      - uses: actions/setup-node@v7
-        with:
-          node-version: "22"
-
-      # Saved before publishing, so the step after it can tell what changed.
+      # Saved before publishing, so the last job can tell what changed.
       - name: Save the live page fingerprints
         run: curl -sf "https://weddingroomfinder.co.uk/indexnow-pages.json?run=${{ github.run_id }}" -o previous-pages.json || echo '{}' > previous-pages.json
 
@@ -120,26 +132,88 @@ jobs:
             echo "publish=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Publish to Cloudflare
+      # Everything in it is about to be public. Hidden files: .assetsignore.
+      - name: Hand over the built site
         if: steps.changed.outputs.publish == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: |
+            site
+            previous-pages.json
+          include-hidden-files: true
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 1
+
+  # The only job with the Cloudflare token. It installs nothing but wrangler, locked.
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    # One publish at a time; a newer push waits for the one before it.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    environment:
+      name: production
+      url: https://weddingroomfinder.co.uk
+    env:
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+
+      - name: Install wrangler
+        run: npm ci --ignore-scripts --prefix .github/wrangler
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+
+      - name: Publish to Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          WRANGLER_SEND_METRICS: "false"
-        run: npx --yes wrangler@4.176.0 deploy
-
-      # Tell Bing and the other IndexNow engines which pages changed. A
-      # failure here never undoes the publish.
-      - name: Notify search engines (IndexNow)
-        if: steps.changed.outputs.publish == 'true'
-        continue-on-error: true
-        run: londonrooms indexnow --previous previous-pages.json
+        run: .github/wrangler/node_modules/.bin/wrangler deploy
 
       # Last, so a fault here never holds back the site. See inbox/README.md.
       - name: Publish the inbox copies Worker
-        if: steps.changed.outputs.publish == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          WRANGLER_SEND_METRICS: "false"
-        run: npx --yes wrangler@4.176.0 deploy --config inbox/wrangler.jsonc
+        run: .github/wrangler/node_modules/.bin/wrangler deploy --config inbox/wrangler.jsonc
+
+  # Tell Bing and the other IndexNow engines which pages changed. A failure
+  # here never undoes the publish.
+  notify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+
+      - name: Install
+        run: |
+          pip install --require-hashes -r requirements.txt
+          pip install --no-deps --no-build-isolation -e .
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+
+      - name: Notify search engines (IndexNow)
+        run: londonrooms indexnow --previous previous-pages.json

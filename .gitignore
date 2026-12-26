@@ -43,3 +43,6 @@ data/extract_inbox/
 # Private quest log progress (audience numbers, achievements)
 quest/state.json
 quest/ai-checks/
+
+# The publishing tool, installed from .github/wrangler/package-lock.json
+node_modules/

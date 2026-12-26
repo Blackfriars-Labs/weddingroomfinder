@@ -127,9 +127,13 @@ Python 3.12 is required.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate      # or: conda create -n londonrooms python=3.12
-pip install -e ".[dev]"
+pip install --require-hashes -r requirements-dev.txt   # the exact versions CI uses
+pip install --no-deps --no-build-isolation -e .
 cp .env.example .env                                   # then add your Anthropic key
 ```
+
+To take package updates: `python scripts/lock_requirements.py`, run the tests, commit both
+`requirements*.txt` files. It leaves out releases less than 14 days old.
 
 ## CLI
 
