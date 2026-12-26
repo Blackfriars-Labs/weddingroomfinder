@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "Locks the tool that publishes the site (see ../workflows/ci.yml). To update: change the version, then npm install --package-lock-only --ignore-scripts",
+  "dependencies": { "wrangler": "4.176.0" }
+}
