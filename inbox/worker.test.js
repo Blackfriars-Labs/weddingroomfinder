@@ -15,16 +15,17 @@ const EXAMPLE = {
   },
 };
 
-let env, email, calls, readStatus, sendStatus;
+let env, email, calls, readStatus, sendStatus, listed;
 const real = { fetch: globalThis.fetch, error: console.error, now: Date.now };
 
 beforeEach(() => {
   env = { RESEND_API_KEY: "key", WEBHOOK_SECRET: SECRET, COPY_TO: "owner@example.net", MAIL_DOMAIN: "weddingroomfinder.co.uk" };
   email = { from: "Registrars <ceremonies@testham.example>", subject: "Our Oak Room", text: "Please change the picture.", html: null, attachments: [] };
-  calls = []; readStatus = 200; sendStatus = 200;
+  calls = []; readStatus = 200; sendStatus = 200; listed = () => Response.json({ data: [] });
   console.error = () => {};
   globalThis.fetch = async (url, init = {}) => {
     calls.push({ url, ...init, body: init.body && JSON.parse(init.body) });
+    if (url === "https://api.resend.com/emails?limit=100") return listed();
     return init.method === "POST" ? new Response("{}", { status: sendStatus }) : Response.json(email, { status: readStatus });
   };
 });
@@ -53,7 +54,38 @@ test("an email to the site is copied to the owner, however it got there", async 
     assert.ok(copy.text.includes(part), part);
   }
   assert.equal(copy.html, undefined);
-  assert.equal(calls[1].headers["Idempotency-Key"], "inbox-copy-em");
+  assert.equal(calls.at(-1).headers["Idempotency-Key"], "inbox-copy-em");
+});
+
+test("a flood of email cannot use up the day's sending", async () => {
+  const from = "WeddingRoomFinder inbox <enquiries@weddingroomfinder.co.uk>";
+  const at = (days) => new Date(Date.now() - days * 86400000).toISOString().slice(0, 10) + " 00:00:01.123456+00";
+  const list = (n, extra = []) => () => Response.json({ data: [...Array.from({ length: n }, () => ({ from, created_at: at(0) })), ...extra] });
+  // Yesterday's copies and the enquiry form's emails do not count.
+  listed = list(19, [{ from, created_at: at(1) }, { from: from.replace(" inbox", ""), created_at: at(0) }]);
+  await notify();
+  assert.equal(copies().at(-1).subject, "Copy: Our Oak Room");
+  listed = list(20);
+  await notify();
+  assert.equal(copies().at(-1).subject, "No more copies today");
+  assert.ok(!JSON.stringify(copies().at(-1)).includes("Oak Room"));
+  listed = list(21);
+  assert.equal((await notify()).status, 200);
+  assert.equal(copies().length, 2, "said once, then silent");
+});
+
+test("when copies cannot be counted, the email is still copied", async () => {
+  for (const broken of [() => new Response("{}", { status: 500 }), () => new Response("oops"), () => Response.json({})]) {
+    listed = broken;
+    calls = [];
+    assert.equal((await notify()).status, 200);
+    assert.equal(copies().length, 1);
+  }
+});
+
+test("a notice that is too big is refused before anything is read", async () => {
+  assert.equal((await post("x".repeat(1000001), {})).status, 413);
+  assert.equal(calls.length, 0);
 });
 
 test("the signature check agrees with the documented example", async () => {

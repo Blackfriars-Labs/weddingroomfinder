@@ -12,6 +12,10 @@ const RESEND = "https://api.resend.com";
 // A signed notice older or newer than this (in seconds) may be a replay.
 const TOLERANCE = 300;
 const MAX_TEXT = 50000;
+const MAX_BYTES = 1000000;
+// Copies share Resend's 100 emails a day with the enquiry form: a flood of
+// incoming email must not use them all. The emails themselves stay in the inbox.
+const MAX_COPIES = 20;
 
 export default {
   async fetch(request, env) {
@@ -19,7 +23,8 @@ export default {
     if (request.method !== "POST") return answer(405, "Not allowed");
     // Resend tries again later, so nothing is lost while a setting is missing.
     if (!env.RESEND_API_KEY || !env.WEBHOOK_SECRET || !env.COPY_TO) return answer(503, "Not set up");
-    const body = await request.text();
+    const body = await readUpTo(request, MAX_BYTES);
+    if (body === null) return answer(413, "Too large");
     if (!(await isFromResend(request.headers, body, env.WEBHOOK_SECRET))) return answer(401, "Bad signature");
     try {
       return await copy(JSON.parse(body), env);
@@ -31,6 +36,18 @@ export default {
 };
 
 const answer = (status, text) => new Response(text, { status, headers: { "Cache-Control": "no-store" } });
+
+/** The body as text, or null once it passes `max` bytes: Content-Length can be missing or wrong. */
+async function readUpTo(request, max) {
+  const decoder = new TextDecoder();
+  let text = "", size = 0;
+  for await (const chunk of request.body ?? []) {
+    size += chunk.byteLength;
+    if (size > max) return null;
+    text += decoder.decode(chunk, { stream: true });
+  }
+  return text + decoder.decode();
+}
 
 /** Checks the signature Resend puts on each notice (the Svix scheme, v1). */
 async function isFromResend(headers, body, secret) {
@@ -71,32 +88,64 @@ async function copy(event, env) {
   const owner = env.COPY_TO.trim();
   if (addressOf(email.from) === owner.toLowerCase()) return answer(200, "Own message");
 
+  const copied = await copiesToday(env);
+  if (copied > MAX_COPIES) return answer(200, "Daily limit");
+  if (copied === MAX_COPIES) {
+    // Said once: this notice counts too, so the next email stops at the line above.
+    await send(env, `inbox-limit-${today()}`, {
+      to: [owner],
+      subject: "No more copies today",
+      text: `${MAX_COPIES} emails were copied to you today, which is the daily limit. Later ones are not copied until midnight UTC. ` +
+        "Every email is still in the inbox: https://resend.com/inboxes",
+    });
+    return answer(200, "Daily limit");
+  }
+
   const subject = email.subject || "(no subject)";
   const files = (email.attachments || []).map((file) => file.filename || "unnamed file");
+  await send(env, `inbox-copy-${email_id}`, {
+    to: [owner],
+    subject: `Copy: ${subject}`,
+    // Plain text only: no tracking pictures and no disguised links.
+    text: [
+      `From: ${email.from}\nSubject: ${subject}` + (files.length ? `\nFiles: ${files.join(", ")} (open them in Resend)` : ""),
+      "To answer, open https://resend.com/inboxes. Do not press Reply here: it would not reach them.",
+      "----",
+      textOf(email).slice(0, MAX_TEXT) || "(no text)",
+    ].join("\n\n"),
+  });
+  return answer(200, "Copied");
+}
+
+/** The key makes a notice delivered twice send one email. */
+async function send(env, idempotencyKey, email) {
   const sent = await fetch(`${RESEND}/emails`, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${env.RESEND_API_KEY}`,
       "Content-Type": "application/json",
-      // The same notice delivered twice still sends one copy.
-      "Idempotency-Key": `inbox-copy-${email_id}`,
+      "Idempotency-Key": idempotencyKey,
     },
-    body: JSON.stringify({
-      from: `WeddingRoomFinder inbox <enquiries@${env.MAIL_DOMAIN}>`,
-      to: [owner],
-      subject: `Copy: ${subject}`,
-      headers: { "Auto-Submitted": "auto-generated" },
-      // Plain text only: no tracking pictures and no disguised links.
-      text: [
-        `From: ${email.from}\nSubject: ${subject}` + (files.length ? `\nFiles: ${files.join(", ")} (open them in Resend)` : ""),
-        "To answer, open https://resend.com/inboxes. Do not press Reply here: it would not reach them.",
-        "----",
-        textOf(email).slice(0, MAX_TEXT) || "(no text)",
-      ].join("\n\n"),
-    }),
+    body: JSON.stringify({ from: sender(env), headers: { "Auto-Submitted": "auto-generated" }, ...email }),
   });
   if (!sent.ok) throw new Error(`Resend, sending: ${sent.status}`);
-  return answer(200, "Copied");
+}
+
+const sender = (env) => `WeddingRoomFinder inbox <enquiries@${env.MAIL_DOMAIN}>`;
+// Resend's day, for its quota and its dates, is the UTC one.
+const today = () => new Date(Date.now()).toISOString().slice(0, 10);
+
+/** How many emails this Worker sent today. Unknown counts as none: one copy too many beats a missed email. */
+async function copiesToday(env) {
+  try {
+    const listed = await fetch(`${RESEND}/emails?limit=100`, { headers: { Authorization: `Bearer ${env.RESEND_API_KEY}` } });
+    if (!listed.ok) throw new Error(`Resend, counting: ${listed.status}`);
+    const { data } = await listed.json();
+    return data.filter((one) => one.from === sender(env) && one.created_at.startsWith(today())).length;
+  } catch (error) {
+    console.error(error.message);
+    return 0;
+  }
 }
 
 const addressOf = (from) => (/<([^<>]+)>\s*$/.exec(from || "")?.[1] ?? from ?? "").trim().toLowerCase();

@@ -30,6 +30,7 @@ beforeEach(() => {
     RESEND_API_KEY: "key", TURNSTILE_SECRET_KEY: "secret",
     DB: { prepare: (sql) => statement(sql) },
     SITE: { fetch: async () => Response.json(ROOMS) },
+    LIMITER: { limit: async () => ({ success: true }) },
   };
   sent = []; resendDown = false; alertDown = false; checked = []; later = [];
   verdict = { success: true, action: "enquiry", hostname: "weddingroomfinder.co.uk" };
@@ -149,6 +150,8 @@ test("bad input is refused and nothing is sent", async () => {
   const bad = [
     { email: "nonsense" }, { email: "a@b.com, c@d.com" }, { email: "a@b.com\nBcc: c@d.com" },
     { date: "2027-02-30" }, { date: inDays(-3) }, { date: inDays(900) }, { date: "soon" },
+    { message: "Please sign in at council-login.example.com/pay today" }, { message: "See EVIL.com for the invoice" },
+    { message: "See evil\u3002com for the invoice" }, { message: "Pay at evil.zip:80/x today" }, { message: "Open 192.0.2.7 to pay" },
     { message: "short" }, { message: "x".repeat(2001) }, { message: "Look at https://spam.example now" },
   ];
   for (const change of bad) assert.equal((await ask(change)).status, 400, JSON.stringify(change).slice(0, 60));
@@ -170,6 +173,33 @@ test("floods are stopped", async () => {
   env.LIMITER = { limit: async () => ({ success: false }) };
   assert.equal((await ask()).status, 429);
   assert.equal(sent.length, 6);
+});
+
+test("messages that arrive together cannot pass the limits", async () => {
+  const replies = await Promise.all(Array.from({ length: 20 }, () => ask()));
+  assert.equal(replies.filter((reply) => reply.status === 200).length, 5);
+  assert.equal(replies.filter((reply) => reply.status === 429).length, 15);
+  assert.equal(sent.length, 5);
+  assert.equal(count(), 5);
+});
+
+test("a body that is too big is refused, whatever its headers say", async () => {
+  assert.equal((await ask({ pad: "x".repeat(20000) })).status, 413);
+  assert.equal((await ask({ pad: "x".repeat(20000) }, { "Content-Length": "10" })).status, 413);
+  assert.equal((await ask({ message: "\u{1F492}".repeat(1000) })).status, 200, "the longest message still fits");
+  assert.equal(sent.length, 1);
+});
+
+test("ordinary messages are not mistaken for web addresses", async () => {
+  for (const message of [
+    "Is it free?Thanks.We are 20 guests", "At 10.30am/11.00am on 12.06.2027, please", "10 a.m./p.m. in St.Mary and/or the garden",
+    "Please write to sam.lee@example.com too",
+  ]) assert.equal((await ask({ message })).status, 200, message);
+});
+
+test("the council is told that nobody checked the message", async () => {
+  await ask();
+  assert.ok(sent[0].text.includes("written by a member of the public (WeddingRoomFinder has not checked"));
 });
 
 test("a failed send says so and can be tried again", async () => {
@@ -207,8 +237,8 @@ test("robots are stopped: no email, and nothing counted", async () => {
   assert.deepEqual(checked.at(-1), { secret: "secret", response: "pass" });
 });
 
-test("without either key the Worker refuses politely", async () => {
-  for (const key of ["RESEND_API_KEY", "TURNSTILE_SECRET_KEY"]) {
+test("without a key or its limiter the Worker refuses politely", async () => {
+  for (const key of ["RESEND_API_KEY", "TURNSTILE_SECRET_KEY", "LIMITER"]) {
     const { [key]: value } = env;
     delete env[key];
     assert.equal((await ask()).status, 503);
