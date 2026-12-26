@@ -14,14 +14,25 @@ const DAY = 86400000;
 // Resend's free plan allows 100 emails a day; each enquiry uses two, with the owner's alert.
 const MAX_PER_DAY = 25;
 const MAX_PER_COUNCIL = 5;
+const MAX_BYTES = 10000;
+// Web addresses, with or without "https://": many mail programs make a link of a bare "name.com/pay".
+const LINK = new RegExp(
+  [
+    "https?:|www\\.",
+    "[\\p{L}\\d-]\\.(?:com|net|org|info|biz|uk|co|eu|io|app|xyz|ru|cn|top|shop|online|site|link|click)(?![\\p{L}\\d-])",
+    "[\\p{L}\\d-]\\.\\p{L}[\\p{L}\\d-]+(?::\\d+)?/\\S", // any other ending, followed by a path
+    "\\b\\d{1,3}(?:\\.\\d{1,3}){3}\\b",
+  ].join("|"),
+  "iu"
+);
 const FAILED = "Sorry, your message could not be sent. Please try again in a few minutes.";
 
 export default {
   async fetch(request, env, ctx) {
     if (new URL(request.url).pathname !== "/api/enquiry") return json(404, { error: "Not found" });
     if (request.method !== "POST") return json(405, { error: "Not allowed" });
-    // Without its robot check the form stays shut, rather than open to bots.
-    if (!env.RESEND_API_KEY || !env.TURNSTILE_SECRET_KEY) return json(503, { error: FAILED });
+    // Without its robot check or its limiter the form stays shut, rather than open to bots.
+    if (!env.RESEND_API_KEY || !env.TURNSTILE_SECRET_KEY || !env.LIMITER) return json(503, { error: FAILED });
     try {
       return await enquire(request, env, ctx);
     } catch (error) {
@@ -37,12 +48,11 @@ function json(status, body) {
 
 async function enquire(request, env, ctx) {
   if (request.headers.get("Origin") !== env.SITE_URL) return json(403, { error: FAILED });
-  if (Number(request.headers.get("Content-Length") || 0) > 10000) return json(413, { error: FAILED });
-  if (env.LIMITER) {
-    const { success } = await env.LIMITER.limit({ key: request.headers.get("CF-Connecting-IP") || "" });
-    if (!success) return json(429, { error: "Please wait a minute before sending another message." });
-  }
-  const input = await request.json().catch(() => null);
+  const { success } = await env.LIMITER.limit({ key: request.headers.get("CF-Connecting-IP") || "" });
+  if (!success) return json(429, { error: "Please wait a minute before sending another message." });
+  const body = await readUpTo(request, MAX_BYTES);
+  if (body === null) return json(413, { error: FAILED });
+  const input = parseJson(body);
   if (!input || typeof input !== "object") return json(400, { error: FAILED });
   // The spam trap: a person never fills this field. Say all is well, send nothing.
   if (input.website) return json(200, { ok: true });
@@ -60,7 +70,7 @@ async function enquire(request, env, ctx) {
   if (message.length < 10 || message.length > 2000) {
     return json(400, { error: "Please write a message of up to 2,000 characters." });
   }
-  if (/https?:|www\./i.test(message)) return json(400, { error: "Please remove any links from your message." });
+  if (hasLink(message)) return json(400, { error: "Please remove any web addresses from your message." });
 
   const rooms = await directory(env);
   const room = typeof input.room === "string" && Object.hasOwn(rooms, input.room) ? rooms[input.room] : null;
@@ -70,17 +80,19 @@ async function enquire(request, env, ctx) {
     return json(403, { error: "We could not check that you are not a robot. Please try again." });
   }
 
-  const used = await env.DB.prepare(
-    `SELECT COUNT(*) AS everyone, COALESCE(SUM(council_id = ?1), 0) AS council FROM enquiries WHERE sent_at > ?2`
-  ).bind(room.council_id, now - DAY).first();
-  if (used.everyone >= MAX_PER_DAY || used.council >= MAX_PER_COUNCIL) {
+  // Checked and counted in one statement, before sending: messages that arrive
+  // together cannot all see the same free place.
+  const ref = reference();
+  const counted = await env.DB.prepare(
+    `INSERT INTO enquiries (ref, council_id, room_id, wedding_date, sent_at)
+     SELECT ?1, ?2, ?3, ?4, ?5
+     WHERE (SELECT COUNT(*) FROM enquiries WHERE sent_at > ?6) < ?7
+       AND (SELECT COUNT(*) FROM enquiries WHERE sent_at > ?6 AND council_id = ?2) < ?8
+     RETURNING ref`
+  ).bind(ref, room.council_id, input.room, input.date, now, now - DAY, MAX_PER_DAY, MAX_PER_COUNCIL).first();
+  if (!counted) {
     return json(429, { error: "Too many messages have been sent today. Please try again tomorrow, or contact the council directly." });
   }
-
-  // Counted before sending, so a burst cannot slip past the limits.
-  const ref = reference();
-  await env.DB.prepare(`INSERT INTO enquiries (ref, council_id, room_id, wedding_date, sent_at) VALUES (?, ?, ?, ?, ?)`)
-    .bind(ref, room.council_id, input.room, input.date, now).run();
 
   const day = date.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const ours = `enquiries@${env.MAIL_DOMAIN}`;
@@ -89,7 +101,7 @@ async function enquire(request, env, ctx) {
     `A couple found this room on WeddingRoomFinder (${env.SITE_URL}) and is asking about a date.`,
     `To answer the couple, click their email address: ${email}\nPlease do not press Reply: that would write to WeddingRoomFinder, not to the couple.`,
     `Room: ${room.place}\nDate: ${day}\nReference: ${ref}`,
-    "Their message:",
+    "Their message, written by a member of the public (WeddingRoomFinder has not checked who they are or what they say):",
     message,
     "----",
     `WeddingRoomFinder is a free, independent site that compares council ceremony rooms.\nThis room's page: ${env.SITE_URL}/rooms/${input.room}/`,
@@ -162,6 +174,32 @@ async function directory(env) {
   const response = await env.SITE.fetch(`${env.SITE_URL}/enquiry-rooms.json`);
   if (!response.ok) throw new Error(`room directory: ${response.status}`);
   return response.json();
+}
+
+/** The body as text, or null once it passes `max` bytes: Content-Length can be missing or wrong. */
+async function readUpTo(request, max) {
+  const decoder = new TextDecoder();
+  let text = "", size = 0;
+  for await (const chunk of request.body ?? []) {
+    size += chunk.byteLength;
+    if (size > max) return null;
+    text += decoder.decode(chunk, { stream: true });
+  }
+  return text + decoder.decode();
+}
+
+function parseJson(text) {
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+
+/** Email addresses are allowed; look-alike full stops and letters are not a way round. */
+function hasLink(message) {
+  const plain = message.normalize("NFKC").replaceAll("\u3002", ".");
+  return LINK.test(plain.replace(/[\w.+'-]+@[\w.-]+/g, ""));
 }
 
 function parseDate(text) {

@@ -19,7 +19,9 @@ The CI workflow publishes this Worker on every push to `main`. Set it up once:
 4. **Test**: write to the address from an account that is not `COPY_TO`, whose
    own messages are never copied.
 
-Each email uses two of Resend's 100 free emails a day: one in, one out. To stop
-the copies, disable the webhook in Resend.
+Each email uses two of Resend's 100 free emails a day: one in, one out. So that a
+flood cannot stop the enquiry form, at most 20 are copied a day (UTC); you are told
+once when that is reached, and the rest wait in the Resend inbox. To stop the
+copies, disable the webhook in Resend.
 
 **Tests**: `node --test inbox/worker.test.js` from the repository root.
