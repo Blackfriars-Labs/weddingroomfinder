@@ -56,6 +56,11 @@ JS_APP_MARKERS = (
 )
 
 
+#: The most one download may hold, unpacked. The largest council PDF saved so
+#: far is 13 MB; anything past this is a fault or an attack, not a fees page.
+MAX_DOWNLOAD_BYTES = 50 * 1024 * 1024
+
+
 @dataclass(frozen=True)
 class FetchResult:
     """The outcome of one polite GET. Errors are values, never exceptions."""
@@ -128,6 +133,23 @@ def looks_like_bot_challenge(status_code: int | None, text: str | None) -> bool:
     return status_code == 403 and (text is None or len(text) < 20_000)
 
 
+def _read_up_to(response: httpx.Response, limit: int) -> bytes | None:
+    """The unpacked body, or None as soon as it passes ``limit``. Counted as it
+    arrives: a size the server states can be missing or untrue."""
+    body = bytearray()
+    for chunk in response.iter_bytes():
+        body += chunk
+        if len(body) > limit:
+            return None
+    return bytes(body)
+
+
+def _decoded(response: httpx.Response, content: bytes) -> str:
+    """``content`` as text, in the character set the response states."""
+    headers = {"content-type": response.headers.get("content-type", "")}
+    return httpx.Response(response.status_code, headers=headers, content=content).text
+
+
 class PoliteClient:
     """Rate-limited, robots-respecting HTTP client."""
 
@@ -195,16 +217,24 @@ class PoliteClient:
         host = urlparse(url).netloc
         self._wait_for_host(host)
         try:
-            response = self._client.get(url)
+            with self._client.stream("GET", url) as response:
+                content = _read_up_to(response, MAX_DOWNLOAD_BYTES)
         except httpx.HTTPError as exc:
             return FetchResult(url=url, error=f"{type(exc).__name__}: {exc}")
+        if content is None:
+            return FetchResult(
+                url=url,
+                final_url=str(response.url),
+                status_code=response.status_code,
+                error=f"too large (over {MAX_DOWNLOAD_BYTES:,} bytes)",
+            )
         raw_content_type = response.headers.get("content-type", "").split(";")[0].strip()
         content_type: str | None = raw_content_type or None
         is_textual = content_type is not None and any(
             content_type.startswith(t) for t in TEXTUAL_CONTENT_TYPES
         )
         text = (
-            response.text
+            _decoded(response, content)
             if is_textual
             and content_type is not None
             and not content_type.startswith("application/pdf")
@@ -216,7 +246,7 @@ class PoliteClient:
             status_code=response.status_code,
             content_type=content_type,
             text=text,
-            content=response.content,
+            content=content,
             blocked_by_bot_protection=looks_like_bot_challenge(response.status_code, text),
         )
 
