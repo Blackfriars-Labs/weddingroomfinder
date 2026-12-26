@@ -1,6 +1,6 @@
 {% extends "base.html.jinja" %}
-{% block title %}{{ authority.authority.name }} — WeddingRoomFinder{% endblock %}
-{% block description %}{{ authority_description(authority.authority.name, authority.rooms | length) }}{% endblock %}
+{% block title %}{{ authority_title(authority.authority.name, authority.rooms | length, council_has_fees(site, authority)) }}{% endblock %}
+{% block description %}{{ authority_description(authority.authority.name, authority.rooms | length, council_dated_price(site, authority)) }}{% endblock %}
 {% block structured_data %}
 <script type="application/ld+json">{{ authority_structured_data(site_url, authority.authority_id, authority.authority.name, authority.rooms | map(attribute="room") | list, region) | tojson }}</script>
 {% if faq %}<script type="application/ld+json">{{ faq_structured_data(faq) | tojson }}</script>{% endif %}

@@ -71,6 +71,7 @@ from londonrooms.fee_view import (
     dayless_options,
     dayless_price,
     fee_options,
+    is_surcharge,
     lowest_offer,
     money,
     offers,
@@ -541,54 +542,193 @@ def short_council(name: str) -> str:
     return name.removesuffix(" Corporation")
 
 
+_COUNCIL_PREFIX_RE = re.compile(r"^(London Borough of |Royal Borough of |Council of the |The )")
+_COUNCIL_SUFFIX_RE = re.compile(
+    r"( Metropolitan Borough| Metropolitan District| County Borough| Borough| County| City"
+    r"| Metropolitan| District)? (Council|Corporation)$"
+)
+
+
+def place_name(council: str) -> str:
+    """The place people search for: "Derby City Council" -> "Derby"."""
+    return _COUNCIL_SUFFIX_RE.sub("", _COUNCIL_PREFIX_RE.sub("", council))
+
+
+#: Search engines cut a page title at about this many characters.
+TITLE_MAX = 65
 #: Search engines show about this many characters of a page description.
 DESCRIPTION_MAX = 160
+_SITE_SUFFIX = " — WeddingRoomFinder"
 
 
-def room_description(room: Room, authority_name: str, region: Region = LONDON) -> str:
+def _first_fitting(texts: Iterable[str], limit: int) -> str | None:
+    return next((text for text in texts if len(text) <= limit), None)
+
+
+def _with_site_name(title: str) -> str:
+    """The site's name goes last, and only where it is not cut off: Google
+    already shows it above the title."""
+    return _first_fitting([title + _SITE_SUFFIX], TITLE_MAX) or title
+
+
+def room_title(room: Room, authority_name: str, has_fees: bool = True) -> str:
+    """Search-result title of a room page: the room, its building when there
+    is space, its council, and what the page answers."""
+    council = place_name(authority_name)
+
+    def where(*names: str | None) -> str:
+        parts = [name for name in names if name]
+        if council.lower() not in " ".join(parts).lower():
+            parts.append(council)
+        return ", ".join(parts)
+
+    topics = [": wedding fees and capacity", ": wedding fees"] if has_fees else [": weddings"]
+    if has_fees and room.capacity_total is None:
+        topics = topics[1:]
+    building = room.building_name
+    if building and building.lower() in room.room_name.lower():
+        building = None
+    places = [where(room.room_name, building), where(room.room_name)]
+    options = [place + topic for place in places for topic in topics]
+    return _with_site_name(_first_fitting(options, TITLE_MAX) or options[-1])
+
+
+def authority_title(authority_name: str, room_count: int, has_fees: bool = True) -> str:
+    """Search-result title of a council page."""
+    place = place_name(authority_name)
+    if room_count == 0:
+        return _with_site_name(f"{place} registrar fees for wedding venues")
+    start = f"{place} register office weddings"
+    if not has_fees:
+        return _with_site_name(f"{start}: ceremony rooms")
+    options = [f"{start}: {room_count} rooms and fees"] if room_count > 1 else []
+    options += [f"{start}: room and fees" if room_count == 1 else f"{start} and fees"]
+    return _with_site_name(_first_fitting(options, TITLE_MAX) or options[-1])
+
+
+@dataclass(frozen=True)
+class DatedPrice:
+    """A lowest price with the day it ends, for search results."""
+
+    amount: Decimal
+    several: bool
+    until: date
+
+    @property
+    def sentence(self) -> str:
+        start = "from " if self.several else ""
+        return f"Ceremony fee {start}{money(self.amount)} until {_nice_date(self.until)}."
+
+
+def dated_price(row: IndexRow, fees: Iterable[FeeEntry], on: date) -> DatedPrice | None:
+    """The room's lowest price, only when the council says when it ends. A
+    search engine may keep showing a description after a fee changes: with its
+    end date, an old one misleads nobody."""
+    from londonrooms.guides import FEES_LEFT_OUT
+
+    price = row.price_from
+    if price is None or price.stale or price.starts or price.excludes_hire or price.offer:
+        return None
+    if row.authority_id in FEES_LEFT_OUT:
+        return None
+    ends = [
+        fee.valid_to
+        for fee in fees
+        if fee.amount_gbp == price.amount
+        and not is_surcharge(fee)
+        and (fee.valid_from is None or fee.valid_from <= on)
+        and (fee.valid_to is None or fee.valid_to >= on)
+    ]
+    known = [end for end in ends if end is not None]
+    if not known or len(known) < len(ends):
+        return None
+    return DatedPrice(price.amount, price.several, min(known))
+
+
+def council_has_fees(site: SiteData, page: AuthorityPage) -> bool:
+    """Whether any of the council's rooms shows a price."""
+    return any(site.row_by_id[one.room.id].price_from is not None for one in page.rooms)
+
+
+def council_dated_price(site: SiteData, page: AuthorityPage) -> DatedPrice | None:
+    """The council's lowest price, when that one has an end date."""
+    priced = [
+        (row.price_from.amount, row, room_page.fees)
+        for room_page in page.rooms
+        if (row := site.row_by_id[room_page.room.id]).price_from is not None
+    ]
+    if not priced:
+        return None
+    lowest = min(amount for amount, _, _ in priced)
+    on = site.built_on or site.generated_at.date()
+    found = [dated_price(row, fees, on) for amount, row, fees in priced if amount == lowest]
+    dated = [price for price in found if price is not None]
+    if not dated or len(dated) < len(found):
+        return None
+    several = len(priced) > 1 or dated[0].several
+    return DatedPrice(lowest, several, min(price.until for price in dated))
+
+
+def room_description(
+    room: Room, authority_name: str, region: Region = LONDON, price: DatedPrice | None = None
+) -> str:
     """Search-result summary of a room page, from published details only:
-    where it is and its capacity when the council states one. No fee amounts:
-    a search engine may keep showing a description after a fee changes."""
-    council = short_council(authority_name)
-    place = f"{room.room_name} at {room.building_name}" if room.building_name else room.room_name
-    if council.lower() not in place.lower():
-        place += f", {council}"
-    parts = [f"{place}: a {region.adjective} register office ceremony room."]
-    if room.capacity_total is not None:
-        parts.append(f"Capacity {room.capacity_total}.")
-    for tail in (
-        "Fees by day, rules and booking details, with links to the council's own pages.",
-        "Fees by day and booking details.",
-        "",
-    ):
-        text = " ".join([*parts, tail]).strip()
-        if len(text) <= DESCRIPTION_MAX:
-            return text
-    return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
+    where it is, its capacity when the council states one, and its lowest fee
+    when that has an end date (see :func:`dated_price`)."""
+    name = f"{room.room_name} at {room.building_name}" if room.building_name else room.room_name
+
+    def beside(council: str) -> str:
+        return name if council.lower() in name.lower() else f"{name}, {council}"
+
+    place = beside(short_council(authority_name))
+    long = f"{place}: a {region.adjective} register office ceremony room."
+    short = f"{place}: register office ceremony room."
+    bare = f"{beside(place_name(authority_name))}."
+    capacity = [f"Capacity {room.capacity_total}."] if room.capacity_total is not None else []
+    fee = [price.sentence] if price else []
+    options = [
+        " ".join([start, *capacity, *middle, *tail])
+        for start, middle in ([(long, fee), (short, fee), (bare, fee)] if fee else [])
+        + [(long, []), (short, [])]
+        for tail in (
+            ["Fees by day, rules and booking details, with links to the council's own pages."],
+            ["Fees by day and booking details."],
+            [],
+        )
+    ]
+    return (
+        _first_fitting(options, DESCRIPTION_MAX)
+        or options[-1][: DESCRIPTION_MAX - 1].rstrip() + "…"
+    )
 
 
-def authority_description(authority_name: str, room_count: int) -> str:
+def authority_description(
+    authority_name: str, room_count: int, price: DatedPrice | None = None
+) -> str:
     """Search-result summary of a council page."""
     council = short_council(authority_name)
     if room_count == 0:
         return (
-            f"{council}: what the council charges for its registrars to attend a "
-            "ceremony at an approved venue, and how to contact the register office."
+            f"{council}: what its registrars charge to attend a ceremony at an "
+            "approved venue, and how to contact the register office."
         )
     if room_count == 1:
-        return (
-            f"{council} register office ceremony room: capacity, fees by day "
-            "and the days it holds ceremonies."
-        )
-    rooms = f"{room_count} ceremony rooms"
-    for tail in (
-        ": capacity, fees by day and the days each holds ceremonies, side by side.",
-        ": capacity and fees by day, side by side.",
-    ):
-        text = f"{council} register office, {rooms} compared{tail}"
-        if len(text) <= DESCRIPTION_MAX:
-            return text
-    return text[: DESCRIPTION_MAX - 1].rstrip() + "…"
+        start = f"{council} register office ceremony room"
+        tails = [": capacity, fees by day and the days it holds ceremonies."]
+        after_price = ["Capacity, fees by day and open days.", "Capacity and fees by day."]
+    else:
+        start = f"{council} register office, {room_count} ceremony rooms compared"
+        tails = [
+            ": capacity, fees by day and the days each holds ceremonies, side by side.",
+            ": capacity and fees by day, side by side.",
+        ]
+        after_price = ["Capacity and fees by day, side by side.", "Capacity and fees by day."]
+    options = [f"{start}. {price.sentence} {tail}" for tail in after_price] if price else []
+    options += [start + tail for tail in tails]
+    return (
+        _first_fitting(options, DESCRIPTION_MAX)
+        or options[-1][: DESCRIPTION_MAX - 1].rstrip() + "…"
+    )
 
 
 @dataclass(frozen=True)
@@ -1025,6 +1165,11 @@ def _environment() -> Environment:
     env.filters["short_council"] = short_council
     env.globals["room_description"] = room_description
     env.globals["authority_description"] = authority_description
+    env.globals["room_title"] = room_title
+    env.globals["authority_title"] = authority_title
+    env.globals["council_has_fees"] = council_has_fees
+    env.globals["dated_price"] = dated_price
+    env.globals["council_dated_price"] = council_dated_price
     env.filters["nicedate"] = _nice_date
     env.filters["day_text"] = day_text
     env.filters["capfirst"] = lambda text: text[:1].upper() + text[1:]
