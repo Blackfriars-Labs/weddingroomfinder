@@ -946,16 +946,16 @@ def test_titles_say_what_the_page_answers() -> None:
     from londonrooms.site import authority_title, room_title
 
     assert authority_title("Cumberland Council", 7) == (
-        "Cumberland register office weddings: 7 rooms and fees"
+        "Cumberland register office weddings: 7 rooms and costs"
     )
     assert authority_title("Bromley Council", 1) == (
-        "Bromley register office weddings: room and fees"
+        "Bromley register office weddings: room and costs"
     )
     assert authority_title("Bournemouth, Christchurch and Poole Council", 6) == (
-        "Bournemouth, Christchurch and Poole register office weddings and fees"
+        "Bournemouth, Christchurch and Poole register office weddings and costs"
     )
     # No fees published, or no rooms: the title promises neither.
-    assert "fees" not in authority_title("Bury Council", 2, has_fees=False)
+    assert "cost" not in authority_title("Bury Council", 2, has_fees=False)
     assert "rooms" not in authority_title("Mid and East Antrim Borough Council", 0)
 
     def title(council: str, fees: bool = True, **details: object) -> str:
@@ -965,18 +965,39 @@ def test_titles_say_what_the_page_answers() -> None:
     hall = dict(room_name="West Room", building_name="Leeds Civic Hall")
     # The council is not repeated when the building already names the place.
     assert title("Leeds City Council", **hall) == (
-        "West Room, Leeds Civic Hall: wedding fees and capacity"
+        "West Room, Leeds Civic Hall: wedding cost and capacity"
     )
     assert title("Leeds City Council", capacity_total=None, **hall) == (
-        "West Room, Leeds Civic Hall: wedding fees — WeddingRoomFinder"
+        "West Room, Leeds Civic Hall: wedding cost — WeddingRoomFinder"
     )
-    assert "fees" not in title("Leeds City Council", fees=False, **hall)
+    assert "cost" not in title("Leeds City Council", fees=False, **hall)
     assert title("Bath Council", room_name="Oak Room") == (
-        "Oak Room, Bath: wedding fees and capacity — WeddingRoomFinder"
+        "Oak Room, Bath: wedding cost and capacity — WeddingRoomFinder"
     )
+    # A building that names part of the council's place is enough, a vague word is not.
+    assert (
+        title(
+            "Royal Borough of Kensington and Chelsea",
+            room_name="The Brydon Room",
+            building_name="Chelsea Old Town Hall",
+        )
+        == "The Brydon Room, Chelsea Old Town Hall: wedding cost and capacity"
+    )
+    assert "West Sussex" in title(
+        "West Sussex County Council", room_name="Oak Room", building_name="West Lodge"
+    )
+    assert "Tower Hamlets" in title(
+        "London Borough of Tower Hamlets", room_name="Tower Suite", building_name="Town Hall"
+    )
+    # A building named after the room is said once.
+    assert title(
+        "Derry City and Strabane District Council",
+        room_name="The Guildhall",
+        building_name="The Guildhall, Derry",
+    ).startswith("The Guildhall, Derry: wedding cost")
     # A long building gives way before the council does.
     assert title("Bath Council", room_name="Oak Room", building_name="B" * 60) == (
-        "Oak Room, Bath: wedding fees and capacity — WeddingRoomFinder"
+        "Oak Room, Bath: wedding cost and capacity — WeddingRoomFinder"
     )
 
 
@@ -1248,7 +1269,10 @@ def test_guides_and_council_pages_open_with_an_answer_from_the_data(
     assert 'class="answer"' not in by_area.read_text(encoding="utf-8")
 
     council = answer(f"authorities/{AUTHORITY_ID}")
-    assert council.startswith("WeddingRoomFinder lists one ceremony room for Example.")
+    assert council.startswith(
+        "WeddingRoomFinder lists one register office (or “registry office”) ceremony room "
+        "for Example."
+    )
     assert "Its ceremony fee is £180 for The Oak Room" in council
     assert "The room has a stated capacity of 60." in council
 
@@ -1268,7 +1292,7 @@ def test_no_fee_sentence_when_no_fee_is_valid(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir, today=date(2027, 6, 1))  # the fee has ended
     page = (out_dir / "authorities" / AUTHORITY_ID / "index.html").read_text(encoding="utf-8")
-    assert "lists one ceremony room for Example." in page
+    assert "lists one register office (or “registry office”) ceremony room for Example." in page
     assert "Its ceremony fee" not in page
 
 

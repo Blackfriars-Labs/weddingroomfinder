@@ -571,24 +571,43 @@ def _with_site_name(title: str) -> str:
     return _first_fitting([title + _SITE_SUFFIX], TITLE_MAX) or title
 
 
+#: Words of a council's name that do not say which place it is.
+_VAGUE_PLACE_WORDS = {
+    *("north", "south", "east", "west", "central", "city", "county", "tower", "borders"),
+    *("highland", "isle", "isles", "islands", "valley", "thames", "tyne", "upon"),
+}
+
+
+def _names_place(text: str, place: str) -> bool:
+    """Whether ``text`` already tells the reader where ``place`` is: "Chelsea
+    Old Town Hall" does for Kensington and Chelsea."""
+    words = set(re.findall(r"\w+", text.lower()))
+    telling = set(re.findall(r"\w+", place.lower())) - _VAGUE_PLACE_WORDS
+    return place.lower() in text.lower() or any(len(w) > 3 and w in words for w in telling)
+
+
 def room_title(room: Room, authority_name: str, has_fees: bool = True) -> str:
     """Search-result title of a room page: the room, its building when there
-    is space, its council, and what the page answers."""
+    is space, its council, and what the page answers, in the words people
+    search with ("wedding cost")."""
     council = place_name(authority_name)
 
     def where(*names: str | None) -> str:
         parts = [name for name in names if name]
-        if council.lower() not in " ".join(parts).lower():
+        if not _names_place(" ".join(parts), council):
             parts.append(council)
         return ", ".join(parts)
 
-    topics = [": wedding fees and capacity", ": wedding fees"] if has_fees else [": weddings"]
+    topics = [": wedding cost and capacity", ": wedding cost"] if has_fees else [": weddings"]
     if has_fees and room.capacity_total is None:
         topics = topics[1:]
     building = room.building_name
     if building and building.lower() in room.room_name.lower():
         building = None
-    places = [where(room.room_name, building), where(room.room_name)]
+    # "Dock Museum, Barrow-in-Furness" already starts with the room "Dock Museum".
+    repeats = building is not None and building.lower().startswith(room.room_name.lower())
+    full = where(building) if repeats else where(room.room_name, building)
+    places = [full, where(room.room_name)]
     options = [place + topic for place in places for topic in topics]
     return _with_site_name(_first_fitting(options, TITLE_MAX) or options[-1])
 
@@ -601,8 +620,8 @@ def authority_title(authority_name: str, room_count: int, has_fees: bool = True)
     start = f"{place} register office weddings"
     if not has_fees:
         return _with_site_name(f"{start}: ceremony rooms")
-    options = [f"{start}: {room_count} rooms and fees"] if room_count > 1 else []
-    options += [f"{start}: room and fees" if room_count == 1 else f"{start} and fees"]
+    options = [f"{start}: {room_count} rooms and costs"] if room_count > 1 else []
+    options += [f"{start}: room and costs" if room_count == 1 else f"{start} and costs"]
     return _with_site_name(_first_fitting(options, TITLE_MAX) or options[-1])
 
 
@@ -705,22 +724,23 @@ def room_description(
 def authority_description(
     authority_name: str, room_count: int, price: DatedPrice | None = None
 ) -> str:
-    """Search-result summary of a council page."""
+    """Search-result summary of a council page. The title says "register
+    office", the official name; this says "registry office", as many people do."""
     council = short_council(authority_name)
+    start = f"{place_name(authority_name)} registry office weddings"
     if room_count == 0:
         return (
             f"{council}: what its registrars charge to attend a ceremony at an "
             "approved venue, and how to contact the register office."
         )
     if room_count == 1:
-        start = f"{council} register office ceremony room"
-        tails = [": capacity, fees by day and the days it holds ceremonies."]
+        tails = [": the room's capacity, fees by day and the days it holds ceremonies."]
         after_price = ["Capacity, fees by day and open days.", "Capacity and fees by day."]
     else:
-        start = f"{council} register office, {room_count} ceremony rooms compared"
+        start += f": {room_count} ceremony rooms compared"
         tails = [
-            ": capacity, fees by day and the days each holds ceremonies, side by side.",
-            ": capacity and fees by day, side by side.",
+            " by capacity, fees by day and the days each holds ceremonies.",
+            " by capacity and fees by day.",
         ]
         after_price = ["Capacity and fees by day, side by side.", "Capacity and fees by day."]
     options = [f"{start}. {price.sentence} {tail}" for tail in after_price] if price else []
@@ -1166,6 +1186,7 @@ def _environment() -> Environment:
     env.globals["room_description"] = room_description
     env.globals["authority_description"] = authority_description
     env.globals["room_title"] = room_title
+    env.globals["with_site_name"] = _with_site_name
     env.globals["authority_title"] = authority_title
     env.globals["council_has_fees"] = council_has_fees
     env.globals["dated_price"] = dated_price
