@@ -681,7 +681,10 @@ def test_contact_form_posts_to_the_form_service_and_shows_no_email(
     room_page = (out_dir / "rooms" / room.id / "index.html").read_text(encoding="utf-8")
     assert f"contact/?topic=wrong-fee&amp;page=rooms/{room.id}/" in room_page
     for html in out_dir.rglob("*.html"):
-        assert "mailto:" not in html.read_text(encoding="utf-8") or "authorities" in str(html)
+        text = html.read_text(encoding="utf-8")
+        if html.parent.name == "privacy":  # the site's own address, and no other
+            text = text.replace("mailto:enquiries@weddingroomfinder.co.uk", "")
+        assert "mailto:" not in text or "authorities" in str(html)
 
 
 def test_without_a_contact_form_no_link_points_to_it(
@@ -766,6 +769,18 @@ def test_build_tells_the_host_to_skip_finder_files(
     out_dir = tmp_path / "site"
     build_site(verified_dir, registry, out_dir)
     assert ".DS_Store" in (out_dir / ".assetsignore").read_text(encoding="utf-8").splitlines()
+
+
+def test_privacy_page_says_who_to_write_to_and_what_rights_people_have(
+    verified_dir: Path, registry: Registry, tmp_path: Path
+) -> None:
+    out_dir = tmp_path / "site"
+    build_site(verified_dir, registry, out_dir)  # with the enquiry form off: these always apply
+    privacy = (out_dir / "privacy" / "index.html").read_text(encoding="utf-8")
+    for section in ("who-runs-this-site", "outside-the-uk", "your-rights"):
+        assert f'id="{section}"' in privacy
+    assert "mailto:enquiries@weddingroomfinder.co.uk" in privacy
+    assert "https://ico.org.uk/make-a-complaint/" in privacy
 
 
 def test_privacy_page_names_the_host(

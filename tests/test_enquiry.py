@@ -93,6 +93,8 @@ def test_the_form_asks_only_councils_with_an_approved_email(
     privacy = (out / "privacy" / "index.html").read_text(encoding="utf-8")
     assert 'id="ask-a-council"' in privacy
     assert "the site does not know who you are" not in privacy
+    assert "legitimate interests" in privacy
+    assert "never keeps your" not in privacy  # Resend keeps sent emails for 30 days
 
     build_site(with_email, registry, out)  # switched off again: nothing lingers
     assert not (out / ENQUIRY_DIRECTORY).exists()
