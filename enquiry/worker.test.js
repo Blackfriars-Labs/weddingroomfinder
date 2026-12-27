@@ -197,9 +197,9 @@ test("ordinary messages are not mistaken for web addresses", async () => {
   ]) assert.equal((await ask({ message })).status, 200, message);
 });
 
-test("the council is told that nobody checked the message", async () => {
-  await ask();
-  assert.ok(sent[0].text.includes("written by a member of the public (WeddingRoomFinder has not checked"));
+test("the couple's words follow a short label", async () => {
+  await ask({ message: "Is the room free that day?" });
+  assert.ok(sent[0].text.includes("\n\nTheir message:\n\nIs the room free that day?\n\n"));
 });
 
 test("a failed send says so and can be tried again", async () => {
