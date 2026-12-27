@@ -101,7 +101,7 @@ async function enquire(request, env, ctx) {
     `A couple found this room on WeddingRoomFinder (${env.SITE_URL}) and is asking about a date.`,
     `To answer the couple, click their email address: ${email}\nPlease do not press Reply: that would write to WeddingRoomFinder, not to the couple.`,
     `Room: ${room.place}\nDate: ${day}\nReference: ${ref}`,
-    "Their message, written by a member of the public (WeddingRoomFinder has not checked who they are or what they say):",
+    "Their message:",
     message,
     "----",
     `WeddingRoomFinder is a free, independent site that compares council ceremony rooms.\nThis room's page: ${env.SITE_URL}/rooms/${input.room}/`,
