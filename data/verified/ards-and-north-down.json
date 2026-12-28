@@ -1,0 +1,44 @@
+{
+  "authority_id": "ards-and-north-down",
+  "rooms": [
+    {
+      "source_url": "https://www.ardsandnorthdown.gov.uk/article/1899/Marriages",
+      "source_snippet": "The Registrar conducts all civil ceremonies for the district in the Council Chamber within Bangor Castle, which is only licenced for ceremonies of this nature.",
+      "fetched_at": "2026-12-28T13:56:42Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-28T14:55:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
+      },
+      "id": "ards-and-north-down-room-council-chamber",
+      "authority_id": "ards-and-north-down",
+      "room_name": "Council Chamber",
+      "building_name": "Bangor Castle",
+      "address": "City Hall, The Castle, Bangor",
+      "postcode": "BT20 4BT",
+      "nearest_station": null,
+      "capacity_total": 75,
+      "capacity_source_snippet": "The room has a strict maximum capacity of 75 people.",
+      "capacity_includes": null,
+      "image_url": null,
+      "is_simple_ceremony_room": null,
+      "step_free_access": null,
+      "music_allowed": null,
+      "readings_allowed": null,
+      "personal_vows_allowed": null,
+      "photography_rules": null,
+      "ceremony_length_minutes": null,
+      "bookable_days": null,
+      "booking_method": null,
+      "notes": null
+    }
+  ],
+  "fees": [],
+  "booking_terms": [],
+  "notice_guidance": [],
+  "approved_venue_fees": [],
+  "council_facts": [],
+  "room_facts": []
+}

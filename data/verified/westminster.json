@@ -1294,7 +1294,7 @@
     },
     {
       "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "The library is currently only available on select Saturdays. ... Saturday\t£1,573",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
       "fetched_at": "2026-12-28T13:40:00Z",
       "meta": {
         "status": "verified",
@@ -1316,6 +1316,58 @@
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
       "validity_text": "April 2026 - March 2027",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
+      "fetched_at": "2026-12-28T13:40:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-28T14:55:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-saturday-2027-2028",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Select Saturdays only",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1878.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2027-04-01",
+      "valid_to": "2028-03-31",
+      "validity_text": "April 2027 - March 2028",
+      "validity_basis": "stated_date"
+    },
+    {
+      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Days\tApril 2026 - March 2027\tApril 2027 - March 2028\tApril 2028 - March 2029 ... Saturday\t£1,573\t£1,878\t£1,958",
+      "fetched_at": "2026-12-28T13:40:00Z",
+      "meta": {
+        "status": "verified",
+        "verified_by": "Project owner",
+        "verified_at": "2026-12-28T14:55:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
+      },
+      "id": "westminster-room-the-marylebone-room-mayfair-library-saturday-2028-2029",
+      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
+      "day_type": "Select Saturdays only",
+      "day_type_normalised": [
+        "saturday"
+      ],
+      "amount_gbp": "1958.00",
+      "time_band": null,
+      "includes": null,
+      "certificate_fee_gbp": null,
+      "valid_from": "2028-04-01",
+      "valid_to": "2029-03-31",
+      "validity_text": "April 2028 - March 2029",
       "validity_basis": "stated_date"
     },
     {
