@@ -1294,74 +1294,14 @@
     },
     {
       "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_snippet": "The library is currently only available on select Saturdays. ... Saturday\t£1,573",
+      "fetched_at": "2026-12-28T13:40:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-marylebone-room-mayfair-library-weekdays-b51e58c2",
-      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
-      "day_type": "Weekdays",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday"
-      ],
-      "amount_gbp": "1113.00",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "verified",
-        "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-marylebone-room-mayfair-library-weekday-evenings-adcd740e",
-      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
-      "day_type": "Weekday evenings",
-      "day_type_normalised": [
-        "monday",
-        "tuesday",
-        "wednesday",
-        "thursday",
-        "friday"
-      ],
-      "amount_gbp": "1338.00",
-      "time_band": "evening",
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "verified",
-        "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T14:45:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "westminster-room-the-marylebone-room-mayfair-library-saturday-2664c20c",
       "room_id": "westminster-room-the-marylebone-room-mayfair-library",
@@ -1369,61 +1309,9 @@
       "day_type_normalised": [
         "saturday"
       ],
-      "amount_gbp": "1338.00",
+      "amount_gbp": "1573.00",
       "time_band": null,
-      "includes": "Mayfair Library is currently only available on select Saturdays",
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "verified",
-        "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-marylebone-room-mayfair-library-sunday-e727ba5c",
-      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
-      "day_type": "Sunday",
-      "day_type_normalised": [
-        "sunday"
-      ],
-      "amount_gbp": "1583.00",
-      "time_band": null,
-      "includes": null,
-      "certificate_fee_gbp": null,
-      "valid_from": "2026-04-01",
-      "valid_to": "2027-03-31",
-      "validity_text": "April 2026 - March 2027",
-      "validity_basis": "stated_date"
-    },
-    {
-      "source_url": "https://www.adaytoremember.london/venues/mayfair-library/marylebone-room-24-guests",
-      "source_snippet": "April 2026 - March 2027: Weekdays £1,113, Weekday evenings £1,338, Saturday £1,338, Sunday £1,583, Bank Holidays £1,963",
-      "fetched_at": "2026-11-15T11:00:00Z",
-      "meta": {
-        "status": "verified",
-        "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
-      },
-      "id": "westminster-room-the-marylebone-room-mayfair-library-bank-holidays-0ccd5061",
-      "room_id": "westminster-room-the-marylebone-room-mayfair-library",
-      "day_type": "Bank Holidays",
-      "day_type_normalised": [
-        "bank_holiday"
-      ],
-      "amount_gbp": "1963.00",
-      "time_band": null,
-      "includes": null,
+      "includes": "The library is currently only available on select Saturdays",
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
