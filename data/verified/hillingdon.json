@@ -203,24 +203,24 @@
   "fees": [
     {
       "source_url": "https://www.hillingdon.gov.uk/statutory-ceremony",
-      "source_snippet": "The fee is £56 plus £12.50 per certificate. The fee is payable in full at the time of booking.",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_snippet": "From Monday 6 April, the fee will be £62 plus £12.50 per certificate.",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-hillingdon-register-office-fee-1bf12f73",
       "room_id": "hillingdon-room-hillingdon-register-office",
       "day_type": null,
       "day_type_normalised": null,
-      "amount_gbp": "56.00",
+      "amount_gbp": "62.00",
       "time_band": null,
       "includes": null,
       "certificate_fee_gbp": "12.50",
-      "valid_from": "2026-11-15",
+      "valid_from": "2026-12-28",
       "valid_to": null,
       "validity_text": null,
       "validity_basis": "as_verified"
@@ -358,15 +358,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/astra-suite",
+      "source_snippet": "Tuesday to Thursday\t£542.50",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-astra-suite-tuesday-to-thursday-6c577423",
       "room_id": "hillingdon-room-astra-suite",
@@ -386,15 +386,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/astra-suite",
+      "source_snippet": "Friday\t£652.50",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-astra-suite-friday-19cf80b8",
       "room_id": "hillingdon-room-astra-suite",
@@ -412,15 +412,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/astra-suite",
+      "source_snippet": "Saturday\t£652.50",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-astra-suite-saturday-afceb039",
       "room_id": "hillingdon-room-astra-suite",
@@ -438,15 +438,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/astra-suite",
+      "source_snippet": "Sunday\t£727.50",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-astra-suite-sunday-8c9746df",
       "room_id": "hillingdon-room-astra-suite",
@@ -464,15 +464,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Tuesday to Thursday £542.50 / Friday £652.50 / Saturday £652.50 / Sunday £727.50 / Bank holiday £1032.50",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/astra-suite",
+      "source_snippet": "Bank holiday\t£1032.50",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-astra-suite-bank-holiday-216e8401",
       "room_id": "hillingdon-room-astra-suite",
@@ -490,15 +490,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Monday to Thursday (all day): £1,595",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/ceremonies-eastcote-house-gardens",
+      "source_snippet": "Monday to Thursday (all day)\t£1,595",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-the-stables-monday-to-thursday-e0cac0b8",
       "room_id": "hillingdon-room-the-stables",
@@ -519,15 +519,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Friday to Sunday and bank holidays (all day): £1,760",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/ceremonies-eastcote-house-gardens",
+      "source_snippet": "Friday to Sunday and bank holidays (all day)\t£1,760",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-the-stables-friday-to-sunday-and-bank-holidays-fcf42fbe",
       "room_id": "hillingdon-room-the-stables",
@@ -605,15 +605,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Monday to Thursday, all day: Hillingdon resident £3,089",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/ceremonies-great-barn",
+      "source_snippet": "Monday to Thursday, all day ... £3,089",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-the-great-barn-monday-to-thursday-16de22df",
       "room_id": "hillingdon-room-the-great-barn",
@@ -634,15 +634,15 @@
       "validity_basis": "as_verified"
     },
     {
-      "source_url": "https://www.hillingdon.gov.uk/ceremony-venues",
-      "source_snippet": "Friday to Sunday or bank holiday, all day: Hillingdon resident £3,661",
-      "fetched_at": "2026-11-15T11:00:00Z",
+      "source_url": "https://pre.hillingdon.gov.uk/ceremony-venues/ceremonies-great-barn",
+      "source_snippet": "Friday to Sunday or bank holiday, all day ... £3,661",
+      "fetched_at": "2026-12-28T15:50:00Z",
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-11-15T11:00:00Z",
-        "extraction_model": "claude-sonnet-5-5",
-        "extraction_confidence": "medium"
+        "verified_at": "2026-12-28T16:00:00Z",
+        "extraction_model": "claude-opus-5-6",
+        "extraction_confidence": "high"
       },
       "id": "hillingdon-room-the-great-barn-friday-to-sunday-or-bank-holiday-0c2af79e",
       "room_id": "hillingdon-room-the-great-barn",
