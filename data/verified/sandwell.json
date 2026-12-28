@@ -307,7 +307,7 @@
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-12-22T22:40:32.589510Z",
+        "verified_at": "2026-12-28T14:55:00Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
@@ -320,10 +320,10 @@
         "wednesday",
         "thursday"
       ],
-      "amount_gbp": "269.50",
+      "amount_gbp": "257.00",
       "time_band": null,
-      "includes": "one marriage certificate (optional; the £12.50 is removed if not required)",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-12-22",
       "valid_to": null,
       "validity_text": null,
@@ -336,7 +336,7 @@
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-12-22T22:40:32.589510Z",
+        "verified_at": "2026-12-28T14:55:00Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
@@ -347,10 +347,10 @@
         "friday",
         "saturday"
       ],
-      "amount_gbp": "371.50",
+      "amount_gbp": "359.00",
       "time_band": null,
-      "includes": "one marriage certificate (optional; the £12.50 is removed if not required)",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-12-22",
       "valid_to": null,
       "validity_text": null,
@@ -363,7 +363,7 @@
       "meta": {
         "status": "verified",
         "verified_by": "Project owner",
-        "verified_at": "2026-12-22T22:40:32.589510Z",
+        "verified_at": "2026-12-28T14:55:00Z",
         "extraction_model": "claude-sonnet-5-5",
         "extraction_confidence": "medium"
       },
@@ -374,10 +374,10 @@
         "sunday",
         "bank_holiday"
       ],
-      "amount_gbp": "421.50",
+      "amount_gbp": "409.00",
       "time_band": null,
-      "includes": "one marriage certificate (optional; the £12.50 is removed if not required)",
-      "certificate_fee_gbp": null,
+      "includes": "page price includes one certificate (£12.50), taken off here",
+      "certificate_fee_gbp": "12.5",
       "valid_from": "2026-12-22",
       "valid_to": null,
       "validity_text": null,
