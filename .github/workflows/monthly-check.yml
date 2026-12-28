@@ -21,7 +21,9 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # 865 pages, read one after another, take an estimated 83 minutes. The
+    # report is written only at the end, so running out of time loses it all.
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
