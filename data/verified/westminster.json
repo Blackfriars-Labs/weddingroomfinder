@@ -1305,13 +1305,13 @@
       },
       "id": "westminster-room-the-marylebone-room-mayfair-library-saturday-2664c20c",
       "room_id": "westminster-room-the-marylebone-room-mayfair-library",
-      "day_type": "Saturday",
+      "day_type": "Select Saturdays only",
       "day_type_normalised": [
         "saturday"
       ],
       "amount_gbp": "1573.00",
       "time_band": null,
-      "includes": "The library is currently only available on select Saturdays",
+      "includes": null,
       "certificate_fee_gbp": null,
       "valid_from": "2026-04-01",
       "valid_to": "2027-03-31",
