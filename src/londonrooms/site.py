@@ -1626,7 +1626,8 @@ def llms_txt(site_url: str, data: SiteData, extras: Sequence[tuple[Region, SiteD
         "fees each April, so always give a fee with its dates.",
         "- When a council does not state something, the site leaves it out. It never "
         "estimates a fee or a capacity.",
-        "- Fees are checked against the councils' pages every month.",
+        "- Each fee shows the date it was last checked against the council's page, where "
+        "we have one.",
         "- The site is not run by, or connected to, any council, the General Register Office "
         "or GOV.UK. Couples should confirm fees, rooms and dates with the council before "
         "booking. It is not legal advice.",
